@@ -20,7 +20,7 @@
  "cancelled_at": null,
  "request_counts": {
   "total": 3,
-  "completed": 0,
+  "completed": 2,
   "failed": 0
  },
  "usage": {
