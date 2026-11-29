@@ -91,6 +91,12 @@ html, body { margin: 0; padding: 0; }
   padding: 5pt 8pt; border-radius: 5pt; box-shadow: 0 1pt 3pt rgba(0,0,0,.35); }
 .cap.plain { position: static; display: inline-block; }
 
+/* text box (user rule 2026-11-29, model = CH01 P029 panel-4 caption): use for every caption, narration and text pane */
+.tbox { position: absolute; background: var(--tb-bg, #f7f1e3); color: var(--tb-ink, #1d2433); font: 400 14pt/18pt "Source Serif 4", Georgia, serif;
+  padding: 5pt 10pt 6pt; border-radius: 3pt; border: .7pt solid var(--tb-line, #b3722f); border-top: 1.2pt solid var(--tb-line, #b3722f);
+  box-shadow: 0 2pt 6pt rgba(2,5,14,.55); box-sizing: border-box; }
+.tbox.flow { position: static; }
+
 /* speech bubble: white, sans semibold, tail via --tx (tail x position) and a tail class */
 .bubble { position: absolute; background: var(--bubble); color: var(--bubble-ink); font: 600 var(--bubble-size)/1.25 var(--sans);
   padding: 6pt 10pt; border-radius: 12pt; text-align: center; box-shadow: 0 1pt 3pt rgba(0,0,0,.35); border: .8pt solid #2a2f3a; }
@@ -197,12 +203,14 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 .runline { position: absolute; font: 600 10.5pt/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
 .mt { color: var(--m-teal); font-weight: 700; }   /* tracked quantity */
 .mr { color: var(--m-terra); font-weight: 700; }  /* second role */
+
 /* ------------------------------------------------------------------ page mark (user rule 2026-11-26)
    Chapter label + page number at ONE fixed place on every page (bottom-right). Never move it per page; only
    recolour with --pm-ink / --pm-ring / --pm-coin. Markup:
-   <div class="pagemark"><span class="pm-no">43</span></div>  (2026-11-28: page number only; no chapter label)
+   <div class="pagemark"><span class="pm-label">CH 01 · NUMBERS · PG 43</span></div>  (2026-11-29: chapter no · name · page no)
+   No border/rail/rule may run under or through it: stop rails before x 560 on the bottom edge; --pm-bg = page ground.
    Keep x 560–820 pt, y 624–648 pt clear of panels, captions and ornaments. */
-.page .pagemark { position: absolute; right: 48pt; bottom: 5pt; height: 16pt; display: flex; align-items: center; gap: 7pt;
+.page .pagemark { position: absolute; right: 48pt; bottom: 5pt; height: 16pt; padding: 0 8pt; background: var(--pm-bg, transparent); border-radius: 3pt; display: flex; align-items: center; gap: 7pt;
   z-index: 60; white-space: nowrap; font: 600 9pt/16pt "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: .16em;
   text-transform: uppercase; color: var(--pm-ink, #e0b65e); text-shadow: var(--pm-shadow, 0 1pt 2pt rgba(0,0,0,.55)); }
 .page .pagemark .pm-no { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
@@ -366,21 +374,13 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   <!-- ===== floor: the lower store's timber landing edge, broken at the folio ===== -->
   <g>
     <rect x="7.6" y="617" width="396" height="6.6" fill="url(#timber)"/>
-    <rect x="452" y="617" width="342" height="6.6" fill="url(#timber)"/>
-    <path d="M7.6 619.2 H403.6 M452 619.2 H794 M7.6 621.6 H403.6 M452 621.6 H794" stroke="#3e2410" stroke-width=".3" stroke-opacity=".55"/>
-    <path d="M7.6 617.2 H403.6 M452 617.2 H794" stroke="#e0b070" stroke-width=".4" stroke-opacity=".7"/>
+    <rect x="452" y="617" width="100" height="6.6" fill="url(#timber)"/>
+    <path d="M7.6 619.2 H403.6 M452 619.2 H552 M7.6 621.6 H403.6 M452 621.6 H552" stroke="#3e2410" stroke-width=".3" stroke-opacity=".55"/>
+    <path d="M7.6 617.2 H403.6 M452 617.2 H552" stroke="#e0b070" stroke-width=".4" stroke-opacity=".7"/>
     <rect x="178" y="616.2" width="5" height="8.2" fill="#b3722f" stroke="#5a3510" stroke-width=".35"/>
-    <rect x="638" y="616.2" width="5" height="8.2" fill="#b3722f" stroke="#5a3510" stroke-width=".35"/>
+    
   </g>
 
-  <!-- ===== finish, bottom-right: the blank brass level plate at the landing's end, in the store light ===== -->
-  <circle cx="811" cy="620" r="34" fill="url(#glow)"/>
-  <g>
-    <rect x="801.4" y="613.6" width="26" height="14" rx="1.4" fill="#140c1c" fill-opacity=".4" filter="url(#soft)"/>
-    <rect x="799" y="611" width="26" height="14" rx="1.4" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
-    <rect x="801.2" y="613.2" width="21.6" height="9.6" rx=".8" fill="none" stroke="#6e4318" stroke-width=".4" stroke-opacity=".7"/>
-    <circle cx="802.6" cy="618" r=".9" fill="#6e4318"/><circle cx="821.4" cy="618" r=".9" fill="#6e4318"/>
-  </g>
   <path d="M852 598 V606" stroke="#c9a24a" stroke-width=".8"/>
   <circle cx="852" cy="607.5" r="1.4" fill="#c9a24a"/>
 
@@ -388,7 +388,7 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 </svg>
 
 
-<div class="pagemark" style="--pm-ink:#f3d58f; --pm-ring:#c9a24a; --pm-coin:rgba(20,12,24,.85)"><span class="pm-no">3</span></div>
+<div class="pagemark" style="--pm-ink:#f3d58f; --pm-bg:#5a3c27"><span class="pm-label">CH 01 · NUMBERS · PG 3</span></div>
 <!-- ========== panels ========== -->
 <div class="pnl" style="left:36pt; top:36pt; width:589.5pt; height:283pt"><img src="assets/img/P003-1.jpg" alt="" style="left:0.00pt; top:0.00pt; width:589.50pt; height:393.00pt"></div>
 <div class="pnl shaftp" style="left:643.5pt; top:36pt; width:184.5pt; height:576pt"><img src="assets/img/P003-2.jpg" alt="" style="left:-116.25pt; top:0.00pt; width:384.00pt; height:576.00pt"></div>
@@ -423,17 +423,17 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 
 
 <!-- ========== 1: caption on P003-1's dark gate canopy ========== -->
-<div class="cap" style="left:42pt; top:42pt; width:310pt">The knock comes again. This time they can hear where it comes from. There’s a lift in the left wall. Tara turns up a fixed lamp beside it.</div>
+<div class="tbox" style="left:42pt; top:42pt; width:322pt; z-index:5">The knock comes again. This time they can hear where it comes from. There’s a lift in the left wall. Tara turns up a fixed lamp beside it.</div>
 
 <!-- ========== 2: the shaft caption in the dark upper shaft ========== -->
-<div class="cap" style="left:652.5pt; top:48pt; width:158pt">Far below, the wooden helper in the blue waistcoat stands beside its cart of supplies. It is tapping a metal box to attract attention.</div>
+<div class="tbox" style="left:650pt; top:48pt; width:170pt; z-index:5">Far below, the wooden helper in the blue waistcoat stands beside its cart of supplies. It is tapping a metal box to attract attention.</div>
 
 <!-- ========== 3 / 4: Tara's balloons on the art above her head, tails to her mouth ========== -->
 <!-- BALLOONS (generated by pipeline/balloon.py: edit the spec, not this block) -->
-<svg class="bln-art" style="position:absolute; left:0; top:0; width:864pt; height:648pt; overflow:visible; pointer-events:none; z-index:8" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="44.00" y="323.00" width="220.00" height="50.00" rx="25.00"/><path d="M145.95 369.85 Q147.46 377.69 152.10 385.60 Q153.93 378.62 158.95 370.15 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.6" stroke-linejoin="round"><rect x="44.00" y="323.00" width="220.00" height="50.00" rx="25.00"/><path d="M145.95 369.85 Q147.46 377.69 152.10 385.60 Q153.93 378.62 158.95 370.15 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="44.00" y="323.00" width="220.00" height="50.00" rx="25.00"/><path d="M145.95 369.85 Q147.46 377.69 152.10 385.60 Q153.93 378.62 158.95 370.15 Z"/></g></svg>
-<div class="bln-txt" style="position:absolute; z-index:9; left:44.00pt; top:323.00pt; width:220.00pt; height:50.00pt; display:flex; align-items:center; justify-content:center; text-align:center; font-family:&quot;Source Sans 3&quot;, sans-serif; font-weight:600; font-size:14.0pt; line-height:18.0pt; color:#1d2433"><span style="display:block; white-space:nowrap">That helper took the supplies<br>down before the trouble began.</span></div>
-<svg class="bln-art" style="position:absolute; left:0; top:0; width:864pt; height:648pt; overflow:visible; pointer-events:none; z-index:8" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="336.00" y="308.00" width="282.00" height="68.00" rx="22.00"/><path d="M453.73 371.00 Q451.60 385.66 455.33 401.29 Q458.04 388.22 466.55 373.11 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.6" stroke-linejoin="round"><rect x="336.00" y="308.00" width="282.00" height="68.00" rx="22.00"/><path d="M453.73 371.00 Q451.60 385.66 455.33 401.29 Q458.04 388.22 466.55 373.11 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="336.00" y="308.00" width="282.00" height="68.00" rx="22.00"/><path d="M453.73 371.00 Q451.60 385.66 455.33 401.29 Q458.04 388.22 466.55 373.11 Z"/></g></svg>
-<div class="bln-txt" style="position:absolute; z-index:9; left:336.00pt; top:308.00pt; width:282.00pt; height:68.00pt; display:flex; align-items:center; justify-content:center; text-align:center; font-family:&quot;Source Sans 3&quot;, sans-serif; font-weight:600; font-size:14.0pt; line-height:18.0pt; color:#1d2433"><span style="display:block; white-space:nowrap">Someone sent the empty lift back up and<br>changed the return instructions. The<br>helper’s still down there with the supplies.</span></div>
+<svg class="bln-art" style="position:absolute; left:0; top:0; width:864pt; height:648pt; overflow:visible; pointer-events:none; z-index:8" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="44.00" y="309.00" width="220.00" height="50.00" rx="25.00"/><path d="M212 357 Q214 380 196 394 Q226 382 232 357 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.6" stroke-linejoin="round"><rect x="44.00" y="309.00" width="220.00" height="50.00" rx="25.00"/><path d="M212 357 Q214 380 196 394 Q226 382 232 357 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="44.00" y="309.00" width="220.00" height="50.00" rx="25.00"/><path d="M212 357 Q214 380 196 394 Q226 382 232 357 Z"/></g></svg>
+<div class="bln-txt" style="position:absolute; z-index:9; left:44.00pt; top:309.00pt; width:220.00pt; height:50.00pt; display:flex; align-items:center; justify-content:center; text-align:center; font-family:&quot;Source Sans 3&quot;, sans-serif; font-weight:600; font-size:14.0pt; line-height:18.0pt; color:#1d2433"><span style="display:block; white-space:nowrap">That helper took the supplies<br>down before the trouble began.</span></div>
+<svg class="bln-art" style="position:absolute; left:0; top:0; width:864pt; height:648pt; overflow:visible; pointer-events:none; z-index:8" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="336.00" y="294.00" width="282.00" height="68.00" rx="22.00"/><path d="M470 358 Q472 382 464 402 Q490 384 490 358 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.6" stroke-linejoin="round"><rect x="336.00" y="294.00" width="282.00" height="68.00" rx="22.00"/><path d="M470 358 Q472 382 464 402 Q490 384 490 358 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="336.00" y="294.00" width="282.00" height="68.00" rx="22.00"/><path d="M470 358 Q472 382 464 402 Q490 384 490 358 Z"/></g></svg>
+<div class="bln-txt" style="position:absolute; z-index:9; left:336.00pt; top:294.00pt; width:282.00pt; height:68.00pt; display:flex; align-items:center; justify-content:center; text-align:center; font-family:&quot;Source Sans 3&quot;, sans-serif; font-weight:600; font-size:14.0pt; line-height:18.0pt; color:#1d2433"><span style="display:block; white-space:nowrap">Someone sent the empty lift back up and<br>changed the return instructions. The<br>helper’s still down there with the supplies.</span></div>
 <!-- /BALLOONS -->
 
 </div>
