@@ -101,3 +101,8 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-11-29T16:50:13	chandrush-ch01-panels	P011-3	gen	batch:CH01-P011-P012-redo3	1698	5976	1372	0.0487
 2026-11-29T16:50:13	chandrush-ch01-panels	P012-1	gen	batch:CH01-P011-P012-redo3	1079	2988	1372	0.0352
 2026-11-29T16:50:13	chandrush-ch01-panels	P012-2	gen	batch:CH01-P011-P012-redo3	1016	2988	1372	0.0351
+2026-11-29T17:27:42	chandrush-ch01-panels	P030-3	gen	batch:CH01-P028-P030-redo	789	1792	1756	0.0355
+2026-11-29T17:29:45	chandrush-ch01-panels	P028-1	gen	batch:CH01-P028-P030-redo2	1522	5892	1372	0.0480
+2026-11-29T17:29:45	chandrush-ch01-panels	P028-3	gen	batch:CH01-P028-P030-redo2	1495	5208	1372	0.0451
+2026-11-29T17:29:45	chandrush-ch01-panels	P030-1	gen	batch:CH01-P028-P030-redo2	1511	5208	1372	0.0452
+2026-11-29T17:29:45	chandrush-ch01-panels	P030-4	gen	batch:CH01-P028-P030-redo2	1447	5976	1372	0.0481

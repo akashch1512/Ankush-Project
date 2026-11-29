@@ -851,14 +851,38 @@
    ]
   },
   "P028-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P028-P030-redo2",
+     "at": "2026-11-29T17:29:45",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "f84e7b6fa4c9",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.048
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with empty upper band",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
      "verdict": "pass",
      "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches"
+    },
+    {
+     "at": "2026-11-29T17:30:00",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with empty upper band"
     }
    ],
    "prior_attempts": [
@@ -880,8 +904,7 @@
      "instruction": null,
      "usd": 0.0488
     }
-   ],
-   "prev_status": "todo"
+   ]
   },
   "P028-2": {
    "status": "approved",
@@ -914,14 +937,38 @@
    ]
   },
   "P028-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P028-P030-redo2",
+     "at": "2026-11-29T17:29:45",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "8acae693af7b",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D05.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0451
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with empty upper band",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
      "verdict": "pass",
      "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches"
+    },
+    {
+     "at": "2026-11-29T17:30:00",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with empty upper band"
     }
    ],
    "prior_attempts": [
@@ -943,8 +990,7 @@
      "instruction": null,
      "usd": 0.0509
     }
-   ],
-   "prev_status": "todo"
+   ]
   },
   "P028-4": {
    "status": "approved",
@@ -1266,14 +1312,38 @@
    ]
   },
   "P030-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P028-P030-redo2",
+     "at": "2026-11-29T17:29:45",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "37accc897708",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0452
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with empty upper band",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
      "verdict": "pass",
      "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches"
+    },
+    {
+     "at": "2026-11-29T17:30:00",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with empty upper band"
     }
    ],
    "prior_attempts": [
@@ -1295,8 +1365,7 @@
      "instruction": null,
      "usd": 0.0503
     }
-   ],
-   "prev_status": "todo"
+   ]
   },
   "P030-2": {
    "status": "approved",
@@ -1326,14 +1395,38 @@
    ]
   },
   "P030-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P028-P030-redo2",
+     "at": "2026-11-29T17:29:45",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "35e65c7a267d",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0481
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with empty upper band",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
      "verdict": "pass",
      "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches"
+    },
+    {
+     "at": "2026-11-29T17:30:00",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with empty upper band"
     }
    ],
    "prior_attempts": [
@@ -1355,8 +1448,7 @@
      "instruction": null,
      "usd": 0.0499
     }
-   ],
-   "prev_status": "todo"
+   ]
   },
   "V-TARA-P024": {
    "status": "approved",
@@ -1800,10 +1892,32 @@
    "note": ""
   },
   "P030-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P028-P030-redo",
+     "at": "2026-11-29T17:27:42",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "abe381eab143",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "FInalChangesTask/CH01/out/P030-2.png"
+     ],
+     "instruction": null,
+     "usd": 0.0355
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with empty upper band",
+   "qc": [
+    {
+     "at": "2026-11-29T17:30:00",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with empty upper band"
+    }
+   ]
   }
  },
  "fix_queue": []
