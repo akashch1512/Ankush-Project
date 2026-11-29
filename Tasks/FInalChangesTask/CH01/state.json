@@ -177,9 +177,28 @@
    "note": ""
   },
   "P001-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p1-4",
+     "at": "2026-11-29T07:21:14",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "220b6f4700b1",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0478
+    }
+   ],
+   "note": "redo 2026-11-29, contact-sheet QC",
    "prior_attempts": [
     {
      "n": 1,
@@ -219,12 +238,36 @@
      "usd": 0.0487
     }
    ],
-   "prev_status": "todo"
+   "qc": [
+    {
+     "at": "2026-11-29T07:21:24",
+     "verdict": "pass",
+     "note": "redo 2026-11-29, contact-sheet QC"
+    }
+   ]
   },
   "P002-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p1-4",
+     "at": "2026-11-29T07:21:14",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "1db6f1764726",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0413
+    }
+   ],
+   "note": "redo 2026-11-29, contact-sheet QC",
    "prior_attempts": [
     {
      "n": 1,
@@ -259,12 +302,37 @@
      "usd": 0.0366
     }
    ],
-   "prev_status": "todo"
+   "qc": [
+    {
+     "at": "2026-11-29T07:21:24",
+     "verdict": "pass",
+     "note": "redo 2026-11-29, contact-sheet QC"
+    }
+   ]
   },
   "P002-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p1-4",
+     "at": "2026-11-29T07:21:14",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "ab3f810fdcaa",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0477
+    }
+   ],
+   "note": "redo 2026-11-29, contact-sheet QC",
    "prior_attempts": [
     {
      "n": 1,
@@ -304,12 +372,36 @@
      "usd": 0.0487
     }
    ],
-   "prev_status": "todo"
+   "qc": [
+    {
+     "at": "2026-11-29T07:21:24",
+     "verdict": "pass",
+     "note": "redo 2026-11-29, contact-sheet QC"
+    }
+   ]
   },
   "P002-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p1-4",
+     "at": "2026-11-29T07:21:14",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "c41f34927cde",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0411
+    }
+   ],
+   "note": "redo 2026-11-29, contact-sheet QC",
    "prior_attempts": [
     {
      "n": 1,
@@ -345,12 +437,37 @@
      "usd": 0.0465
     }
    ],
-   "prev_status": "todo"
+   "qc": [
+    {
+     "at": "2026-11-29T07:21:25",
+     "verdict": "pass",
+     "note": "redo 2026-11-29, contact-sheet QC"
+    }
+   ]
   },
   "P004-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p1-4",
+     "at": "2026-11-29T07:21:14",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "f9cca2bfa544",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0477
+    }
+   ],
+   "note": "redo 2026-11-29, contact-sheet QC",
    "prior_attempts": [
     {
      "n": 1,
@@ -372,12 +489,37 @@
      "usd": 0.0551
     }
    ],
-   "prev_status": "todo"
+   "qc": [
+    {
+     "at": "2026-11-29T07:21:25",
+     "verdict": "pass",
+     "note": "redo 2026-11-29, contact-sheet QC"
+    }
+   ]
   },
   "P004-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p1-4",
+     "at": "2026-11-29T07:21:14",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "430abd6e2e5b",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0475
+    }
+   ],
+   "note": "redo 2026-11-29, contact-sheet QC",
    "prior_attempts": [
     {
      "n": 1,
@@ -398,12 +540,37 @@
      "usd": 0.049
     }
    ],
-   "prev_status": "todo"
+   "qc": [
+    {
+     "at": "2026-11-29T07:21:25",
+     "verdict": "pass",
+     "note": "redo 2026-11-29, contact-sheet QC"
+    }
+   ]
   },
   "P004-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p1-4",
+     "at": "2026-11-29T07:21:14",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "3df9172013bb",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0528
+    }
+   ],
+   "note": "redo 2026-11-29, contact-sheet QC",
    "prior_attempts": [
     {
      "n": 1,
@@ -425,7 +592,13 @@
      "usd": 0.0549
     }
    ],
-   "prev_status": "todo"
+   "qc": [
+    {
+     "at": "2026-11-29T07:21:25",
+     "verdict": "pass",
+     "note": "redo 2026-11-29, contact-sheet QC"
+    }
+   ]
   },
   "P033-4": {
    "status": "approved",
