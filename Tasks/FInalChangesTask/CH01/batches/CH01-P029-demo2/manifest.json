@@ -1,0 +1,40 @@
+{
+ "name": "CH01-P029-demo2",
+ "created": "2026-11-29T01:04:37",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P029-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "5e3ae9f88597",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P029-3~gen~3"
+  },
+  {
+   "rid": "P029-4",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "7c5bfe6450f6",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P029-4~gen~3"
+  }
+ ],
+ "bytes": 4203206
+}

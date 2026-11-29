@@ -1209,7 +1209,7 @@
    ]
   },
   "P029-1": {
-   "status": "queued",
+   "status": "review",
    "attempts": [
     {
      "n": 1,
@@ -1228,9 +1228,27 @@
      ],
      "instruction": null,
      "usd": 0.0504
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-P029-demo",
+     "at": "2026-11-29T01:04:22",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "a8609fad895a",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0472
     }
    ],
-   "note": "new character rules demo",
+   "note": "",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
@@ -1242,8 +1260,7 @@
      "verdict": "fail",
      "note": "new character rules demo"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P029-3": {
    "status": "queued",
@@ -1265,9 +1282,27 @@
      ],
      "instruction": null,
      "usd": 0.0496
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-P029-demo",
+     "at": "2026-11-29T01:04:22",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "3014fcbc8a02",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.047
     }
    ],
-   "note": "new character rules demo",
+   "note": "composition: faces inside reserve",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
@@ -1278,6 +1313,11 @@
      "at": "2026-11-29T00:52:05",
      "verdict": "fail",
      "note": "new character rules demo"
+    },
+    {
+     "at": "2026-11-29T01:04:37",
+     "verdict": "fail",
+     "note": "composition: faces inside reserve"
     }
    ],
    "prev_status": "regen"
@@ -1302,9 +1342,27 @@
      ],
      "instruction": null,
      "usd": 0.0506
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-P029-demo",
+     "at": "2026-11-29T01:04:22",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "16afb1747aeb",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0445
     }
    ],
-   "note": "new character rules demo",
+   "note": "composition: faces inside reserve",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
@@ -1315,6 +1373,11 @@
      "at": "2026-11-29T00:52:05",
      "verdict": "fail",
      "note": "new character rules demo"
+    },
+    {
+     "at": "2026-11-29T01:04:37",
+     "verdict": "fail",
+     "note": "composition: faces inside reserve"
     }
    ],
    "prev_status": "regen"
