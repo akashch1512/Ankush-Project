@@ -91,6 +91,12 @@ html, body { margin: 0; padding: 0; }
   padding: 5pt 8pt; border-radius: 5pt; box-shadow: 0 1pt 3pt rgba(0,0,0,.35); }
 .cap.plain { position: static; display: inline-block; }
 
+/* text box (user rule 2026-11-29, model = CH01 P029 panel-4 caption): use for every caption, narration and text pane */
+.tbox { position: absolute; background: var(--tb-bg, #f7f1e3); color: var(--tb-ink, #1d2433); font: 400 14pt/18pt "Source Serif 4", Georgia, serif;
+  padding: 5pt 10pt 6pt; border-radius: 3pt; border: .7pt solid var(--tb-line, #b3722f); border-top: 1.2pt solid var(--tb-line, #b3722f);
+  box-shadow: 0 2pt 6pt rgba(2,5,14,.55); box-sizing: border-box; }
+.tbox.flow { position: static; }
+
 /* speech bubble: white, sans semibold, tail via --tx (tail x position) and a tail class */
 .bubble { position: absolute; background: var(--bubble); color: var(--bubble-ink); font: 600 var(--bubble-size)/1.25 var(--sans);
   padding: 6pt 10pt; border-radius: 12pt; text-align: center; box-shadow: 0 1pt 3pt rgba(0,0,0,.35); border: .8pt solid #2a2f3a; }
@@ -201,9 +207,10 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 /* ------------------------------------------------------------------ page mark (user rule 2026-11-26)
    Chapter label + page number at ONE fixed place on every page (bottom-right). Never move it per page; only
    recolour with --pm-ink / --pm-ring / --pm-coin. Markup:
-   <div class="pagemark"><span class="pm-label">CHAPTER 01 - NUMBERS - PG 043</span><span class="pm-no">43</span></div>
+   <div class="pagemark"><span class="pm-label">CH 01 · NUMBERS · PG 43</span></div>  (2026-11-29: chapter no · name · page no)
+   No border/rail/rule may run under or through it: stop rails before x 560 on the bottom edge; --pm-bg = page ground.
    Keep x 560–820 pt, y 624–648 pt clear of panels, captions and ornaments. */
-.page .pagemark { position: absolute; right: 48pt; bottom: 5pt; height: 16pt; display: flex; align-items: center; gap: 7pt;
+.page .pagemark { position: absolute; right: 48pt; bottom: 5pt; height: 16pt; padding: 0 8pt; background: var(--pm-bg, transparent); border-radius: 3pt; display: flex; align-items: center; gap: 7pt;
   z-index: 60; white-space: nowrap; font: 600 9pt/16pt "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: .16em;
   text-transform: uppercase; color: var(--pm-ink, #e0b65e); text-shadow: var(--pm-shadow, 0 1pt 2pt rgba(0,0,0,.55)); }
 .page .pagemark .pm-no { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
@@ -299,38 +306,22 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 .folio svg { width: 20pt; height: 20pt; filter: drop-shadow(0 0 4pt rgba(207,224,250,.45)); }
 
 
-
-  .page.ledger { color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; overflow: hidden; }
-  .ledger .blk { position: absolute; }
-  .ledger p { margin: 0 0 4pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
-  .ledger .sh { font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 5pt; display: flex; align-items: center; white-space: nowrap; }
-  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
-  .ledger .mt { color: #1F6F6B; font-weight: 700; }
-  .ledger .mr { color: #B5603A; font-weight: 700; }
-  .ledger .eq { font-size: 18pt; line-height: 25pt; font-weight: 600; color: #1d2433; margin: 0; }
-  .ledger .lb { font-weight: 700; color: #1F6F6B; font-size: 14pt; margin-right: 5pt; }
-  .ledger .eqrow { margin: 0 0 1pt; display: block; }
-  .ledger .eqrow p { margin: 0; }
-  .ledger .voice { font-family: "Source Serif 4", serif; font-style: italic; }
-  .pagemark svg { display: none; }
-
-  .page.ledger { background: #EEF0EC; }
-  .tk { position: absolute; box-sizing: border-box; width: 140pt; height: 40pt; display: flex; align-items: center; padding: 0 8pt;
-        background: linear-gradient(180deg, #FDFCF8, #E7EAE5); border: .8pt solid #b3722f; border-radius: 1.5pt;
-        box-shadow: 0 1.6pt 0 #8d96a6, 0 3pt 3pt rgba(12,25,51,.25); }
-  .tk .lb { margin-right: 6pt; }
-  .tk .q { font-size: 18pt; line-height: 22pt; font-weight: 600; white-space: nowrap; color: #1d2433; }
-  .board { position: absolute; box-sizing: border-box; background: #F7F8F4; border: .8pt solid #122A45;
-           background-image: linear-gradient(135deg, rgba(255,255,255,.7), rgba(215,222,220,.35)); }
-  .board .sh { position: absolute; left: 12pt; top: 7pt; margin: 0; }
-  .ablock { position: absolute; background: #F4EFE0; border-top: .8pt solid #b3722f; box-sizing: border-box; padding: 9pt 14pt 6pt; }
-  .ablock .eq { font-size: 18pt; line-height: 25pt; white-space: nowrap; }
-  .ablock .note { font-size: 14pt; line-height: 18pt; margin: 4pt 0 0; }
+  .page.ledger { color:#1d2433; font-family:"Source Sans 3",sans-serif; overflow:hidden; background:#EEF0EC;  }
+  .blk { position:absolute; }
+  .tbox { font-size:14pt; line-height:18pt; }
+  .tbox .th { font:700 16pt/20pt "Source Sans 3",sans-serif; color:#122A45; margin:0 0 3pt; white-space:nowrap; }
+  .tbox p { margin:0 0 3pt; }
+  .tbox .row { display:block; white-space:nowrap; margin:0 0 2pt; }
+  .tbox .eqr { display:block; white-space:nowrap; margin:0 0 4pt; font-weight:600; line-height:20pt; }
+  .lb { font-weight:700; color:#1F6F6B; }
+  .gap { display:inline-block; width:12pt; }
+  .pagemark svg { display:none; }
+  .bal { position:absolute; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3",sans-serif; padding:7pt 12pt 8pt; border-radius:14pt; border:.8pt solid #2a2f3a; box-shadow:0 1pt 3pt rgba(0,0,0,.3); text-align:center; }
+  .bal svg { position:absolute; overflow:visible; }
 
 
 </style>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P025">
-
 <svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
  <defs>
   <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e4318"/><stop offset=".22" stop-color="#f3d58f"/><stop offset=".5" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
@@ -352,49 +343,35 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   <rect x="520" y="5" width="9" height="17" rx="1.6"/><rect x="800" y="5" width="9" height="17" rx="1.6"/>
  </g>
  <g>
-  <path d="M606 19 V26 M650 19 V26" stroke="#b3722f" stroke-width="1"/>
-  <rect x="592" y="26" width="28" height="19" rx="1.5" fill="#FBF7EE" stroke="#b3722f" stroke-width=".7"/>
-  <rect x="636" y="26" width="28" height="19" rx="1.5" fill="#FBF7EE" stroke="#b3722f" stroke-width=".7"/>
-  <circle cx="606" cy="28.5" r="1.2" fill="#6e4318"/><circle cx="650" cy="28.5" r="1.2" fill="#6e4318"/>
+  <path d="M742 19 V26 M786 19 V26" stroke="#b3722f" stroke-width="1"/>
+  <rect x="728" y="26" width="28" height="19" rx="1.5" fill="#FBF7EE" stroke="#b3722f" stroke-width=".7"/>
+  <rect x="772" y="26" width="28" height="19" rx="1.5" fill="#FBF7EE" stroke="#b3722f" stroke-width=".7"/>
+  <circle cx="742" cy="28.5" r="1.2" fill="#6e4318"/><circle cx="786" cy="28.5" r="1.2" fill="#6e4318"/>
  </g>
  <!-- bottom: cream marble counter lip, brass nosing, brass pipe end -->
- <image href="assets/img/MARBLE.jpg" x="0" y="612" width="864" height="36" preserveAspectRatio="none"/>
- <rect x="0" y="612" width="864" height="36" fill="#cfd8e6" fill-opacity=".14"/>
- <rect x="0" y="610" width="864" height="4.2" fill="url(#nose)" stroke="#5a3510" stroke-width=".4"/>
- <rect x="0" y="614.2" width="864" height="2" fill="#0c1933" fill-opacity=".18"/>
+ <image href="assets/img/MARBLE.jpg" x="0" y="612" width="552" height="36" preserveAspectRatio="none"/>
+ <rect x="0" y="612" width="552" height="36" fill="#cfd8e6" fill-opacity=".14"/>
+ <rect x="0" y="610" width="552" height="4.2" fill="url(#nose)" stroke="#5a3510" stroke-width=".4"/>
+ <rect x="0" y="614.2" width="552" height="2" fill="#0c1933" fill-opacity=".18"/>
  <rect x="24" y="560" width="13" height="52" fill="url(#pipeV)" stroke="#5a3510" stroke-width=".5"/>
  <rect x="20" y="604" width="21" height="8" rx="1.5" fill="url(#nose)" stroke="#5a3510" stroke-width=".5"/>
  <rect x="22" y="556" width="17" height="6" rx="1.5" fill="url(#nose)" stroke="#5a3510" stroke-width=".5"/>
  <circle cx="25.5" cy="608" r="1.2" fill="#fff0c4"/><circle cx="35.5" cy="608" r="1.2" fill="#fff0c4"/>
- <!-- break the finish line behind the page mark -->
- <rect x="552" y="618" width="272" height="25" rx="12.5" fill="#EEF0EC" fill-opacity=".72"/>
+<rect x="547" y="609" width="6" height="39" rx="1.5" fill="url(#nose)" stroke="#5a3510" stroke-width=".5"/></svg>
+<div class="blk" style="left:40pt; top:30pt; font-weight:700; font-size:34pt; line-height:42pt; color:#122A45; letter-spacing:.01em">Practice 1A</div>
+<div class="tbox" style="left:272pt; top:34pt; width:430pt;">Try each question before uncovering the working. Use the number line if a negative sign makes you hesitate.</div>
+<div class="tbox" style="left:40pt; top:96pt; width:384pt;"><div class="th">1 Evaluate</div><span class="row"><span class="lb">(a)</span> 7 + (−3) <span class="gap"></span><span class="lb">(b)</span> −2 + (−3) <span class="gap"></span><span class="lb">(c)</span> 17 − (−2)</span><span class="row"><span class="lb">(d)</span> −2 − (−5) <span class="gap"></span><span class="lb">(e)</span> −5 − (−7) <span class="gap"></span><span class="lb">(f)</span> 0 − (−9)</span></div>
+<div class="tbox" style="left:40pt; top:196pt; width:384pt;"><div class="th">Check your method</div><span class="eqr"><span class="lb">(a)</span> <b data-math="7 + (−3) = 7 − 3 = 4" style="font-weight:inherit; white-space:nowrap">7 + (−3) = 7 − 3 = 4</b></span><span class="eqr"><span class="lb">(b)</span> <b data-math="−2 + (−3) = −2 − 3 = −5" style="font-weight:inherit; white-space:nowrap">−2 + (−3) = −2 − 3 = −5</b></span><span class="eqr"><span class="lb">(c)</span> <b data-math="17 − (−2) = 17 + 2 = 19" style="font-weight:inherit; white-space:nowrap">17 − (−2) = 17 + 2 = 19</b></span><span class="eqr"><span class="lb">(d)</span> <b data-math="−2 − (−5) = −2 + 5 = 3" style="font-weight:inherit; white-space:nowrap">−2 − (−5) = −2 + 5 = 3</b></span><span class="eqr"><span class="lb">(e)</span> <b data-math="−5 − (−7) = −5 + 7 = 2" style="font-weight:inherit; white-space:nowrap">−5 − (−7) = −5 + 7 = 2</b></span><span class="eqr"><span class="lb">(f)</span> <b data-math="0 − (−9) = 0 + 9 = 9" style="font-weight:inherit; white-space:nowrap">0 − (−9) = 0 + 9 = 9</b></span><p style="margin:2pt 0 0">In (d), only −(−5) changes to +5. The starting number stays −2.</p></div>
+<div class="tbox" style="left:444pt; top:96pt; width:380pt;"><div class="th">2 Evaluate</div><span class="row"><span class="lb">(a)</span> 4 + 9 − 6 <span class="gap"></span><span class="lb">(b)</span> 17 − 7 − 8</span><span class="row"><span class="lb">(c)</span> 4 − 5 + 6 − 7 <span class="gap"></span><span class="lb">(d)</span> 6 − 8 − 9 + 2</span></div>
+<div class="tbox" style="left:444pt; top:196pt; width:380pt;"><div class="th">Check your method</div><p>Follow addition and subtraction from left to right:</p><span class="eqr"><span class="lb">(a)</span> <b data-math="4 + 9 − 6 = 13 − 6 = 7" style="font-weight:inherit; white-space:nowrap">4 + 9 − 6 = 13 − 6 = 7</b></span><span class="eqr"><span class="lb">(b)</span> <b data-math="17 − 7 − 8 = 10 − 8 = 2" style="font-weight:inherit; white-space:nowrap">17 − 7 − 8 = 10 − 8 = 2</b></span><span class="eqr"><span class="lb">(c)</span> <b data-math="4 − 5 + 6 − 7 = −1 + 6 − 7 = 5 − 7 = −2" style="font-weight:inherit; white-space:nowrap">4 − 5 + 6 − 7 = −1 + 6 − 7 = 5 − 7 = −2</b></span><span class="eqr"><span class="lb">(d)</span> <b data-math="6 − 8 − 9 + 2 = −2 − 9 + 2 = −11 + 2 = −9" style="font-weight:inherit; white-space:nowrap">6 − 8 − 9 + 2 = −2 − 9 + 2 = −11 + 2 = −9</b></span></div>
+<svg class="blk" style="left:624pt; top:352pt; width:150pt; height:112pt" viewBox="0 0 150 112" aria-hidden="true">
+ <circle cx="75" cy="56" r="50" fill="url(#nose)" stroke="#5a3510" stroke-width=".8"/>
+ <circle cx="75" cy="56" r="40" fill="#122A45" stroke="#c9a24a" stroke-width="1"/>
+ <circle cx="75" cy="56" r="33" fill="none" stroke="#2f8f89" stroke-width=".7" stroke-dasharray="2 3"/>
+ <path d="M84 36 A21 21 0 1 0 84 76 A15 21 0 1 1 84 36 Z" fill="#f3d58f"/>
+ <circle cx="58" cy="44" r="1.3" fill="#dfeaff"/><circle cx="96" cy="48" r="1" fill="#dfeaff"/><circle cx="100" cy="68" r="1.4" fill="#dfeaff"/><circle cx="50" cy="70" r=".9" fill="#dfeaff"/>
+ <g fill="url(#rv)" stroke="#5a3510" stroke-width=".4"><circle cx="75" cy="9" r="3.4"/><circle cx="75" cy="103" r="3.4"/><circle cx="29" cy="56" r="3.4"/><circle cx="121" cy="56" r="3.4"/></g>
 </svg>
-
-<div class="blk" style="left:40pt; top:36pt; width:540pt; height:48pt">
-  <div style="font-weight:700; font-size:34pt; line-height:40pt; color:#122A45; letter-spacing:.01em">Practice 1A</div>
-</div>
-<div class="blk voice" style="left:268pt; top:42pt; width:350pt; font-size:14pt; line-height:18pt; color:#1d2433">Try each question before uncovering the working. Use the number line if a negative sign makes you hesitate.</div>
-
-<div class="board" style="left:40pt; top:94pt; width:456pt; height:126pt"><div class="sh">1 Evaluate</div><div class="tk" style="left:12pt; top:32pt"><span class="lb">(a)</span><span class="q">7 + (−3)</span></div><div class="tk" style="left:160pt; top:32pt"><span class="lb">(b)</span><span class="q">−2 + (−3)</span></div><div class="tk" style="left:308pt; top:32pt"><span class="lb">(c)</span><span class="q">17 − (−2)</span></div><div class="tk" style="left:12pt; top:80pt"><span class="lb">(d)</span><span class="q">−2 − (−5)</span></div><div class="tk" style="left:160pt; top:80pt"><span class="lb">(e)</span><span class="q">−5 − (−7)</span></div><div class="tk" style="left:308pt; top:80pt"><span class="lb">(f)</span><span class="q">0 − (−9)</span></div></div>
-<div class="board" style="left:510pt; top:94pt; width:314pt; height:126pt"><div class="sh">2 Evaluate</div><div class="tk" style="left:12pt; top:32pt"><span class="lb">(a)</span><span class="q">4 + 9 − 6</span></div><div class="tk" style="left:160pt; top:32pt"><span class="lb">(b)</span><span class="q">17 − 7 − 8</span></div><div class="tk" style="left:12pt; top:80pt"><span class="lb">(c)</span><span class="q">4 − 5 + 6 − 7</span></div><div class="tk" style="left:160pt; top:80pt"><span class="lb">(d)</span><span class="q">6 − 8 − 9 + 2</span></div></div>
-
-<!-- separated answer strip, brass-hinged -->
-<svg class="blk" style="left:40pt; top:228pt; width:784pt; height:12pt" viewBox="0 0 784 12" aria-hidden="true">
- <rect x="0" y="4" width="784" height="3" fill="#b3722f" opacity=".85"/>
- <g fill="url(#nose)" stroke="#5a3510" stroke-width=".5"><rect x="60" y="0" width="30" height="11" rx="2"/><rect x="377" y="0" width="30" height="11" rx="2"/><rect x="694" y="0" width="30" height="11" rx="2"/></g>
- <g fill="#fff0c4"><circle cx="66" cy="5.5" r="1.3"/><circle cx="84" cy="5.5" r="1.3"/><circle cx="383" cy="5.5" r="1.3"/><circle cx="401" cy="5.5" r="1.3"/><circle cx="700" cy="5.5" r="1.3"/><circle cx="718" cy="5.5" r="1.3"/></g>
-</svg>
-<div class="ablock" style="left:40pt; top:240pt; width:384pt; height:232pt">
-  <div class="sh">Check your method</div>
-  <div class="eqrow"><span class="lb">(a)</span><b class="eq" data-math="7 + (−3) = 7 − 3 = 4">7 + (−3) = 7 − 3 = 4</b></div><div class="eqrow"><span class="lb">(b)</span><b class="eq" data-math="−2 + (−3) = −2 − 3 = −5">−2 + (−3) = −2 − 3 = −5</b></div><div class="eqrow"><span class="lb">(c)</span><b class="eq" data-math="17 − (−2) = 17 + 2 = 19">17 − (−2) = 17 + 2 = 19</b></div><div class="eqrow"><span class="lb">(d)</span><b class="eq" data-math="−2 − (−5) = −2 + 5 = 3">−2 − (−5) = −2 + 5 = 3</b></div><div class="eqrow"><span class="lb">(e)</span><b class="eq" data-math="−5 − (−7) = −5 + 7 = 2">−5 − (−7) = −5 + 7 = 2</b></div><div class="eqrow"><span class="lb">(f)</span><b class="eq" data-math="0 − (−9) = 0 + 9 = 9">0 − (−9) = 0 + 9 = 9</b></div>
-  <p class="note">In (d), only −(−5) changes to +5. The starting number stays −2.</p>
-</div>
-<div class="ablock" style="left:430pt; top:240pt; width:394pt; height:232pt">
-  <div class="sh">Check your method</div>
-  <p style="margin:0 0 3pt">Follow addition and subtraction from left to right:</p>
-  <div class="eqrow"><span class="lb">(a)</span><b class="eq" data-math="4 + 9 − 6 = 13 − 6 = 7">4 + 9 − 6 = 13 − 6 = 7</b></div><div class="eqrow"><span class="lb">(b)</span><b class="eq" data-math="17 − 7 − 8 = 10 − 8 = 2">17 − 7 − 8 = 10 − 8 = 2</b></div><div class="eqrow"><span class="lb">(c)</span><b class="eq" data-math="4 − 5 + 6 − 7 = −1 + 6 − 7 = 5 − 7 = −2">4 − 5 + 6 − 7 = −1 + 6 − 7 = 5 − 7 = −2</b></div><div class="eqrow"><span class="lb">(d)</span><b class="eq" data-math="6 − 8 − 9 + 2 = −2 − 9 + 2 = −11 + 2 = −9">6 − 8 − 9 + 2 = −2 − 9 + 2 = −11 + 2 = −9</b></div>
-</div>
-
 <svg class="blk" style="left:40pt; top:478pt; width:784pt; height:96pt" viewBox="0 0 784 96" aria-hidden="true">
  <defs>
   <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a58a3"/><stop offset=".25" stop-color="#1b3d7c"/><stop offset="1" stop-color="#0d1f3d"/></linearGradient>
@@ -429,8 +406,8 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   <text x="14" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−10</text><text x="70" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−8</text><text x="126" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−6</text><text x="182" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−4</text><text x="238" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−2</text><text x="294" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#0e4a46">0</text><text x="350" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">2</text><text x="406" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">4</text><text x="462" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">6</text><text x="518" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">8</text><text x="574" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">10</text>
   <!-- slide cursor at 0 -->
   <g transform="translate(294 0)">
-   <rect x="-9" y="-6" width="18" height="54" rx="2.5" fill="url(#cur)" stroke="#0e4a46" stroke-width=".8" fill-opacity=".82"/>
-   <path d="M0 -6 V48" stroke="#fff" stroke-opacity=".9" stroke-width=".7"/>
+   <rect x="-9" y="-6" width="18" height="26" rx="2.5" fill="url(#cur)" stroke="#0e4a46" stroke-width=".8" fill-opacity=".82"/>
+   <path d="M0 -6 V20" stroke="#fff" stroke-opacity=".9" stroke-width=".7"/>
    <path d="M-8 -5 H8" stroke="#bfeee8" stroke-width=".7" stroke-opacity=".8"/>
    <!-- navy flag with a moon notch -->
    <path d="M0 -6 V-22" stroke="#6e4318" stroke-width="1.2"/>
@@ -440,11 +417,9 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   </g>
  </g>
 </svg>
-<div class="pagemark" style="--pm-ink:#122A45; --pm-ring:#b3722f; --pm-coin:rgba(247,241,227,.85); --pm-shadow:none"><span class="pm-no">25</span></div>
-
+<div class="pagemark" style="--pm-bg:#EEF0EC; --pm-ink:#122A45; --pm-ring:#b3722f; --pm-coin:rgba(247,241,227,.85); --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 25</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {
