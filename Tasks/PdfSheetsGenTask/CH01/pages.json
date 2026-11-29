@@ -1958,61 +1958,60 @@
       "kind": "new",
       "item": "P011-1",
       "size": "1536x1024",
-      "crop": "landscape, keep the shelf/cards in the middle band; Ahana at right must survive the P011-2 zoom"
+      "crop": "cover crop to 568x290 (keep everything that matters inside the central 77 percent height band)"
      },
      "background": {
       "record": "S01-B01",
       "plate": "BagroundGenTask/out/plates/S01-B01.png",
-      "camera": "medium over Navya's shoulder towards the controller shelf, from the safe paving, closer than the plate: brass gate (with the empty car flush at 0 behind its ribs) on the left, controller fixed against the gate's right jamb under the lit wall lamp, the shaft and 0 landing kept beside the shelf; same wall plane, nothing added"
+      "camera": "WIDE ANGLE over Navya's shoulder, pulled back from the plate at the physical-left bay: the arch, medallion and dark wall fill the TOP 32 percent (calm and empty, 540 x 54 pt of it for the caption); brass gate with the empty car flush at 0 at the left third, controller fixed on the gate's right jamb under the lit wall lamp at the centre, the group on the paving in front; all heads at y >= 0.34 of the visible band (>= 12 pt below the caption)"
      },
      "characters": [
       {
        "name": "Navya",
-       "position": "right foreground, seen over her shoulder (back three-quarter, cropped at shoulder)",
-       "action": "has spread the movement cards flat on the controller shelf and separated two; fingertips frozen beside the two chosen cards laid in order",
-       "gaze": "the two chosen cards",
+       "position": "right foreground, back three-quarter to us, cropped at the shoulder",
+       "action": "has spread the cards flat and separated two; fingertips beside the two chosen cards",
+       "gaze": "the cards",
        "expression": "focused",
        "holding": "-"
       },
       {
        "name": "Ahana",
-       "position": "screen-right of the controller, three-quarter front, beside Navya",
-       "action": "holds the lamp to the right of the cards; left index finger resting beside the two cards (so the P011-2 crop reads)",
-       "gaze": "the two cards",
-       "expression": "growing confidence",
-       "holding": "brass lamp (right hand)"
+       "position": "right of the controller, three-quarter front, beside Navya",
+       "action": "left index finger resting beside the two cards",
+       "gaze": "the cards",
+       "expression": "confident, growing",
+       "holding": "brass work lamp (right hand), held to the right of the cards"
       },
       {
        "name": "Vihaan",
-       "position": "centre midground, between Navya and the gate",
+       "position": "centre midground between Navya and the gate",
        "action": "leans in to read the two values",
-       "gaze": "the two chosen cards",
-       "expression": "concentrating",
+       "gaze": "the cards",
+       "expression": "curious",
        "holding": "-"
       },
       {
        "name": "Tara",
-       "position": "left, just right of the gate's centre, tallest",
-       "action": "stands upright beside the guard, staff upright",
-       "gaze": "the selection",
-       "expression": "calm, wise",
+       "position": "left, at the gate's right edge, tallest",
+       "action": "stands upright beside the guard, looking at the cards",
+       "gaze": "the cards",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       },
       {
        "name": "Tez",
-       "position": "far left, well back on the paving (small, may be cropped)",
+       "position": "far left on the paving, well back, small",
        "action": "waits, sitting",
-       "gaze": "the children",
-       "expression": "alert",
+       "gaze": "the gate",
+       "expression": "patient",
        "holding": "-"
       }
      ],
      "props_state": [
       "single EMPTY car flush at 0 behind the closed brass gate",
-      "two chosen cards flat on the shelf, in order left to right (−5 then −3), separated from the rest",
-      "all other cards unselected, faces down/blank; card slots empty",
-      "last-change window blank; lower cover closed; both red warning lamps on",
-      "no hidden card visible"
+      "two blank cream cards laid in order on the shelf (HTML overlay -5 then -3), apart from the rest",
+      "other cards face-down; slots empty; last-change window blank; both red warning lamps on",
+      "no route arrow, no equation, nothing has moved"
      ],
      "painted_text": [
       "strip numerals, START, HOLD, CANCEL LAST CHANGE (plate's own only)"
@@ -2029,16 +2028,35 @@
      ],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper-left over the gate's top bars and arch",
-       "w": 0.46,
-       "h": 0.3
+       "for": "one .tbox caption",
+       "where": "top 32 percent, full width",
+       "w": 0.95,
+       "h": 0.32
       }
      ],
      "captions": [
       "Navya spreads the movement cards on the control box. She finds −5 and −3. Together, they will take the car from 0 down five marks, then down three more."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [
+      "Image 1: plate S01-B01 (all fixed lamps off except the lift wall lamp)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "cast": "Navya, Vihaan, Ahana, Tez, Tara by name (Vihaan and Tez from Image 2; Navya, Tara, Ahana sheets are Images 3-5). Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 152,
+       "width_pt": 540,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top band, full width, x 14-554, y 8-62"
+      }
+     ],
+     "verdict": "REDO: old art has Tara smiling, group too large for a caption reserve."
     },
     {
      "id": "P011-2",
@@ -2052,26 +2070,21 @@
      "art": {
       "kind": "zoom",
       "of": "P011-1",
-      "focus": [
-       0.76,
-       0.48
-      ],
-      "z": 2.3,
-      "note": "Ahana's face, her left index finger beside the two cards, lamp in her right; nobody inserts a card"
+      "window": "full height, 41 percent width (portrait 184x298), centred on Ahana (about x 0.58 of P011-1); top 40 percent of the window is empty wall",
+      "z": 1.0,
+      "note": "Ahana with her left index finger beside the two cards, lamp in her right; nobody inserts a card"
      },
      "characters": [
       {
        "name": "Ahana",
        "position": "centre",
-       "action": "says the total, left index finger beside the two cards",
-       "gaze": "the two cards",
-       "expression": "growing confidence",
-       "holding": "brass lamp (right hand)"
+       "action": "says the total, left index finger beside the cards",
+       "gaze": "the cards",
+       "expression": "confident",
+       "holding": "brass work lamp (right hand)"
       }
      ],
-     "props_state": [
-      "cards still flat on the shelf, none inserted"
-     ],
+     "props_state": [],
      "overlay_text": [
       {
        "text": "−5",
@@ -2084,10 +2097,10 @@
      ],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "top",
-       "w": 0.7,
-       "h": 0.18
+       "for": "balloon 110x36",
+       "where": "top 40 percent",
+       "w": 0.6,
+       "h": 0.15
       }
      ],
      "captions": [],
@@ -2098,7 +2111,20 @@
        "where": "top",
        "tail_to": "Ahana's mouth"
       }
-     ]
+     ],
+     "refs": [],
+     "cast": "Ahana (zoom of P011-1).",
+     "text_reserve": [
+      {
+       "role": "balloon Ahana",
+       "chars": 12,
+       "width_pt": 110,
+       "lines": 1,
+       "height_pt": 36,
+       "where": "top, y 8-44"
+      }
+     ],
+     "verdict": "free zoom of the redone P011-1"
     },
     {
      "id": "P011-3",
@@ -2113,28 +2139,28 @@
       "kind": "new",
       "item": "P011-3",
       "size": "1536x1024",
-      "crop": "focus [0.76, 0.46], z 2.3: the same framing as the P011-2 crop (same camera, feet in place); the full image also holds Tara at the gate for the P011-4 zoom"
+      "crop": "cover crop; the builder cuts the P011-3 window (Vihaan + Ahana + the strip, 41 percent width) and the P011-4 window (Tara + gate) from this image"
      },
      "background": {
       "record": "S01-B01",
       "plate": "BagroundGenTask/out/plates/S01-B01.png",
-      "camera": "IDENTICAL camera to P011-1 (over Navya's shoulder towards the shelf, gate left, controller on its right jamb under the lit wall lamp); all feet in the same places as P011-1"
+      "camera": "IDENTICAL camera, plate crop and feet positions to P011-1 (same top 32 percent empty wall); only gestures change"
      },
      "characters": [
       {
        "name": "Ahana",
        "position": "same spot as P011-1",
-       "action": "only her free hand changes: left palm open towards the −8 mark at the foot of the controller's position strip",
-       "gaze": "Navya",
-       "expression": "small assured smile",
-       "holding": "brass lamp (right hand, steady)"
+       "action": "left palm open towards the foot of the controller position strip (the -8 end); lamp steady",
+       "gaze": "the strip",
+       "expression": "confident",
+       "holding": "brass work lamp (right hand)"
       },
       {
        "name": "Navya",
-       "position": "same spot, over-shoulder",
+       "position": "same spot, over the shoulder",
        "action": "waits at the selected cards, hands still",
-       "gaze": "Ahana",
-       "expression": "attentive",
+       "gaze": "the cards",
+       "expression": "focused",
        "holding": "-"
       },
       {
@@ -2142,15 +2168,15 @@
        "position": "same spot",
        "action": "follows Ahana's palm to the strip",
        "gaze": "the strip",
-       "expression": "working it out",
+       "expression": "curious",
        "holding": "-"
       },
       {
        "name": "Tara",
-       "position": "same spot as P011-1, at the gate",
-       "action": "turns her head to look through the guard ribs down the shaft; left hand rests on the outside of the barrier, staff upright",
-       "gaze": "down the shaft through the guard",
-       "expression": "calm, wise, careful",
+       "position": "same spot at the gate",
+       "action": "turns her head to look through the guard ribs down the shaft; left hand rests on the outside of the barrier",
+       "gaze": "the shaft",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       },
       {
@@ -2158,12 +2184,12 @@
        "position": "well back on the paving",
        "action": "waits",
        "gaze": "the gate",
-       "expression": "alert",
+       "expression": "patient",
        "holding": "-"
       }
      ],
      "props_state": [
-      "the two selected cards stay flat on the shelf",
+      "two selected cards still flat on the shelf",
       "car empty at 0; gate closed; nothing has moved"
      ],
      "painted_text": [
@@ -2181,10 +2207,10 @@
      ],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "top",
-       "w": 0.85,
-       "h": 0.24
+       "for": "balloon 200x54 (P011-3 window) and caption 164x54 (P011-4 window)",
+       "where": "top 32 percent of each window",
+       "w": 0.9,
+       "h": 0.32
       }
      ],
      "captions": [],
@@ -2195,7 +2221,26 @@
        "where": "top",
        "tail_to": "Ahana's mouth"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S01-B01 (all fixed lamps off except the lift wall lamp)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "cast": "Navya, Vihaan, Ahana, Tez, Tara, same places as P011-1. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "balloon Ahana",
+       "chars": 36,
+       "width_pt": 200,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "P011-3 window top, y 8-62"
+      }
+     ],
+     "verdict": "REDO (pair with P011-1)"
     },
     {
      "id": "P011-4",
@@ -2209,20 +2254,17 @@
      "art": {
       "kind": "zoom",
       "of": "P011-3",
-      "focus": [
-       0.22,
-       0.42
-      ],
-      "z": 2.2,
-      "note": "Tara looking through the guard, left hand outside the barrier, staff in right; Navya's hand at the cards may show at the crop edge"
+      "window": "full height, 41 percent width (portrait 184x298), centred on Tara and the gate (about x 0.17 of P011-3); top 40 percent empty",
+      "z": 1.0,
+      "note": "Tara looking through the guard, left hand outside the barrier, staff in right; calm"
      },
      "characters": [
       {
        "name": "Tara",
        "position": "centre",
        "action": "checks that the shaft is clear through the guard",
-       "gaze": "down the shaft",
-       "expression": "calm, wise",
+       "gaze": "the shaft",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       }
      ],
@@ -2231,16 +2273,28 @@
      ],
      "reserve": [
       {
-       "for": "caption",
-       "where": "bottom",
-       "w": 0.88,
+       "for": "caption 164x54",
+       "where": "top 40 percent",
+       "w": 0.9,
        "h": 0.2
       }
      ],
      "captions": [
       "Tara checks that the shaft is clear."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "cast": "Tara (zoom of P011-3).",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 36,
+       "width_pt": 164,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top y 8-62"
+      }
+     ],
+     "verdict": "free zoom of the redone P011-3"
     },
     {
      "id": "P011-5",
@@ -2252,10 +2306,9 @@
       596
      ],
      "art": {
-      "kind": "new",
-      "item": "P011-5",
-      "size": "1024x1536",
-      "crop": "tall portrait: the guard at the top, the car at −5 mid-frame, the −8 landing with cart and helper at the bottom"
+      "kind": "keep",
+      "file": "FInalChangesTask/CH01/out/P011-5.png",
+      "crop": "cover to 240x596"
      },
      "background": {
       "record": "S01-D01",
@@ -2264,27 +2317,27 @@
      },
      "characters": [
       {
+       "name": "Tara",
+       "position": "upper-left near edge, shoulder and profile behind the guard ribs",
+       "action": "observes the car through the guard",
+       "gaze": "the car",
+       "expression": "calm, composed",
+       "holding": "staff (right hand)"
+      },
+      {
        "name": "Navya",
-       "position": "upper-right edge, only her hand and forearm",
-       "action": "hand withdrawn just above START after inserting the first card",
+       "position": "upper-right edge, only hand and forearm",
+       "action": "hand withdrawn above START after inserting the first card",
        "gaze": "-",
        "expression": "-",
        "holding": "-"
       },
       {
-       "name": "Tara",
-       "position": "upper-left near edge, shoulder and profile behind the guard ribs",
-       "action": "observes the car through the guard",
-       "gaze": "the car at −5",
-       "expression": "calm, wise",
-       "holding": "staff (right hand)"
-      },
-      {
-       "name": "helper",
-       "position": "bottom, on the −8 lower landing beside its cart, outside the closed lower gate",
-       "action": "waits below the car",
-       "gaze": "up the shaft",
-       "expression": "patient",
+       "name": "Wooden Carrying Helper",
+       "position": "bottom, on the -8 landing beside its cart",
+       "action": "waits",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
@@ -2300,57 +2353,74 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper third over the guard ribs",
-       "w": 0.86,
-       "h": 0.22
+       "for": "caption 224x72",
+       "where": "bottom 14 percent",
+       "w": 0.93,
+       "h": 0.14
       }
      ],
      "captions": [
       "Navya puts in the first card and starts the lift. The car stops at −5."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 70,
+       "width_pt": 224,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "bottom, y 516-588 (bottom 12 percent: paving and brass ribs; clear of the helper, who is about 65 percent down)"
+      }
+     ],
+     "refs": [],
+     "cast": "Tara in profile, Navya's hand, the helper far below (existing art).",
+     "verdict": "KEEP: Tara only in profile (calm), Navya a hand, helper tiny and far; caption goes in the empty bottom band. Check the helper reads as the carrying helper at 1:1 and the caption does not hide it; if the helper fails, reuse from P012 art by redo only P011-5 (not listed)."
     }
    ],
    "equations": [],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label CHAPTER 01 - NUMBERS - PG 011. Follows the complete T1.1A block (P005–P010). The sum is only a proposed route on panels 1–4: no movement, no route arrow, no printed equation (Ahana's 'Minus eight.' is spoken). P011-1 and P011-3 are one camera painted twice (feet in place); P011-2/P011-4 are free crops of them. If an explanatory route diagram is ever added to P011-5 it must sit apart from the physical shaft (manuscript). Same full-moon night. Lantern Street lamps all dark (wall sconces, hanging and arch lanterns, distant canopy/stall lights, the far-left sconce in S01-B01 and the hanging lanterns down the lane): switch them off in the prompt, change nothing else. Only warm lights: the lift's single wall lamp above the controller (lit since P003) and Ahana's portable brass lamp (always in her RIGHT hand). Cool moonlight edges roofs and canopy gaps; moonline unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey; he waits well back on the paving. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and reuse the first accepted helper panel as its look reference. Lift bay geometry is the plate's: brass street gate fills the left of the bay, the blue-and-brass controller is fixed immediately against its right jamb under the wall lamp, gate edge, jamb and casing on one wall plane; only the shaft and the single car behind the gate. No freestanding console, aisle or second lift/car. Strip numerals (+2 … 0 … −8), START, HOLD, CANCEL LAST CHANGE, wheel values and the maintenance plate are the plates' own inscriptions: never repaint or invent others. Card faces are blank painted cards; their values are HTML overlay_text. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560–820, y 624–648 kept clear (all panels end at y 620). Continuity: P010 ends the teaching; P012 shows the second card bringing the car to −8 at the lower store. Master decisions 2026-11-28: the lower store's own lamp at −8 may be lit (store landing, not Lantern Street); the lamp inside the lift car is OFF; Lantern Street fixed lamps OFF except the lift's single wall lamp (turned up on P003); the helper has no sheet: paint it per the description and reuse the first accepted helper panel as its look reference for later panels.",
+   "notes": "Page mark per art.pagemark. Characters exactly as the sheets, sizes from the size chart; the helper is the Wooden Carrying Helper from the helpers chart (never a robot). Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand). Strip numerals, START, HOLD, CANCEL and plate inscriptions are the plates' own; card faces are blank painted cards with HTML overlay values. Lower store's own lamp at -8 may be lit; the lamp inside the lift car is OFF. P011-1 and P011-3 are one camera painted twice (feet in place); P011-2/-4 free zooms.",
    "art": {
-    "idea": "A route proposed, not yet taken. Four small stills hold the choice of two cards and the check of the shaft, then one tall shaft-shaped still (the tall panel IS the lift shaft) shows the first card taking the empty car to the -5 stop. The warm pool of the store lamp at the bottom of the tall panel is the hook that carries on to P012.",
-    "structure": "Grid exactly as planned: P011-1 wide [24,24,568,290]; row of three small [24,322,184,298], [216,322,184,298], [408,322,184,298]; tall P011-5 [600,24,240,596]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: deep bottle-green to black (#0b2418 top-left to #050d0b bottom-right), with a very faint brass-green verdigris sheen low-right under the tall panel. Border motif (new, not gate ribs, not arch): a frieze of small brass CARD-SLOT notches (rounded rectangles 10x3 pt, spacing 14 pt, 40% opacity) along the top and bottom page edges at 10 pt from the trim, with hex-rivet brass corner caps. Nothing printed in the frieze, no numerals. Break the bottom frieze behind .pagemark (x560-820, y624-648 stays clear).",
+    "idea": "Choosing the route. A conversation around the controller shelf: two cream cards laid out like a hand of cards under a warm wall lamp, then the long shaft seen from the street as the first card sends the empty car down.",
+    "structure": "Grid as panels: P011-1 wide [24,24,568,290]; row of three small [24,322,184,298], [216,322,184,298], [408,322,184,298]; tall P011-5 [600,24,240,596]; gutters 8 pt; last row ends y 620 (x 560-820 clear). Ground: deep midnight teal-navy (#0b2230 to #060f17) with a faint brass sheen low-right under the tall panel. Border: a frieze of brass card-slot notches (rounded rects 10x3 pt, 14 pt pitch, 40 percent) along the top and bottom edges at 10 pt from the trim, hex-rivet brass corner caps; bottom frieze stops at x 552. Reading order: P011-1 caption; P011-2 'Minus eight.'; P011-3 balloon; P011-4 caption; P011-5 caption.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S01-B01.png (P011-1, P011-3, free crops P011-2, P011-4) and S01-D01.png (P011-5)",
-     "grade": "night; Lantern Street fixed lamps OFF (only the lift's wall lamp and Ahana's right-hand brass lamp are warm); cool moonlight on edges. Panels 1-4: ember key from the wall lamp on the controller and the cream cards, cool moon fill, slightly teal-green cast in the shadows to sit on the green ground. P011-5: steep cold down-shaft view, near edge brass ribs in cool moon rim, but the -8 landing at the foot lit by the store's own warm lamp (the one deliberately warm patch, the page's colour hook).",
+     "plate": "S01-B01 (panels 1,3), S01-D01 (P011-5 existing)",
+     "grade": "night; lift wall lamp the only warm fixed light; red lamps small; moon-blue fill",
      "mirror": false,
      "blank": [],
-     "crop": "P011-1 and P011-3 same camera (feet in place). P011-2 = zoom crop of P011-1 around Ahana/lamp hand ~[0.62,0.45] z2.2; P011-4 = zoom crop of P011-3 around Tara at the gate ~[0.28,0.4] z2.2. P011-5 tall crop of S01-D01 right two thirds."
+     "crop": "P011-1/P011-3 pulled-back wide per panel camera; P011-2 and P011-4 are free zooms of them; P011-5 kept"
     },
     "panes": {
-     "P011-1": "first caption (Navya spreads the cards...) light matte box upper-left over the dark wall above the gate, ~250x66 pt, 1 pt brass hairline, off faces and off the cards",
-     "P011-2": "white balloon 'Minus eight.' upper area over the dark wall, tail to Ahana's mouth",
-     "P011-3": "white balloon 'That brings it level with the store.' upper area, tail to Ahana (same speaker place as P011-1)",
-     "P011-4": "caption 'Tara checks that the shaft is clear.' light matte strip at the bottom over the paving",
-     "P011-5": "final caption (Navya puts in the first card...) light matte box at the top of the tall panel over the dark guard ribs, ~210x84 pt",
-     "reading order": "1 caption, 2 balloon, 3 balloon, 4 caption, 5 caption"
+     "P011-1": ".tbox caption 540x54 top",
+     "P011-2": "white balloon 110x36 top, tail to Ahana's mouth",
+     "P011-3": "white balloon 200x54 top, tail to Ahana's mouth",
+     "P011-4": ".tbox caption 164x54 top",
+     "P011-5": ".tbox caption 224x72 bottom"
     },
-    "hero": "P011-1: the over-the-shoulder shot with the two cream cards lying lamp-lit on the shelf, Ahana's lamp hand and finger beside them, the gate and the empty car behind. Second beat: the tall shaft still, one empty car stopped at the -5 stop, the warm store landing glowing far below.",
-    "illustrate": "No equation, no route arrow. The only numbers: -5 and -3 on the two blank cream cards (HTML overlay on the blank painted cards) and those already on the plate's own strip. Nothing countable placed beside them.",
-    "cast": "Navya in back three-quarter over-shoulder at the right edge (entry: seen from behind, cropped at the shoulder). Ahana three-quarter front beside her with the lamp in her RIGHT hand, left index finger beside the cards. Vihaan leaning in midground. Tara tall and calm at the gate, staff upright. Tez small, far left, sitting. Calm Tara in every panel. In P011-5 only Navya's hand and forearm and Tara's shoulder at the near guard edge; the helper is a small wooden figure on the lower landing beside its cart (helper per P012 look note).",
-    "colour": "Warm against cold: ember wall lamp and cream cards on forest green and moon-blue shadow; the one far warm patch is the store lamp at the foot of the tall panel. Brass #b3722f, lamp gold #f7c684, cream #F7F1E3 cards; ground green #0b2418.",
-    "panel_notes": {
-     "P011-1/3": "identical camera, only Ahana's free hand and Tara's head turn differ; cards identical position",
-     "P011-2/4": "crops, grade a touch warmer on faces from the lamp",
-     "P011-5": "one empty car at -5, no cart on it, no second car; loaded cart wholly on the -8 landing, lower gate closed; store lamp lit on the -8 mark"
-    },
+    "hero": "P011-1: the two blank cream cards lamp-lit on the shelf with the gate and empty car behind them.",
+    "illustrate": "The only numbers are -5 then -3 as HTML overlay_text on the two blank painted cards (cream card, ink, Source Serif 4) and the plate's own strip. No equation, no route arrow, nothing countable beside them.",
+    "cast": "Navya, Vihaan, Ahana, Tez, Tara by name; refs per panel. Entry: over Navya's shoulder (the reader is part of the crew), cooler and wider than P004's observer shot. Tara upright and calm at the gate.",
+    "colour": "Warm against cold: ember wall lamp, brass and cream cards on midnight teal-navy and moon-blue shadow; the store lamp is the one far warm patch in the tall panel. Brass #b3722f, lamp gold #f7c684, cream #F7F1E3.",
     "delights": [
-     "P011-5: the guard ribs cross the near edge so the page's own tall panel reads as the shaft; a hair of warm store-lamp light climbs the shaft wall from the bottom, the only warm patch in the cold column.",
-     "The card-slot frieze on the border: one notch in the top frieze, at the position above P011-5, is glowing amber (the slot the first card went into). Wordless.",
-     "In P011-3 the brass lamp's reflection slides along the two cream cards, and in P011-4 Tara's staff foot catches a single moon glint on the paving."
+     "P011-5: the guard ribs cross the near edge so the tall panel reads as the shaft; a hair of warm store-lamp light climbs the wall from the bottom.",
+     "The top frieze has one notch glowing amber above P011-5 (the slot the first card went into). Wordless.",
+     "P011-3: the brass lamp's reflection slides along the two cream cards."
     ],
-    "folio": ".pagemark standard bottom-right, ring brass, coin dark green on brass, ink cream.",
-    "varies": "vs P004 (aubergine, vertical gate ribs, 1+tall+2): bottle-green ground, horizontal slot frieze, 1 wide + 3 small + 1 tall; cast enters over-the-shoulder, not facing camera."
+    "folio": "fixed .pagemark bottom-right",
+    "varies": "vs P010 cream teaching page and P012 amber timber page: cool teal-navy story page, over-the-shoulder wide, small panels row.",
+    "border": "card-slot frieze; bottom frieze stops at x 552.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 11</span></div>; --pm-bg: #060f17. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "continuity": "P010 (teaching at this controller) -> P011: the crew stands where P004 left them, same night and lighting. Car empty at 0, both red lamps on, lift wall lamp lit, cart parked behind them off frame, helper and loaded supply cart waiting below at -8. Ahana's lamp in her RIGHT hand, Tara's staff in her RIGHT. P011 ends with the car at -5; P012 shows it arriving at -8.",
+    "text_boxes": "All text boxes (captions, narration) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with short tails that stop 2-6 pt short of the mouth, approaching from the open side. Every text box sits in its panel's text_reserve; >= 12 pt from every head.",
+    "night": "Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
+    "needs_new_art": true,
+    "new_art": [
+     "P011-1",
+     "P011-3"
+    ]
    }
   },
   {
@@ -2379,27 +2449,27 @@
       "kind": "new",
       "item": "P012-1",
       "size": "1024x1536",
-      "crop": "tall: lamp and −8 plate in the upper half, cart and helper on the landing below"
+      "crop": "cover to 300x596"
      },
      "background": {
       "record": "S02-B01",
       "plate": "BagroundGenTask/out/plates/S02-B01.png",
-      "camera": "the plate's lower-landing three-quarter view towards the shaft, reframed tall; lower gate CLOSED as in the plate, store lamp and −8 plate as anchors; the single EMPTY car now stands flush at −8 behind the closed lower gate (car as painted in S02-D01); nothing else added"
+      "camera": "tall WIDE ANGLE of the lower landing three-quarter towards the shaft: the top 20 percent (120 pt) is calm dark timber ceiling for the caption; lower gate CLOSED as in the plate, store lamp and -8 plate in the plate's positions; the single EMPTY car flush at -8 behind the closed gate; the helper stands right of the cart with head at y >= 0.27"
      },
      "characters": [
       {
-       "name": "helper",
-       "position": "right of the cart on the landing (the plate's helper waiting area)",
+       "name": "Wooden Carrying Helper",
+       "position": "right of the cart on the landing, three-quarter",
        "action": "waits outside the closed gate, one hand on the cart",
-       "gaze": "the arrived car",
-       "expression": "ready",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
-      "single EMPTY car flush at −8 behind the closed lower gate",
+      "single EMPTY car flush at -8 behind the closed lower gate",
       "loaded supply cart wholly on the timber landing, wheels on timber, lamp-picture box lid on top",
-      "no child at this landing; upper street out of frame"
+      "store lamp lit (store landing, not Lantern Street); no child at this landing"
      ],
      "painted_text": [
       "−8 (the plate's own floor plate)"
@@ -2407,16 +2477,33 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "top, over the dark upper timber",
+       "for": "caption 270x36",
+       "where": "top 20 percent",
        "w": 0.9,
-       "h": 0.14
+       "h": 0.2
       }
      ],
      "captions": [
       "The next card brings it to −8."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [
+      "Image 1: plate S02-B01 (lower landing; store lamp lit)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "cast": "Wooden Carrying Helper only (Image 2 helpers chart, Image 3 helper sheet). Scale the helper to about 0.89 of Tara as drawn on the chart and to the plate's gate and cart: head below the gate's top rail, hands near the cart handle.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 30,
+       "width_pt": 270,
+       "lines": 1,
+       "height_pt": 36,
+       "where": "top, y 8-44"
+      }
+     ],
+     "verdict": "REDO: old helper is a slim mannequin, not the Carrying Helper of the chart."
     },
     {
      "id": "P012-2",
@@ -2430,28 +2517,28 @@
      "art": {
       "kind": "new",
       "item": "P012-2",
-      "size": "1536x1024"
+      "size": "1536x1024",
+      "crop": "cover crop to 508x294 (central 87 percent height band)"
      },
      "background": {
       "record": "S02-D01",
       "plate": "BagroundGenTask/out/plates/S02-D01.png",
-      "camera": "same lower-landing camera and store-lamp anchor as P012-1 (plate framing): lower gate slid fully open, car flush at −8, level threshold between landing and car"
+      "camera": "same lower-landing direction as P012-1, wide: the top 28 percent is calm timber beam/wall for the caption; lower gate slid fully open, car flush at -8, level threshold; helper head at y >= 0.36 of the band"
      },
      "characters": [
       {
-       "name": "helper",
+       "name": "Wooden Carrying Helper",
        "position": "behind the cart on the landing",
-       "action": "leans forward, both carved hands on the cart's rear handle, pushing; still on the landing",
-       "gaze": "into the car",
-       "expression": "determined",
+       "action": "leans forward, both hands on the cart's rear handle, pushing; still on the landing",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
       "lower gate slid open",
       "cart's FRONT wheels just over the level threshold, rear wheels still on the landing",
-      "car stays at −8; the lift does not move while loading",
-      "one cart, one helper"
+      "one cart, one helper; the lift does not move while loading"
      ],
      "painted_text": [
       "−8 (plate's own)"
@@ -2459,16 +2546,33 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper-left over the dark wall",
-       "w": 0.46,
-       "h": 0.22
+       "for": "caption 440x54",
+       "where": "top 28 percent",
+       "w": 0.9,
+       "h": 0.28
       }
      ],
      "captions": [
       "The helper slides open the lower gate and wheels its supply cart aboard."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [
+      "Image 1: plate S02-D01 (lower gate open; store lamp lit)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "cast": "Wooden Carrying Helper only. Size about 0.89 of Tara per Image 2.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 72,
+       "width_pt": 440,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, x 14-454, y 8-62"
+      }
+     ],
+     "verdict": "REDO"
     },
     {
      "id": "P012-3",
@@ -2482,28 +2586,27 @@
      "art": {
       "kind": "new",
       "item": "P012-3",
-      "size": "1536x1024"
+      "size": "1536x1024",
+      "crop": "cover crop to 508x294 (central 87 percent height band)"
      },
      "background": {
       "record": "S02-B01",
       "plate": "BagroundGenTask/out/plates/S02-B01.png",
-      "camera": "medium from the lower landing towards the loaded car, same direction as P012-1/2: lower gate CLOSED, −8 plate and store lamp visible; the landing in front now empty"
+      "camera": "medium WIDE from the lower landing towards the loaded car, same direction as P012-1/2: lower gate CLOSED; the top 34 percent (100 pt) is calm timber/beam for the caption and Ahana's balloon; helper's head at y >= 0.42, his raised thumb at y >= 0.36; landing in front now empty"
      },
      "characters": [
       {
-       "name": "helper",
-       "position": "wholly inside the car, beside the fastened cart, seen through the closed gate ribs",
+       "name": "Wooden Carrying Helper",
+       "position": "wholly inside the car beside the fastened cart, seen through the closed gate ribs",
        "action": "raises one wooden thumb towards the street above",
-       "gaze": "upwards",
-       "expression": "cheerful, ready",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
-      "car at −8 with the cart inside, wheel restraints fastened",
-      "lower gate shut",
-      "landing empty",
-      "only the helper and cart in the car"
+      "car at -8 with the cart inside, wheel restraints fastened",
+      "lower gate shut; landing empty"
      ],
      "painted_text": [
       "−8 (plate's own)"
@@ -2511,16 +2614,10 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper-left",
-       "w": 0.48,
-       "h": 0.24
-      },
-      {
-       "for": "bubble",
-       "where": "upper-right at the top edge",
-       "w": 0.4,
-       "h": 0.18
+       "for": "caption 300x72 + balloon 160x36",
+       "where": "top 34 percent",
+       "w": 0.95,
+       "h": 0.34
       }
      ],
      "captions": [
@@ -2531,9 +2628,34 @@
        "speaker": "Ahana",
        "text": "Now we bring you back.",
        "where": "upper-right",
-       "tail_to": "off-frame: tail exits the top edge towards the street landing (no Ahana drawn)"
+       "tail_to": "up out of the panel, short, no mouth in frame"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S02-B01 (lower landing; store lamp lit)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "cast": "Wooden Carrying Helper only (Ahana speaks from off-frame above). Size about 0.89 of Tara.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 99,
+       "width_pt": 300,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "top-left, x 14-314, y 8-80"
+      },
+      {
+       "role": "balloon Ahana",
+       "chars": 22,
+       "width_pt": 160,
+       "lines": 1,
+       "height_pt": 36,
+       "where": "top-right, x 330-490, y 8-44; tail points UP out of the panel (Ahana is on the street above)"
+      }
+     ],
+     "verdict": "REDO"
     }
    ],
    "equations": [],
@@ -2542,39 +2664,44 @@
    "spot_art": [],
    "notes": "Page label CHAPTER 01 - NUMBERS - PG 012. The children and Tara stay at street level, off-frame, on the whole page. The lower store's own fixed warm lamp is lit (manuscript anchor: 'Use the store lamp'); it is not a Lantern Street lamp. Upper street guard stays closed (not shown). Keep cart and helper fully supported. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey; he waits well back on the paving. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and reuse the first accepted helper panel as its look reference. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560–820, y 624–648 kept clear (all panels end at y 620). Continuity: P011 car went 0 → −5 → (−3 card) → −8; P013 opens with the loaded car risen to −3. Master decisions 2026-11-28: the lower store's own lamp at −8 may be lit (store landing, not Lantern Street); the lamp inside the lift car is OFF; Lantern Street fixed lamps OFF except the lift's single wall lamp (turned up on P003); the helper has no sheet: paint it per the description and reuse the first accepted helper panel as its look reference for later panels.",
    "art": {
-    "idea": "The store's own lamp makes this page warm. A wordless-feeling load-in: the helper at the lower landing waits, opens the gate and wheels the supply cart aboard, then raises its wooden thumb. The page reads like three cuts from one slow camera, with the street entirely off-frame above.",
-    "structure": "Grid as planned: tall P012-1 [24,24,300,596]; P012-2 wide [332,24,508,294]; P012-3 wide [332,326,508,294]; gutters 8 pt. Ground: deep warm umber-brown to near-black (#2a1608 to #0d0704) with a soft amber bloom behind the right panels. Border motif (new): a timber plank border like the landing's beams: dark plank band 7 pt wide with a 0.8 pt brass edge line, iron strap bands crossing the corners (brass-dark #8a5a26 with 3 rivets each), and a small coil of rope as the top-left corner decoration (taken as a simple painted rope loop, from the rope hanging at the left of S02-B01; build it as SVG strokes, not a pasted raster). No numerals. Keep .pagemark zone clear.",
+    "idea": "Below the street. The page drops into the store: one tall frame of the waiting landing, then two widescreen frames, the cart rolling aboard and the helper's thumb. One timber-and-amber world, no children in sight.",
+    "structure": "Grid as panels: tall P012-1 [24,24,300,596]; P012-2 [332,24,508,294]; P012-3 [332,326,508,294]; gutters 8 pt. Ground: warm umber-to-black (#2a1608 to #0d0704) with a soft amber bloom behind the right panels. Border: timber plank band 7 pt with 0.8 pt brass edge, iron strap bands at the corners (3 rivets each), a rope loop at the top-left corner as SVG strokes; bottom plank stops at x 552.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S02-B01.png (P012-1, P012-3 sources) and S02-D01.png (P012-2)",
-     "grade": "warm: the store landing lit by its fixed wall lamp (allowed: store lamp at -8, not a Lantern Street lamp); gold on timber and cart, deep blue-black in the shaft. The lamp inside the lift car stays OFF. Keep the plate as painted; do not add objects.",
+     "plate": "S02-B01 / S02-D01",
+     "grade": "store-lamp amber key; cold shaft blue beyond the gate; no Lantern Street shown",
      "mirror": false,
      "blank": [
-      "leave painted -8 plate untouched (plate's own inscription); no other text to blank"
+      "-8 plate numeral is the plate's own; leave it"
      ],
-     "crop": "P012-1 tall crop of S02-B01 left-centre keeping the cart, the lamp edge and the closed gate behind (empty car flush at -8). P012-2 S02-D01 wide framing, gate slid open. P012-3 medium of the loaded car through the closed gate ribs."
+     "crop": "as panel cameras"
     },
     "panes": {
-     "P012-1": "caption 'The next card brings it to -8.' light matte box upper-left over the dark timber wall, ~190x52 pt",
-     "P012-2": "caption 'The helper slides open the lower gate and wheels its supply cart aboard.' light matte box upper-right over the dark shaft wall, off the helper and the cart, ~250x58 pt",
-     "P012-3": "caption 'It steps in beside the cart, fastens the wheels and closes the gate. Then it raises a wooden thumb.' light matte box lower-left over the landing paving; white balloon 'Now we bring you back.' near the top edge with the tail pointing UP out of frame (Ahana calls down from the street; she is not drawn)",
-     "reading order": "1 caption, 2 caption, 3 caption, 3 balloon"
+     "P012-1": ".tbox caption top",
+     "P012-2": ".tbox caption top",
+     "P012-3": ".tbox caption top-left + white balloon top-right with a short tail pointing up out of the panel"
     },
-    "hero": "P012-2: the loaded supply cart's front wheels just crossing the level threshold into the open car, the helper's carved hands on the rear handle, lamp glow on the wood.",
-    "illustrate": "Shows level threshold between landing and car (floor flush at -8). No numbers beyond the plate's -8 marking.",
-    "cast": "The helper only, no children and no Tara. Entry: from the right waiting beside the cart (P012-1), pushing from behind the cart (P012-2), inside the car behind the closed ribs with one raised wooden thumb (P012-3). Helper per master decision: broad carved wooden figure, blue waistcoat, painted eyes, visible grain, brass joints, separate wooden thumb. Paint the first accepted helper panel (P012-1) and use it as look reference for P012-2/3 and later pages.",
-    "colour": "Warm against cold: store-lamp amber and timber against the blue shaft beyond the gate. Umber #2a1608, amber #f7c684, blue-black #0c1933. Lantern Street's cold blue is only a thin band at the very top of the tall panel if visible.",
-    "panel_notes": {
-     "P012-1": "gate closed, single EMPTY car flush at -8, loaded cart on landing, lamp-picture box lid on top",
-     "P012-2": "front wheels over threshold, rear wheels on landing, car not moving",
-     "P012-3": "lower gate shut, landing now empty, cart restraints fastened"
-    },
+    "hero": "P012-2: the loaded cart's front wheels crossing the level threshold into the car, the helper's carved hands on the rear handle, lamp glow on the wood.",
+    "illustrate": "Level threshold between landing and car; no numbers beyond the plate's -8 marking. No maths painted.",
+    "cast": "Wooden Carrying Helper only, from the helpers chart and sheet; the children and Tara stay at street level, off frame. Entry: a pure environment page (landing, cart, helper) that differs from P011's group scene.",
+    "colour": "Warm against cold: store-lamp amber and timber against the blue shaft beyond the gate. Umber #2a1608, amber #f7c684, blue-black #0c1933.",
     "delights": [
-     "The store lamp's glow carries over the gutters: the same amber falloff is baked into the page ground behind panels 2 and 3 so the three stills feel lit by one lamp.",
-     "P012-2: a few dust motes hang in the lamp beam above the cart, and the cart wheels leave two faint wheel tracks across the planks.",
-     "P012-3: a single glint on the helper's wooden thumb as it rises, the only highlight in the car."
+     "The store lamp's amber falloff is carried into the page ground behind panels 2 and 3 so the three stills feel lit by one lamp.",
+     "P012-2: dust motes hang in the lamp beam above the cart; the wheels leave two faint tracks on the planks.",
+     "P012-3: a single glint on the helper's wooden thumb as it rises."
     ],
-    "folio": ".pagemark standard, ring brass, coin dark umber on brass.",
-    "varies": "vs P011 (green, 1+3+tall) and P013 (blue-black): umber ground, plank/iron border, one tall + two wide; the only cast is the helper, all warm."
+    "folio": "fixed .pagemark bottom-right",
+    "varies": "vs P011 teal group page and P013 storm blue: amber-umber, timber, no children, one character.",
+    "border": "plank band with iron straps and rope loop; bottom plank stops at x 552.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 12</span></div>; --pm-bg: #0d0704. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "continuity": "P011 ends with the empty car at -5 and the second card still to use; P012 the car reaches -8, the helper loads the cart and gives a thumbs up; P013 begins with the loaded car rising to -3. The helper is the same Wooden Carrying Helper as P003 and P011-5. Upper street guard stays closed (not shown).",
+    "text_boxes": "All text boxes (captions, narration) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with short tails that stop 2-6 pt short of the mouth, approaching from the open side. Every text box sits in its panel's text_reserve; >= 12 pt from every head.",
+    "night": "Lower store lamp lit (its own fixed lamp, a manuscript anchor); the lamp inside the car is OFF.",
+    "needs_new_art": true,
+    "new_art": [
+     "P012-1",
+     "P012-2",
+     "P012-3"
+    ]
    }
   },
   {
@@ -2600,63 +2727,47 @@
       330
      ],
      "art": {
-      "kind": "new",
-      "item": "P013-1",
-      "size": "1536x1024",
-      "crop": "keep the car and helper near the centre; P017-3 reuses this image as a crop on the car"
-     },
-     "background": {
-      "record": "S01-D01",
-      "plate": "BagroundGenTask/out/plates/S01-D01.png",
-      "camera": "the plate's street-side downward view through the closed guard, shifted a little right so the controller (strip, then START/HOLD as in S01-D02) stands at the right edge at camera level; the car is moved up to the −3 mark"
+      "kind": "keep",
+      "file": "FInalChangesTask/CH01/out/P013-1.png",
+      "crop": "cover to 404x330"
      },
      "characters": [
       {
        "name": "Navya",
-       "position": "right edge, beside the controller",
+       "position": "right, beside the controller",
        "action": "watches the position strip",
        "gaze": "the strip",
-       "expression": "focused",
+       "expression": "tense",
        "holding": "-"
       },
       {
        "name": "Vihaan",
-       "position": "right-centre near edge, behind the guard",
-       "action": "follows the strip upward from the car to 0",
-       "gaze": "the strip / the three marks to 0",
-       "expression": "counting",
+       "position": "near edge behind the guard",
+       "action": "follows the strip upward",
+       "gaze": "the strip",
+       "expression": "tense",
        "holding": "-"
       },
       {
        "name": "Tara",
-       "position": "right edge, within reach of HOLD",
+       "position": "right edge within reach of HOLD",
        "action": "stands ready by HOLD",
-       "gaze": "the car",
-       "expression": "calm, wise",
+       "gaze": "the strip",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       },
       {
-       "name": "Ahana",
-       "position": "edge of frame or implied by warm light only",
-       "action": "keeps the lamp towards the controls",
-       "gaze": "the controls",
-       "expression": "intent",
-       "holding": "brass lamp (right hand)"
-      },
-      {
-       "name": "helper",
-       "position": "inside the car, beside the secured cart",
+       "name": "Wooden Carrying Helper",
+       "position": "inside the car beside the secured cart",
        "action": "stands steady",
-       "gaze": "up the shaft",
-       "expression": "calm",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
-      "ONE loaded car stopped at −3, cart restrained, lower gate closed",
-      "the −8 landing below now empty",
-      "no hidden card shown",
-      "Tez back on the paving, out of frame"
+      "ONE loaded car at -3, cart restrained, lower gate closed",
+      "no hidden card shown"
      ],
      "painted_text": [
       "strip numerals (plate's own)"
@@ -2664,16 +2775,29 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "top, over the guard ribs",
-       "w": 0.9,
-       "h": 0.24
+       "for": "caption 380x54",
+       "where": "top 16 percent",
+       "w": 0.94,
+       "h": 0.16
       }
      ],
      "captions": [
       "The first upward card takes the car from −8 to −3. It needs only three more marks to reach the street."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [],
+     "cast": "Navya, Vihaan, Tara (backs/profiles), helper tiny in the car (existing art).",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 102,
+       "width_pt": 380,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, x 14-394, y 8-62 (over the guard ribs/dark wall; heads start about y 80)"
+      }
+     ],
+     "verdict": "KEEP: faces are backs/profile and calm, sizes read right, top band is ribs and wall. Builder verifies heads >= 12 pt below y 62; if not, shift the caption box or lower the crop (free)."
     },
     {
      "id": "P013-2",
@@ -2685,61 +2809,47 @@
       330
      ],
      "art": {
-      "kind": "new",
-      "item": "P013-2",
-      "size": "1536x1024"
-     },
-     "background": {
-      "record": "S01-D01",
-      "plate": "BagroundGenTask/out/plates/S01-D01.png",
-      "camera": "IDENTICAL shaft direction to P013-1, with the controller edge closer at right so HOLD and Tara's hand read; the car now at −5 (the plate's own car position)"
+      "kind": "keep",
+      "file": "FInalChangesTask/CH01/out/P013-2.png",
+      "crop": "cover to 404x330"
      },
      "characters": [
       {
        "name": "Tara",
        "position": "right near edge, hand on the controller",
        "action": "left fingertip pressing HOLD",
-       "gaze": "the car",
-       "expression": "calm, wise, firm",
+       "gaze": "the controller",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       },
       {
        "name": "Navya",
        "position": "right-centre behind the guard",
        "action": "turns sharply towards the shaft",
-       "gaze": "the car",
-       "expression": "alarmed but controlled",
+       "gaze": "the shaft",
+       "expression": "alarmed",
        "holding": "-"
       },
       {
        "name": "Vihaan",
        "position": "centre near edge",
        "action": "turns sharply towards the shaft",
-       "gaze": "the car",
-       "expression": "startled",
+       "gaze": "the shaft",
+       "expression": "alarmed",
        "holding": "-"
       },
       {
-       "name": "Ahana",
-       "position": "edge or warm light only",
-       "action": "steadies the lamp",
-       "gaze": "the shaft",
-       "expression": "tense",
-       "holding": "brass lamp (right hand)"
-      },
-      {
-       "name": "helper",
+       "name": "Wooden Carrying Helper",
        "position": "inside the car",
        "action": "grips its fastened cart",
-       "gaze": "up at the children",
-       "expression": "worried",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
-      "car stopped (not falling) at −5, two marks below the P013-1 position",
-      "cart restraints and lower gate still closed and secure, nothing spilling",
-      "last-change window now −2 (outside this crop)"
+      "car stopped at -5, two marks below the P013-1 position",
+      "last-change window -2 is outside this crop"
      ],
      "painted_text": [
       "strip numerals (plate's own)"
@@ -2747,23 +2857,38 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "top",
-       "w": 0.9,
-       "h": 0.2
-      },
-      {
-       "for": "caption",
-       "where": "bottom-left",
-       "w": 0.6,
-       "h": 0.2
+       "for": "two captions 190x72 side by side",
+       "where": "top 24 percent",
+       "w": 0.97,
+       "h": 0.24
       }
      ],
      "captions": [
       "But the controller clicks again. Instead of coming up, the lift drops two marks to −5.",
       "Tara presses HOLD. The car stops. The helper grips its cart and looks up at them."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [],
+     "cast": "Tara, Navya, Vihaan (existing art), helper tiny in the car.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 86,
+       "width_pt": 190,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "top-left, x 14-204, y 8-80"
+      },
+      {
+       "role": "caption 2 (.tbox)",
+       "chars": 81,
+       "width_pt": 190,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "top-middle, x 212-402, y 8-80 (Tara's head starts about y 109)"
+      }
+     ],
+     "verdict": "KEEP: same camera as P013-1 (before/after), Tara calm in profile. Builder verifies Tara's head >= 12 pt below y 80; if not, make caption 2 one box under caption 1 on the left only if no head is there."
     },
     {
      "id": "P013-3",
@@ -2778,44 +2903,43 @@
       "kind": "new",
       "item": "P013-3",
       "size": "1536x1024",
-      "crop": "wide strip through the middle: slot and card left of centre, Navya's face right"
+      "crop": "cover crop to 816x258 (aspect 3.16: ALL content inside the central 47 percent height band, y 0.26-0.74 of the image)"
      },
      "background": {
       "record": "S01-D02",
       "plate": "BagroundGenTask/out/plates/S01-D02.png",
-      "camera": "the plate's close three-quarter view of the controller: card rail with the exposed thin −2 card, last-change window −2, HOLD engaged, warm lamp reflection, one brass guard bar at left; lower cover closed"
+      "camera": "WIDE ANGLE pulled back from the plate's close controller view into a wide band: controller card rail with the exposed thin card and the last-change window at the LEFT third, one brass guard bar at far left; the right two thirds hold the group; the top 46 percent of the visible band (about 119 pt) is calm dark blue wall for the caption (500 wide) and balloon; every head at y >= 0.52 of the band"
      },
      "characters": [
       {
        "name": "Navya",
-       "position": "right of the slot, face beside it",
-       "action": "has opened the slot, fingers near the exposed −2 card without removing it",
-       "gaze": "Tara",
-       "expression": "brows tightened",
+       "position": "centre, three-quarter, beside the card slot",
+       "action": "has opened the slot; fingers near the exposed card without removing it; looks worried",
+       "gaze": "the card",
+       "expression": "worried, determined",
        "holding": "-"
       },
       {
        "name": "Tara",
-       "position": "just behind Navya, upper right",
-       "action": "monitors HOLD",
-       "gaze": "the slot",
-       "expression": "calm, wise, watchful",
+       "position": "right behind Navya, tallest",
+       "action": "monitors HOLD; staff upright",
+       "gaze": "the card",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       },
       {
        "name": "Ahana",
-       "position": "lower-right edge (hand and lamp)",
+       "position": "right foreground low, hand and lamp, head partly in frame",
        "action": "lights the slot",
-       "gaze": "the card",
-       "expression": "intent",
-       "holding": "brass lamp (right hand)"
+       "gaze": "the slot",
+       "expression": "tense",
+       "holding": "brass work lamp (right hand)"
       }
      ],
      "props_state": [
-      "one extra thin card visible in the slot behind the return instruction (plate's −2)",
-      "window reads −2 (plate's own)",
-      "car held at −5 (off-crop)",
-      "lower catch cover closed; red lamps on"
+      "one extra thin card visible in the slot behind the return instruction (plate's -2; HTML overlay -2 on the blank card)",
+      "window reads -2 (plate's own), HOLD engaged, car held at -5 off-crop",
+      "lower catch cover closed; both red lamps on"
      ],
      "painted_text": [
       "−2 on the card and in the window, strip numerals, START, HOLD, CANCEL LAST CHANGE (plate's own)"
@@ -2823,16 +2947,10 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper-left",
-       "w": 0.42,
-       "h": 0.4
-      },
-      {
-       "for": "bubble",
-       "where": "upper-right beside Navya's face",
-       "w": 0.26,
-       "h": 0.2
+       "for": "caption 500x54 + balloon 200x36",
+       "where": "top 46 percent of the band",
+       "w": 0.8,
+       "h": 0.46
       }
      ],
      "captions": [
@@ -2845,45 +2963,76 @@
        "where": "upper-right",
        "tail_to": "Navya's mouth"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S01-D02 (lift wall lamp lit, other fixed lamps off)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "cast": "Navya, Tara, Ahana. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 137,
+       "width_pt": 500,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top-left, x 14-514, y 8-62"
+      },
+      {
+       "role": "balloon Navya",
+       "chars": 24,
+       "width_pt": 200,
+       "lines": 1,
+       "height_pt": 36,
+       "where": "above Navya's head, x about 420-620, y 66-102, tail down to her mouth, tip 2-6 pt short"
+      }
+     ],
+     "verdict": "REDO: heads crowd the strip; wide band with a text roof."
     }
    ],
    "equations": [],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label CHAPTER 01 - NUMBERS - PG 013. P013-1 and P013-2 are the same camera (read as before/after); one stopped car position per still. Keep −5 (position) and −2 (recorded change) visually separate: the position is the strip, the change is the window/card. Show the hidden card only on P013-3. Tez's ears angle back if he is in frame (he is back on the paving). Same full-moon night. Lantern Street lamps all dark (wall sconces, hanging and arch lanterns, distant canopy/stall lights, the far-left sconce in S01-B01 and the hanging lanterns down the lane): switch them off in the prompt, change nothing else. Only warm lights: the lift's single wall lamp above the controller (lit since P003) and Ahana's portable brass lamp (always in her RIGHT hand). Cool moonlight edges roofs and canopy gaps; moonline unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey; he waits well back on the paving. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and reuse the first accepted helper panel as its look reference. Lift bay geometry is the plate's: brass street gate fills the left of the bay, the blue-and-brass controller is fixed immediately against its right jamb under the wall lamp, gate edge, jamb and casing on one wall plane; only the shaft and the single car behind the gate. No freestanding console, aisle or second lift/car. Strip numerals (+2 … 0 … −8), START, HOLD, CANCEL LAST CHANGE, wheel values and the maintenance plate are the plates' own inscriptions: never repaint or invent others. Card faces are blank painted cards; their values are HTML overlay_text. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560–820, y 624–648 kept clear (all panels end at y 620). Continuity: P012 car at −8 loaded; P014 the car is held at −5 with HOLD latched. Master decisions 2026-11-28: the lower store's own lamp at −8 may be lit (store landing, not Lantern Street); the lamp inside the lift car is OFF; Lantern Street fixed lamps OFF except the lift's single wall lamp (turned up on P003); the helper has no sheet: paint it per the description and reuse the first accepted helper panel as its look reference for later panels.",
+   "notes": "Page mark per art.pagemark. Same moonlit night; Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand). Helper is the Wooden Carrying Helper. Kept art P013-1/2 per verdicts; the hidden card shows only on P013-3.",
    "art": {
-    "idea": "Before and after, then the reveal. Two stills from the same camera show the car at -3 then, without warning, at -5; Tara's finger lands on HOLD; a wide strip below shows the controller's card slot with the thin hidden card. The page cools, then the red warning lamps wake.",
-    "structure": "Grid as planned: P013-1 [24,24,404,330] and P013-2 [436,24,404,330] top (same camera, read as before/after); P013-3 wide [24,362,816,258] below. Gutters 8 pt. Ground: blue-black storm (#060b1c to #131a38) with a faint red wash climbing from the bottom edge (the warning lamps) at 12 percent. Border motif (new): a thin brass chain line, one link every 12 pt (SVG ellipses, 0.8 pt stroke), running along the top and bottom edges, with brass corner caps; the top-right cap carries a small red lamp jewel (dim in the build, 30 percent). Keep .pagemark zone clear.",
+    "idea": "The lift disobeys. Two stills of the same shaft are a before and after (-3, then -5), and a long band below finds the cause: a thin card hiding behind the return slot.",
+    "structure": "Grid as panels: P013-1 [24,24,404,330] and P013-2 [436,24,404,330] top (same camera, before/after); P013-3 wide band [24,362,816,258] below; gutters 8 pt. Ground: blue-black storm (#060b1c to #131a38) with a faint red wash climbing 12 percent from the bottom edge. Border: thin brass chain (one link every 12 pt, 0.8 pt strokes) along top and bottom edges, brass corner caps; the top-right cap carries a dim red lamp jewel; bottom chain stops at x 552.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S01-D01.png (P013-1, P013-2) and S01-D02.png (P013-3)",
-     "grade": "night. Lantern Street fixed lamps OFF (only the lift's wall lamp and Ahana's right-hand brass lamp are warm); cool moonlight on edges. P013-1 neutral calm cool grade, car at -3. P013-2 same grade but the red warning lamp bleed starts on the right edge and the highlights go slightly cooler (alarm). P013-3 warm ember wall lamp on the card slot, red lamps glowing below, cool shadow.",
+     "plate": "S01-D01 (P013-1/2 existing), S01-D02 (P013-3 new)",
+     "grade": "cold storm blue, wall lamp the only warm key, red warning lamps as small blooms",
      "mirror": false,
      "blank": [],
-     "crop": "P013-1 and P013-2 identical crop of S01-D01 shifted right so the strip is at the right edge; the car in P013-1 is higher up the shaft (at -3), in P013-2 at the plate's own -5 position. P013-3 wide crop of S01-D02 centred on the card rail and window."
+     "crop": "P013-1/2 kept; P013-3 band per camera"
     },
     "panes": {
-     "P013-1": "caption (first upward card...) light matte box bottom-left over the dark brass ribs, ~210x70 pt",
-     "P013-2": "captions 'But the controller clicks again...' and 'Tara presses HOLD...' as two stacked light matte boxes, upper-left over the dark shaft, ~230x56 pt each, separated by the 8 pt rule, clear of Tara's hand",
-     "P013-3": "caption (Navya opens the card slot...) light matte box upper-left over the blue wall, white balloon 'That wasn't in our plan.' upper-right over the wall, tail to Navya's mouth; hidden card -2 and window -2 are painted by the plate",
-     "reading order": "1 caption, 2 caption, 2 caption, 3 caption, 3 balloon"
+     "P013-1": ".tbox caption top",
+     "P013-2": "two .tbox captions top, side by side",
+     "P013-3": ".tbox caption top-left + white balloon above Navya"
     },
-    "hero": "P013-3: the wide strip with the thin hidden card half-out of the rail, the window showing -2 and the lamp reflecting on the brass. Close second: the pair P013-1/P013-2 (the car's two positions).",
-    "illustrate": "Keep position and change separate: the strip (position -3 then -5) lives in the shaft stills, the -2 lives in the window/card in P013-3 only. No equation and no arrow.",
-    "cast": "Edge-of-frame crew: Navya and Vihaan at the right edge looking sharply towards the shaft (P013-2), Tara's hand and sleeve on HOLD at the right, Ahana only as lamp light and her lamp hand, the helper steady inside the car holding the cart. In P013-3 Navya's face beside the slot, Tara behind, Ahana's hand and lamp at the lower right. Tara stays calm, no startled pose. Entry: hands first, faces last.",
-    "colour": "Cold blue-black against the red warning lamps; the lamp-gold wall lamp is the only warm key. Red #c62828 used in small areas only (lamps, border jewel).",
-    "panel_notes": {
-     "P013-1/2": "identical camera; only the car and the colour temperature change",
-     "P013-3": "lower cover closed; both red lamps on; HOLD engaged (latched)"
-    },
+    "hero": "P013-3: the thin card half out of the rail, the -2 window and the red-rimmed brass, with Navya's worried face above it.",
+    "illustrate": "Position and change stay separate: the strip (-3 then -5) lives in the shaft stills; the -2 lives in the window/card in P013-3 only. No equation, no arrow.",
+    "cast": "Navya, Vihaan, Tara, Ahana (lamp), helper in the car; children seen from behind the guard ribs, as an observer inside the shaft view. Entry: looking down the shaft through bars, unlike P012's landing and P014's close faces.",
+    "colour": "Cold blue-black against red warning lamps; lamp-gold wall lamp the only warm key. Red #c62828 small areas only.",
     "delights": [
-     "The border's red jewel in the top-right cap is lit only on this page (the build may brighten it to 80 percent), a slow wordless alarm.",
-     "The gutter between P013-1 and P013-2 carries one brass pointer pip at the car's old height on the left edge of P013-2, as if the strip had drawn it.",
+     "The top-right border jewel is lit only on this page, a slow wordless alarm.",
+     "A brass pointer pip in the gutter at the car's old height on the left edge of P013-2.",
      "P013-3: the red lamps cast a faint red rim on the card's thin edge."
     ],
-    "folio": ".pagemark standard, ring brass, coin ink on gold.",
-    "varies": "vs P012 (warm umber) and P014 (pewter): cold blue-black with red accent, chain border, 2 over 1 wide; cast as edge-of-frame hands."
+    "folio": "fixed .pagemark bottom-right",
+    "varies": "vs P012 amber page and P014 pewter-silver page: storm blue with red wash, bars and chain border.",
+    "border": "brass chain; bottom chain stops at x 552.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 13</span></div>; --pm-bg: #0b1228. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "continuity": "P012 ends with the car loaded at -8 and the thumb up; P013 the car rises to -3 (P013-1) then drops to -5 (P013-2); Tara presses HOLD; Navya finds the hidden -2 card (P013-3, exposed, not removed). P014 opens with HOLD latched, window -2, card still in the slot.",
+    "text_boxes": "All text boxes (captions, narration) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with short tails that stop 2-6 pt short of the mouth, approaching from the open side. Every text box sits in its panel's text_reserve; >= 12 pt from every head.",
+    "night": "Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
+    "needs_new_art": true,
+    "new_art": [
+     "P013-3"
+    ]
    }
   },
   {
@@ -2912,12 +3061,13 @@
      "art": {
       "kind": "new",
       "item": "P014-1",
-      "size": "1024x1536"
+      "size": "1024x1536",
+      "crop": "cover to 330x596"
      },
      "background": {
       "record": "S01-D02",
       "plate": "BagroundGenTask/out/plates/S01-D02.png",
-      "camera": "medium close at the controller, reframed tall: CANCEL LAST CHANGE framed clearly with its label uncovered, the −2 window, the shelf; gate jamb and one guard bar at left; blue wall on the right for the cast"
+      "camera": "tall WIDE ANGLE of the controller, pulled back from the plate: the top 26 percent (about 155 pt) is calm dark wall/arch for the caption and balloon; the window and CANCEL LAST CHANGE with its label uncovered in the middle third; gate jamb and one guard bar at left; heads at y >= 0.30 (Ahana's head directly below where her balloon sits)"
      },
      "characters": [
       {
@@ -2925,39 +3075,38 @@
        "position": "right foreground, three-quarter front",
        "action": "points her free left index finger at CANCEL LAST CHANGE (not touching), asks the group",
        "gaze": "the group",
-       "expression": "eager, thoughtful",
-       "holding": "brass lamp (right hand)"
+       "expression": "thoughtful",
+       "holding": "brass work lamp (right hand)"
       },
       {
        "name": "Vihaan",
        "position": "left-centre foreground",
        "action": "reaches towards the loose +2 card on the shelf, does not insert it",
-       "gaze": "the +2 card",
-       "expression": "decided",
+       "gaze": "the card",
+       "expression": "eager",
        "holding": "-"
       },
       {
        "name": "Navya",
        "position": "midground right, behind Ahana",
        "action": "keeps both hands clear of the controls",
-       "gaze": "the button",
-       "expression": "cautious",
+       "gaze": "the window",
+       "expression": "careful",
        "holding": "-"
       },
       {
        "name": "Tara",
-       "position": "back, upper right, tallest",
-       "action": "listens, staff upright",
-       "gaze": "Ahana",
-       "expression": "calm, wise",
+       "position": "back right, tallest",
+       "action": "listens",
+       "gaze": "the children",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       }
      ],
      "props_state": [
-      "HOLD latched; window −2; hidden −2 card still in its slot",
-      "one loose card on the shelf (+2), not inserted",
-      "car held at −5 (off-crop)",
-      "no +2 movement, no −3 result shown"
+      "HOLD latched; window -2; hidden -2 card still in its slot",
+      "one loose blank card on the shelf (HTML overlay +2), not inserted",
+      "no +2 movement, no -3 result anywhere"
      ],
      "painted_text": [
       "−2 (plate's window and card), START, HOLD, CANCEL LAST CHANGE, strip numerals (plate's own)"
@@ -2970,16 +3119,10 @@
      ],
      "reserve": [
       {
-       "for": "caption",
-       "where": "top",
-       "w": 0.92,
-       "h": 0.18
-      },
-      {
-       "for": "bubble",
-       "where": "lower-left over the dark casing/wall, away from the button label",
-       "w": 0.7,
-       "h": 0.14
+       "for": "caption 310x72 + balloon 250x54",
+       "where": "top 26 percent",
+       "w": 0.95,
+       "h": 0.26
       }
      ],
      "captions": [
@@ -2992,7 +3135,34 @@
        "where": "lower-left",
        "tail_to": "Ahana's mouth"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S01-D02 (lift wall lamp lit, other fixed lamps off)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "cast": "Ahana, Vihaan, Navya, Tara. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 98,
+       "width_pt": 310,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "top, x 10-320, y 8-80"
+      },
+      {
+       "role": "balloon Ahana",
+       "chars": 42,
+       "width_pt": 250,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "under the caption, x 60-310, y 86-140, tail down to Ahana's mouth"
+      }
+     ],
+     "verdict": "REDO: Tara tiny, face crowding the top."
     },
     {
      "id": "P014-2",
@@ -3007,20 +3177,20 @@
       "kind": "new",
       "item": "P014-2",
       "size": "1536x1024",
-      "crop": "landscape; P014-3 (Vihaan) and P017-1 (window + Tara's hand + Navya) are crops of this image"
+      "crop": "cover crop to 478x294 (central 91 percent height band)"
      },
      "background": {
       "record": "S01-D02",
       "plate": "BagroundGenTask/out/plates/S01-D02.png",
-      "camera": "the same controller-side camera and character places as P014-1, wider landscape: window −2 and HOLD at centre-left, the shelf below"
+      "camera": "WIDE ANGLE landscape, same controller-side place as P014-1 (feet in place): window -2 and HOLD at centre-left; the top 34 percent (about 100 pt) is calm wall for the caption (left) and Tara's balloon (right); all heads at y >= 0.38 of the band; Tara's head directly under her balloon"
      },
      "characters": [
       {
        "name": "Tara",
        "position": "right of the controller, centre-right",
-       "action": "points her free left finger at the −2 last-change window; looks at the children and speaks",
+       "action": "points her free left finger at the -2 window, then looks at the children and speaks; staff in right",
        "gaze": "the children",
-       "expression": "calm, wise",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       },
       {
@@ -3028,38 +3198,38 @@
        "position": "right foreground",
        "action": "has lowered her pointing hand; lamp held fixed",
        "gaze": "Tara",
-       "expression": "listening",
-       "holding": "brass lamp (right hand)"
+       "expression": "attentive",
+       "holding": "brass work lamp (right hand)"
       },
       {
        "name": "Vihaan",
        "position": "left foreground",
-       "action": "has withdrawn his reaching hand from the +2 card, palm turned slightly up",
-       "gaze": "the −2 window",
-       "expression": "thoughtful",
+       "action": "has withdrawn his reaching hand; palm slightly up",
+       "gaze": "Tara",
+       "expression": "sheepish, thoughtful",
        "holding": "-"
       },
       {
        "name": "Navya",
-       "position": "centre, beside the controller",
+       "position": "centre beside the controller",
        "action": "hands clear, studies the record",
-       "gaze": "the −2 window",
+       "gaze": "the window",
        "expression": "focused",
        "holding": "-"
       },
       {
        "name": "Tez",
-       "position": "low, behind them on the paving",
+       "position": "low behind them on the paving",
        "action": "sits",
        "gaze": "Tara",
-       "expression": "attentive",
+       "expression": "curious",
        "holding": "-"
       }
      ],
      "props_state": [
       "no button pressed; HOLD latched",
       "+2 card stays on the shelf",
-      "window −2"
+      "window -2"
      ],
      "painted_text": [
       "−2 window, HOLD, CANCEL LAST CHANGE (plate's own)"
@@ -3072,16 +3242,10 @@
      ],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper-left",
-       "w": 0.4,
-       "h": 0.18
-      },
-      {
-       "for": "bubble",
-       "where": "upper-right above Tara",
-       "w": 0.48,
-       "h": 0.28
+       "for": "caption 220x54 + balloon 250x72",
+       "where": "top 34 percent",
+       "w": 0.98,
+       "h": 0.34
       }
      ],
      "captions": [
@@ -3094,7 +3258,34 @@
        "where": "upper-right",
        "tail_to": "Tara's mouth"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S01-D02 (lift wall lamp lit, other fixed lamps off)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "cast": "Tara, Ahana, Vihaan, Navya, Tez. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 48,
+       "width_pt": 220,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top-left, x 10-230, y 8-62"
+      },
+      {
+       "role": "balloon Tara",
+       "chars": 81,
+       "width_pt": 250,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "top-right, x 224-474, y 8-80, short tail down to Tara's mouth"
+      }
+     ],
+     "verdict": "REDO: Tara grinning in old art."
     },
     {
      "id": "P014-3",
@@ -3108,29 +3299,26 @@
      "art": {
       "kind": "zoom",
       "of": "P014-2",
-      "focus": [
-       0.2,
-       0.52
-      ],
-      "z": 2.3,
-      "note": "Vihaan, hand withdrawn, palm slightly up, looking at the −2 window; card stays on the shelf"
+      "window": "full height, 41 percent width (portrait 190x294), on Vihaan at the left; top 40 percent empty wall",
+      "z": 1.0,
+      "note": "Vihaan, hand withdrawn, palm slightly up, looking at the -2 window; card stays on the shelf"
      },
      "characters": [
       {
        "name": "Vihaan",
        "position": "centre",
        "action": "says the first short line",
-       "gaze": "the −2 window",
-       "expression": "thoughtful",
+       "gaze": "the window",
+       "expression": "sheepish",
        "holding": "-"
       }
      ],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "top",
-       "w": 0.85,
-       "h": 0.22
+       "for": "balloon 170x54",
+       "where": "top 40 percent",
+       "w": 0.9,
+       "h": 0.2
       }
      ],
      "captions": [],
@@ -3141,7 +3329,21 @@
        "where": "top",
        "tail_to": "Vihaan's mouth"
       }
-     ]
+     ],
+     "refs": [],
+     "cast": "Vihaan (zoom of P014-2).",
+     "props_state": [],
+     "text_reserve": [
+      {
+       "role": "balloon Vihaan",
+       "chars": 31,
+       "width_pt": 170,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, y 8-62"
+      }
+     ],
+     "verdict": "free zoom of the redone P014-2"
     },
     {
      "id": "P014-4",
@@ -3155,20 +3357,21 @@
      "art": {
       "kind": "new",
       "item": "P014-4",
-      "size": "1024x1024"
+      "size": "1024x1024",
+      "crop": "cover to 280x294"
      },
      "background": {
       "record": "S01-D02",
       "plate": "BagroundGenTask/out/plates/S01-D02.png",
-      "camera": "same controller-side camera and character places as P014-2 (feet in place), a two-shot of Vihaan and Tara"
+      "camera": "same controller-side camera and character places as P014-2 (feet in place), a WIDE two-shot of Vihaan (left) and Tara (right); the top 26 percent (about 75 pt) is calm wall for the balloon; heads at y >= 0.33"
      },
      "characters": [
       {
        "name": "Vihaan",
-       "position": "left, same place",
+       "position": "left, same place as P014-2",
        "action": "gaze moved from the window to Tara; open palm raised a little, hand clear of the controls",
        "gaze": "Tara",
-       "expression": "eyebrows lifted, asking",
+       "expression": "questioning",
        "holding": "-"
       },
       {
@@ -3176,21 +3379,21 @@
        "position": "right, same place",
        "action": "listens, no pointing; staff upright",
        "gaze": "Vihaan",
-       "expression": "calm, wise",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       }
      ],
      "props_state": [
-      "HOLD latched; window −2; no destination indicated"
+      "HOLD latched; window -2; no destination indicated"
      ],
      "painted_text": [],
      "overlay_text": [],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "top-left",
-       "w": 0.6,
-       "h": 0.2
+       "for": "balloon 250x36",
+       "where": "top 26 percent",
+       "w": 0.9,
+       "h": 0.26
       }
      ],
      "captions": [],
@@ -3201,46 +3404,70 @@
        "where": "top-left",
        "tail_to": "Vihaan's mouth"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S01-D02 (lift wall lamp lit, other fixed lamps off)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "cast": "Vihaan, Tara. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "balloon Vihaan",
+       "chars": 28,
+       "width_pt": 250,
+       "lines": 1,
+       "height_pt": 36,
+       "where": "top-left, x 14-264, y 8-44, tail to Vihaan's mouth from the side"
+      }
+     ],
+     "verdict": "REDO: Tara grinning and oversized in old art."
     }
    ],
    "equations": [],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label CHAPTER 01 - NUMBERS - PG 014. Vihaan's last question opens T1.1B (P015): no answer, arrow or −3 anywhere on the page. Tara addresses the children and never points out the solved destination. Same full-moon night. Lantern Street lamps all dark (wall sconces, hanging and arch lanterns, distant canopy/stall lights, the far-left sconce in S01-B01 and the hanging lanterns down the lane): switch them off in the prompt, change nothing else. Only warm lights: the lift's single wall lamp above the controller (lit since P003) and Ahana's portable brass lamp (always in her RIGHT hand). Cool moonlight edges roofs and canopy gaps; moonline unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey; he waits well back on the paving. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and reuse the first accepted helper panel as its look reference. Lift bay geometry is the plate's: brass street gate fills the left of the bay, the blue-and-brass controller is fixed immediately against its right jamb under the wall lamp, gate edge, jamb and casing on one wall plane; only the shaft and the single car behind the gate. No freestanding console, aisle or second lift/car. Strip numerals (+2 … 0 … −8), START, HOLD, CANCEL LAST CHANGE, wheel values and the maintenance plate are the plates' own inscriptions: never repaint or invent others. Card faces are blank painted cards; their values are HTML overlay_text. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560–820, y 624–648 kept clear (all panels end at y 620). Continuity: P013 car held at −5, hidden −2 card exposed in the slot; P015–P016 teach subtracting a negative; P017 resumes at the controller. Master decisions 2026-11-28: the lower store's own lamp at −8 may be lit (store landing, not Lantern Street); the lamp inside the lift car is OFF; Lantern Street fixed lamps OFF except the lift's single wall lamp (turned up on P003); the helper has no sheet: paint it per the description and reuse the first accepted helper panel as its look reference for later panels.",
+   "notes": "Page mark per art.pagemark. Tara addresses the children and never points out the destination. Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
    "art": {
-    "idea": "A conversation at the controller where nobody touches anything. Four panels of close pressure: the CANCEL LAST CHANGE button, Tara's raised finger at the -2 window, and Vihaan's question that opens the next lesson. The page ends on an unanswered question, with the +2 card lying unused.",
-    "structure": "Grid as planned: tall P014-1 [24,24,330,596]; wide P014-2 [362,24,478,294]; small P014-3 [362,326,190,294]; P014-4 [560,326,280,294]. Gutters 8 pt. Ground: cool pewter slate (#1b2733 to #0a0f18), a thin silver-brass tone (#9a8a6a) rather than gold, to read as a quieter, thinking page. Border motif (new): the CANCEL button's round bezel: concentric brass ring 14 pt (two rings 0.8 and 0.5 pt) as corner caps, joined by a hairline with small hinge pins every 90 pt. Keep .pagemark zone clear.",
+    "idea": "The pause before undoing. The page is quieter and cooler: one tall frame on the CANCEL LAST CHANGE button, a wide frame for Tara's question, and two small close beats. Silver and pewter, with the lit button bezel as the one warm dot.",
+    "structure": "Grid as panels: tall P014-1 [24,24,330,596]; P014-2 [362,24,478,294]; P014-3 [362,326,190,294]; P014-4 [560,326,280,294]; gutters 8 pt. Ground: cool pewter slate (#1b2733 to #0a0f18), silver-brass hairlines (#9a8a6a). Border: the CANCEL bezel's concentric brass rings (14 pt, two rings 0.8 and 0.5 pt) as corner caps, joined by a hairline with hinge pins every 90 pt; bottom hairline stops at x 552.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S01-D02.png",
-     "grade": "night. Lantern Street fixed lamps OFF (only the lift's wall lamp and Ahana's right-hand brass lamp are warm); cool moonlight on edges. Cool slate shadows, warm wall lamp key on the controller face, brass catching silver. Slightly lower contrast than P013 (calmer).",
+     "plate": "S01-D02",
+     "grade": "cool, the single lamp-gold key on the CANCEL bezel and window; moon-blue fill",
      "mirror": false,
      "blank": [],
-     "crop": "P014-1 tall reframe of S01-D02 on CANCEL LAST CHANGE with the blue wall on the right for the cast. P014-2 wide crop of the same plate (window -2 and HOLD left, shelf below). P014-4 a tighter two-shot crop of P014-2 (feet in place). P014-3 is a face crop of P014-2's Vihaan region ~z2.4."
+     "crop": "as panel cameras"
     },
     "panes": {
-     "P014-1": "caption (Vihaan reaches... CANCEL LAST CHANGE.) light matte box top-left over the dark gate bar, ~230x60 pt; white balloon 'Can we undo the wrong instruction instead?' upper-right over the blue wall, tail to Ahana",
-     "P014-2": "caption 'Tara points to the window...' matte box upper-left over the wall; white balloon 'That button reverses the last movement. First tell me where it will take the car.' mid-right over the blue wall, tail to Tara",
-     "P014-3": "white balloon 'We need to undo that last drop.' over the calm top of the crop, tail to Vihaan",
-     "P014-4": "white balloon 'Which way will the car move?' top, tail to Vihaan",
-     "reading order": "1 caption, 1 balloon, 2 caption, 2 balloon, 3 balloon, 4 balloon"
+     "P014-1": ".tbox caption + white balloon top",
+     "P014-2": ".tbox caption top-left + white balloon top-right",
+     "P014-3": "white balloon top",
+     "P014-4": "white balloon top"
     },
-    "hero": "P014-1: CANCEL LAST CHANGE in the tall frame, Ahana's pointing finger just short of it and Vihaan's open hand hovering over the +2 card on the shelf.",
-    "illustrate": "No arrows, no answer, no -3 anywhere. The +2 card is a blank cream card with HTML overlay +2 on the shelf; window shows -2 (plate).",
-    "cast": "Face-led close crops (the other pages use backs/hands): Ahana right foreground three-quarter front pointing, Vihaan left foreground reaching then withdrawing, Navya mid-ground hands clear, Tara tall back right, calm, staff upright, pointing to the window with her free left finger. Tez low behind the children, sitting.",
-    "colour": "Tracked against second: the cool silver/slate page with one warm element, the lamp-lit CANCEL bezel and window. Pewter #1b2733, silver brass #9a8a6a, ember #f7c684.",
-    "panel_notes": {
-     "P014-1": "HOLD latched, hidden card still in slot, car off-crop",
-     "P014-4": "no destination indicated; neither points"
-    },
+    "hero": "P014-1: CANCEL LAST CHANGE with its label clear, Ahana's finger just short of it, Vihaan's open hand over the +2 card.",
+    "illustrate": "No arrows, no answer, no -3 anywhere. The +2 card is a blank painted card with HTML overlay +2; the window shows -2 (plate).",
+    "cast": "Ahana, Vihaan, Navya, Tara, Tez by name. Entry: faces at the controller, wide with a roof of wall so every balloon sits above the speaker. Different from P013's through-the-bars view.",
+    "colour": "Tracked against second: the cool silver-slate page with one warm element, the lamp-lit CANCEL bezel and window. Pewter #1b2733, silver brass #9a8a6a, ember #f7c684.",
     "delights": [
-     "The CANCEL bezel ring is echoed by the border corner caps: the button's circular amber glint is the page's lone warm dot.",
-     "P014-3: Vihaan's breath makes no cartoon cloud; instead his lamp-lit cheek edge shows a faint reflection of the window.",
-     "The +2 card has a worn corner, one clean cut chamfer, as if it were used before."
+     "The CANCEL bezel ring is echoed by the border corner caps; its amber glint is the page's lone warm dot.",
+     "The +2 card has a worn corner and one clean chamfer, as if used before.",
+     "P014-2: the staff foot catches one moon glint on the paving."
     ],
-    "folio": ".pagemark standard, ring silver-brass, coin slate.",
-    "varies": "vs P013 (blue-black, chain, 2 over 1): pewter, bezel border, tall + wide + 2 small; faces and talk instead of hands."
+    "folio": "fixed .pagemark bottom-right",
+    "varies": "vs P013 storm-blue chain page and P015 cream: pewter and silver, bezel corner caps.",
+    "border": "bezel corner caps; bottom hairline stops at x 552.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 14</span></div>; --pm-bg: #0a0f18. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "continuity": "P013 ends with HOLD latched, window -2, hidden -2 card exposed in the slot, car held at -5. P014: same state, +2 card loose on the shelf. Vihaan's question 'Which way will the car move?' opens P015's teaching (the lift is at -5, the recorded change -2); nothing answers it here, no -3.",
+    "text_boxes": "All text boxes (captions, narration) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with short tails that stop 2-6 pt short of the mouth, approaching from the open side. Every text box sits in its panel's text_reserve; >= 12 pt from every head.",
+    "night": "Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
+    "needs_new_art": true,
+    "new_art": [
+     "P014-1",
+     "P014-2",
+     "P014-4"
+    ]
    }
   },
   {
@@ -3375,7 +3602,7 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label via the fixed .pagemark (CHAPTER 01 - NUMBERS - PG 0xx, bottom-right; LESSONS 2026-11-26). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
+   "notes": "Page mark: <span class=\"pm-label\">CH 01 · NUMBERS · PG 15</span> (LESSONS 2026-11-29). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
    "art": {
     "idea": "The penalty chit. A score plaque wears a pinned navy chit reading -5; unpin it and the score lifts from 4 to 9. Cancelling an applied penalty is literally unpinning a brass-clipped chit.",
     "scene": {
@@ -3388,24 +3615,30 @@
      "crop": "border only: left 26 pt strip = lift gate brass bars on navy (plate x 6-30%, y 40-82%); bottom 20 pt = wet paving (y 88-100%); top hairline brass. Exclude the wall lantern, red lamps and the moon-sky side (x>60%). Nothing lit."
     },
     "panes": {
-     "caption bridge (lift at -5, recorded change -2)": "cream sheet, p.voice serif italic, brass rule",
-     "teaching prose + equation 4-(-5)=4+5=9": "cream field, equation on lighter card",
-     "Example 4 question": "light ticket BEFORE its worked steps",
-     "'Let's work it through' + (a)(b)(c) + check": "cream inset with brass seal",
-     "Now you try": "light ticket, then its check inset below it"
+     "bridge caption (lift at -5, recorded change -2)": ".tbox with a brass rule, first",
+     "teaching prose + 4-(-5)=4+5=9": ".tbox beside the hero pair",
+     "Example 4 question": ".tbox BEFORE its steps",
+     "'Let's work it through' + (a)(b)(c) + check": ".tbox",
+     "Now you try": ".tbox, then 'Check your method' .tbox below it"
     },
     "hero": "Before/after pair of brass score plaques, large, centred under the prose: left plaque shows 4 with a navy chit labelled -5 held by a brass clip at its corner; right plaque shows 9 with the clip open and the chit lifted off, drifting up-left on a thin brass chain. A brass arrow between them, labelled restore 5 (the production note's join label, short HTML tag on the arrow); the manuscript caption An applied penalty is removed sits beneath. Painterly SVG: brass bevels, soft shadow, moon-silver glints.",
     "illustrate": "1) Hero pair as above, exact values 4, -5, 9. 2) Under the final prose line (number line undoing a move): a brass slide-rule bar, ticks -5..5, a curved arc of five equal intervals from 0 back to 5 labelled only with the ticks. 3) Example 4 beside its steps: three mini plaques (a) 0 with chit -4 unclipped -> 4, (b) 5 with chit -2 -> 7, (c) -3 with chit -5 -> 2; chits drawn open-clipped; values only in the steps, no answers on the question side. Teal tracked quantity = the kept score, terracotta = the removed chit.",
-    "cast": "none: no manuscript quote on this page (LESSONS 11-26); the space goes to the maths drawing",
+    "cast": "None: no manuscript companion quote on this page (LESSONS 11-26); the space goes to the maths drawing. No character, no helper.",
     "colour": "Cream paper, navy chits and brass; tracked score in teal against the terracotta removed chit; border cool moon-silver on navy.",
     "delights": [
-     "the chit's brass clip is open and the chain shows a faint swing arc, so the reader sees it just let go",
-     "a tiny red lamp-less cancel button silhouette (from the lift panel S01-D02, dark) sits in the hero's corner as a maker's mark, unlit",
-     "the border gate bars have one gap where the 'lift' would go, a dark rectangle"
+     "the chit's brass clip is open and the chain shows a faint swing arc",
+     "a dark unlit CANCEL-button silhouette as a maker's mark in the hero's corner (no label)",
+     "the border strip has one dark rectangular gap where the lift would go (outside the maths area)"
     ],
-    "folio": "fixed .pagemark bottom-right per base.css, ring/ink recoloured to brass on cream",
     "varies": "Not a lift button, gauge, drum, ledger or hop strip: the hero is a clipped chit lifting off a plaque. Border is the gate-bar side strip, not the P006 numbered strip or P007 shaft bars (bars here are one-side, slim, dark).",
-    "needs_new_art": false
+    "needs_new_art": false,
+    "border": "left 26 pt navy strip with slim brass gate bars (S01-D05 crop, one-sided, dark), bottom 20 pt wet paving stopping at x 552, top hairline brass.",
+    "continuity": "Bridge from P014: the lift is at -5 and the window shows the recorded change -2; the page teaches subtracting a negative, then P017 undoes the -2. No character; no answer to Vihaan's question before this page's maths. P016 follows with mixed chains.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 15</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (bridge narration, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers or insets. Questions before answers; answer .tbox after its question .tbox.",
+    "reserve_rule": "Pure-text/diagram page: the planned reserve is the page layout itself (text first at 14/18, art second). No character art; the space a companion would take goes to the maths drawing. Reserve rule for any later figure: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18.",
+    "night": "Story link: same moonlit night at the lift bay; any plate crop is moonlit only, no fixed lamp lit (lift wall lamp excluded from the crops).",
+    "new_art": []
    }
   },
   {
@@ -3497,7 +3730,7 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label via the fixed .pagemark (CHAPTER 01 - NUMBERS - PG 0xx, bottom-right; LESSONS 2026-11-26). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
+   "notes": "Page mark: <span class=\"pm-label\">CH 01 · NUMBERS · PG 16</span> (LESSONS 2026-11-29). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
    "art": {
     "idea": "Flip tiles on the marble counter. Each +(-n) or -(-n) is a brass-rimmed tile on a sliding rail; flip it and the sign pair collapses into one plain sign, then the line is just left-to-right arithmetic.",
     "scene": {
@@ -3510,22 +3743,28 @@
      "crop": "border only: bottom 34 pt band = cream marble counter lip with the brass rail (plate x 0-70%, y 52-70%); right 22 pt strip = blue panel with brass ring pull (x 0-30%, y 78-98%); top hairline brass. Keep the dove out of the band (it is the delight below, cut separately at ~110 pt wide, crop x 8-24%, y 28-48%)."
     },
     "panes": {
-     "Example 5 question": "light ticket first, three expressions on it",
-     "'Let's work it through' + (a)(b)(c)": "three cream lane panels, each over its own brass rail",
-     "Now you try": "light ticket after the lanes, answers in an inset below it"
+     "Example 5 question": ".tbox first, three expressions on it",
+     "'Let's work it through' + (a)(b)(c)": "three .tbox lanes, each over its own brass rail",
+     "Now you try": ".tbox after the lanes; 'Check your method' .tbox below it"
     },
     "hero": "Three brass rails across the page, one per part. On each rail the expression sits as separate tiles (2 | +(-3) | -(-5)), the sign-pair tiles shown half-flipped, with the flipped face beside them (-3, +5), then the running line below. Tiles are cream enamel with a brass rim, deep shadows, painterly.",
     "illustrate": "Rails (a) 2+(-3)-(-5) = 2-3+5 = -1+5 = 4; (b) 10-(-7)+(-5) = 10+7-5 = 17-5 = 12; (c) 6+(-7)-(-1) = 6-7+1 = -1+1 = 0, all verbatim from the manuscript, as HTML tagged data-math, left-to-right. The untouched leading number (the 6 in c) sits on a tile stamped with a brass pin so it reads as kept. Flipped sign pairs terracotta, kept numbers teal. Question rails show only unflipped tiles; flipped faces appear in the worked lane.",
-    "cast": "none: no manuscript quote on this page (LESSONS 11-26); the space goes to the maths drawing",
+    "cast": "None: no manuscript companion quote on this page (LESSONS 11-26); the space goes to the maths drawing. No character, no helper.",
     "colour": "Cream marble ground, royal-blue lacquer rail housings, teal kept values against terracotta flipped signs.",
     "delights": [
-     "the plate's own white bird perched on the end of rail (b), about 100 pt, watching a tile mid-flip (cut from the plate, not the library)",
-     "one tile on rail (a) is caught mid-flip, drawn edge-on",
+     "the plate's own white bird perched on the end of rail (b), about 100 pt, cut from the plate",
+     "one tile on rail (a) caught mid-flip, drawn edge-on",
      "a brass stop at each rail's right end where the result tile rests"
     ],
-    "folio": "fixed .pagemark bottom-right; break the marble band behind x 560-820, y 624-648",
     "varies": "Flip tiles on rails, not P008's drum windows or P009's twin dial ledgers; marble counter material, not navy lacquer.",
-    "needs_new_art": false
+    "needs_new_art": false,
+    "border": "bottom 34 pt cream marble lip with brass rail (S03-B01 crop) stopping at x 552; right 22 pt blue panel strip with a brass ring pull; top hairline brass.",
+    "continuity": "Follows P015 (subtracting a negative). Works the same sign-pair collapse on mixed chains; then P017 returns to the story at the controller. No character.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 16</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (bridge narration, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers or insets. Questions before answers; answer .tbox after its question .tbox.",
+    "reserve_rule": "Pure-text/diagram page: the planned reserve is the page layout itself (text first at 14/18, art second). No character art; the space a companion would take goes to the maths drawing. Reserve rule for any later figure: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18.",
+    "night": "Story link: same moonlit night at the lift bay; any plate crop is moonlit only, no fixed lamp lit (lift wall lamp excluded from the crops).",
+    "new_art": []
    }
   },
   {
@@ -3555,38 +3794,35 @@
      "art": {
       "kind": "zoom",
       "of": "P014-2",
-      "focus": [
-       0.5,
-       0.42
-      ],
-      "z": 1.8,
-      "note": "free re-crop of P014-2: the −2 window, HOLD with Tara's left hand right beside it, Navya studying the record; no control used yet"
+      "window": "centred x 0.50, y 0.45, z 1.5: includes the empty top band of P014-2 (y 0.05-0.36 shows only wall), the -2 window, HOLD with Tara's left hand beside it, Navya's head studying the record",
+      "z": 1.5,
+      "note": "free re-crop of the redone P014-2; no control used yet; heads >= 12 pt below the caption"
      },
      "characters": [
       {
        "name": "Navya",
        "position": "centre",
        "action": "studies the record",
-       "gaze": "the −2 window",
+       "gaze": "the window",
        "expression": "focused",
        "holding": "-"
       },
       {
        "name": "Tara",
        "position": "right",
-       "action": "hand poised by HOLD/window",
+       "action": "hand poised by HOLD / window",
        "gaze": "the window",
-       "expression": "calm, wise",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       }
      ],
      "props_state": [
-      "window −2; HOLD latched; car held at −5 (off-crop)"
+      "window -2; HOLD latched; car held at -5 (off-crop)"
      ],
      "reserve": [
       {
-       "for": "caption",
-       "where": "top",
+       "for": "caption 250x72",
+       "where": "top 32 percent",
        "w": 0.92,
        "h": 0.32
       }
@@ -3594,7 +3830,20 @@
      "captions": [
       "The last movement was down two. Undoing it will take the car up two, back from −5 to −3."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [],
+     "cast": "Navya, Tara (zoom of P014-2).",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 88,
+       "width_pt": 250,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "top, x 10-260, y 8-80"
+      }
+     ],
+     "verdict": "free zoom; builder verifies heads below y 92, else raise the window start."
     },
     {
      "id": "P017-2",
@@ -3608,17 +3857,18 @@
      "art": {
       "kind": "new",
       "item": "P017-2",
-      "size": "1024x1024"
+      "size": "1024x1024",
+      "crop": "cover to 270x250"
      },
      "background": {
       "record": "S01-D02",
       "plate": "BagroundGenTask/out/plates/S01-D02.png",
-      "camera": "close on the controller (plate framing): −2 window readable, HOLD released, CANCEL LAST CHANGE under Navya's finger"
+      "camera": "close but pulled back so the top 30 percent (75 pt) is calm wall above the -2 window; window and HOLD in y 0.34-0.52, CANCEL LAST CHANGE under Navya's fingertip at y 0.62; Navya's head, if shown at the lower right edge, at y >= 0.45"
      },
      "characters": [
       {
        "name": "Navya",
-       "position": "lower right, hand only plus shoulder",
+       "position": "lower right, hand plus shoulder",
        "action": "presses CANCEL LAST CHANGE",
        "gaze": "the button",
        "expression": "focused",
@@ -3626,34 +3876,34 @@
       },
       {
        "name": "Tara",
-       "position": "left hand at upper left",
-       "action": "left hand now clear of HOLD after releasing it",
-       "gaze": "-",
-       "expression": "calm",
-       "holding": "-"
+       "position": "upper left, only her left hand",
+       "action": "hand now clear of HOLD after releasing it",
+       "gaze": "HOLD",
+       "expression": "calm, composed",
+       "holding": "staff (right hand)"
       },
       {
        "name": "Ahana",
        "position": "edge, lamp only",
        "action": "lights their hands",
-       "gaze": "the hands",
-       "expression": "intent",
-       "holding": "brass lamp (right hand)"
+       "gaze": "the controller",
+       "expression": "-",
+       "holding": "brass work lamp (right hand)"
       },
       {
        "name": "Vihaan",
-       "position": "edge, profile",
+       "position": "edge, profile, low",
        "action": "watches",
        "gaze": "the button",
-       "expression": "focused",
+       "expression": "tense",
        "holding": "-"
       }
      ],
      "props_state": [
       "only one corrective command",
-      "−2 still readable in the window",
-      "hidden −2 card still in its slot",
-      "Vihaan's +2 card NOT inserted"
+      "-2 still readable in the window",
+      "hidden -2 card still in its slot",
+      "the +2 card NOT inserted"
      ],
      "painted_text": [
       "−2 window, HOLD, CANCEL LAST CHANGE (plate's own)"
@@ -3661,16 +3911,34 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "bottom",
-       "w": 0.92,
-       "h": 0.22
+       "for": "caption 254x54",
+       "where": "top 30 percent",
+       "w": 0.94,
+       "h": 0.3
       }
      ],
      "captions": [
       "Tara releases HOLD for the correction. Navya presses the button."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [
+      "Image 1: plate S01-D02 (lift wall lamp lit, other fixed lamps off)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "cast": "Navya (hand, shoulder), Tara (hand), Ahana's lamp, Vihaan in profile at the edge. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 64,
+       "width_pt": 254,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, x 8-262, y 8-62"
+      }
+     ],
+     "verdict": "REDO: old art fills the top with the window."
     },
     {
      "id": "P017-3",
@@ -3684,38 +3952,48 @@
      "art": {
       "kind": "zoom",
       "of": "P013-1",
-      "focus": [
-       0.45,
-       0.6
-      ],
+      "window": "x 0.25-0.65, y 0.12-0.62 of the kept P013-1: the car at -3, helper and fastened cart inside, guard bars and strip; EXCLUDE every child/Tara face",
       "z": 1.9,
-      "note": "free re-crop of P013-1 (car at −3, helper and fastened cart inside, guard bars in the near edge, strip in frame); exclude the children if possible"
+      "note": "free re-crop"
      },
      "characters": [
       {
-       "name": "helper",
+       "name": "Wooden Carrying Helper",
        "position": "inside the car",
        "action": "stands beside the fastened cart",
-       "gaze": "up the shaft",
-       "expression": "relieved",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
-      "car stopped at −3 (same state as P013-1)"
+      "car stopped at -3 (same state as P013-1)"
      ],
      "reserve": [
       {
-       "for": "caption",
-       "where": "top",
-       "w": 0.88,
-       "h": 0.18
+       "for": "caption 240x54",
+       "where": "top 24 percent",
+       "w": 0.92,
+       "h": 0.22
       }
      ],
      "captions": [
       "The car rises to the position they expected."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [],
+     "cast": "Helper in the car (zoom of kept P013-1).",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 44,
+       "width_pt": 240,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, over the guard ribs, y 8-62"
+      }
+     ],
+     "verdict": "free zoom; check sharpness at 1:1 (>= 200 ppi)"
     },
     {
      "id": "P017-4",
@@ -3727,9 +4005,9 @@
       338
      ],
      "art": {
-      "kind": "new",
-      "item": "P017-4",
-      "size": "1024x1536"
+      "kind": "keep",
+      "file": "FInalChangesTask/CH01/out/P017-4.png",
+      "crop": "cover to 270x338"
      },
      "background": {
       "record": "S01-D02",
@@ -3776,7 +4054,9 @@
      ],
      "reserve": [],
      "captions": [],
-     "bubbles": []
+     "bubbles": [],
+     "verdict": "KEEP: silent hands-and-slot close-up, Tara soft and calm in the background, no text.",
+     "text_reserve": []
     },
     {
      "id": "P017-5",
@@ -3790,28 +4070,29 @@
      "art": {
       "kind": "new",
       "item": "P017-5",
-      "size": "1536x1024"
+      "size": "1536x1024",
+      "crop": "cover crop to 538x338 (central 94 percent height band)"
      },
      "background": {
       "record": "S01-D05",
       "plate": "BagroundGenTask/out/plates/S01-D05.png",
-      "camera": "the plate's low street-side three-quarter view across the paving: car floor flush with the paving at 0 (the 0 tick is the main anchor), closed gate, loaded cart inside, controller and its 0 mark at right"
+      "camera": "low street-side WIDE ANGLE across the paving: the top 22 percent (75 pt) is calm arch/wall for caption 1 (520 wide); car floor flush with the paving at 0 at the gate base about y 0.62 (the 0 tick is the anchor, keep it clear); the bottom 20 percent is empty paving for captions 2 and 3; all standing heads at y >= 0.30, Ahana crouched with her head at y >= 0.45; controller and its 0 mark at the right"
      },
      "characters": [
       {
        "name": "Ahana",
        "position": "left foreground, outside the closed gate",
        "action": "crouches, comparing the car floor with the paving; lamp held clear of the opening",
-       "gaze": "the threshold",
-       "expression": "checking, satisfied",
-       "holding": "brass lamp (right hand)"
+       "gaze": "the car floor",
+       "expression": "curious, determined",
+       "holding": "brass work lamp (right hand)"
       },
       {
        "name": "Navya",
        "position": "right, at the controller",
        "action": "stands after using the +3 card",
-       "gaze": "the gate",
-       "expression": "puzzled",
+       "gaze": "the controller",
+       "expression": "relieved",
        "holding": "-"
       },
       {
@@ -3825,9 +4106,9 @@
       {
        "name": "Tara",
        "position": "behind them, right",
-       "action": "supervises, staff upright",
+       "action": "supervises",
        "gaze": "the gate",
-       "expression": "calm, wise",
+       "expression": "calm, composed",
        "holding": "staff (right hand)"
       },
       {
@@ -3839,19 +4120,19 @@
        "holding": "-"
       },
       {
-       "name": "helper",
+       "name": "Wooden Carrying Helper",
        "position": "inside the car beside the secured cart, behind the gate ribs",
        "action": "waits",
-       "gaze": "the gate latch",
-       "expression": "expectant",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
       "car at 0, floor flush with the street",
-      "safety gate STILL SHUT; no supplies have left the car",
-      "removed −2 card lies apart on the controller shelf (face too small to read; blank)",
-      "lower cover closed, both red warning lamps on"
+      "safety gate STILL SHUT; no supplies have left",
+      "removed -2 card lies apart on the controller shelf (blank face, too small to read)",
+      "both red warning lamps on"
      ],
      "painted_text": [
       "0 tick and strip numerals (plate's own)"
@@ -3859,22 +4140,10 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper-left over the gate arch",
-       "w": 0.44,
-       "h": 0.3
-      },
-      {
-       "for": "caption",
-       "where": "upper-right over the dark lane (lanterns off)",
-       "w": 0.34,
-       "h": 0.22
-      },
-      {
-       "for": "caption",
-       "where": "lower-right over the paving",
-       "w": 0.36,
-       "h": 0.12
+       "for": "caption 520x54 (top) and captions 250x54 + 200x54 (bottom)",
+       "where": "top 22 percent and bottom 20 percent",
+       "w": 1.0,
+       "h": 0.42
       }
      ],
      "captions": [
@@ -3882,48 +4151,84 @@
       "Ahana crouches beside the gate. The car floor is level with the paving.",
       "The gate, however, will not open."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [
+      "Image 1: plate S01-D05 (lift wall lamp lit, other fixed lamps off)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "cast": "Ahana, Navya, Vihaan, Tara, Tez, and the Wooden Carrying Helper in the car (Ahana, Navya, Vihaan from Image 2). Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 89,
+       "width_pt": 520,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, x 9-529, y 8-62"
+      },
+      {
+       "role": "caption 2 (.tbox)",
+       "chars": 71,
+       "width_pt": 250,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "bottom-left, x 9-259, y 276-330"
+      },
+      {
+       "role": "caption 3 (.tbox)",
+       "chars": 33,
+       "width_pt": 200,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "bottom-right, x 330-530, y 276-330"
+      }
+     ],
+     "verdict": "REDO: Tara smiling, the helper tiny and slim, no text roof."
     }
    ],
    "equations": [],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label CHAPTER 01 - NUMBERS - PG 017. Separate stills for button action and result; the prediction caption is printed once (P017-1) and not repeated. P017-4 is silent: its narration is printed only on P017-5 (03G). The gate fault is a new problem, not another lift move. P017-1 and P017-3 are free cross-page crops (P014-2, P013-1): if the master prefers same-page sources only, they become small new images. Same full-moon night. Lantern Street lamps all dark (wall sconces, hanging and arch lanterns, distant canopy/stall lights, the far-left sconce in S01-B01 and the hanging lanterns down the lane): switch them off in the prompt, change nothing else. Only warm lights: the lift's single wall lamp above the controller (lit since P003) and Ahana's portable brass lamp (always in her RIGHT hand). Cool moonlight edges roofs and canopy gaps; moonline unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey; he waits well back on the paving. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and reuse the first accepted helper panel as its look reference. Lift bay geometry is the plate's: brass street gate fills the left of the bay, the blue-and-brass controller is fixed immediately against its right jamb under the wall lamp, gate edge, jamb and casing on one wall plane; only the shaft and the single car behind the gate. No freestanding console, aisle or second lift/car. Strip numerals (+2 … 0 … −8), START, HOLD, CANCEL LAST CHANGE, wheel values and the maintenance plate are the plates' own inscriptions: never repaint or invent others. Card faces are blank painted cards; their values are HTML overlay_text. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560–820, y 624–648 kept clear (all panels end at y 620). Continuity: P014 car held at −5, HOLD latched, hidden card in slot; P018 the lower catch panel is opened with the car at 0. Master decisions 2026-11-28: the lower store's own lamp at −8 may be lit (store landing, not Lantern Street); the lamp inside the lift car is OFF; Lantern Street fixed lamps OFF except the lift's single wall lamp (turned up on P003); the helper has no sheet: paint it per the description and reuse the first accepted helper panel as its look reference for later panels.",
+   "notes": "Page mark per art.pagemark. The prediction caption is printed once (P017-1); P017-4 is silent (its narration is on P017-5). The gate fault is a new problem, not another lift move. Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
    "art": {
-    "idea": "Undoing a drop brings the lift up, step by step: the Cancel press, the car rising, the hidden card out, the helper at 0, level with the paving. The gate still will not open: the page ends on a quiet tension.",
-    "structure": "Grid as planned: top row P017-1 [24,24,270,250], P017-2 [302,24,270,250], P017-3 [580,24,260,250]; bottom P017-4 [24,282,270,338], P017-5 [302,282,538,338]. Gutters 8 pt. Ground: deep sapphire to ink (#0a1f4d top to #040a1c bottom) with a moonlight silver lift at the top-right corner. Border motif (new): a level flagstone course, the pale paving line in S01-D05: a thin cream-stone band (4 pt, #cfc6b0 at 35 percent) along the bottom edge with a small tick at the page centre, and a matching band along the top; brass corner caps. No numerals. Keep .pagemark zone clear.",
+    "idea": "The undo. Five beats of one correction: the prediction, the press, the car rising, the stray card removed, and the level floor with the gate still locked. A silent hands panel gives the page a pause.",
+    "structure": "Grid as panels: top row P017-1 [24,24,270,250], P017-2 [302,24,270,250], P017-3 [580,24,260,250]; bottom P017-4 [24,282,270,338], P017-5 [302,282,538,338]; gutters 8 pt. Ground: deep sapphire to ink (#0a1f4d to #040a1c) with a moonlight silver lift at top right. Border: a level flagstone course (4 pt cream-stone band #cfc6b0 at 35 percent) along the top and bottom edges with a tick at the page centre, brass corner caps; the bottom band stops at x 552. Reading order: P017-1, -2, -3 captions; P017-4 silent; P017-5 captions 1, 2, 3.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S01-D02.png (P017-2, P017-4) and S01-D05.png (P017-5); P017-1 = crop of P014-2's art, P017-3 = crop of P013-1's art (if accepted by master; else new small images)",
-     "grade": "night. Lantern Street fixed lamps OFF (only the lift's wall lamp and Ahana's right-hand brass lamp are warm); cool moonlight on edges. This page brightens as it goes: P017-1 cool and subdued, P017-2/P017-4 lamp key, P017-5 the lightest with moon on the paving and the lamp on the car floor.",
+     "plate": "S01-D02 (P017-2, P017-4 kept), S01-D05 (P017-5)",
+     "grade": "cool sapphire, wall lamp gold the only warm key",
      "mirror": false,
      "blank": [],
-     "crop": "as listed in the plan"
+     "crop": "P017-1 zoom of P014-2; P017-3 zoom of P013-1; P017-4 kept"
     },
     "panes": {
-     "P017-1": "prediction caption (The last movement was down two...) light matte box lower-left over the dark wall, ~240x70 pt, printed once",
-     "P017-2": "caption 'Tara releases HOLD for the correction. Navya presses the button.' light matte box top over the blue wall",
-     "P017-3": "caption 'The car rises to the position they expected.' matte box at the bottom of the crop over the dark ribs",
-     "P017-4": "silent: no text",
-     "P017-5": "two caption boxes: 'Navya removes the hidden card, checks the next slot and uses +3 to bring the helper to 0.' top-left over the dark wall, 'Ahana crouches beside the gate. The car floor is level with the paving.' mid-left over the paving, and 'The gate, however, will not open.' last, bottom-right over the paving, slightly larger",
-     "reading order": "1,2,3,4 (silent),5 caption, 5 caption, 5 caption"
+     "P017-1/-2/-3": ".tbox captions at the top of each panel",
+     "P017-5": "three .tbox captions: one top, two bottom"
     },
-    "hero": "P017-5: Ahana crouched low at the closed gate comparing the car floor with the paving, the loaded cart inside, the 0 tick under the gate.",
-    "illustrate": "Floor flush with paving at 0 as painted (0 tick is the anchor). No equation; the -2 card in P017-4 is a blank card with HTML overlay -2.",
-    "cast": "Low crouch entry (the other pages stand): Ahana crouches at the foreground gate in P017-5, Navya and Vihaan stand at the controller, Tara behind, Tez behind Ahana, helper behind the ribs. In the small panels, Navya's hands and shoulder only; Tara's left hand at upper left; Ahana only as lamp light.",
-    "colour": "Tracked against second: moon-silver and cool sapphire throughout, with a single gold line that grows in each still (the lamp pool rises along the page). Sapphire #0a1f4d, silver #a6c6f5, gold #f7c684.",
-    "panel_notes": {
-     "P017-2": "only one corrective press; -2 still in window",
-     "P017-4": "hidden -2 card out of the rail, held over the REMOVED CARD REST patch; +3 card ready",
-     "P017-5": "safety gate shut, supplies not unloaded, lower cover closed, both red lamps on"
-    },
+    "hero": "P017-5: Ahana crouched at the closed gate, the car floor flush with the paving at the 0 tick.",
+    "illustrate": "Floor flush with the paving at 0 as painted. The -2 card in P017-4 is a blank card with HTML overlay -2. No equation.",
+    "cast": "Navya, Tara, Ahana, Vihaan, Tez, Wooden Carrying Helper. Entry: hands first (P017-2, P017-4), then pulling back to the whole crew at the gate. Different from P014's face close-ups.",
+    "colour": "Tracked against second: moon-silver and cool sapphire throughout, with one gold line that grows in each still (the lamp pool rises across the page).",
     "delights": [
-     "The border's paving course is a perfectly level line across the page, a quiet nod to the flush floor in P017-5.",
-     "P017-4: the removed thin card catches one thin gold edge light, the lamp's reflection on the REMOVED CARD REST patch.",
-     "P017-5: the closed gate's lock glints, the only brass highlight that does not reflect the lamp, a wordless hint."
+     "The border's flagstone course is a perfectly level line, a nod to the flush floor.",
+     "P017-4: the removed thin card catches one gold edge light.",
+     "P017-5: the closed gate's lock glints, a wordless hint that it is still shut."
     ],
-    "folio": ".pagemark standard, ring brass, coin sapphire.",
-    "varies": "vs P014 (pewter, 1 tall 2 small) and P018: sapphire, flagstone border, three over two; cast enters from a crouch."
+    "folio": "fixed .pagemark bottom-right",
+    "varies": "vs P014 pewter and P018 graphite-bronze: sapphire-silver, hands-then-wide rhythm.",
+    "border": "flagstone course; bottom band stops at x 552.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 17</span></div>; --pm-bg: #040a1c. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "continuity": "P014 car held at -5 with HOLD latched; P017 Tara releases HOLD, Navya cancels the -2, the car rises to -3, she removes the hidden card (keeping it apart on the shelf) and uses +3: car at 0, gate shut, loaded cart and helper inside, both red lamps on. P018 opens the lower catch panel with the car at 0.",
+    "text_boxes": "All text boxes (captions, narration) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with short tails that stop 2-6 pt short of the mouth, approaching from the open side. Every text box sits in its panel's text_reserve; >= 12 pt from every head.",
+    "night": "Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
+    "needs_new_art": true,
+    "new_art": [
+     "P017-2",
+     "P017-5"
+    ]
    }
   },
   {
@@ -3952,38 +4257,37 @@
       "kind": "new",
       "item": "P018-1",
       "size": "1024x1536",
-      "crop": "tall: wall lamp at the top, red lamps and wheels mid-frame, plate and open cover below, a strip of gate and level paving at left"
+      "crop": "cover to 500x596 (5:6 crop of the tall frame: keep content in the central band)"
      },
      "background": {
       "record": "S01-D03",
       "plate": "BagroundGenTask/out/plates/S01-D03.png",
-      "camera": "the plate's close three-quarter view of the opened lower compartment, reframed tall upward to include the lit wall lamp; blue bay post and brass gate edge at left with a strip of the shut gate and level paving behind"
+      "camera": "tall WIDE ANGLE of the opened lower compartment, pulled back: the top 27 percent (160 pt) is calm dark wall for two stacked captions (the lit wall lamp stays just above the frame, its warm light falling on the panel); the two red warning lamps at y about 0.31, the open panel with the four wheels and the TOTAL CORRECTION plate in y 0.40-0.70; blue bay post and brass gate edge at left, strip of shut gate behind; Tara's head at y >= 0.34 at the right"
      },
      "characters": [
       {
        "name": "Tara",
-       "position": "right edge: left hand and sleeve in frame",
-       "action": "left hand supports the open cover",
+       "position": "right, three-quarter, torso and head in frame",
+       "action": "left hand supports the open cover; looks at the wheels; staff rests against the blue wall beside the lamp, not in her hand",
        "gaze": "the wheels",
-       "expression": "calm",
-       "holding": "staff rests against the blue wall beside the fixed lamp (not in hand)"
+       "expression": "calm, composed",
+       "holding": "nothing (staff against the wall)"
       },
       {
        "name": "Navya",
-       "position": "lower-right corner, back of head and shoulder only, NOT covering any wheel or the plate",
-       "action": "crouches in front of the wheels without turning them",
+       "position": "lower right corner, crouched, back of head and shoulder only, not covering any wheel or the plate",
+       "action": "in front of the wheels without turning them",
        "gaze": "the wheels",
-       "expression": "-",
+       "expression": "curious",
        "holding": "-"
       }
      ],
      "props_state": [
-      "exactly four wheels reading, left to right, +2, 0, −1, +3 (plate's own)",
+      "exactly four wheels reading, left to right, +2, 0, -1, +3 (the plate's own)",
       "exactly two red warning lamps glowing",
-      "fixed plate TOTAL CORRECTION −8 / FOUR EQUAL SETTINGS (plate's own)",
+      "fixed plate TOTAL CORRECTION -8 / FOUR EQUAL SETTINGS (the plate's own)",
       "single loaded car at 0 behind the shut gate",
-      "top movement rail idle",
-      "no −2 settings, no open gate"
+      "no -2 settings, no open gate"
      ],
      "painted_text": [
       "+2",
@@ -3995,23 +4299,43 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper part, over the blue wall beside the lamp (red lamps clear)",
-       "w": 0.9,
-       "h": 0.16
-      },
-      {
-       "for": "caption",
-       "where": "lower part, over the paving below the cover (wheels and plate clear)",
-       "w": 0.92,
-       "h": 0.28
+       "for": "captions 470x54 + 470x90",
+       "where": "top 27 percent",
+       "w": 0.94,
+       "h": 0.27
       }
      ],
      "captions": [
       "Two red warning lights shine on the control box. Tara keeps the lift stopped and opens the little panel below them.",
       "Inside are four numbered setting wheels for the safety gate’s catches. Each catch needs the same small correction before it can release. A fixed maintenance plate says TOTAL CORRECTION −8; FOUR EQUAL SETTINGS. The wheels have been left at +2, 0, −1 and +3."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "refs": [
+      "Image 1: plate S01-D03 (opened lower compartment; lift wall lamp lit)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "cast": "Tara, Navya. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "caption 1 (.tbox)",
+       "chars": 115,
+       "width_pt": 470,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, x 15-485, y 8-62"
+      },
+      {
+       "role": "caption 2 (.tbox)",
+       "chars": 256,
+       "width_pt": 470,
+       "lines": 4,
+       "height_pt": 90,
+       "where": "under it, x 15-485, y 70-160"
+      }
+     ],
+     "verdict": "REDO: needs a text roof; Tara only a hand in old art."
     },
     {
      "id": "P018-2",
@@ -4025,28 +4349,29 @@
      "art": {
       "kind": "new",
       "item": "P018-2",
-      "size": "1024x1024"
+      "size": "1024x1024",
+      "crop": "cover to 308x294"
      },
      "background": {
       "record": "S01-B01",
       "plate": "BagroundGenTask/out/plates/S01-B01.png",
-      "camera": "street-side medium of the controller and the gate's right jamb (plate geometry), the lower cover opened exactly as in S01-D03; the staff leans on the blue wall beside the lit wall lamp; loaded car at 0 behind the shut gate"
+      "camera": "street-side WIDE ANGLE of the controller and the gate's right jamb (plate geometry), lower cover opened as in S01-D03; the top 31 percent (90 pt) is calm arch/wall for the balloon; heads at y >= 0.33; the loaded car at 0 behind the shut gate; the staff leans on the blue wall beside the lamp"
      },
      "characters": [
       {
        "name": "Tara",
        "position": "right of the open panel, three-quarter front",
-       "action": "left hand steadies the cover; free right index finger indicates the catch wheels",
-       "gaze": "Vihaan",
-       "expression": "calm, wise",
+       "action": "left hand steadies the cover; right index finger indicates the catch wheels",
+       "gaze": "the wheels",
+       "expression": "calm, composed",
        "holding": "nothing (staff against the wall)"
       },
       {
        "name": "Vihaan",
        "position": "left foreground, cropped",
        "action": "studies the wheel row",
-       "gaze": "Tara",
-       "expression": "attentive",
+       "gaze": "the wheels",
+       "expression": "thinking",
        "holding": "-"
       },
       {
@@ -4054,28 +4379,28 @@
        "position": "low foreground",
        "action": "crouches in front of the wheels, hands off",
        "gaze": "the wheels",
-       "expression": "thinking",
+       "expression": "curious",
        "holding": "-"
       },
       {
        "name": "Ahana",
        "position": "edge",
        "action": "lights the panel",
-       "gaze": "the panel",
-       "expression": "intent",
-       "holding": "brass lamp (right hand)"
+       "gaze": "the wheels",
+       "expression": "attentive",
+       "holding": "brass work lamp (right hand)"
       },
       {
-       "name": "helper",
+       "name": "Wooden Carrying Helper",
        "position": "behind the gate ribs, in the car",
        "action": "waits with the cart",
-       "gaze": "-",
-       "expression": "patient",
+       "gaze": "as stated",
+       "expression": "calm (as sheet)",
        "holding": "-"
       }
      ],
      "props_state": [
-      "wheels +2, 0, −1, +3 (unsolved)",
+      "wheels +2, 0, -1, +3 (unsolved)",
       "both red lamps on",
       "everyone on the street side; gate shut"
      ],
@@ -4088,10 +4413,10 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "upper-left over the gate's upper bars",
-       "w": 0.56,
-       "h": 0.24
+       "for": "balloon 270x54",
+       "where": "top 31 percent",
+       "w": 0.9,
+       "h": 0.31
       }
      ],
      "captions": [],
@@ -4102,7 +4427,26 @@
        "where": "upper-left",
        "tail_to": "Tara's mouth"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S01-B01 (lower cover opened as in S01-D03; lift wall lamp lit)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "cast": "Tara, Vihaan, Navya, Ahana, helper behind the gate. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "balloon Tara",
+       "chars": 55,
+       "width_pt": 270,
+       "lines": 2,
+       "height_pt": 54,
+       "where": "top, x 20-290, y 8-62, tail down to Tara's mouth"
+      }
+     ],
+     "verdict": "REDO: balloon would meet Tara's head."
     },
     {
      "id": "P018-3",
@@ -4116,20 +4460,21 @@
      "art": {
       "kind": "new",
       "item": "P018-3",
-      "size": "1024x1024"
+      "size": "1024x1024",
+      "crop": "cover to 308x294"
      },
      "background": {
       "record": "S01-B01",
       "plate": "BagroundGenTask/out/plates/S01-B01.png",
-      "camera": "IDENTICAL camera to P018-2; staff, feet and body positions fixed"
+      "camera": "IDENTICAL camera to P018-2 (feet, staff, body positions fixed); top 33 percent (97 pt) empty wall/arch for the 3-line balloon; heads at y >= 0.37"
      },
      "characters": [
       {
        "name": "Tara",
-       "position": "same place",
-       "action": "right hand now a small open sweep across all four wheels; left hand keeps the cover steady",
-       "gaze": "the group",
-       "expression": "calm, wise, inviting",
+       "position": "same place as P018-2",
+       "action": "right hand a small slow open sweep across all four wheels; left hand keeps the cover steady",
+       "gaze": "the children",
+       "expression": "calm, composed",
        "holding": "nothing (staff against the wall)"
       },
       {
@@ -4144,7 +4489,7 @@
        "name": "Navya",
        "position": "same place, crouched",
        "action": "listens",
-       "gaze": "the wheels",
+       "gaze": "Tara",
        "expression": "thinking",
        "holding": "-"
       },
@@ -4152,21 +4497,21 @@
        "name": "Ahana",
        "position": "same place",
        "action": "lights the panel",
-       "gaze": "Tara",
-       "expression": "thinking",
-       "holding": "brass lamp (right hand)"
+       "gaze": "the wheels",
+       "expression": "attentive",
+       "holding": "brass work lamp (right hand)"
       },
       {
        "name": "Tez",
        "position": "behind the children on the paving",
        "action": "sits",
        "gaze": "Tara",
-       "expression": "attentive",
+       "expression": "curious",
        "holding": "-"
       }
      ],
      "props_state": [
-      "unsolved settings +2, 0, −1, +3 only; −2 never shown",
+      "unsolved settings +2, 0, -1, +3 only; -2 never shown",
       "car stays at 0, gate shut"
      ],
      "painted_text": [
@@ -4178,10 +4523,10 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "upper half, over wall and gate bars, off Tara's face",
-       "w": 0.78,
-       "h": 0.36
+       "for": "balloon 280x72",
+       "where": "top 33 percent",
+       "w": 0.92,
+       "h": 0.33
       }
      ],
      "captions": [],
@@ -4192,44 +4537,70 @@
        "where": "upper",
        "tail_to": "Tara's mouth"
       }
-     ]
+     ],
+     "refs": [
+      "Image 1: plate S01-B01 (lower cover opened as in S01-D03; lift wall lamp lit)",
+      "Image 2: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "Image 3: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Image 4: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "Image 5: CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "cast": "Tara, Vihaan, Navya, Ahana, Tez. Heights (Tara = 1.0, read off Image 2): Ahana, Vihaan, Navya about 0.75 each, Tez about 0.22 (his head is below a child's knee); the Wooden Carrying Helper about 0.89. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.",
+     "text_reserve": [
+      {
+       "role": "balloon Tara",
+       "chars": 106,
+       "width_pt": 280,
+       "lines": 3,
+       "height_pt": 72,
+       "where": "top, x 14-294, y 8-80, tail down to Tara's mouth"
+      }
+     ],
+     "verdict": "REDO (pair with P018-2)"
     }
    ],
    "equations": [],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label CHAPTER 01 - NUMBERS - PG 018. Opens Sequence 04. Correction units are not floor levels: never place the wheel values near the position strip as if they were floors. Do NOT reveal −2 settings (S01-D04) or an open gate before T1.1C (P019). Tara's staff stays against the wall in all three panels while she uses both hands. The question ends the page; no answer on it. Same full-moon night. Lantern Street lamps all dark (wall sconces, hanging and arch lanterns, distant canopy/stall lights, the far-left sconce in S01-B01 and the hanging lanterns down the lane): switch them off in the prompt, change nothing else. Only warm lights: the lift's single wall lamp above the controller (lit since P003) and Ahana's portable brass lamp (always in her RIGHT hand). Cool moonlight edges roofs and canopy gaps; moonline unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey; he waits well back on the paving. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and reuse the first accepted helper panel as its look reference. Lift bay geometry is the plate's: brass street gate fills the left of the bay, the blue-and-brass controller is fixed immediately against its right jamb under the wall lamp, gate edge, jamb and casing on one wall plane; only the shaft and the single car behind the gate. No freestanding console, aisle or second lift/car. Strip numerals (+2 … 0 … −8), START, HOLD, CANCEL LAST CHANGE, wheel values and the maintenance plate are the plates' own inscriptions: never repaint or invent others. Card faces are blank painted cards; their values are HTML overlay_text. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560–820, y 624–648 kept clear (all panels end at y 620). Continuity: P017 car at 0, gate shut, removed −2 card on the shelf; P019 teaches T1.1C. Master decisions 2026-11-28: the lower store's own lamp at −8 may be lit (store landing, not Lantern Street); the lamp inside the lift car is OFF; Lantern Street fixed lamps OFF except the lift's single wall lamp (turned up on P003); the helper has no sheet: paint it per the description and reuse the first accepted helper panel as its look reference for later panels.",
+   "notes": "Page mark per art.pagemark. Opens Sequence 04. Correction units are not floor levels. Do NOT reveal -2 settings (S01-D04) or an open gate before P019. Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
    "art": {
-    "idea": "The maintenance plate. Two red lamps, the opened panel, four catch wheels, and a question. The page is an engraved brass plate: Tara's hands open the panel, separate catches from floors, and ask what equal setting gives -8.",
-    "structure": "Grid as planned: large P018-1 [24,24,500,596]; P018-2 [532,24,308,294]; P018-3 [532,326,308,294]. Gutters 8 pt. Ground: warm graphite-bronze (#1c1610 to #0a0a0c), faint red bloom at the top-left (the red lamps). Border motif (new): an engraved brass maintenance plate: 1 pt brass double line, four slotted-head screws in the corners (the corner caps), fine hairline engraving every 30 pt, no letters. Keep .pagemark zone clear.",
+    "idea": "The safety panel opens. A tall reveal of the hidden catch wheels and the maintenance plate under two red lamps, then two quiet frames of Tara's lesson: these numbers adjust the catches, not the floors.",
+    "structure": "Grid as panels: P018-1 [24,24,500,596]; P018-2 [532,24,308,294]; P018-3 [532,326,308,294]; gutters 8 pt. Ground: warm graphite-bronze (#1c1610 to #0a0a0c) with a faint red bloom top-left. Border: engraved brass maintenance plate: 1 pt double brass line, four slotted screws as corner caps (slot angles differ), hairline engraving every 30 pt, no letters; bottom line stops at x 552.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S01-D03.png (P018-1) and S01-B01.png (P018-2, P018-3, one camera, medium of the controller and opened panel)",
-     "grade": "night. Lantern Street fixed lamps OFF (only the lift's wall lamp and Ahana's right-hand brass lamp are warm); cool moonlight on edges. Warm brass key on the plate, the two red lamps at the top as the only red, cool blue wall elsewhere. Do not reveal -2 settings or an open gate.",
+     "plate": "S01-D03 (P018-1), S01-B01 (P018-2/3)",
+     "grade": "warm brass and red against a cold blue wall; wall lamp gold",
      "mirror": false,
      "blank": [],
-     "crop": "P018-1 tall reframe of S01-D03 upward to include the lit wall lamp; the plate text (TOTAL CORRECTION -8, FOUR EQUAL SETTINGS) and wheels +2, 0, -1, +3 are the plate's own, do not change. P018-2/3 medium crop of S01-B01 with the lower cover opened as in S01-D03."
+     "crop": "as panel cameras"
     },
     "panes": {
-     "P018-1": "caption 1 (Two red warning lights...) light matte box top-left over the dark gate bars; caption 2 (Inside are four numbered setting wheels...) light matte box lower-left over the paving, ~260x128 pt, clear of the plate and the wheels",
-     "P018-2": "white balloon 'These numbers adjust the catches, not the lift's floor.' upper area over the dark wall, tail to Tara",
-     "P018-3": "white balloon 'The car stays here. What equal setting belongs on each wheel so that all four give a total of minus eight?' upper area over the wall, tail to Tara; this is the last thing on the page",
-     "reading order": "1 caption, 1 caption, 2 balloon, 3 balloon"
+     "P018-1": "two stacked .tbox captions at the top",
+     "P018-2": "white balloon top",
+     "P018-3": "white balloon top"
     },
     "hero": "P018-1: the opened panel, four brass wheels and the TOTAL CORRECTION plate, lit by the two red lamps and the warm wall lamp.",
-    "illustrate": "Do not place the wheel values near the position strip; the wheels are plate-painted, not redrawn. No answer, no -2 settings, no open gate.",
-    "cast": "Hands first (Tara's left hand and sleeve, Navya's back of head at lower right) in P018-1; then Tara three-quarter, right index finger indicating the wheels, then a small open sweep of her right hand (P018-3). Staff leans against the wall. Vihaan and Navya low and cropped, Ahana lights the panel, helper in the car behind ribs, Tez behind the children. Tara calm throughout.",
+    "illustrate": "The wheel values +2, 0, -1, +3 and the plate are the plate's own paint: do not redraw or move them near the position strip. No answer, no -2 settings, no open gate.",
+    "cast": "Tara, Navya, Vihaan, Ahana, Tez, the helper behind the gate. Entry: Tara opens the panel (a reveal), different from P017's hands. Tara is the teacher: calm, small slow gestures.",
     "colour": "Warm brass and red against a cold blue wall: graphite #1c1610, brass #b3722f, warning red #c62828 (lamps only).",
-    "panel_notes": {
-     "P018-2/3": "identical camera and feet; only Tara's right hand changes"
-    },
     "delights": [
-     "The red lamps' glow bleeds up into the page ground at the top-left, from the painted lamps into the border.",
-     "The engraved plate border's four screw slots are not all the same angle, small quirks of hand work.",
-     "P018-3: Tara's sweep leaves a thin motion line in the brass reflection only, not a drawn arrow."
+     "The red lamps' glow bleeds up into the page ground at top-left.",
+     "The border screws are not all the same angle, small hand-work quirks.",
+     "P018-3: Tara's sweep leaves a thin glint in the brass reflection only, not a drawn arrow."
     ],
-    "folio": ".pagemark standard, ring brass, coin graphite.",
-    "varies": "vs P017 (sapphire, 3 over 2): graphite-bronze, engraved plate border, one big + two stacked; hands-first cast."
+    "folio": "fixed .pagemark bottom-right",
+    "varies": "vs P017 sapphire and P019 cream: graphite-bronze with red, a full-height reveal panel.",
+    "border": "engraved maintenance plate; bottom line stops at x 552.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 18</span></div>; --pm-bg: #0a0a0c. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "continuity": "P017 ends with the car at 0, gate shut, the removed -2 card on the shelf, both red lamps on. P018 Tara keeps the lift stopped and opens the panel (staff against the wall from now). The question 'what equal setting ... minus eight?' leads to P019 (multiplication as equal groups); no answer shown.",
+    "text_boxes": "All text boxes (captions, narration) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with short tails that stop 2-6 pt short of the mouth, approaching from the open side. Every text box sits in its panel's text_reserve; >= 12 pt from every head.",
+    "night": "Same full-moon night as P001-P010. Lantern Street is moonlit only: every fixed lamp (sconces, hanging and arch lanterns, stall lanterns, distant canopy lights) is dark. Only warm lights: the lift bay's single wall lamp (lit since P003) and Ahana's brass work lamp (always in her RIGHT hand).",
+    "needs_new_art": true,
+    "new_art": [
+     "P018-1",
+     "P018-2",
+     "P018-3"
+    ]
    }
   },
   {
@@ -4290,7 +4661,7 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label via the fixed .pagemark (CHAPTER 01 - NUMBERS - PG 0xx, bottom-right; LESSONS 2026-11-26). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
+   "notes": "Page mark: <span class=\"pm-label\">CH 01 · NUMBERS · PG 19</span> (LESSONS 2026-11-29). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
    "art": {
     "idea": "Lantern racks. The same six unlit glass lanterns shelved two ways: two rows of three, three columns of two. Same six, so the order of factors does not change the product.",
     "scene": {
@@ -4303,22 +4674,28 @@
      "crop": "border only: left 28 pt strip = navy timber post with brass straps and rivets (plate x 0-9%, y 10-90%); bottom 22 pt = warm-stone floor planks cooled to moon-silver (y 86-100%); top hairline brass. Do not include x>80% (lamp)."
     },
     "panes": {
-     "title + lead": "cream sheet, Multiplication as the subhead",
-     "teaching prose, 2x3=6; 3x2=6": "cream field, equation on lighter card",
-     "factors/product + 3x(-2)=(-2)+(-2)+(-2)=-6": "cream inset with brass seal below the racks"
+     "title + lead": ".tbox, Multiplication as the subhead",
+     "teaching prose, 2x3=6; 3x2=6": ".tbox",
+     "factors/product + 3x(-2)=(-2)+(-2)+(-2)=-6": ".tbox below the racks"
     },
     "hero": "Two brass display racks side by side, drawn painterly in SVG: left rack with two outlined shelf rows of exactly three lanterns, right rack with three outlined columns of exactly two lanterns. Lanterns identical: moon-silver glass body, brass cap, ring handle, unlit (no flame, no glow). Brass rack outlines show the groups. Left label 2 groups of 3 with 3 + 3; right label 3 groups of 2 with 2 + 2 + 2 (HTML). Small caption Six lanterns in each arrangement.",
-    "illustrate": "Exactly 6 lanterns per rack, 12 drawn on the page in total, none elsewhere. For 3 x (-2): three brass hooks on a short beam, each holding a navy tag marked -2 (tags, not lanterns), a bracket underneath summing to -6; the equation text beside it. Count tags: exactly three.",
-    "cast": "none: no manuscript quote on this page (LESSONS 11-26); the space goes to the maths drawing",
+    "illustrate": "Exactly 6 lanterns per rack, 12 on the page in total (two outlined rows of three; three outlined columns of two), none elsewhere (none in the border or beside the equations). For 3 x (-2): a short beam with three navy tags marked -2 (tags, not lanterns), a bracket beneath giving -6, the equation text beside it. Count tags: exactly three.",
+    "cast": "None: no manuscript companion quote on this page (LESSONS 11-26); the space goes to the maths drawing. No character, no helper.",
     "colour": "Cream ground, royal-blue timber border, moon-silver lanterns; teal for groups of 3 / sums, terracotta for groups of 2 and the negative tags.",
     "delights": [
-     "a faint cool moonbeam slanting across both racks makes the glass catch silver, still unlit",
-     "the right rack's columns lean a hair so the brass outlines read as a hinged shelf, not a table",
-     "a hanging-tag string on the 3x(-2) beam swings slightly, hooks shown with small brass shadows"
+     "a faint cool moonbeam slants across both racks so the glass catches silver, still unlit",
+     "the right rack's columns lean a hair so the brass outlines read as a hinged shelf",
+     "a brass rivet shadow on the left post"
     ],
-    "folio": "fixed .pagemark bottom-right",
     "varies": "Hero is shelf racks of drawn lanterns; no lift hardware; first multiplication page, timber-and-strap border (post), different from the gate bars of P015 and the marble of P016.",
-    "needs_new_art": false
+    "needs_new_art": false,
+    "border": "left 28 pt navy timber post with brass straps and rivets (S02-B01 crop); bottom 22 pt moon-silver planks stopping at x 552; top hairline brass.",
+    "continuity": "The story paused on P018 with the four equal settings question; P019 begins the multiplication block (T1.1C) with unlit lanterns (Lantern Street still unlit). No character.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 19</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (bridge narration, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers or insets. Questions before answers; answer .tbox after its question .tbox.",
+    "reserve_rule": "Pure-text/diagram page: the planned reserve is the page layout itself (text first at 14/18, art second). No character art; the space a companion would take goes to the maths drawing. Reserve rule for any later figure: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18.",
+    "night": "Story link: same moonlit night at the lift bay; any plate crop is moonlit only, no fixed lamp lit (lift wall lamp excluded from the crops).",
+    "new_art": []
    }
   },
   {
@@ -4444,7 +4821,7 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label via the fixed .pagemark (CHAPTER 01 - NUMBERS - PG 0xx, bottom-right; LESSONS 2026-11-26). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
+   "notes": "Page mark: <span class=\"pm-label\">CH 01 · NUMBERS · PG 20</span> (LESSONS 2026-11-29). T1.1B/T1.1C teaching pages sit between the Lantern Street lift-bay story pages (P011–P018); the border is built from S01-B01 / M01 plate materials (brass gate ribs, the numbered lift strip, blue lacquer, pale paving). Lantern Street is still unlit: any scenery shows moonlight, fixed lamps dark (LESSONS 2026-11-26). No silent companions: these pages have no manuscript companion quote. Number lines are exact SVG with uniform intervals; mathscan FAILs for these pages are parser artefacts (dropped leading minus), the manuscript maths is correct.",
    "art": {
     "idea": "Two stairways down into the paving. Every row steps 3 lower; the two lowest steps of each flight sink below the brass ground line into dark water, and their blanks are the question.",
     "scene": {
@@ -4457,23 +4834,29 @@
      "crop": "border only: bottom 90 pt band = wet moonlit paving with reflections (plate x 10-90%, y 78-100%) used as the pit's reflective water behind the sunken steps; top hairline silver; side hairlines brass. No lamps in crop."
     },
     "panes": {
-     "Follow the multiplication patterns (question)": "two flights of six steps, equal step plates, each step carries one expression; four blank recess slots on the lowest steps; a brass ground line across the middle",
-     "Check your method": "covered flap strip below, hinged brass edge, answers printed inside, 9,6,3,0,-3,-6 and the four products",
-     "Complete the sign rules (question)": "light ticket with two slots before its flap",
-     "Check your thinking": "matching flap after it"
+     "Follow the multiplication patterns (question)": ".tbox lead-in, then two flights of six steps, each step one expression; four blank recess slots on the lowest steps; brass ground line",
+     "Check your method": ".tbox after the question, answers inside",
+     "Complete the sign rules (question)": ".tbox with two blanks",
+     "Check your thinking": ".tbox after it"
     },
     "hero": "Two stairways, left headed 'First factor stays 3' and right 'Second factor stays 3' (manuscript headings, HTML). Steps descend row by row: 3x3, 3x2, 3x1, 3x0 above the ground line, then 3x(-1) and 3x(-2) below it; mirrored order on the right flight: 3x3, 2x3, 1x3, 0x3, (-1)x3, (-2)x3. Results 9, 6, 3, 0 are printed on the upper steps; the lower two steps show blank recess slots. Rows align across both flights. Brass steps with cream treads above ground, dark navy under the line.",
-    "illustrate": "Step height drops equally each row (the picture shows the 'drops by 3' pattern); equal step plates only, no extra countable objects. Blanks are empty slots; answers appear only inside the flaps (-3, -6 for both flights). Sign rules: two slots after (positive) x (negative) = ______ and (negative) x (positive) = ______.",
-    "cast": "none: no manuscript quote on this page (LESSONS 11-26); the space goes to the maths drawing",
+    "illustrate": "Step height drops equally each row; equal step plates only. Blanks are empty recess slots; answers appear only in the .tbox after (-3, -6 for both flights). Sign rules: two blanks after (positive) x (negative) = ______ and (negative) x (positive) = ______.",
+    "cast": "None: no manuscript companion quote on this page (LESSONS 11-26); the space goes to the maths drawing. No character, no helper.",
     "colour": "Cream treads and teal values above the line, deep navy water and terracotta sunken steps below; a brass ground line the eye steps across.",
     "delights": [
-     "the water below the ground line reflects the step edges, so the blanks look like they continue downward",
-     "a small brass depth gauge ruler stands at the pit edge with unnumbered ticks (no numbers)",
-     "the flap hinge catches one silver glint as if just closed"
+     "the water below the ground line reflects the step edges so the blanks look like they continue downward",
+     "a brass plumb-line hangs at the pit edge (no numbers, no ticks)",
+     "the hinge of the answer .tbox catches one silver glint"
     ],
-    "folio": "fixed .pagemark bottom-right; keep the water band clear of x 560-820, y 624-648",
     "varies": "Not P009's twin dial ledgers: the pattern is read as height, steps going down below ground; practice-set rhythm kept by equal step cards and flaps.",
-    "needs_new_art": false
+    "needs_new_art": false,
+    "border": "bottom 90 pt wet moonlit paving as the pit's water (M01-D04 crop) stopping at x 552; top hairline silver; side hairlines brass; no lamps in the crop.",
+    "continuity": "Follows P019 (multiplication as groups and 3 x (-2) = -6); asks the reader to follow the patterns into negatives; P021 then works -3 x 2 and 2 x (-3). No character.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 20</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (and the page's last panel row ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (bridge narration, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers or insets. Questions before answers; answer .tbox after its question .tbox.",
+    "reserve_rule": "Pure-text/diagram page: the planned reserve is the page layout itself (text first at 14/18, art second). No character art; the space a companion would take goes to the maths drawing. Reserve rule for any later figure: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18.",
+    "night": "Story link: same moonlit night at the lift bay; any plate crop is moonlit only, no fixed lamp lit (lift wall lamp excluded from the crops).",
+    "new_art": []
    }
   },
   {
