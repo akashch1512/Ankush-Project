@@ -17,6 +17,7 @@ Master: after feedback (raw words to FEEDBACK.md) add a dated rule under the sec
 - 2026-11-26 · **Set `category` on every planned page** (opener, action-story, dialogue-story, story-maths, concept, worked-example, practice-set, diagram-led; definitions in `PdfSheetsGenTask/design/references/README.md`). Briefs and builds start from that category's reference page; vary from the last two pages of the same category.
 - 2026-11-23 · CH01 source is **manuscript V06** (`Reference/Chap1 Corrected/CH01-PANELIZED-MANUSCRIPT-V06.docx`); `src/` and `manuscript.txt` were regenerated from it.
 
+- 2026-11-29 · master · Publishing: artifact.html references `assets/img/*.jpg` as separate files. When a page gains a NEW image (e.g. a panel that was a zoom gets its own art), republish with `files` listing every `assets/img/*` the page uses, or that panel shows blank (P029 panel 2 did).
 ## master, chapter-setup, page-builder, math-checker · Maths
 - 2026-11-22 · Manuscript equations are Word objects (powers, fractions, roots). Always use `textcheck.py dump/pages` (it converts them to `2²`, `7/4`, `√49`). If you see blanks such as `(i)  −  (ii)`, the source files are stale: re-run `pages`.
 - 2026-11-22 · `textcheck page` only checks plan→HTML. Before building, compare every `[Equation]`/`[MathExample]`/`[AnswerLead]` line in `src/Pxxx.txt` against the plan: old P039 silently dropped three factor equations.
