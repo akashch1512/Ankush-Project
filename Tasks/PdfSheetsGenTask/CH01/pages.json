@@ -5608,9 +5608,9 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "upper-left, over the gate's arch top above Ahana (her face clear)",
-       "w": 0.34,
+       "for": "bubble (Ahana, 26 chars)",
+       "where": "upper-left",
+       "w": 0.3,
        "h": 0.18
       }
      ],
@@ -5691,7 +5691,7 @@
      "background": {
       "record": "S01-B01",
       "plate": "BagroundGenTask/out/plates/S01-B01.png",
-      "camera": "the P029-2 crop family: medium on Tara at the lift landing, the lane and one dark arch rising behind at upper right; attach P029-1 as the continuity reference"
+      "camera": "WIDE ANGLE (pulled back): the lane and dark arches fill the upper-left two-thirds as calm empty night sky/wall; the group is small-to-medium in the lower-right 45% of the frame, full figures, Tara at right facing left"
      },
      "characters": [
       {
@@ -5736,10 +5736,10 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "bubble",
-       "where": "upper-left half, over the dark lane and wall (Tara's face and raised gaze line clear)",
-       "w": 0.62,
-       "h": 0.42
+       "for": "bubble (Tara, 211 chars → 6 lines at 14/18 ≈ 260×140 pt)",
+       "where": "upper-left",
+       "w": 0.66,
+       "h": 0.5
       }
      ],
      "captions": [],
@@ -5769,7 +5769,7 @@
      "background": {
       "record": "S01-B01",
       "plate": "BagroundGenTask/out/plates/S01-B01.png",
-      "camera": "beside the cart at the lift landing, slightly higher, looking across the lamp-painted lid towards the lane; attach P029-1 as the continuity reference"
+      "camera": "WIDE ANGLE: camera pulled back and slightly higher; the upper 42% is calm empty wall/arch; all figures and the cart in the lower 58%, full figures, faces below the band"
      },
      "characters": [
       {
@@ -5830,16 +5830,10 @@
      "overlay_text": [],
      "reserve": [
       {
-       "for": "caption",
-       "where": "upper-left, over the lane and wall",
-       "w": 0.5,
-       "h": 0.2
-      },
-      {
-       "for": "bubble",
-       "where": "upper-right, above Tara (face clear)",
-       "w": 0.44,
-       "h": 0.22
+       "for": "caption (84 chars) + bubble (63 chars), ≈ 3 lines each",
+       "where": "top band across the full width",
+       "w": 1.0,
+       "h": 0.42
       }
      ],
      "captions": [
@@ -5859,7 +5853,7 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label CHAPTER 01 - NUMBERS - PG 029. No maths on this page. The far board is a distant landmark only (P028-4 showed it); never place a five-light board in the lift bay. The lid picture is an illustration, not a word label; the caption carries the description. Tara's three hand states in order: lifts towards the lane (P029-1/2, one image), open palm with gaze up (P029-3), points at the lid (P029-4). P029-2 is a free zoom of P029-1 (manuscript beat A has Tara facing Ahana; her hand begins the gesture there so one image serves both). Lift bay geometry is the plate's: brass street gate fills the left of the bay, the blue-and-brass controller fixed immediately against its right jamb under the wall lamp, gate edge, jamb and casing on one wall plane; only the shaft and the single car behind the gate. No freestanding console, aisle or second lift/car. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, bench task lamps, hanging and arch lanterns, distant canopy/stall lights, the far-left sconce in S01-B01, the lamp above the S07 handle, the lamp above the timing bench): switch them off in the prompt, change nothing else. Only warm lights: the lift's single wall lamp above the controller (lit since P003; only where the lift bay is in frame) and Ahana's portable brass lamp (always in her RIGHT hand). The lamp inside the lift car is OFF. Cool moonlight edges roofs and canopy gaps; main arches dark; moonline metallic, unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and attach the first accepted helper panel (P017-5) as its look reference. The supply cart (register S01-D05): low four-wheeled timber platform, brass corner straps, rear pushing handle, compact secured load of closed supply boxes, one upper lid with a painted blue-and-gold lamp picture (picture only, no lettering). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; card faces are blank and their values are HTML overlay_text. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560-820, y 624-648 kept clear (all panels end at y 620). Raster check: every panel box is sized so its source is about 200 ppi or more as placed (zooms at most z 1.6). Continuity: P028-3 the helper wheeled the cart out through the opened gate, warnings off, Tara took her staff back; P030 the helper has pushed the cart to the left end of the right-wall bench. Master 2026-11-28: bench and street task lamps stay OFF (client: moonlit); Ahana's portable lamp lights the work; zoom crops at ~140–170 ppi accepted for story panels.",
+   "notes": "Page label CHAPTER 01 - NUMBERS - PG 029. No maths on this page. The far board is a distant landmark only (P028-4 showed it); never place a five-light board in the lift bay. The lid picture is an illustration, not a word label; the caption carries the description. Tara's three hand states in order: lifts towards the lane (P029-1/2, one image), open palm with gaze up (P029-3), points at the lid (P029-4). P029-2 is a free zoom of P029-1 (manuscript beat A has Tara facing Ahana; her hand begins the gesture there so one image serves both). Lift bay geometry is the plate's: brass street gate fills the left of the bay, the blue-and-brass controller fixed immediately against its right jamb under the wall lamp, gate edge, jamb and casing on one wall plane; only the shaft and the single car behind the gate. No freestanding console, aisle or second lift/car. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, bench task lamps, hanging and arch lanterns, distant canopy/stall lights, the far-left sconce in S01-B01, the lamp above the S07 handle, the lamp above the timing bench): switch them off in the prompt, change nothing else. Only warm lights: the lift's single wall lamp above the controller (lit since P003; only where the lift bay is in frame) and Ahana's portable brass lamp (always in her RIGHT hand). The lamp inside the lift car is OFF. Cool moonlight edges roofs and canopy gaps; main arches dark; moonline metallic, unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised; staff in her RIGHT hand unless stated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb (manuscript P003); keep it identical in every panel and attach the first accepted helper panel (P017-5) as its look reference. The supply cart (register S01-D05): low four-wheeled timber platform, brass corner straps, rear pushing handle, compact secured load of closed supply boxes, one upper lid with a painted blue-and-gold lamp picture (picture only, no lettering). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; card faces are blank and their values are HTML overlay_text. Balloons and captions sit ON the art (never in gutters), gutters 8 pt, boxes off faces, reading order = manuscript order. Page mark area x 560-820, y 624-648 kept clear (all panels end at y 620). Raster check: every panel box is sized so its source is about 200 ppi or more as placed (zooms at most z 1.6). Continuity: P028-3 the helper wheeled the cart out through the opened gate, warnings off, Tara took her staff back; P030 the helper has pushed the cart to the left end of the right-wall bench. Master 2026-11-28: bench and street task lamps stay OFF (client: moonlit); Ahana's portable lamp lights the work; zoom crops at ~140–170 ppi accepted for story panels. 2026-11-29 DEMO of the new character rules: characters exactly per the author's sheets in CharacterPack-2026-11-28 (warm-brown skin, newer Tara sheet), heights per 'size reference children + tara.png' (children ≈ 0.74 × Tara, crowns at her shoulder; Tez crown ≈ her knee), the wooden helper per the wooden-helpers chart; every long text gets a wide-angle empty reserve so no text covers a face.",
    "art": {
     "idea": "A question asked down the lane, answered in a long look at the dark arches. The camera starts wide with the lane receding to one tiny white light, narrows to Tara, then turns to the lamp-painted lid that sends the story on to the bench. The page is about looking at what is far away.",
     "structure": "Grid as planned: wide P029-1 [24,24,520,286] beside near-square P029-2 [552,24,288,286]; P029-3 [24,318,404,302] and P029-4 [436,318,404,302] below. Gutters 8 pt. Ground: deep petrol-teal to ink (#0b2a33 top to #040e12 bottom) with a cool moon-silver lift at the top-right. Border motif (new): a row of the lift bay's brass gate bars seen edge-on, a fine repeated vertical-bar ribbon (1 pt, 14 pt pitch, #b3722f at 55 percent) along the top edge only, ending in a brass cap at each corner; the bottom edge is a pale paving hairline. No numerals. Keep .pagemark zone clear.",
