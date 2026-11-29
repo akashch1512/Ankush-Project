@@ -1,0 +1,21 @@
+{
+ "name": "CH01-P028-P030-redo",
+ "created": "2026-11-29T17:25:52",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P030-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "abe381eab143",
+   "refs": [
+    "BagroundGenTask/out/plates/S03-B01.png",
+    "FInalChangesTask/CH01/out/P030-2.png"
+   ],
+   "instruction": null,
+   "custom_id": "P030-3~gen~1"
+  }
+ ],
+ "bytes": 609151
+}
