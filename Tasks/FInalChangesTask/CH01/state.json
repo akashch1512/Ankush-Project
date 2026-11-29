@@ -446,7 +446,7 @@
    ]
   },
   "P004-1": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -467,7 +467,7 @@
      "usd": 0.0477
     }
    ],
-   "note": "Tara 54% of frame height, head at y 0.36 inside the top-45% caption reserve",
+   "note": "master: keep; Tara stands right, captions go upper-left/centre over the gate arch, clear of her head",
    "prior_attempts": [
     {
      "n": 1,
@@ -499,6 +499,11 @@
      "at": "2026-11-29T07:22:04",
      "verdict": "fail",
      "note": "Tara 54% of frame height, head at y 0.36 inside the top-45% caption reserve"
+    },
+    {
+     "at": "2026-11-29T07:22:32",
+     "verdict": "pass",
+     "note": "master: keep; Tara stands right, captions go upper-left/centre over the gate arch, clear of her head"
     }
    ],
    "prev_status": "regen"
