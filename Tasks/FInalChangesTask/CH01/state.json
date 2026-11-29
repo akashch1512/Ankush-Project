@@ -1246,9 +1246,27 @@
      ],
      "instruction": null,
      "usd": 0.0472
+    },
+    {
+     "n": 3,
+     "kind": "gen",
+     "via": "immediate",
+     "at": "2026-11-29T06:32:04",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "c3ed44bd3b35",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png"
+     ],
+     "instruction": null,
+     "usd": 0.0904
     }
    ],
-   "note": "",
+   "note": "v3 direct, user-approved",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
@@ -1264,6 +1282,11 @@
      "at": "2026-11-29T03:27:29",
      "verdict": "pass",
      "note": null
+    },
+    {
+     "at": "2026-11-29T06:34:09",
+     "verdict": "pass",
+     "note": "v3 direct, user-approved"
     }
    ]
   },
@@ -1323,9 +1346,27 @@
      ],
      "instruction": null,
      "usd": 0.0472
+    },
+    {
+     "n": 4,
+     "kind": "gen",
+     "via": "immediate",
+     "at": "2026-11-29T06:33:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "ca6886faee66",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0954
     }
    ],
-   "note": "",
+   "note": "v3 direct, user-approved",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
@@ -1346,6 +1387,11 @@
      "at": "2026-11-29T03:27:29",
      "verdict": "pass",
      "note": null
+    },
+    {
+     "at": "2026-11-29T06:34:09",
+     "verdict": "pass",
+     "note": "v3 direct, user-approved"
     }
    ]
   },
@@ -1405,9 +1451,27 @@
      ],
      "instruction": null,
      "usd": 0.0447
+    },
+    {
+     "n": 4,
+     "kind": "gen",
+     "via": "immediate",
+     "at": "2026-11-29T06:33:51",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "9c8f7a9afca8",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0903
     }
    ],
-   "note": "",
+   "note": "v3 direct, user-approved",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
@@ -1428,6 +1492,11 @@
      "at": "2026-11-29T03:27:30",
      "verdict": "pass",
      "note": null
+    },
+    {
+     "at": "2026-11-29T06:34:09",
+     "verdict": "pass",
+     "note": "v3 direct, user-approved"
     }
    ]
   },
@@ -1582,6 +1651,36 @@
    "attempts": [],
    "note": "",
    "prev_status": "todo"
+  },
+  "P029-2": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "immediate",
+     "at": "2026-11-29T06:32:40",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "27ed4f16abbf",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.093
+    }
+   ],
+   "note": "v3 direct, user-approved",
+   "qc": [
+    {
+     "at": "2026-11-29T06:34:09",
+     "verdict": "pass",
+     "note": "v3 direct, user-approved"
+    }
+   ]
   }
  },
  "fix_queue": {}

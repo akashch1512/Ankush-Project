@@ -54,3 +54,7 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-11-29T01:04:22	chandrush-ch01-panels	P029-4	gen	batch:CH01-P029-demo	1100	5292	1372	0.0445
 2026-11-29T03:27:17	chandrush-ch01-panels	P029-3	gen	batch:CH01-P029-demo2	1101	5976	1372	0.0472
 2026-11-29T03:27:17	chandrush-ch01-panels	P029-4	gen	batch:CH01-P029-demo2	1180	5292	1372	0.0447
+2026-11-29T06:32:04	chandrush-ch01-panels	P029-1	gen	immediate	1377	5292	1372	0.0904
+2026-11-29T06:32:40	chandrush-ch01-panels	P029-2	gen	immediate	819	4524	1756	0.0930
+2026-11-29T06:33:13	chandrush-ch01-panels	P029-3	gen	immediate	1290	5976	1372	0.0954
+2026-11-29T06:33:51	chandrush-ch01-panels	P029-4	gen	immediate	1366	5292	1372	0.0903
