@@ -36,3 +36,9 @@ Once you create the page and after I like the page, these instructions should be
 The second panel on page 29 did not get created completely.
 Tara's character is a wise old lady. She should not have animated expression like the other character. She is always calm and composed.
 (Status: applied to P029 only; becomes a LESSONS rule once the user approves the new P029.)
+
+## 2026-11-29 — after P029 v3 (user's words)
+The first text box in the fourth panel of page 29 is designed nicely. I want you to design all the text box in the same manner as this text box.
+The borderline is running over the chapter number and chapter name. On all the pages, if there is a border on the page, make sure that no border runs over chapter number, chapter name, and page number.
+Follow the design manual, read the page creation instruction, and create the first 10 pages again. Follow the character sheet for the character in the scene. Create the shape and size of the character after you have studied the comparison sheet of the characters. Make sure that there is continuity of the Chandra's story on all the pages. Keep the math teaching the story beat as it is in the manuscript. Make sure all the characters look consistent throughout all the pages of Chandrash.
+(Status: P029 rules approved → LESSONS 2026-11-29 entries; P001–P010 remake started.)
