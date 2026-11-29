@@ -1,0 +1,223 @@
+{
+ "name": "CH01-P011-P018-redo2",
+ "created": "2026-11-29T11:43:33",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P011-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "07a6311d206d",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P011-1~gen~1"
+  },
+  {
+   "rid": "P011-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "8d834b6174d9",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P011-3~gen~1"
+  },
+  {
+   "rid": "P012-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "22fc618d3d70",
+   "refs": [
+    "BagroundGenTask/out/plates/S02-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+   ],
+   "instruction": null,
+   "custom_id": "P012-1~gen~1"
+  },
+  {
+   "rid": "P012-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "99113572ed67",
+   "refs": [
+    "BagroundGenTask/out/plates/S02-D01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+   ],
+   "instruction": null,
+   "custom_id": "P012-2~gen~1"
+  },
+  {
+   "rid": "P012-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "5b45cc9e648b",
+   "refs": [
+    "BagroundGenTask/out/plates/S02-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+   ],
+   "instruction": null,
+   "custom_id": "P012-3~gen~1"
+  },
+  {
+   "rid": "P013-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "2cfefdd53909",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P013-3~gen~1"
+  },
+  {
+   "rid": "P014-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "8941562f6b77",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P014-1~gen~1"
+  },
+  {
+   "rid": "P014-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "ddf1b164e274",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P014-2~gen~1"
+  },
+  {
+   "rid": "P014-4",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "b7ef9e8f8128",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P014-4~gen~1"
+  },
+  {
+   "rid": "P017-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "73a80d4a16d5",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P017-2~gen~1"
+  },
+  {
+   "rid": "P017-5",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "dcc439a4745b",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D05.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P017-5~gen~1"
+  },
+  {
+   "rid": "P018-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "6a1ab15bc889",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D03.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P018-1~gen~1"
+  },
+  {
+   "rid": "P018-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "9ee706cf8af4",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P018-2~gen~1"
+  },
+  {
+   "rid": "P018-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "31c292750f92",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P018-3~gen~1"
+  }
+ ],
+ "bytes": 24902501
+}
