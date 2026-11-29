@@ -198,7 +198,7 @@
      "usd": 0.0478
     }
    ],
-   "note": "redo 2026-11-29, contact-sheet QC",
+   "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet",
    "prior_attempts": [
     {
      "n": 1,
@@ -243,6 +243,11 @@
      "at": "2026-11-29T07:21:24",
      "verdict": "pass",
      "note": "redo 2026-11-29, contact-sheet QC"
+    },
+    {
+     "at": "2026-11-29T07:33:24",
+     "verdict": "pass",
+     "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet"
     }
    ]
   },
@@ -267,7 +272,7 @@
      "usd": 0.0413
     }
    ],
-   "note": "redo 2026-11-29, contact-sheet QC",
+   "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet",
    "prior_attempts": [
     {
      "n": 1,
@@ -307,6 +312,11 @@
      "at": "2026-11-29T07:21:24",
      "verdict": "pass",
      "note": "redo 2026-11-29, contact-sheet QC"
+    },
+    {
+     "at": "2026-11-29T07:33:24",
+     "verdict": "pass",
+     "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet"
     }
    ]
   },
@@ -332,7 +342,7 @@
      "usd": 0.0477
     }
    ],
-   "note": "redo 2026-11-29, contact-sheet QC",
+   "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet",
    "prior_attempts": [
     {
      "n": 1,
@@ -377,6 +387,11 @@
      "at": "2026-11-29T07:21:24",
      "verdict": "pass",
      "note": "redo 2026-11-29, contact-sheet QC"
+    },
+    {
+     "at": "2026-11-29T07:33:24",
+     "verdict": "pass",
+     "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet"
     }
    ]
   },
@@ -401,7 +416,7 @@
      "usd": 0.0411
     }
    ],
-   "note": "redo 2026-11-29, contact-sheet QC",
+   "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet",
    "prior_attempts": [
     {
      "n": 1,
@@ -442,11 +457,16 @@
      "at": "2026-11-29T07:21:25",
      "verdict": "pass",
      "note": "redo 2026-11-29, contact-sheet QC"
+    },
+    {
+     "at": "2026-11-29T07:33:24",
+     "verdict": "pass",
+     "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet"
     }
    ]
   },
   "P004-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -485,7 +505,7 @@
      "usd": 0.0479
     }
    ],
-   "note": "",
+   "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet",
    "prior_attempts": [
     {
      "n": 1,
@@ -517,6 +537,11 @@
      "at": "2026-11-29T07:22:04",
      "verdict": "fail",
      "note": "Tara 54% of frame height, head at y 0.36 inside the top-45% caption reserve"
+    },
+    {
+     "at": "2026-11-29T07:33:24",
+     "verdict": "pass",
+     "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet"
     }
    ]
   },
@@ -542,7 +567,7 @@
      "usd": 0.0475
     }
    ],
-   "note": "redo 2026-11-29, contact-sheet QC",
+   "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet",
    "prior_attempts": [
     {
      "n": 1,
@@ -568,6 +593,11 @@
      "at": "2026-11-29T07:21:25",
      "verdict": "pass",
      "note": "redo 2026-11-29, contact-sheet QC"
+    },
+    {
+     "at": "2026-11-29T07:33:24",
+     "verdict": "pass",
+     "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet"
     }
    ]
   },
@@ -593,7 +623,7 @@
      "usd": 0.0528
     }
    ],
-   "note": "redo 2026-11-29, contact-sheet QC",
+   "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet",
    "prior_attempts": [
     {
      "n": 1,
@@ -620,6 +650,11 @@
      "at": "2026-11-29T07:21:25",
      "verdict": "pass",
      "note": "redo 2026-11-29, contact-sheet QC"
+    },
+    {
+     "at": "2026-11-29T07:33:25",
+     "verdict": "pass",
+     "note": "2026-11-29 redo: identity, heights, reserves checked from contact sheet"
     }
    ]
   },
