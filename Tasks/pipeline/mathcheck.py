@@ -42,6 +42,7 @@ CMP = {"=": operator.eq, "<": operator.lt, ">": operator.gt, "<=": operator.le, 
 
 def normalise(s):
     s = s.replace("−", "-").replace("–", "-").replace("×", "*").replace("·", "*").replace("÷", "/")
+    s = s.replace("[", "(").replace("]", ")")                # square grouping brackets
     s = s.replace(" ", " ").replace(" ", " ").replace(" ", " ").replace("^", "**")
     for sign, fn in (("∛", "cbrt"), ("∜", "qrt"), ("√", "sqrt")):          # √49, √(16+9), 2√9
         s = re.sub(sign + r"\s*(\d+(?:\.\d+)?)", fn + r"(\1)", s).replace(sign, fn)
