@@ -446,7 +446,7 @@
    ]
   },
   "P004-1": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -467,7 +467,7 @@
      "usd": 0.0477
     }
    ],
-   "note": "redo 2026-11-29, contact-sheet QC",
+   "note": "Tara 54% of frame height, head at y 0.36 inside the top-45% caption reserve",
    "prior_attempts": [
     {
      "n": 1,
@@ -494,8 +494,14 @@
      "at": "2026-11-29T07:21:25",
      "verdict": "pass",
      "note": "redo 2026-11-29, contact-sheet QC"
+    },
+    {
+     "at": "2026-11-29T07:22:04",
+     "verdict": "fail",
+     "note": "Tara 54% of frame height, head at y 0.36 inside the top-45% caption reserve"
     }
-   ]
+   ],
+   "prev_status": "regen"
   },
   "P004-2": {
    "status": "approved",
