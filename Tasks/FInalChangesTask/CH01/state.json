@@ -177,8 +177,10 @@
    "note": ""
   },
   "P001-1": {
-   "status": "approved",
-   "attempts": [
+   "status": "queued",
+   "attempts": [],
+   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "prior_attempts": [
     {
      "n": 1,
      "kind": "gen",
@@ -217,23 +219,13 @@
      "usd": 0.0487
     }
    ],
-   "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok",
-   "qc": [
-    {
-     "at": "2026-11-26T04:20:23",
-     "verdict": "pass",
-     "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering"
-    },
-    {
-     "at": "2026-11-26T13:49:22",
-     "verdict": "pass",
-     "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok"
-    }
-   ]
+   "prev_status": "todo"
   },
   "P002-1": {
-   "status": "approved",
-   "attempts": [
+   "status": "queued",
+   "attempts": [],
+   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "prior_attempts": [
     {
      "n": 1,
      "kind": "gen",
@@ -267,23 +259,13 @@
      "usd": 0.0366
     }
    ],
-   "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok",
-   "qc": [
-    {
-     "at": "2026-11-26T04:20:23",
-     "verdict": "pass",
-     "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering"
-    },
-    {
-     "at": "2026-11-26T13:49:22",
-     "verdict": "pass",
-     "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok"
-    }
-   ]
+   "prev_status": "todo"
   },
   "P002-2": {
-   "status": "approved",
-   "attempts": [
+   "status": "queued",
+   "attempts": [],
+   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "prior_attempts": [
     {
      "n": 1,
      "kind": "gen",
@@ -322,23 +304,13 @@
      "usd": 0.0487
     }
    ],
-   "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok",
-   "qc": [
-    {
-     "at": "2026-11-26T04:20:23",
-     "verdict": "pass",
-     "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering"
-    },
-    {
-     "at": "2026-11-26T13:49:22",
-     "verdict": "pass",
-     "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok"
-    }
-   ]
+   "prev_status": "todo"
   },
   "P002-3": {
-   "status": "approved",
-   "attempts": [
+   "status": "queued",
+   "attempts": [],
+   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "prior_attempts": [
     {
      "n": 1,
      "kind": "gen",
@@ -373,23 +345,13 @@
      "usd": 0.0465
     }
    ],
-   "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok",
-   "qc": [
-    {
-     "at": "2026-11-26T04:20:24",
-     "verdict": "pass",
-     "note": "contact-sheet QC only: handle looks more horizontal in close crop; accepted"
-    },
-    {
-     "at": "2026-11-26T13:49:22",
-     "verdict": "pass",
-     "note": "relit moonlit only; all fixed lamps dark; only Ahana's lamp warm (P002-1 faint spill); framing, cast, cart unchanged; 1:1 faces/lamp ok"
-    }
-   ]
+   "prev_status": "todo"
   },
   "P004-1": {
-   "status": "approved",
-   "attempts": [
+   "status": "queued",
+   "attempts": [],
+   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "prior_attempts": [
     {
      "n": 1,
      "kind": "gen",
@@ -410,18 +372,13 @@
      "usd": 0.0551
     }
    ],
-   "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering",
-   "qc": [
-    {
-     "at": "2026-11-26T04:20:23",
-     "verdict": "pass",
-     "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering"
-    }
-   ]
+   "prev_status": "todo"
   },
   "P004-2": {
-   "status": "approved",
-   "attempts": [
+   "status": "queued",
+   "attempts": [],
+   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "prior_attempts": [
     {
      "n": 1,
      "kind": "gen",
@@ -441,18 +398,13 @@
      "usd": 0.049
     }
    ],
-   "note": "contact-sheet QC only: Vihaan's finger is near controller buttons/lower strip, not clearly on the strip; Tara faces camera; accepted",
-   "qc": [
-    {
-     "at": "2026-11-26T04:20:24",
-     "verdict": "pass",
-     "note": "contact-sheet QC only: Vihaan's finger is near controller buttons/lower strip, not clearly on the strip; Tara faces camera; accepted"
-    }
-   ]
+   "prev_status": "todo"
   },
   "P004-4": {
-   "status": "approved",
-   "attempts": [
+   "status": "queued",
+   "attempts": [],
+   "note": "recreated 2026-11-29 under new rules (call count reset by user request)",
+   "prior_attempts": [
     {
      "n": 1,
      "kind": "gen",
@@ -473,14 +425,7 @@
      "usd": 0.0549
     }
    ],
-   "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering",
-   "qc": [
-    {
-     "at": "2026-11-26T04:20:23",
-     "verdict": "pass",
-     "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering"
-    }
-   ]
+   "prev_status": "todo"
   },
   "P033-4": {
    "status": "approved",
