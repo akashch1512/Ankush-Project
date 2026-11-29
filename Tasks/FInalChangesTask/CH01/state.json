@@ -446,7 +446,7 @@
    ]
   },
   "P004-1": {
-   "status": "approved",
+   "status": "review",
    "attempts": [
     {
      "n": 1,
@@ -465,9 +465,27 @@
      ],
      "instruction": null,
      "usd": 0.0477
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-redo-p004-1-r",
+     "at": "2026-11-29T07:33:14",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "47f7cb34f6f7",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0479
     }
    ],
-   "note": "master: keep; Tara stands right, captions go upper-left/centre over the gate arch, clear of her head",
+   "note": "",
    "prior_attempts": [
     {
      "n": 1,
@@ -499,14 +517,8 @@
      "at": "2026-11-29T07:22:04",
      "verdict": "fail",
      "note": "Tara 54% of frame height, head at y 0.36 inside the top-45% caption reserve"
-    },
-    {
-     "at": "2026-11-29T07:22:32",
-     "verdict": "pass",
-     "note": "master: keep; Tara stands right, captions go upper-left/centre over the gate arch, clear of her head"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P004-2": {
    "status": "approved",
