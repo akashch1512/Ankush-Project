@@ -415,10 +415,10 @@
    "prompt": "prompts/P029-1.md",
    "refs": [
     "BagroundGenTask/out/plates/S01-B01.png",
-    "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
    ],
    "size": "1536x1024",
    "quality": "high"
@@ -427,10 +427,10 @@
    "prompt": "prompts/P029-3.md",
    "refs": [
     "BagroundGenTask/out/plates/S01-B01.png",
-    "Charactors/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
    ],
    "size": "1536x1024",
    "quality": "high"
@@ -439,10 +439,10 @@
    "prompt": "prompts/P029-4.md",
    "refs": [
     "BagroundGenTask/out/plates/S01-B01.png",
-    "FInalChangesTask/CH01/out/P017-5.png",
-    "Charactors/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-    "Charactors/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
    ],
    "size": "1536x1024",
    "quality": "high"

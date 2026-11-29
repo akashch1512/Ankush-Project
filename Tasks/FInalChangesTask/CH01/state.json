@@ -1209,7 +1209,7 @@
    ]
   },
   "P029-1": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1230,17 +1230,23 @@
      "usd": 0.0504
     }
    ],
-   "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches",
+   "note": "new character rules demo",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
      "verdict": "pass",
      "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches"
+    },
+    {
+     "at": "2026-11-29T00:52:05",
+     "verdict": "fail",
+     "note": "new character rules demo"
     }
-   ]
+   ],
+   "prev_status": "regen"
   },
   "P029-3": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1261,17 +1267,23 @@
      "usd": 0.0496
     }
    ],
-   "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches",
+   "note": "new character rules demo",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
      "verdict": "pass",
      "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches"
+    },
+    {
+     "at": "2026-11-29T00:52:05",
+     "verdict": "fail",
+     "note": "new character rules demo"
     }
-   ]
+   ],
+   "prev_status": "regen"
   },
   "P029-4": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1292,14 +1304,20 @@
      "usd": 0.0506
     }
    ],
-   "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches",
+   "note": "new character rules demo",
    "qc": [
     {
      "at": "2026-11-28T05:39:07",
      "verdict": "pass",
      "note": "contact sheet QC: identities, counts, lamp states, no lettering; zoom on Tara, P030 catches"
+    },
+    {
+     "at": "2026-11-29T00:52:05",
+     "verdict": "fail",
+     "note": "new character rules demo"
     }
-   ]
+   ],
+   "prev_status": "regen"
   },
   "P030-1": {
    "status": "approved",
