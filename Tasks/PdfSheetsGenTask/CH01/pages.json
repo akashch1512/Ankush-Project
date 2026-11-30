@@ -9313,7 +9313,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Continues Practice 1B from P040 (questions 2–3 here, 4–5 on P042, 6 on P043, 7 on P044). The same four pairs as P040 question 1 return in question 3 (LCM there, HCF here): a shared colour key may link them (deep teal on the shared multiple/HCF), but nothing from P040 is reprinted. Question 2 cards (a)–(c) then question 3 cards (a)–(d); each group's 'Check your method' sits after all its parts. The 9-times list prints as a display line in (a)."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Continues Practice 1B from P040 (questions 2–3 here, 4–5 on P042, 6 on P043, 7 on P044). The same four pairs as P040 question 1 return in question 3 (LCM there, HCF here): a shared colour key may link them (deep teal on the shared multiple/HCF), but nothing from P040 is reprinted. Question 2 cards (a)–(c) then question 3 cards (a)–(d); each group's 'Check your method' sits after all its parts. The 9-times list prints as a display line in (a).",
+   "art": {
+    "idea": "Practice 1B as two work orders on the projector-kit bench. Q2: three numbers, three brass dial-locks, one number that opens them all. Q3: four pairs of overlapping blue glass lenses, each pair holding what the two numbers share. The page borrows the plate's lamp bracket and marble lip; nothing counts what the answer hides.",
+    "structure": "Reading field #F7F1E3. Subhead '2 Find the LCM' (17 pt), three equal question .tbox cards in one row (a) 3, 7 and 9; (b) 6, 9 and 12; (c) 2, 5 and 8 (each about 220 x 96 pt, the numbers in 20 pt Source Sans 3 Semibold) with a dial-lock figure above each card number row (about 220 x 70 pt). Then 'Check your method' .tbox strip (full width) with (a), (b), (c) paragraphs; the 9-times list as a display line in (a). Brass rule. Subhead '3 Find all common factors and the HCF', four equal question cards (a)-(d) in a row (about 165 x 96 pt) each with its lens pair above, then its 'Check your method' strip. Question 3's Check strip carries the closing sentence ('All common factors asks ...').",
+    "border": {
+     "band": "Pale marble bench lip 12 pt (#e8dfcb, fine veining) along the bottom and a 10 pt deep-navy lacquer band (#122A45) top, left and right with a 1 pt brass inner pinstripe",
+     "entry": "At top-left the curled brass lamp-bracket arm of S04-B01 (a 1 pt brass line running about 220 pt along the top band ending in a curl), the unlit lamp shade drawn small and dark",
+     "finish": "bottom-right of the content area a brass kit-box corner cap",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG, painterly brass/glass. Q2: three small dial-locks per question row (one dial per number given, a brass ring with the manuscript's own number engraved: 3, 7, 9 / 6, 9, 12 / 2, 5, 8), pointers at rest at the top, no result. Q3: for each pair two overlapping blue glass discs (blue #5b8de8 at 35%, brass rims) engraved with the two numbers only (3 and 7; 9 and 12; 8 and 64; 35 and 14), overlap EMPTY in the question state. In the Check strips: (a) of Q2 the nine-times tape: seven tags 9, 18, 27, 36, 45, 54, 63 on one brass rail with 63 ringed in gold; Q3 overlaps not redrawn.",
+    "illustrate": "Q2 (a) tape exactly seven tags 9 to 63. Teal marks the shared multiple or the HCF (63, 36, 40; 1, 3, 8, 7), terracotta only the earlier numbers that fail. Q3 lists are text. No decorative row that can be counted near the lists.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Navy lacquer, marble and brass on warm cream; blue glass only inside the figures; teal = shared multiple / HCF; gold ring for 63.",
+    "delights": [
+     "The dial-lock pointers rest at slightly different angles, each at its own number's engraving",
+     "The lamp shade at the bracket end is dark (fixed lamps off), with one cool moon highlight",
+     "One lens-pair overlap carries a faint reflection of the bracket arm"
+    ],
+    "varies": "vs P040 (lift control wall with indicator plate) and P039 (royal lacquer): navy band, marble lip and bracket arm; dials and lens pairs.",
+    "continuity": "Continues Practice 1B from P040 (Q1). Same four pairs return from P040 Q1 (LCM there, HCF here): teal = shared value.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 41</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Question cards print only the numbers; no multiples, factors, LCM or HCF before the Check strips. Overlaps are empty in the question figures."
+   }
   },
   {
    "page": "P042",
@@ -9382,7 +9422,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Practice 1B continues (P040–P044). Question 4's three parts as equal cards, then its strip; question 5's card, then its strip. Amy is a teaching-example name, not a ChandRush character: never draw her."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Practice 1B continues (P040–P044). Question 4's three parts as equal cards, then its strip; question 5's card, then its strip. Amy is a teaching-example name, not a ChandRush character: never draw her.",
+   "art": {
+    "idea": "Practice 1B questions 4 and 5 as stock-room work: three numbers sorted down to their greatest shared piece, then two crates stacked to meet at one height. The fruit is a teaching example drawn as stencilled crates on a ruled tape, not as cartoon fruit.",
+    "structure": "Reading field #F7F1E3. Subhead '4 Find the HCF'; three question .tbox cards in a row (a) 21, 28 and 35; (b) 16, 8 and 36; (c) 36, 60 and 90 (about 220 x 84 pt); 'Check your method' strip beneath with the three paragraphs (working text; no figure beside the lists). Brass rule. Subhead '5 Buying equal numbers of fruit' with the question .tbox (full width, about 3 lines) and, beside it at right (about 250 x 120 pt), the question figure: two crates only. Then the 'Check your method' .tbox (sentence plus the two equations) with the answer figure at its right (about 330 x 150 pt).",
+    "border": {
+     "band": "The sealed-hook rack: a 12 pt cream bench strip with a red-lidded carton edge (#9d2b2b, thin cream tape band and one brass seal disc) as the only red accent, 8 pt navy lacquer on the other three sides, brass pipe rail along the top with a single standpost top-right (S05-B01)",
+     "entry": "strongest accent at entry top-left: the red lid corner with the brass seal",
+     "finish": "standpost top-right and a brass cap bottom-right of the content area",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Q5 question figure: two crates side by side in flat painterly brass-and-timber SVG (not fruit icons): the left stencilled with the manuscript words 'bags of 18' (oranges) and the right 'boxes of 24' (apples) as HTML captions, a single crate each, nothing else. Answer figure (Check block only): one shared tape 0 to 72 with two stacked bars: top bar made of 4 equal blocks of 18 labelled 18, 36, 54, 72, bottom bar of 3 blocks of 24 labelled 24, 48, 72; the two bars end on one gold vertical line at 72 labelled with the words 'first equal total'.",
+    "illustrate": "Block widths exact (scale 4 pt per unit: 18 -> 72 pt, 24 -> 96 pt, total 288 pt). Q4 working is text only. Teal = HCF (7, 4, 6) and the equal total; terracotta for the second role (bags vs boxes colours: bags navy, boxes terracotta).",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream with navy lacquer and brass; red only at the seal; teal for the HCF and the equal total, gold for the 72 line.",
+    "delights": [
+     "The crates' stencil marks and a nail pattern differ slightly, as hand-built stock",
+     "The brass seal disc catches one warm highlight",
+     "The standpost's reflection shows a thin moon-blue streak"
+    ],
+    "varies": "vs P041 (marble lip and lamp bracket) and P043: rack standpost with red seal, bar tape.",
+    "continuity": "Continues Practice 1B (Q4-5) from P041; Q6 on P043.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 42</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Q5 question figure shows two empty crates and no 72, no 4, no 3. 72, 4 bags and 3 boxes appear only in the Check block."
+   }
   },
   {
    "page": "P043",
@@ -9457,7 +9537,48 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Diagram-led: the V07 partition grid is the hero (largest element, about 45–55% of the reading width); the V06 figure is smaller and sits with the question. Reading order: question card → V06 → Check your method → V07; nothing from the answer (4 cm, grid, 16, 7, 112) may appear before 'Check your method'. Both rectangles share the 16:7 proportion. Print every line exactly; no added text except the figure labels and the not-to-scale notice V06 requires. Re-verified 2026-11-30 against src/P043.txt: the earlier plan's silent Vihaan companion (C-VIHAAN-LEAN-01) is removed (no manuscript quote on this page; LESSONS 2026-11-26), the duplicate 'Check your method' line is removed, and the page label follows LESSONS 2026-11-29."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Diagram-led: the V07 partition grid is the hero (largest element, about 45–55% of the reading width); the V06 figure is smaller and sits with the question. Reading order: question card → V06 → Check your method → V07; nothing from the answer (4 cm, grid, 16, 7, 112) may appear before 'Check your method'. Both rectangles share the 16:7 proportion. Print every line exactly; no added text except the figure labels and the not-to-scale notice V06 requires. Re-verified 2026-11-30 against src/P043.txt: the earlier plan's silent Vihaan companion (C-VIHAAN-LEAN-01) is removed (no manuscript quote on this page; LESSONS 2026-11-26), the duplicate 'Check your method' line is removed, and the page label follows LESSONS 2026-11-29.",
+   "art": {
+    "idea": "A sheet of cardboard on the cutting table: first uncut and unmeasured by the answer, then divided into exactly 112 equal squares. Two exact diagrams carry the page; the question figure and the solution figure are separate.",
+    "structure": "Reading field #F7F1E3. Subhead '6 Cutting the largest squares'; question .tbox (about 3 lines, full width); question figure beneath on the left (the uncut rectangle with the small caption 'Cardboard before cutting', about 400 x 190 pt, not to scale, with the notice 'Not to scale' in 10 pt). Right of it a quiet column left clear. 'Check your method' .tbox (text up to 'Now count squares in each direction:'), then the three equations in display (Along the length 64 ÷ 4 = 16; Along the width 28 ÷ 4 = 7; Total 16 × 7 = 112 squares), and the partition figure (about 500 x 220 pt) with caption 'Counting rows and columns' and the line 'The picture shows why we multiply 16 × 7: there are 7 rows of 16 squares.'",
+    "border": {
+     "band": "The workshop cutting edge: 12 pt royal-blue lacquer (#234d95 to navy) with a brass ruler edge on the top band only (a plain brass bar, a few widely spaced engraved lines every 120 pt, NOT every cm), brass rivets at the corners",
+     "entry": "top-left: the brass bar's cap and a small kit-box corner cap",
+     "finish": "bottom-right of the content area, a brass corner cap",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG. Question figure: one plain rectangle (cream card with a thin brass edge and a soft shadow), length label '64 cm' along the top and width '28 cm' at the right, caption 'Cardboard before cutting', and the words 'Not to scale'. No grid, no side label. Answer figure: a rectangle in true ratio 16:7 (e.g. 448 x 196 pt, 28 pt per cell) with all 112 cells (16 columns by 7 rows) drawn as equal squares in alternating soft navy/teal tint with a 0.5 pt brass grid line; one cell's side labelled '4 cm'; the 16 columns labelled with a bracket '16 columns' above and the 7 rows with a bracket '7 rows' at the left. All 112 cells visible and not dimmed.",
+    "illustrate": "Cell count exact: 16 x 7 = 112; proportions 16:7 exact; no extra tick marks along edges that could be counted. Labels 4 cm, 16 columns, 7 rows only.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream, royal blue and brass; teal tint cells; terracotta for the 7 rows bracket (second role).",
+    "delights": [
+     "The brass ruler bar has a faint engraved maker's mark that reads as ornament, not words",
+     "The cardboard's corner is slightly curled with a soft contact shadow",
+     "The partition's one labelled cell carries a tiny brass tick"
+    ],
+    "varies": "vs P042 (rack, red seal) and P044: cutting-table royal blue with a ruler bar; two big figures.",
+    "continuity": "Practice 1B Q6, the figures SVG per production notes V06 and V07. Next P044 (Q7).",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 43</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Question figure: no grid, no 4 cm, no 112; the solution figure only in the Check block.",
+    "figure_note": "Source: manuscript production notes V06 (rectangle with clear not-to-scale notice) and V07 (16 columns, 7 rows, 112 cells, one side labelled 4 cm)."
+   }
   },
   {
    "page": "P044",
@@ -9509,7 +9630,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Last page of Teaching block T1.2B; the manuscript's 'End of teaching block T1.2B • Story resumes below' is a non-printing locator. The story resumes on P045 at the same bench: a quiet closing flourish of the bench border may lead the eye on, but nothing from P045 (15 kits) may appear here. Cars are teaching examples, not ChandRush incidents: no characters drive them."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Last page of Teaching block T1.2B; the manuscript's 'End of teaching block T1.2B • Story resumes below' is a non-printing locator. The story resumes on P045 at the same bench: a quiet closing flourish of the bench border may lead the eye on, but nothing from P045 (15 kits) may appear here. Cars are teaching examples, not ChandRush incidents: no characters drive them.",
+   "art": {
+    "idea": "Three cars on a circular track: they leave the start line together at 10 a.m. and the page asks when the three meet again. The question figure is only the track with the three starting cars; the answer figure is a clock of 10:10.",
+    "structure": "Reading field #F7F1E3. Subhead '7 Cars on a track'; question .tbox (about 4 lines, full width) with the track figure at its right (about 250 x 200 pt) beside it. Then 'Check your method' .tbox: the lead sentence, the two equation lines (Multiples of 50 ...; Multiples of 60 ...), the 300 sentence, the 600 equation line, and the final sentence; the answer figure at the bottom right (about 300 x 150 pt): a tape 0 to 600 s with three rows and a small clock at 10:10.",
+    "border": {
+     "band": "Lantern Street paving: a 14 pt band of wet blue-grey cobbles (M01-D02) with the plate's inlaid brass tram rail as a 1.5 pt line running along the top band, a 2 pt navy inner edge",
+     "entry": "top-left: where the rail line starts, a small moon-and-star medallion",
+     "finish": "bottom-right of the content area, the rail ends in a brass buffer stop",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG. Question figure: a circular track seen from above (a brass-lined ring on dark navy asphalt tint) with one start line at the top and three small brass car markers lined up on it at the start (A, B, C marks as HTML labels 'Car A 50 s', 'Car B 60 s', 'Car C 40 s' on leader lines) and a '10 a.m.' tag at the line. Answer figure (Check block): one tape 0 to 600 s, three rows of tick marks at the exact times: Car A every 50 s (12 laps ticks 50..600), Car B every 60 s (10 ticks), Car C every 40 s (15 ticks), a gold line at 600 s labelled '600 s = 10 minutes' and a small dial clock reading 10:10.",
+    "illustrate": "Ticks exact: A 50,100,...,600; B 60,...,600; C 40,...,600; the earlier A-B coincidence at 300 marked by a thin hairline with the word 'not C' beneath (300 ÷ 40 = 7.5), 600 gold. Colours: A navy, B terracotta, C teal.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream with wet-night blue-grey cobbles and brass; teal / terracotta / navy for the three cars; gold for 600 s.",
+    "delights": [
+     "The track ring carries a faint reflection of the lantern arch",
+     "The buffer stop in the border is the only red accent, tiny",
+     "The three car markers cast slightly different shadow lengths towards the moon"
+    ],
+    "varies": "vs P043 (cutting table) and the story page after (P045): cobbles and tram rail as the street leading back to the bench.",
+    "continuity": "Last item of T1.2B; 'Story resumes' at P045 (same projector-kit bench as P035).",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 44</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Question figure shows only the track, the line and the three starting cars with their given times; no 300, 600, 10:10."
+   }
   },
   {
    "page": "P045",
@@ -9626,7 +9787,12 @@
        "where": "upper-centre",
        "tail_to": "Vihaan's mouth"
       }
-     ]
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P045-1",
+      "size": "1776x720"
+     }
     },
     {
      "id": "P045-2",
@@ -9689,7 +9855,12 @@
        "where": "upper-left",
        "tail_to": "Vihaan's mouth"
       }
-     ]
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P045-2",
+      "size": "1536x976"
+     }
     },
     {
      "id": "P045-3",
@@ -9754,13 +9925,59 @@
      "captions": [
       "Tara shows them how those parts fit: three rings hold the lenses, and two join the projector head to its supports."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "art": {
+      "kind": "new",
+      "item": "P045-3",
+      "size": "1536x976"
+     }
     }
    ],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Story resumes after Teaching block T1.2B (P036–P044) at the same projector-kit bench as P035 (centre of the right-wall bench). This is the first solved kit view: one sample, exactly 3 lenses and 5 rings; the kits are fifteen kits, not fifteen items; stock totals stay 45 and 75. No numbers or maths painted in the art: the caption carries 45, 75 and fifteen. The 'verified fifteen-kit record' is the blank-faced packing sheet (P046 is where its text is shown). Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P044 ends T1.2B; P046 moves to the overhead S04-D01 view (same sample now in a padded box, board empty)."
+   "notes": "Story resumes after Teaching block T1.2B (P036–P044) at the same projector-kit bench as P035 (centre of the right-wall bench). This is the first solved kit view: one sample, exactly 3 lenses and 5 rings; the kits are fifteen kits, not fifteen items; stock totals stay 45 and 75. No numbers or maths painted in the art: the caption carries 45, 75 and fifteen. The 'verified fifteen-kit record' is the blank-faced packing sheet (P046 is where its text is shown). Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P044 ends T1.2B; P046 moves to the overhead S04-D01 view (same sample now in a padded box, board empty).",
+   "art": {
+    "idea": "The answer arrives at the bench: fifteen kits, each with its own three lenses and five rings, and Tara showing which rings hold the glass and which join the head to its supports. One sample, eight parts, lit by one brass lamp.",
+    "structure": "Grid as planned: wide P045-1 [24,24,816,330] across the top; P045-2 [24,362,404,258] left below and P045-3 [436,362,404,258] right below. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: deep ink-teal (#082a31 top to #040f14 bottom) with a faint brass bloom at the bottom-left. Border motif: a 5 pt brass rail along the gutter between the two lower panels with two studs, one blue glass lens disc and one brass ring (never counted), joined by a hairline. Keep .pagemark clear.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S04-B01.png (P045-1, P045-2, P045-3 new on it)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held). Lamp set on the bench in -1 and -2, -3.",
+     "mirror": false,
+     "blank": [
+      "no painted numbers; stock plates 45 BLUE GLASS LENSES and 75 BRASS RINGS stay as painted"
+     ],
+     "crop": "P045-1 wide with upper 36% empty; P045-2 closer with upper-left 30% empty; P045-3 close on Tara's hands, upper-left 62% x 38% empty."
+    },
+    "panes": {
+     "P045-1": "caption 'The largest number that divides both 45 and 75 exactly is fifteen. They can make fifteen identical kits, each with three lenses and five rings.' .tbox upper-left about 326 pt wide (143 chars = 3 lines = 72 pt) over the blue wall above the lens box; white balloon 'Fifteen crews can start together.' (33 chars at 180 pt = 2 lines = 54 pt) above Vihaan's head, short tail down",
+     "P045-2": "white balloon 'Three lenses and five rings for each.' (37 chars at 180 pt = 2 lines = 54 pt) upper-left over the wall above Vihaan",
+     "P045-3": "caption 'Tara shows them how those parts fit: three rings hold the lenses, and two join the projector head to its supports.' .tbox upper-left about 244 pt wide (112 chars = 4 lines = 90 pt), Tara's head clear to the right",
+     "reading order": "1 caption, 1 balloon, 2 balloon, 3 caption"
+    },
+    "hero": "P045-3: Tara's calm hands over the sample, three ringed lenses at one side and two support rings at the other, under the brass lamp's warm pool.",
+    "illustrate": "Only art paint: exactly three blue glass lenses and five brass rings (separate, countable) on the sample board; the blank cream record sheet beside it. The caption carries 45, 75 and fifteen; no number or maths is painted.",
+    "cast": "Characters by NAME from sheets: Tara (sheet), Vihaan (sheet), Ahana (sheet), Navya and Tez (children chart), the Wooden Carrying Helper (helpers chart); heights vs Tara: children 0.75, Tez 0.22, helper 0.89. Entry: P045-1 the group in a line along the aisle with Ahana's lamp set down (the lamp is set on the bench, hands free); P045-2 a close portrait of Vihaan pointing; P045-3 Tara close, hands only plus face at the edge. Calm-Tara block in every prompt.",
+    "colour": "Warm lamp against teal-ink dark: ground #082a31, lens blue #5b8de8, brass #d6a64e, lamp gold #f7c684, cool moon rim #a6c6f5.",
+    "delights": [
+     "Vihaan's pointing shadow falls across the lenses only, never across a ring",
+     "The border's blue disc and brass ring studs are joined by a hairline: the lens-ring pairing",
+     "A single lens throws a tiny blue star onto the blue wall"
+    ],
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P035 (garnet ground, indigo straps) and P046 (overhead): ink-teal ground, a gutter rail with two studs, wide panel plus two close-ups.",
+    "reserve_rule": "P045-1 3 lines = 72 pt in the upper-left 40% x 28%+ (heads from 56%); balloon 54 pt above Vihaan; P045-2 balloon 54 pt in the upper 30%; P045-3 caption 90 pt in upper-left 62% x 38%. All heads at least 12 pt from every box.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held).",
+    "needs_new_art": true,
+    "new_art": [
+     "P045-1 (1776x720)",
+     "P045-2 (1536x976)",
+     "P045-3 (1536x976)"
+    ],
+    "continuity": "Follows P044 (end of T1.2B) and P035 (same bench). Leads to P046 (the sample is closed in its padded box).",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 45</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P046",
@@ -9855,7 +10072,12 @@
      "captions": [
       "The helper makes one padded sample kit. Ahana checks its three lenses and five rings. Vihaan checks that fifteen kits use all 45 lenses and all 75 rings. Navya writes the packing instruction."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "art": {
+      "kind": "new",
+      "item": "P046-1",
+      "size": "1792x656"
+     }
     },
     {
      "id": "P046-2",
@@ -9946,7 +10168,12 @@
      "captions": [
       "The other fourteen kits leave in closed boxes, and the crews begin fitting the projector heads."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "art": {
+      "kind": "new",
+      "item": "P046-2",
+      "size": "1536x736"
+     }
     },
     {
      "id": "P046-3",
@@ -9995,7 +10222,49 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Two scenes on one page: 06C (overhead sample check, S04-D01) then 06D (handover, along the bench towards an arch). Navya's sheet text is the manuscript's 'Printable packing instruction': 15 KITS; 3 LENSES AND 5 RINGS PER KIT, with the checks 15 × 3 = 45 and 15 × 5 = 75; set it in HTML on the blank sheet (never painted) and tag the two checks with data-math (they are the page's only equations). Fifteen kits in total: one checked sample + fourteen that leave closed. P046-3 is the optional 'small separate wall-board detail' the manuscript allows because the wide cannot show SUPPLIES: free reuse of P028-4 with the P034-5 RHYTHM glow, no new image. Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P045 had the sample on the board; here it is in the padded box and the board is empty. P047 moves right to the sealed-hook rack (Ahana picks the lamp up again there)."
+   "notes": "Two scenes on one page: 06C (overhead sample check, S04-D01) then 06D (handover, along the bench towards an arch). Navya's sheet text is the manuscript's 'Printable packing instruction': 15 KITS; 3 LENSES AND 5 RINGS PER KIT, with the checks 15 × 3 = 45 and 15 × 5 = 75; set it in HTML on the blank sheet (never painted) and tag the two checks with data-math (they are the page's only equations). Fifteen kits in total: one checked sample + fourteen that leave closed. P046-3 is the optional 'small separate wall-board detail' the manuscript allows because the wide cannot show SUPPLIES: free reuse of P028-4 with the P034-5 RHYTHM glow, no new image. Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P045 had the sample on the board; here it is in the padded box and the board is empty. P047 moves right to the sealed-hook rack (Ahana picks the lamp up again there).",
+   "art": {
+    "idea": "From one open kit to fifteen closed ones: a high view of the sample being checked and the packing instruction written, then the crews carrying the boxes away down a dark street while the SUPPLIES light stays dark.",
+    "structure": "Grid as planned: P046-1 [24,24,816,300] across the top; P046-2 [24,332,600,288] left below; P046-3 [632,332,208,288] the board insert at the right. Gutters 8 pt. Ground: deep walnut-black (#1b1209 to #0a0603) with a brass lift. Border motif: a 6 pt brass strap with a buckle across the bottom of P046-2 and up to P046-3's edge, stopping before x 552 on the bottom edge (decorative, no counted items).",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S04-D01.png (P046-1 new), M01-D02.png (P046-2 new), reuse FInalChangesTask/CH01/out/P028-4.png (P046-3 zoom)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held). P046-2 all lamps and arches dark; the only warm light from Ahana's lamp.",
+     "mirror": false,
+     "blank": [
+      "the packing sheet is painted blank; its printable wording is set in HTML",
+      "no painted numbers"
+     ],
+     "crop": "P046-1 as the prompt (upper-right 38% x 36% empty); P046-2 upper-left 46% x 30% empty; P046-3 zoom crop of P028-4 board (SUPPLIES clear, caption at the bottom)."
+    },
+    "panes": {
+     "P046-1": "caption 'The helper makes one padded sample kit. Ahana checks its three lenses and five rings. Vihaan checks that fifteen kits use all 45 lenses and all 75 rings. Navya writes the packing instruction.' .tbox about 294 pt wide upper-right over the empty board (196 chars = 5 lines = 108 pt). The packing sheet (blank in the art) gets an HTML overlay in Source Sans 3 11/13, the exact scene wording: '15 KITS' / '3 LENSES AND 5 RINGS PER KIT' / '15 × 3 = 45' / '15 × 5 = 75' (printable scene text), about 150 x 80 pt",
+     "P046-2": "caption 'The other fourteen kits leave in closed boxes, and the crews begin fitting the projector heads.' .tbox about 272 pt wide upper-left (93 chars = 3 lines = 72 pt) over the dark arch-top",
+     "P046-3": "caption 'The SUPPLIES light remains dark.' .tbox at the bottom, 190 pt wide (33 chars = 2 lines = 54 pt) over the wall below the board, labels clear",
+     "reading order": "1, 2, 3"
+    },
+    "hero": "P046-1: the open padded kit, three blue lenses and five brass rings in their cells, four pairs of hands closing round it, and the blank packing sheet with the instruction.",
+    "illustrate": "Art stays blank: the sheet's wording is HTML over the blank cream sheet, tagged data-math for the two equations (15 × 3 = 45, 15 × 5 = 75). P046-3: the P028-4 board with HTML glow on LIFT and RHYTHM only; SUPPLIES, MIRROR and CUBE dark.",
+    "cast": "Characters by NAME: the Wooden Carrying Helper and wooden crew members (helpers chart/sheet), Ahana, Vihaan, Navya (sheets), Tara and Tez (chart); heights vs Tara as in the prompts. Entry: P046-1 from above, hands and shoulders at the near edge (no full figures); P046-2 a foreground handover with a wide street behind.",
+    "colour": "Walnut-black ground, lamp-gold on the open kit, arch-blue night: ground #1b1209, brass #d6a64e, lens blue #5b8de8, moon #a6c6f5; SUPPLIES dark red-black the only cold void.",
+    "delights": [
+     "The helper's wooden hand finishes the box lid with a brass clasp that matches the border buckle",
+     "The lamp's warm pool is the single bright spot on the cleared bench",
+     "In the street, one crew member lifts a projector head to a dark arch fitting, the glass catching the moon"
+    ],
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P045 (teal ground, wide + two) and P047: walnut ground, overhead top strip with a street scene and a board insert.",
+    "reserve_rule": "P046-1 caption 108 pt upper-right (x 58-94%, y 4-40%), sheet text on the blank sheet; P046-2 caption 72 pt upper-left (46% x 30%); P046-3 54 pt bottom. All heads clear by 12 pt.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held).",
+    "needs_new_art": true,
+    "new_art": [
+     "P046-1 (1792x656)",
+     "P046-2 (1536x736)",
+     "P046-3 reuse P028-4 (no new image)"
+    ],
+    "continuity": "Follows P045 (same sample, now in its padded box); next P047 the sealed-hook rack.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 46</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P047",
@@ -10110,7 +10379,12 @@
       "The helper points to four sealed hook cartons at the right end of the bench. The crews have their projector kits. They still need hooks to fasten the supports to the arches.",
       "The carton labels read 348, 355, 414 and 525 HOOKS. Four movable cards name teams of 4, 5, 9 and 25 workers. Each team must receive one whole carton and share its hooks equally. Each team card is to be used once, but someone has moved all four."
      ],
-     "bubbles": []
+     "bubbles": [],
+     "art": {
+      "kind": "new",
+      "item": "P047-1",
+      "size": "1632x800"
+     }
     },
     {
      "id": "P047-2",
@@ -10171,13 +10445,57 @@
        "where": "upper-left",
        "tail_to": "Navya's mouth"
       }
-     ]
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P047-2",
+      "size": "1776x592"
+     }
     }
    ],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "New sequence (07) and location: the sealed-hook rack at the right end of the same bench (kit area immediately to its left). S05-B01 already paints the exact wrong order (5/348, 4/355, 25/414, 9/525) and labels: keep them exactly; if the panel art garbles any label, paint that face blank and set the exact words in HTML. Never show the final matching, loose hooks or a V. The two long captions need the wide angle with open wall (LESSONS 2026-11-28/29). Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P046 crews began fitting heads (background crews continue here); P048 keeps this rack and the same wrong order."
+   "notes": "New sequence (07) and location: the sealed-hook rack at the right end of the same bench (kit area immediately to its left). S05-B01 already paints the exact wrong order (5/348, 4/355, 25/414, 9/525) and labels: keep them exactly; if the panel art garbles any label, paint that face blank and set the exact words in HTML. Never show the final matching, loose hooks or a V. The two long captions need the wide angle with open wall (LESSONS 2026-11-28/29). Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P046 crews began fitting heads (background crews continue here); P048 keeps this rack and the same wrong order.",
+   "art": {
+    "idea": "A new job at the rack: four sealed hook cartons, four team cards, every card in the wrong place, and Navya the first to notice they have been moved. The crime of the cards is read from the rack itself.",
+    "structure": "Grid as planned: tall wide P047-1 [24,24,816,400] over a strip P047-2 [24,432,816,188]. Gutter 8 pt. Ground: deep slate-violet (#1a1730 to #0a0814) with a thin red-lid accent. Border motif: a 5 pt brass rail along the top of P047-2 with one red-lidded carton corner (#9d2b2b) at the left end (an accent, uncounted). Keep .pagemark clear.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S05-B01.png (P047-1 and P047-2 new)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held).",
+     "mirror": false,
+     "blank": [
+      "plate carton labels 348, 355, 414, 525 HOOKS and cards 5, 4, 25, 9 WORKERS stay as painted (wrong order)"
+     ],
+     "crop": "P047-1 wide, two wall reserves, no head above 54%; P047-2 strip crop, essential content in y 16-84%."
+    },
+    "panes": {
+     "P047-1": "two captions .tbox: left 'The helper points to four sealed hook cartons at the right end of the bench. The crews have their projector kits. They still need hooks to fasten the supports to the arches.' (168 chars at 277 pt = 4 lines = 90 pt) upper-left; right 'The carton labels read 348, 355, 414 and 525 HOOKS. Four movable cards name teams of 4, 5, 9 and 25 workers. Each team must receive one whole carton and share its hooks equally. Each team card is to be used once, but someone has moved all four.' (249 chars at 277 pt = 6 lines = 126 pt) upper-right",
+     "P047-2": "white balloon 'Someone has moved the team cards too.' (37 chars at 204 pt = 2 lines = 54 pt) upper-left over the wall above Navya",
+     "reading order": "1 left caption, 1 right caption, 2 balloon"
+    },
+    "hero": "P047-1: the rack with its four cartons and four cards, all wrong, under a single lamp and the group.",
+    "illustrate": "Only plate paint: four cartons and four cards in the plate's wrong order; no solved pairing, no lines.",
+    "cast": "Characters by NAME: Navya, Tara, Ahana (sheets), Vihaan and Tez (children chart), the Wooden Carrying Helper (helpers chart, pointing). Entry: P047-1 wide, helper-left pointing; P047-2 Navya chest-up touching the card edge.",
+    "colour": "Slate-violet night with the cartons' cream and red lids in lamp gold: ground #1a1730, carton red #9d2b2b, brass #d6a64e, wall blue #234d95.",
+    "delights": [
+     "The red lid tape on the border corner matches the cartons' tape",
+     "Navya's pencil is behind her ear while her finger rests on the card edge",
+     "Ahana's lamp throws the cards' shadows leftward on the wall, all four the same"
+    ],
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P046 (walnut, overhead) and P048 (2 x 2 close): slate-violet ground, big wide establishing panel and a thin strip.",
+    "reserve_rule": "P047-1 captions 90 pt (x 3-37% y 4-31%) and 126 pt (x 63-97% y 4-36%); P047-2 balloon 54 pt. No head above 54% in P047-1.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held).",
+    "needs_new_art": true,
+    "new_art": [
+     "P047-1 (1632x800)",
+     "P047-2 (1776x592, shown cropped to y 16-84%)"
+    ],
+    "continuity": "Follows P046 (SUPPLIES dark; the rack farther right); next P048 (Tara's quick check).",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 47</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P048",
@@ -10245,7 +10563,12 @@
        "where": "upper-right",
        "tail_to": "Tara's mouth"
       }
-     ]
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P048-1",
+      "size": "1472x1072"
+     }
     },
     {
      "id": "P048-2",
@@ -10291,7 +10614,12 @@
        "where": "upper-left",
        "tail_to": "Tara's mouth"
       }
-     ]
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P048-2",
+      "size": "1472x1072"
+     }
     },
     {
      "id": "P048-3",
@@ -10355,7 +10683,12 @@
        "where": "upper-left",
        "tail_to": "Navya's mouth"
       }
-     ]
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P048-3",
+      "size": "1472x1072"
+     }
     },
     {
      "id": "P048-4",
@@ -10419,13 +10752,61 @@
        "where": "upper-left",
        "tail_to": "Navya's mouth"
       }
-     ]
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P048-4",
+      "size": "1472x1072"
+     }
     }
    ],
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Same rack, same wrong order as P047 throughout; seals intact; no final matching, no loose hooks, no V, no dust. Tara's staff is in her right hand on this page (she points with her left). The manuscript asks for Tara's 'eyebrows raised in invitation' in 07A D: LESSONS 2026-11-29 (Tara never raises her eyebrows) overrides; show the invitation by the open palm and a calm glance. Panels 3–4 share one framing; 4 may be a fresh panel or a near-duplicate with only Navya's gesture changed. Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P049 opens Teaching block T1.3 (divisibility tests), which answers Tara's question."
+   "notes": "Same rack, same wrong order as P047 throughout; seals intact; no final matching, no loose hooks, no V, no dust. Tara's staff is in her right hand on this page (she points with her left). The manuscript asks for Tara's 'eyebrows raised in invitation' in 07A D: LESSONS 2026-11-29 (Tara never raises her eyebrows) overrides; show the invitation by the open palm and a calm glance. Panels 3–4 share one framing; 4 may be a fresh panel or a near-duplicate with only Navya's gesture changed. Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P049 opens Teaching block T1.3 (divisibility tests), which answers Tara's question.",
+   "art": {
+    "idea": "A discipline of doubt: Tara hands the evidence to the group. The quantities on the sealed boxes can be trusted, the loose cards cannot, and the next step is a quick check, not four long divisions. A 2 x 2 of two close portraits above two with the rack.",
+    "structure": "Grid as planned: 2 x 2: P048-1 [24,24,404,294], P048-2 [436,24,404,294], P048-3 [24,326,404,294], P048-4 [436,326,404,294]. Gutters 8 pt. Ground: deep charcoal-navy (#0d1424 to #060a14) with a faint brass bloom. Border motif: a single 5 pt brass line across the gutter between rows, ending in a small brass seal disc at the centre (the intact seal; uncounted).",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S05-B01.png (all four panels new)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held).",
+     "mirror": false,
+     "blank": [
+      "plate labels as painted"
+     ],
+     "crop": "P048-1/-2 close, Tara right of centre; P048-3/-4 medium with the whole card row."
+    },
+    "panes": {
+     "P048-1": "caption 'The quantities are printed beneath intact packing seals. They can trust those quantities, but not the loose team cards.' (112 chars at 202 pt = 4 lines = 90 pt) upper-left; white balloon 'Look for a quick check before doing four long divisions.' (57 chars at 162 pt = 3 lines = 72 pt) upper-right, tail to Tara's mouth",
+     "P048-2": "white balloon 'Which endings or digit sums can tell you that a number divides exactly?' (71 chars at 182 pt = 3 lines = 72 pt) upper-left",
+     "P048-3": "white balloon 'We need one carton for each team.' (33 chars at 162 pt = 2 lines = 54 pt) upper-left over the wall above Navya",
+     "P048-4": "white balloon 'Which choices divide without leftovers?' (39 chars at 162 pt = 2 lines = 54 pt) upper-left",
+     "reading order": "1 caption, 1 balloon, 2 balloon, 3 balloon, 4 balloon"
+    },
+    "hero": "P048-1: Tara's finger on the printed quantity beneath an intact seal, the loose card above it.",
+    "illustrate": "Plate paint only: intact seals and printed quantities; the four cards remain wrong, untouched; no pairing drawn.",
+    "cast": "Characters by NAME: Tara, Navya, Ahana (sheets); Tara calm (no raised eyebrows). Heights vs Tara: children 0.75. Entry: Tara alone in two close frames (finger, then open palm), then Navya at the card row with a flat hand then a palm up.",
+    "colour": "Charcoal-navy with a single brass thread; warm lamp from the left: ground #0d1424, brass #d6a64e, carton cream and red lid as plate.",
+    "delights": [
+     "The brass seal disc at the gutter centre is intact: its wax is unbroken",
+     "Tara's staff catches the same warm lamp edge as the carton seal",
+     "Navya's open palm points exactly along the card row's line"
+    ],
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P047 (slate-violet, wide) and P049 (teaching): 2 x 2 of two Tara close-ups over two Navya medium shots.",
+    "reserve_rule": "Caption 90 pt (x 0-48% y 0-32%) and balloon 72 pt upper-right in P048-1; each other balloon in the upper 25%. Tara's head 8% below the caption.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held).",
+    "needs_new_art": true,
+    "new_art": [
+     "P048-1 (1472x1072)",
+     "P048-2 (1472x1072, ref P048-1)",
+     "P048-3 (1472x1072)",
+     "P048-4 (1472x1072, ref P048-3)"
+    ],
+    "continuity": "Follows P047; leads to T1.3 (P049).",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 48</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P049",
@@ -10484,7 +10865,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Section opener of Teaching block T1.3 (Divisibility tests, P049 onward), entered from the sealed-hook rack scene (P047–P048): the border borrows S05-B01 rack materials, different from the T1.2B projector-kit borders. Production scope (non-printing): T1.3 includes all eleven tests, the 42-unit digit-sum model, Example 12, the 15-test reasoning and all five Practice 1C questions. The carton numbers (348, 355, 414, 525) must NOT be used or tested on this page: the manuscript keeps the matching for after the lesson. Look: B1 Ledger Plate, calm warm-cream reading field, manual V09 type and maths colours; '1.3 Divisibility Tests' is a section heading (largest subhead), 'Divisible by 2' a subsection. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26). Page mark per LESSONS 2026-11-29. Every text box in the .tbox style."
+   "notes": "Section opener of Teaching block T1.3 (Divisibility tests, P049 onward), entered from the sealed-hook rack scene (P047–P048): the border borrows S05-B01 rack materials, different from the T1.2B projector-kit borders. Production scope (non-printing): T1.3 includes all eleven tests, the 42-unit digit-sum model, Example 12, the 15-test reasoning and all five Practice 1C questions. The carton numbers (348, 355, 414, 525) must NOT be used or tested on this page: the manuscript keeps the matching for after the lesson. Look: B1 Ledger Plate, calm warm-cream reading field, manual V09 type and maths colours; '1.3 Divisibility Tests' is a section heading (largest subhead), 'Divisible by 2' a subsection. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26). Page mark per LESSONS 2026-11-29. Every text box in the .tbox style.",
+   "art": {
+    "idea": "Opening Divisibility Tests at the sealed-hook rack: before the story needs the quick checks, one question, a number and a pair, a ten split into twos. The first test is read off the last digit, and the page proves why with 452 laid out as tens.",
+    "structure": "Reading field #F7F1E3. Section title '1.3 Divisibility Tests' (title 30 pt Source Sans 3 Semibold, navy, brass rule) and the two intro .tbox paragraphs ('Can we tell ...', '24 ÷ 2 = 12 ...') on the left (about 440 pt wide); right (about 250 x 120 pt) the two small cards for 24 ÷ 2 = 12 and 7 ÷ 2 = 3.5 drawn as figure strip. Subhead 'Divisible by 2' (17 pt), .tbox 'The positive multiples of 2 ...', then the ending-digit key figure (about 480 x 52 pt) and the 'Why does the last digit decide?' .tbox with the 452 picture beneath (about 560 x 150 pt), then the final .tbox paragraph ('452, 8204 ...').",
+    "border": {
+     "band": "The hook-carton edge: a 12 pt cream bench strip with red lid corner (#9d2b2b), cream tape and a brass seal medallion at the top-left, 8 pt navy lacquer elsewhere, a brass upright (S05-B01) running down the right edge (a 6 pt brass bar with two collar rings)",
+     "entry": "top-left: red lid corner with the seal",
+     "finish": "bottom-right of the content area, brass upright foot and a cap",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG of 452 as 45 tens plus 2 ones: 45 ten-strips in 5 rows of 9 (each strip a rounded brass-edged bar with 10 equal blue beads in two rows of five, so each strip visibly splits into 5 pairs) then two separate gold beads side by side to the right (the 2 extra ones, forming one more pair). Under it, the label '452 = 45 × 10 + 2'. Ending-digit key: the ten digits 0-9 on brass tags: 0, 2, 4, 6, 8 in teal with the word 'even' under them; 1, 3, 5, 7, 9 in terracotta with the word 'odd'. The two cards: '24 ÷ 2 = 12' with 12 pairs and '7 ÷ 2 = 3.5' show as text on small .tbox cards (no extra art).",
+    "illustrate": "45 strips exactly, 10 beads each, 2 gold beads exactly; no beads elsewhere. The key is separate from the 452 picture and not countable-confusable (no beads in the key).",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream with royal navy, brass and carton red at the seal; blue beads, gold extra ones; teal = even, terracotta = odd.",
+    "delights": [
+     "The brass upright's two collar rings are blank brass with one cool moon highlight",
+     "The red lid's tape has one frayed thread, a hand-packed detail",
+     "One blue bead catches a window-shaped highlight"
+    ],
+    "varies": "vs P048 (story) and P050: first concept page in the series, upright and red-seal border; strips and key.",
+    "continuity": "Opens T1.3 after the P048 story question 'Which endings or digit sums ...?'.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 49</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "No result in a question state: this is a concept page (the 'Can we tell...' question precedes its explanation). 452 is shown only after the explanation lead."
+   }
   },
   {
    "page": "P050",
@@ -10549,7 +10970,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T1.3 continues from P049 (same sealed-hook rack border family; vary the border and grid from P049). The V19 figure is the hero; blue/gold is the colour key for 'nines' and 'leftover ones' and must stay consistent in the text (tint 'blue' and 'gold' words or the two parts of the equation line). No carton numbers here. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26). Page mark per LESSONS 2026-11-29. Every text box in the .tbox style. The two [Equation] lines for 123456 and 682 print exactly as written (one statement each line, semicolon kept)."
+   "notes": "Teaching block T1.3 continues from P049 (same sealed-hook rack border family; vary the border and grid from P049). The V19 figure is the hero; blue/gold is the colour key for 'nines' and 'leftover ones' and must stay consistent in the text (tint 'blue' and 'gold' words or the two parts of the equation line). No carton numbers here. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26). Page mark per LESSONS 2026-11-29. Every text box in the .tbox style. The two [Equation] lines for 123456 and 682 print exactly as written (one statement each line, semicolon kept).",
+   "art": {
+    "idea": "Why adding digits works, drawn as a wall of tiles: each ten is nine blue and one gold, so the blue parts always split into threes and only the gold leftovers need checking. The 42-unit model IS the page.",
+    "structure": "Reading field #F7F1E3. Subhead 'Divisible by 3'. Left column (about 330 pt): intro .tbox ('The multiples of 3 ...'), the .tbox 'The blue squares make ...' and the equation display '42 = 36 + (4 + 2) = 36 + 6', then the .tbox 'The remaining 6 ...' and the shortcut .tbox. Right (about 330 x 330 pt): the 42-unit model figure with its caption 'Why adding the digits works'. Lower band, full width: two worked checks side by side (123456 and 682) as .tbox cards with the equations in display.",
+    "border": {
+     "band": "The bench-front panelling (S05-B01): 12 pt royal-blue lacquer recessed-panel frames with a 0.8 pt gold pinstripe; a brass door ring handle drawn small bottom-left of the band and a gold eight-point star medallion top-right of the band",
+     "entry": "top-left corner cap and brass ring",
+     "finish": "the star medallion at the right edge near the bottom, ending before x 552 on the bottom edge",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG per production note V19: exactly four rows of ten unit squares; in each row the first nine blue and the last gold; below the rows two additional gold unit squares. All cells equal (24 pt). Label the blue part '4 × 9 = 36' (bracket on the left of the nine-wide blue block) and the gold part '4 + 2 = 6' (bracket on the gold column and the two extra); the whole '42'. Colour roles named in text labels (blue = 'tens that split into threes', gold = 'what is left'), not only by colour.",
+    "illustrate": "40 + 2 = 42 squares in all: 36 blue, 6 gold (4 in the gold column + 2 below). Equations in display tagged data-math: 36 ÷ 3 = 12; 6 ÷ 3 = 2; 123456: 1 + 2 + 3 + 4 + 5 + 6 = 21; 21 ÷ 3 = 7; 682: 6 + 8 + 2 = 16.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream with royal blue and gold: blue = the 9s, gold = the leftovers, teal = divisible, terracotta = not divisible.",
+    "delights": [
+     "The star medallion at the border is gold with a single brass rivet",
+     "The recessed panel's corner has a hairline of moon-blue edge light",
+     "One gold tile has a tiny scratch highlight"
+    ],
+    "varies": "vs P049 (red-seal and upright) and P051: royal blue recessed panels with ring handle; the 42-unit tile wall.",
+    "continuity": "Continues T1.3 from P049.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 50</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Concept: the 42 model after the explanation lead; the 682 check shows 16 only in its working."
+   }
   },
   {
    "page": "P051",
@@ -10629,7 +11090,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Story continuity: none (the team cards are still wrong on the rack; nothing story-side is shown). Equation display line '37524 = 375 × 100 + 24' prints as its own line between the By 4 paragraphs."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Story continuity: none (the team cards are still wrong on the rack; nothing story-side is shown). Equation display line '37524 = 375 × 100 + 24' prints as its own line between the By 4 paragraphs.",
+   "art": {
+    "idea": "More divisibility tests as a row of three gate-locks on the hook rack: the 4-lock reads the last two digits, the 5-lock the last digit, and the 6-lock needs both of the 2-lock and the 3-lock to open.",
+    "structure": "Reading field #F7F1E3. Subhead 'More divisibility tests' with the lead .tbox ('Some tests look at the last digits ...'). Three bands each about 700 x 150 pt: 'By 4' (text .tbox + the 37524 split bar), 'By 5' (text .tbox + the five-ending key), 'By 6' (text .tbox + the two-lock gate). Equation display '37524 = 375 × 100 + 24' in the By 4 band.",
+    "border": {
+     "band": "The hook-rack bar: a 10 pt brass pipe rail across the top with three small brass clip clamps at 180, 400 and 620 pt (decorative clamps, no cards), 10 pt navy lacquer on the other sides, a 1 pt brass inner edge",
+     "entry": "top-left: the rail's end cap with a clamp",
+     "finish": "bottom-right of the content area, a small brass standpost foot",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG: By 4: a bar split into 'complete hundreds: 375 × 100' (long navy block) and '24' (short teal block) for 37524 and below it '24 = 4 × 6' text; 12345 shown with ending 45 (not divisible). By 5: a short tape of counting in fives 5, 10, 15, 20, 25, 30 with endings 5 and 0 alternating, tags with the manuscript's 1345, 34070 (pass) and 2344, 16789 (fail). By 6: two brass lock gates side by side labelled '2-test' and '3-test'; 3456 passes both (last digit 6 even; 3 + 4 + 5 + 6 = 18) and exits through a gold gate; 482 passes the 2-test but is stopped at the 3-test (4 + 8 + 2 = 14), words 'passes' / 'fails' printed.",
+    "illustrate": "Counts exact: five-tape tags 5, 10, 15, 20, 25, 30; pass/fail words printed (not colour only).",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream, navy lacquer and brass; teal = pass, terracotta = fail, gold gate at the end of 6.",
+    "delights": [
+     "Each lock's keyhole is a different small brass shape (a lens, a ring, a star) in the three tests",
+     "The rail clamps' shadows all fall the same way, toward the moonlit side",
+     "The 482 gate has a tiny dent where it stopped"
+    ],
+    "varies": "vs P050 (blue panelling) and P052: brass hook-rail with three clamps; gate-locks.",
+    "continuity": "Continues T1.3.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 51</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Concept page: each test is stated before its examples; the fail examples print their reason."
+   }
   },
   {
    "page": "P052",
@@ -10703,7 +11204,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn).",
+   "art": {
+    "idea": "The 7-test as a three-step brass conveyor (split, double, subtract) and the 8-test as a kilogram-style weigh: 1000 already divides by 8, so only the last three digits matter.",
+    "structure": "Reading field #F7F1E3. Left column (about 400 pt): 'By 7' .tbox, then the 126 working in display and the three further examples 231, 155 and 244 as four equation lines, the .tbox 'For 231, keep the 23 together ...'. Right (about 270 x 300 pt): the three-step conveyor figure for 126. Lower band: 'By 8' .tbox, the 7656 split bar, then the four equations 7656, 14824, 1273, 4825 in a 2 x 2 grid.",
+    "border": {
+     "band": "The jali lantern lattice (M01-D02 left wall): a 14 pt brass diamond-lattice band (thin brass lines at 45 degrees, small round glass cut-outs in dark navy) along the top and left, 6 pt navy on the right and bottom, the lamp behind the lattice dark",
+     "entry": "top-left: the lattice corner with a brass rosette",
+     "finish": "bottom-right of the content area: a small dark hanging lantern cap",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG conveyor: three brass stations in a row with arrows: 'Split' (126 -> 12 and 6), 'Double' (6 × 2 = 12), 'Subtract' (12 − 12 = 0). Below: '0 is divisible by 7 because 0 = 7 × 0' as a small .tbox. 8-test: a bar 7656 split as '7000' (navy) and '656' (teal) with the note 7000 divides by 8 and 656 ÷ 8 = 82.",
+    "illustrate": "Values exact as the manuscript: 126: 12 − (6 × 2) = 12 − 12 = 0; 231: 23 − (1 × 2) = 21 = 7 × 3 yes; 155: 15 − (5 × 2) = 5 no; 244: 24 − (4 × 2) = 16 no; 7656: 656 ÷ 8 = 82; 14824: 824 ÷ 8 = 103; 1273: 273 ÷ 8 leaves 1; 4825: 825 ÷ 8 leaves 1. Yes/No printed as words.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream, navy lattice, brass; teal = yes, terracotta = no; the 8-test bar in navy and teal.",
+    "delights": [
+     "The conveyor's belt shows a tiny brass roller at each station, different sizes",
+     "The lattice's rosette throws a diamond pattern shadow onto the border only",
+     "The dark lantern in the bottom corner holds one cool moon reflection"
+    ],
+    "varies": "vs P051 (hook rail) and P053: lattice; conveyor.",
+    "continuity": "Continues T1.3.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 52</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Concept page: the 7-test rule is stated before the example; examples show their reasons."
+   }
   },
   {
    "page": "P053",
@@ -10792,7 +11333,49 @@
      "optional": "if no new art is wanted, use library C-NAVYA-LEAN-01 ($0, small only)"
     }
    ],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Companion inset Q05 is an independent side quote at a completed teaching boundary: it does not move the story or change equipment (cards still wrong, no dust, no V). Navya is drawn by NAME from her character sheet; never describe her looks."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Companion inset Q05 is an independent side quote at a completed teaching boundary: it does not move the story or change equipment (cards still wrong, no dust, no V). Navya is drawn by NAME from her character sheet; never describe her looks.",
+   "art": {
+    "idea": "The 9-test is the 3-test with a gate that is higher, and the last three tests read their endings: 10, 25 and 100. Navya's quote closes the page: a quick check still needs a reason.",
+    "structure": "Reading field #F7F1E3. Left (about 440 pt): 'By 9' .tbox, the four equations 4536, 125793, 149, 62341 in a 2 x 2 grid, 'By 10' .tbox, 'By 25' .tbox with the counting-in-25s tape, 'By 100' .tbox. Right column (about 230 pt wide, full height): the companion figure of Navya at the lower-right on a marble ledge (V-NAVYA-P053, about 150 x 225 pt), the white speech balloon above her with the manuscript quote 'A quick check still needs a reason.' (37 chars at 190 pt = 2 lines = 54 pt) near her mouth with a short tail; above the balloon the 42 = 36 + 6 split card (0.5: text + two small blocks).",
+    "border": {
+     "band": "The pale marble bench lip (S05-B01) with a vertical brass upright standing at the right edge of the page (a 10 pt brass post with a collar ring and a tiny cap), 10 pt royal-blue lacquer on the other sides with a gold pinstripe",
+     "entry": "top-left: a small cream tag-shaped plaque (blank) on a brass clip",
+     "finish": "bottom-right of the content area: the upright's foot",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "SVG counting-in-25s tape: tags 25, 50, 75, 100, 125, 150, 175, 200 with endings 25, 50, 75, 00 repeating and the four-lots-make-a-hundred bracket (4 × 25 = 100). Ending key for 10 (…0), 25 (…25, 50, 75, 00) and 100 (…00). Companion: Navya (new sheet-true vignette V-NAVYA-P053, magenta cut-out) standing beside a brass rack upright at a ledge, pencil on a blank sheet, thoughtful.",
+    "illustrate": "Tape tags exact and ordered; passes/fails from the manuscript: 6725, 3550, 8675, 14500 pass 25; 17345 and 68520 fail; 6800 and 451200 pass 100; 6210 and 7505 fail.",
+    "cast": "Navya (Q05 only): new sheet-true vignette V-NAVYA-P053, 1024x1536, cut-out from magenta; place about 150 pt wide (>= 200 ppi) on a marble ledge piece at the right column; she looks left towards the rules, calm. Balloon: white sans, tail 2-6 pt short of her face, from the open (left/top) side.",
+    "colour": "Cream with royal blue, brass and marble; teal = pass, terracotta = fail; Navya in her sheet colours.",
+    "delights": [
+     "The companion's pencil rests exactly on the line her quote ends on (the quote's full stop sits above the pencil tip)",
+     "The brass upright has one cool moon streak",
+     "The blank clip tag swings slightly left"
+    ],
+    "varies": "vs P052 (lattice) and P054: marble lip and upright; companion at the right.",
+    "continuity": "Companion Q05 (Navya 'A quick check still needs a reason.'): new vignette V-NAVYA-P053 (do not use old C-NAVYA-LEAN-01).",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": true,
+    "new_art": [
+     "V-NAVYA-P053 (1024x1536, vignette)"
+    ],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 53</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Concept page: pass/fail examples print their endings."
+   }
   },
   {
    "page": "P054",
@@ -10921,7 +11504,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn).",
+   "art": {
+    "idea": "Example 12 as an inspection ledger: eleven divisor tests run on 3840, each with its reason and a clear yes or no. The eleven rows are the page; a small two-circle figure at the bottom explains 15 = 3 × 5.",
+    "structure": "Reading field #F7F1E3. 'Example 12' subhead (19 pt) and the question .tbox (full width, 2 lines). 'Let's work it through' .tbox (3 lines). Then the 11-row table (about 720 x 330 pt, columns Divisor | Working for 3840 | Divisible, row height 28 pt, reasons set in 12 pt, never smaller) with the Yes/No words in 13 pt Semibold; below it the conclusion .tbox 'So 3840 is divisible by 2, 3, 4, 5, 6, 8 and 10 from the given list.' Bottom band: 'Think about 15' question .tbox at the left (about 300 pt) and its 'Check your thinking' .tbox after it at the right with the multiples-of-5 tape (about 330 x 70 pt).",
+    "border": {
+     "band": "The hanging lantern: a 10 pt navy lacquer band with a thin rope-cord brass line and, at the top-right corner, a dark glass arch lantern on its chain (M01-D02; unlit), 1 pt gold pinstripe",
+     "entry": "top-left: brass bracket and a small chain",
+     "finish": "bottom-right of the content area: a small dark lantern cap",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "The table drawn as a brass-ruled ledger: a 0.8 pt brass grid, header row in navy with cream text, Yes cells carry a teal band and the word 'Yes' (with a small tick), No cells a terracotta band and 'No' (cross); reasons exact from the manuscript, including both 7-row subtraction stages '384 − 2 × 0 = 384; then 38 − 2 × 4 = 30. 30 is not a multiple of 7.' Bottom figure (Check your thinking only): multiples of 5 on a tape 5, 10, 15, 20, 25, 30 with every third (15, 30) ringed in gold and the label '15 = 3 × 5'.",
+    "illustrate": "Eleven rows in the order 2, 3, 4, 5, 6, 7, 8, 9, 10, 25, 100; Yes for 2, 3, 4, 5, 6, 8, 10 and No for 7, 9, 25, 100; the 3 and 9 rows both use digit sum 15 and are not merged. Word AND colour for each result.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream with navy and brass; teal band for Yes, terracotta for No; gold rings on the 15 tape.",
+    "delights": [
+     "The lantern at the border is dark glass and holds a tiny moon in it",
+     "The ledger's header has a brass pin on its left edge",
+     "The ringed 15 and 30 in the tape share the same small gold clasp"
+    ],
+    "varies": "vs P053 (marble and upright) and P055: dark lantern and rope-cord; the 11-row ledger.",
+    "continuity": "Example 12 of T1.3 after P053.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 54</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Question prints only 'Check whether 3840 is divisible ...'; the table is under 'Let's work it through' (worked). 'Think about 15' check text follows its question."
+   }
   },
   {
    "page": "P055",
@@ -11042,7 +11665,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn).",
+   "art": {
+    "idea": "Now you try: 3628800 against all eleven divisors, then the 7-test as a cascade of five brass steps ending at 21 = 7 × 3. The staircase IS the working.",
+    "structure": "Reading field #F7F1E3. 'Now you try' subhead and question .tbox (full width, 2 lines). 'Check your method' .tbox (digit-sum sentence), then the 11-row table (about 720 x 300 pt, same grid as P054, row height 26 pt) and, under it, the lead .tbox 'Here is the 7-test.' with the cascade figure beneath (about 700 x 170 pt) and the closing .tbox 'Every test passes. So 3628800 is divisible by all eleven numbers in the list.'",
+    "border": {
+     "band": "The S07 lift-bay doorframe: 12 pt royal-blue lacquer with brass hinge straps (3 small straps along the left edge, decorative, away from the table) and a gold pinstripe; a small dark brass bell-lamp top-right",
+     "entry": "top-left: the topmost hinge strap with a rivet",
+     "finish": "bottom-right of the content area: the lamp bracket foot",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG cascade: five descending steps, each a brass plate with the tested number then its subtraction: '3628800: 362880 − 2 × 0 = 362880' -> '362880: 36288 − 2 × 0 = 36288' -> '36288: 3628 − 2 × 8 = 3612' -> '3612: 361 − 2 × 2 = 357' -> '357: 35 − 2 × 7 = 21'; the last step ends on a gold plate '21 = 7 × 3'. Arrows between steps carry the 'tested number' for the next plate.",
+    "illustrate": "Five steps exactly as the manuscript; the table lists all eleven rows with Yes (all Yes) and their reasons; the 4-row reason 'Ending 00 represents 0, divisible by 4.' and the 7-row 'The repeated 7-test ends at 21 = 7 × 3. Working is shown after this table.'",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream, royal blue, brass; all Yes in teal with the word; gold at 21.",
+    "delights": [
+     "Each cascade plate has a small rivet at a different corner",
+     "The lamp at the border corner is dark glass with a single moon reflection",
+     "The last plate's gold edge is slightly brighter than the rest"
+    ],
+    "varies": "vs P054 (lantern and rope) and P056: hinge-strap lift doorframe; a stepped cascade.",
+    "continuity": "Now you try after Example 12 (P054).",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 55</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "The question prints only the divisors list; the table and cascade appear only after 'Check your method'."
+   }
   },
   {
    "page": "P056",
@@ -11140,7 +11803,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Dense page (about 1,300 printed characters plus 11 chain lines): three chains as three parallel columns (a) (b) (c) is the natural layout."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Dense page (about 1,300 printed characters plus 11 chain lines): three chains as three parallel columns (a) (b) (c) is the natural layout.",
+   "art": {
+    "idea": "Practice 1C opens with a kit of eleven divisor keys on a rail and two question groups. Q1 is three quick checks, Q2 three big numbers to run against the whole rail.",
+    "structure": "Reading field #F7F1E3. 'Practice 1C' plaque (19 pt) with the lead .tbox 'Keep the tests beside you ...' and the key-rail figure at the right (about 330 x 56 pt). '1 Use divisibility tests' question .tbox (full width) then the three question cards (a)-(c) in a row only if the manuscript parts are inline; otherwise one .tbox. 'Check your method' .tbox (a)-(c) under it. '2 Check all eleven divisors' question .tbox with three numbers in 20 pt (a) 28350 (b) 15876 (c) 7654320, then its 'Check your method' .tbox (first part: (a), (b), (c) facts and the three 7-test chains in three display columns; the table follows on P057).",
+    "border": {
+     "band": "The lift-bay deck: a 10 pt dark wet-cobble band at the bottom and left (S07 paving), 12 pt royal-blue lacquer top and right with a brass indicator strip (five small round glass lamps arranged horizontally in a row top-right of the band only, all dark but the first lit white)",
+     "entry": "top-left: a moon-and-star medallion in a brass ring",
+     "finish": "bottom-right of the content area: brass corner cap",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Key rail SVG: a short brass rail with eleven numbered tabs in the manuscript order 2, 3, 4, 5, 6, 7, 8, 9, 10, 25, 100 (small brass tabs with engraved numerals, navy ink, 10 pt minimum), nothing marked. Three 7-test chains in the Check block as plain equations in teal.",
+    "illustrate": "Eleven tabs exactly; no yes/no marks; the P057 table is not previewed here (nothing about 'yes' for any number).",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream, royal blue, brass, a single lit-white lamp; teal for the 7-test chains.",
+    "delights": [
+     "The indicator strip's first lamp is lit white and the rest dark, as the lift board",
+     "The brass tabs on the key rail each carry a slightly different bevel",
+     "The cobble band shows the moon's reflection in one puddle only"
+    ],
+    "varies": "vs P055 (hinge straps) and P057: deck with indicator strip; key rail.",
+    "continuity": "Practice 1C opener after T1.3; the Q2 table follows on P057.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 56</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Question parts printed alone; Check blocks after. Q2 check text refers to the table on the next page without printing results."
+   }
   },
   {
    "page": "P057",
@@ -11258,7 +11961,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn).",
+   "art": {
+    "idea": "The Q2 answer table as three colour-keyed columns, 11 rows by 3: every reason beside every yes or no. A page of a mission checklist, with the carved white bird of the rhythm bench perched at the top.",
+    "structure": "Reading field #F7F1E3. Lead line 'Now use those facts to complete the checks:' as a .tbox (full width). Then the 11-row by 4-column table (about 740 x 470 pt: Divisor 70 pt, then three columns of 223 pt each, row height 39 pt, reasons 12 pt, Yes/No 13 pt Semibold) with the column heads 28350, 15876 and 7654320 in 17 pt Semibold on tint bars (navy, terracotta, teal). No other text.",
+    "border": {
+     "band": "The rhythm bench (S03-B01): a 12 pt deep-ink band with a thin brass rail along the top and a small white carved bird perched on a brass stand at the top-right of the band (decorative, a single bird, never beside the table rows), brass catch studs, one blue and one gold, at the bottom-left",
+     "entry": "top-left: a blue catch stud",
+     "finish": "bottom-right of the content area: a gold catch stud",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "The table, exact from the manuscript (all 33 cells with reasons, e.g. 4: No: 50 is not a multiple of 4. | Yes: 76 = 4 × 19. | Yes: 20 = 4 × 5.). Result words Yes/No plus a teal or terracotta cell tint (word and colour), column header bars in the three row colours, a thin gold line under the 7 row (the test with the long chain).",
+    "illustrate": "33 cells exact; the table matches the manuscript row by row; header numbers in order 28350, 15876, 7654320.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream with ink, brass and the three column colours; teal Yes tint, terracotta No tint.",
+    "delights": [
+     "The white bird's head turns toward the table",
+     "The blue and gold catch studs at the corners are the only matched pair",
+     "The brass rail has a moon-blue streak at one end"
+    ],
+    "varies": "vs P056 (lift deck) and P058: dark ink border with the white bird; full-page table.",
+    "continuity": "Continues Practice 1C Q2 from P056.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 57</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Whole page is the answer table; the Q2 question is on P056."
+   }
   },
   {
    "page": "P058",
@@ -11326,7 +12069,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn).",
+   "art": {
+    "idea": "A missing digit as a tile with an empty slot and a gauge from 14 to 23, and Mary's wrong rule undone by one counterexample: 12 divides by 4, but its digit sum is 3.",
+    "structure": "Reading field #F7F1E3. Q3: subhead '3 Find the missing digit', question .tbox (full width, 2 lines) with the five-tile figure (about 250 x 80 pt) at its right: '2', '3', '4', '5' and an empty slot. 'Check your method' .tbox (the digit-sum sentence and the possibilities) with the gauge figure at its right (about 330 x 120 pt) and the closing .tbox. Brass rule. Q4: subhead '4 Check Mary's rule', question .tbox, then its 'Check your thinking' .tbox after it with the counterexample figure (about 320 x 110 pt) at the right.",
+    "border": {
+     "band": "The lantern-test rail (S04-D02): a 12 pt navy lacquer band with a short brass rail across the top carrying three small blue glass lenses (decorative, top-centre, above no evidence), brass studs at the corners",
+     "entry": "top-left: brass bracket cap",
+     "finish": "bottom-right of the content area: brass stud",
+     "bottom": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge). Bottom band and rule stop at x 552; the page mark on a plaque."
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "all text": ".tbox, questions before answers, 'Check your method' / 'Let's work it through' after their question",
+     "reading order": "as manuscript"
+    },
+    "hero": "Q3 question figure: five tiles '2' '3' '4' '5' and a gold-edged empty slot (no digit). Answer figure: a brass gauge scale 14 to 23 with ticks at every integer 14, 15, ... 23, the multiples of 3 (15, 18, 21) flagged in teal with the word '3'; the 18 flagged also as 'divisible by 9' with a terracotta cross and the words 'not allowed'; digits under the flags '1', '4 (not allowed)', '7' and the two numbers 23451 and 23457 with sums 15 and 21. Q4 answer figure: '12 ÷ 4 = 3' tile with the word 'divides' and a second tile '1 + 2 = 3' with the words 'not divisible by 4'.",
+    "illustrate": "Gauge ticks exact: ten integers 14 to 23. 14 + 1 = 15; 14 + 4 = 18; 14 + 7 = 21.",
+    "cast": "None (no companion quote on the page; the examples are teaching examples, not ChandRush incidents).",
+    "colour": "Cream, navy lacquer, brass and lens blue; teal for allowed digits, terracotta for the rejected 4 and for Mary's rule.",
+    "delights": [
+     "The gauge needle rests between 14 and 15",
+     "The empty slot's gold edge pulses slightly softer on its left, as lit from a lamp",
+     "The three small lenses on the border rail show the moon in only the middle one"
+    ],
+    "varies": "vs P057 (ink with the bird) and P059: the lantern-test rail.",
+    "continuity": "Practice 1C Q3-4 after P057.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 58</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Q3 question figure has only the empty slot: no 1, 4, 7 and no 14. The Check figure carries the possibilities."
+   }
   },
   {
    "page": "P059",
@@ -11353,7 +12136,7 @@
      "art": {
       "kind": "new",
       "item": "P059-3",
-      "size": "1536x1024"
+      "size": "1792x704"
      },
      "background": {
       "record": "S05-B01",
@@ -11500,7 +12283,54 @@
      "optional": "if no new art is wanted, use library C-AHANA-LEAN-02 ($0)"
     }
    ],
-   "notes": "Ends Teaching block T1.3 ('End of teaching block T1.3 • Story resumes below' is a non-printing locator) and opens Scene CH01 07B (scene heading non-printing). Reading order: Q5 question → Check your thinking → Ahana companion Q06 → story panel captions (one caption group, in order, set once) → record inset. The two narration paragraphs are ONE caption group for the same solved state; do not duplicate them in the record. The record inset shows only the four verified pairings and four quotients (manuscript exact solution), each team once, no fifth card. Rack still wrong in the art (S05-B01 as painted); the cards are physically moved on P060. Seals intact, no carton opened, no loose hooks, no V. Lighting per P035 precedent: Lantern Street fixed lamps and bench task lamps OFF (plate paints them lit: switch off, change nothing else); Ahana's portable brass lamp the only warm key, in her RIGHT hand. Characters by NAME from their sheets (size chart: children 0.75 of Tara, Tez 0.22, Wooden Carrying Helper 0.89; the helper is a wooden fair helper, refs 'size reference wooden helpers + tara.png' / 'Wooden Fair Helpers Reference Sheet.png'). Tara calm and composed. No text box or tail over any face or hair. Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. New images: P059-3 and optionally V-AHANA-P059."
+   "notes": "Ends Teaching block T1.3 ('End of teaching block T1.3 • Story resumes below' is a non-printing locator) and opens Scene CH01 07B (scene heading non-printing). Reading order: Q5 question → Check your thinking → Ahana companion Q06 → story panel captions (one caption group, in order, set once) → record inset. The two narration paragraphs are ONE caption group for the same solved state; do not duplicate them in the record. The record inset shows only the four verified pairings and four quotients (manuscript exact solution), each team once, no fifth card. Rack still wrong in the art (S05-B01 as painted); the cards are physically moved on P060. Seals intact, no carton opened, no loose hooks, no V. Lighting per P035 precedent: Lantern Street fixed lamps and bench task lamps OFF (plate paints them lit: switch off, change nothing else); Ahana's portable brass lamp the only warm key, in her RIGHT hand. Characters by NAME from their sheets (size chart: children 0.75 of Tara, Tez 0.22, Wooden Carrying Helper 0.89; the helper is a wooden fair helper, refs 'size reference wooden helpers + tara.png' / 'Wooden Fair Helpers Reference Sheet.png'). Tara calm and composed. No text box or tail over any face or hair. Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. New images: P059-3 and optionally V-AHANA-P059.",
+   "art": {
+    "idea": "Two scenes on one page: the last Practice 1C question explained, then the story's answer: four cartons matched to four teams on an exact dispatch record. Ahana's quote closes the lesson and opens the story's relief.",
+    "structure": "Ground: deep ink #0d1424 with a warm brass lift on the bottom edge. Top band y 24-290: a cream reading card (#F7F1E3) holding '5 Help John find a test' question .tbox (left, about 330 pt wide, 3 lines), its 'Check your thinking' .tbox after it (left, 4 lines) and, at the right (x 560-840), Ahana's companion cut-out (V-AHANA-P059, about 150 x 225 pt) with the white balloon above/left of her 'Asking for help doesn't make the discovery any less yours.' (68 chars at 210 pt = 3 lines = 72 pt), tail from the open side to her mouth. Bottom: panel P059-3 [24,300,816,320]: art edge to edge; captions left stacked (both caption .tbox on the left column, width 270 pt), SVG dispatch record lower-right (about 220 x 110 pt).",
+    "border": {
+     "band": "A single 4 pt brass hairline around the panel and a 6 pt royal-blue lacquer strip with a gold pinstripe along the left edge of the top band only; the rack's brass upright at the top band's right edge, 8 pt",
+     "entry": "top-left of the top band: a small gold moon-and-star in a ring",
+     "finish": "bottom-right of the panel stays free for the page mark",
+     "bottom": "all rules stop at x 552; the page mark on a plaque"
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from the plate named in 'border'",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "top card": "question .tbox, then Check your thinking .tbox, then Ahana's balloon",
+     "P059-3": "captions .tbox stacked in the left column over the empty wall (270 pt wide); SVG record on the lower-right paving",
+     "reading order": "question, Check, Ahana balloon, caption 1, caption 2"
+    },
+    "hero": "P059-3: Navya pointing at a blank record sheet on the bench, Vihaan checking, Tara watching, Ahana lighting the seals, Tez at the paving, the four cartons still with their old wrong cards behind them. The SVG dispatch record (exact): four rows, each a carton label tag, a connector, a team card and a quotient: 348 -> 4 WORKERS: 348 ÷ 4 = 87 hooks each; 355 -> 5 WORKERS: 355 ÷ 5 = 71; 414 -> 9 WORKERS: 414 ÷ 9 = 46; 525 -> 25 WORKERS: 525 ÷ 25 = 21; every card used once; the numbers only; no leftover marks. The record is HTML/SVG, never painted in the art.",
+    "illustrate": "Q5: 345 passes (ends in 5; 3 + 4 + 5 = 12; 345 ÷ 15 = 23), 350 fails the 3-test (3 + 5 + 0 = 8). Record rows exact as above.",
+    "cast": "Ahana (companion Q06): new sheet-true vignette V-AHANA-P059 (1024x1536, magenta cut-out), about 150 pt wide at >= 200 ppi, lamp low, free palm open towards the reader, calm. In P059-3 (story) by NAME from sheets: Navya, Vihaan, Ahana, Tara; Tez from the children chart; heights vs Tara: children 0.75, Tez 0.22. The helper is out of frame (lower-right reserve for the record).",
+    "colour": "Cream card at the top against a night-navy stage; brass and warm lamp light at the bottom; teal = divisible, terracotta = fails; gold on the quotients.",
+    "delights": [
+     "The record's connectors end in a small brass pin at each carton, in the same order as the rack",
+     "The only warm light in the panel is Ahana's lamp, on the seals and the sheet",
+     "Ahana's balloon tail ends beside her open palm rather than above it"
+    ],
+    "varies": "vs P058 (teaching) and P060 (dark evidence page): split teaching card plus a wide story panel.",
+    "continuity": "End of T1.3; story resumes (07B A). Continues into P060. Companion Q06 (Ahana): new vignette V-AHANA-P059.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure label font >= 10 pt; labels may not overlap.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": true,
+    "new_art": [
+     "V-AHANA-P059 (1024x1536, vignette)",
+     "P059-3 (1792x704)"
+    ],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 59</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Q5 question .tbox before its Check block; the dispatch record appears only in the story panel (after the lesson).",
+    "panel_notes": {
+     "P059-3": "art for [24,300,816,320] at 1792x704; left 34% empty wall + bench for the two captions (about 300 + 170 chars at 270 pt = 8 + 5 lines = 162 + 108 pt + 8 gap), lower-right x 72-100% y 60-100% empty paving for the record SVG; people between x 36 and 70%; rack order wrong as the plate"
+    }
+   }
   },
   {
    "page": "P060",
@@ -11529,7 +12359,7 @@
      "art": {
       "kind": "new",
       "item": "P060-1",
-      "size": "1024x1024"
+      "size": "1024x992"
      },
      "background": {
       "record": "S05-D01",
@@ -11582,7 +12412,7 @@
      "art": {
       "kind": "new",
       "item": "P060-2",
-      "size": "1536x1024"
+      "size": "1536x880"
      },
      "background": {
       "record": "S05-D01",
@@ -11686,7 +12516,7 @@
      "art": {
       "kind": "new",
       "item": "P060-3",
-      "size": "1024x1024"
+      "size": "1232x1088"
      },
      "background": {
       "record": "S05-B01",
@@ -11777,7 +12607,7 @@
      "art": {
       "kind": "new",
       "item": "P060-4",
-      "size": "1024x1536"
+      "size": "1024x1312"
      },
      "background": {
       "record": "S05-B01",
@@ -11846,7 +12676,7 @@
      "art": {
       "kind": "new",
       "item": "P060-5",
-      "size": "1024x1536"
+      "size": "1024x1312"
      },
      "background": {
       "record": "S05-B01",
@@ -11915,7 +12745,52 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scenes CH01 07C 'Dust under a clip' and 07D 'Keeping the evidence' (headings non-printing), at the same sealed-hook rack. Follows P059 (record solved, rack still wrong) and leads to P061 (crews take the corrected cartons; SUPPLIES comes on). The four cards are being moved to their checked positions; the dusty one is the 25 WORKERS card originally above 414 (manuscript): show only that card removed (414 clip empty), others still 5/348, 4/355, 9/525 as the manuscript's current-panel notes state. Its printed team number is genuine; no fifth card; no readable V. Seals untouched. After P060-3 the card is only in its sleeve (never back on the rack). Tara never names Veer or explains the powder; no Bell flashback. Ahana: lamp in RIGHT hand on P060-1/2, set on the bench for 07D; card lifted with her LEFT hand. Tara's staff in hand on P060-2, leaned against the blue wall from P060-3. Tara calm and composed (serious/thoughtful, never animated). Lighting per P035 precedent: Lantern Street fixed lamps and bench task lamps OFF (plates paint them lit: switch off, change nothing else); Ahana's lamp the warm key (resting on the bench in 07D). Characters by NAME from their sheets and size charts (children 0.75 of Tara, Tez 0.22, Wooden Carrying Helper 0.89; the helper is a wooden fair helper). Reading order: P060-1, P060-2 (top row), P060-3, P060-4, P060-5 (bottom row). Balloons and captions on the art, never over a face, hair or with a tail across one. New images: 5 (P060-4 and P060-5 differ in gesture, so they cannot be zooms). Panels inside x 24-840, y 24-620; page-mark zone clear."
+   "notes": "Scenes CH01 07C 'Dust under a clip' and 07D 'Keeping the evidence' (headings non-printing), at the same sealed-hook rack. Follows P059 (record solved, rack still wrong) and leads to P061 (crews take the corrected cartons; SUPPLIES comes on). The four cards are being moved to their checked positions; the dusty one is the 25 WORKERS card originally above 414 (manuscript): show only that card removed (414 clip empty), others still 5/348, 4/355, 9/525 as the manuscript's current-panel notes state. Its printed team number is genuine; no fifth card; no readable V. Seals untouched. After P060-3 the card is only in its sleeve (never back on the rack). Tara never names Veer or explains the powder; no Bell flashback. Ahana: lamp in RIGHT hand on P060-1/2, set on the bench for 07D; card lifted with her LEFT hand. Tara's staff in hand on P060-2, leaned against the blue wall from P060-3. Tara calm and composed (serious/thoughtful, never animated). Lighting per P035 precedent: Lantern Street fixed lamps and bench task lamps OFF (plates paint them lit: switch off, change nothing else); Ahana's lamp the warm key (resting on the bench in 07D). Characters by NAME from their sheets and size charts (children 0.75 of Tara, Tez 0.22, Wooden Carrying Helper 0.89; the helper is a wooden fair helper). Reading order: P060-1, P060-2 (top row), P060-3, P060-4, P060-5 (bottom row). Balloons and captions on the art, never over a face, hair or with a tail across one. New images: 5 (P060-4 and P060-5 differ in gesture, so they cannot be zooms). Panels inside x 24-840, y 24-620; page-mark zone clear.",
+   "art": {
+    "idea": "The same rack, the same lamp, a different light: a clean edge, a grain of black dust, and Tara's quiet seriousness. The page darkens as the dust is found, and ends on a sleeve held at an open backpack.",
+    "structure": "Grid as planned: top row P060-1 [24,24,300,290] and P060-2 [332,24,508,290]; bottom row P060-3 [24,322,336,298], P060-4 [368,322,232,298], P060-5 [608,322,232,298]. Gutters 8 pt. Ground: near-black ink (#07080d to #020306) with a thin copper line. Border motif: a 5 pt copper hairline running along the bottom of the top row and ending in a small cream paper-sleeve corner tab, plain (no counted items). Keep .pagemark clear.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S05-D01.png (P060-1, P060-2), S05-B01.png (P060-3, -4, -5)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held). The page is a touch cooler and darker as the dust is found; Ahana's lamp is the only warm light.",
+     "mirror": false,
+     "blank": [
+      "no readable V; the card face in the sleeve is not shown (blank back)"
+     ],
+     "crop": "P060-1 top 28% empty; P060-2 upper-left 60% x 21% empty; P060-3 top 25% empty; P060-4 top 18% empty; P060-5 top 30% empty."
+    },
+    "panes": {
+     "P060-1": "caption 'Ahana lifts the 25 WORKERS card from above 414 HOOKS. Black dust marks its edge and the clip beneath it.' (105 chars at 270 pt = 3 lines = 72 pt) top over the wall",
+     "P060-2": "caption 'She has seen that dust once already—inside the cloth that covered the stolen Bell.' (83 chars at 300 pt = 2 lines = 54 pt) upper-left; white balloon 'Tara, look.' (1 line = 36 pt) beside Ahana's head on the wall side",
+     "P060-3": "caption 'Tara examines it. Her face becomes serious. She slips the label into a paper sleeve and gives it to Ahana to keep in her backpack.' (128 chars at 306 pt = 3 lines = 72 pt) top",
+     "P060-4": "white balloon 'Keep it in the sleeve.' (22 chars at 190 pt = 1 line = 36 pt) top above Tara",
+     "P060-5": "white balloon 'That dust was on the Bell's cover too.' (38 chars at 190 pt = 2 lines = 54 pt) top above both heads",
+     "reading order": "1 caption, 2 caption, 2 balloon, 3 caption, 4 balloon, 5 balloon"
+    },
+    "hero": "P060-1: a lifted card, a black grain of dust on a brass clip pad, caught in a single lamp.",
+    "illustrate": "No readable V; the dust is only paint: fine black grains on the empty 414 clip pad and the card's contact edge, visible at 1:1.",
+    "cast": "Characters by NAME from sheets: Ahana, Tara (sheets); Vihaan, Navya, Tez (children chart); the Wooden Carrying Helper (helpers chart). Heights vs Tara: children 0.75, Tez 0.22, helper 0.89. Entry: P060-1 hands only; P060-2 Ahana large, Tara stepping close; P060-3 to -5 a tight triptych of Tara and Ahana with the sleeve. Calm-Tara block (serious but calm, no raised eyebrows).",
+    "colour": "Near-black with a single warm lamp and a copper thread: ground #07080d, copper #b3722f, lamp gold #f7c684, dust black, wall blue.",
+    "delights": [
+     "The black grains on the clip pad are the only things darker than the ground",
+     "The sleeve is translucent: the dust's edge shows through as a thin dark line",
+     "Tez's ears turn toward Tara in P060-2 and P060-4"
+    ],
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P059 (cream top with a story panel) and P061: near-black five-panel evidence page.",
+    "reserve_rule": "Captions: -1 72 pt top, -2 54 pt upper-left, -3 72 pt top; balloons 36, 36 and 54 pt in each top reserve; heads below by 12 pt.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's brass lamp (the lamp set on the bench or held).",
+    "needs_new_art": true,
+    "new_art": [
+     "P060-1 (1024x992)",
+     "P060-2 (1536x880, ref P060-1)",
+     "P060-3 (1232x1088, ref P060-2)",
+     "P060-4 (1024x1312, ref P060-3)",
+     "P060-5 (1024x1312, ref P060-4)"
+    ],
+    "continuity": "Follows P059 (carton matches). The dusty 25 card leaves the rack in a sleeve; next P061.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 60</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P064",
