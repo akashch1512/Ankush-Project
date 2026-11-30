@@ -9248,64 +9248,154 @@
    }
   },
   {
-   "page": "P043",
-   "category": "diagram-led",
-   "pattern": "free composition; nearest grid T6 diagrams (hint only)",
-   "theme": "b1 (calm light paper #F7F1E3, decorated border)",
-   "title": "6 Cutting the largest squares",
-   "purpose": "teaching (diagram-led): a word problem whose two exact SVG figures carry the page — the uncut cardboard (question figure, no solution) and the 16 × 7 partition (answer figure); HCF(64, 28) = 4.",
+   "page": "P041",
+   "category": "practice-set",
+   "pattern": "free composition; two question groups, each a row of equal part-cards (3 then 4) with its own separable 'Check your method' strip",
+   "theme": "B1 Ledger Plate, projector-kit bench border family",
+   "title": "",
+   "purpose": "teaching: Practice 1B questions 2 (LCM of three numbers) and 3 (all common factors and the HCF of four pairs), each with its Check your method.",
    "beats": [
-    "T1.2B 6 Cutting the largest squares (question)",
-    "T1.2B 6 Check your method (answer)"
+    "Teaching block T1.2B Practice 1B 2 Find the LCM",
+    "Teaching block T1.2B Practice 1B 3 Find all common factors and the HCF"
    ],
-   "panels": [
+   "panels": [],
+   "teaching": [
     {
-     "id": "P043-1",
-     "beat": "T1.2B 6 question",
-     "box": "builder decides (question zone first in reading order)",
-     "art": {
-      "kind": "none",
-      "note": "teaching area: question card + SVG figure V06"
-     }
-    },
-    {
-     "id": "P043-2",
-     "beat": "T1.2B 6 Check your method",
-     "box": "builder decides (after the question)",
-     "art": {
-      "kind": "none",
-      "note": "teaching area: working + SVG figure V07 (the hero)"
-     }
-    },
-    {
-     "id": "P043-3",
-     "beat": "silent companion",
-     "box": "builder decides; small, clear of both figures",
-     "art": {
-      "kind": "reuse",
-      "item": "C-VIHAAN-LEAN-01",
-      "src": "FInalChangesTask/library/C-VIHAAN-LEAN-01.png",
-      "style": "silent; may lean on FInalChangesTask/library/P-LEDGE-LONG-01.png; scenery fades irregularly into the paper"
-     },
-     "background": {
-      "record": "S04-D01",
-      "plate": "BagroundGenTask/out/plates/S04-D01.png",
-      "camera": "border materials only"
-     },
-     "characters": [
-      {
-       "name": "Vihaan",
-       "position": "edge of the page, small",
-       "action": "leans, relaxed",
-       "gaze": "the answer figure or the reader",
-       "expression": "relaxed smile",
-       "holding": "nothing new"
-      }
+     "block": "T1.2B",
+     "heading": "2 Find the LCM",
+     "questions": [
+      "(a) 3, 7 and 9 (b) 6, 9 and 12 (c) 2, 5 and 8"
      ],
-     "captions": [],
-     "bubbles": []
+     "text": [
+      "Check your method",
+      "(a) Since 9 = 3 × 3, multiples of 9 already fit the 3-times table. So start with the 9-times table and look for the first number that also fits the 7-times table:",
+      "9, 18, 27, 36, 45, 54, 63",
+      "63 = 7 × 9 and 63 = 3 × 21. No earlier number in this list divides by 7 exactly, so LCM = 63.",
+      "(b) Multiples of 12: 12, 24, 36. All three divide by 6 exactly; the first that also divides by 9 is 36. So LCM(6, 9, 12) = 36.",
+      "(c) Multiples of 8: 8, 16, 24, 32, 40. All divide by 2 exactly; the first that also divides by 5 is 40. So LCM(2, 5, 8) = 40."
+     ],
+     "equations": [
+      "9 = 3 × 3",
+      "63 = 7 × 9",
+      "63 = 3 × 21",
+      "LCM(3, 7, 9) = 63",
+      "LCM(6, 9, 12) = 36",
+      "LCM(2, 5, 8) = 40"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "'LCM(3, 7, 9) = 63' is the data-math form of the printed 'LCM = 63'; print the manuscript words. '9, 18, 27, 36, 45, 54, 63' is a list (an [Equation] display line in the manuscript), not an equation: it prints as its own display line; verified (first 7 multiples of 9; only 63 divisible by 7). Lists 'Multiples of 12: 12, 24, 36' and 'Multiples of 8: 8, 16, 24, 32, 40' verified."
+    },
+    {
+     "block": "T1.2B",
+     "heading": "3 Find all common factors and the HCF",
+     "questions": [
+      "(a) 3 and 7 (b) 9 and 12 (c) 8 and 64 (d) 35 and 14"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Factors of 3: 1, 3. Factors of 7: 1, 7. Common factors: 1. HCF = 1.",
+      "(b) Factors of 9: 1, 3, 9. Factors of 12: 1, 2, 3, 4, 6, 12. Common factors: 1, 3. HCF = 3.",
+      "(c) Factors of 8: 1, 2, 4, 8. Factors of 64: 1, 2, 4, 8, 16, 32, 64. Common factors: 1, 2, 4, 8. HCF = 8.",
+      "(d) Factors of 35: 1, 5, 7, 35. Factors of 14: 1, 2, 7, 14. Common factors: 1, 7. HCF = 7.",
+      "“All common factors” asks for the whole shared list, even after you have spotted the greatest one."
+     ],
+     "equations": [
+      "HCF(3, 7) = 1",
+      "HCF(9, 12) = 3",
+      "HCF(8, 64) = 8",
+      "HCF(35, 14) = 7"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "The four HCF(…) forms are data-math tags for the printed 'HCF = n' of each part. All eight factor lists and the four common-factor lists are verified as lists (complete and correct)."
     }
    ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Continues Practice 1B from P040 (questions 2–3 here, 4–5 on P042, 6 on P043, 7 on P044). The same four pairs as P040 question 1 return in question 3 (LCM there, HCF here): a shared colour key may link them (deep teal on the shared multiple/HCF), but nothing from P040 is reprinted. Question 2 cards (a)–(c) then question 3 cards (a)–(d); each group's 'Check your method' sits after all its parts. The 9-times list prints as a display line in (a)."
+  },
+  {
+   "page": "P042",
+   "category": "practice-set",
+   "pattern": "free composition; question 4 as three equal cards + answer strip, question 5 as a word-problem card with an exact bag/box illustration and its answer strip",
+   "theme": "B1 Ledger Plate, projector-kit bench border family",
+   "title": "",
+   "purpose": "teaching: Practice 1B questions 4 (HCF of three numbers) and 5 (equal numbers of oranges and apples: LCM 72, 4 bags and 3 boxes), each with its Check your method.",
+   "beats": [
+    "Teaching block T1.2B Practice 1B 4 Find the HCF",
+    "Teaching block T1.2B Practice 1B 5 Buying equal numbers of fruit"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.2B",
+     "heading": "4 Find the HCF",
+     "questions": [
+      "(a) 21, 28 and 35 (b) 16, 8 and 36 (c) 36, 60 and 90"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Factors of 21: 1, 3, 7, 21. Of these, 1 and 7 also divide both 28 and 35. So HCF = 7.",
+      "(b) Begin with the smallest number, 8: its factors are 1, 2, 4, 8. All divide 16, but only 1, 2 and 4 divide 36. So HCF = 4.",
+      "(c) Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. Those also dividing 60 are 1, 2, 3, 4, 6, 12. Of these, 1, 2, 3 and 6 divide 90. So HCF = 6."
+     ],
+     "equations": [
+      "HCF(21, 28, 35) = 7",
+      "HCF(16, 8, 36) = 4",
+      "HCF(36, 60, 90) = 6"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "HCF(…) forms tag the printed 'So HCF = n.' Factor lists verified: 21 → 1, 3, 7, 21 (1 and 7 divide 28 and 35); 8 → 1, 2, 4, 8 (all divide 16; 8 does not divide 36); 36 → 1, 2, 3, 4, 6, 9, 12, 18, 36, those dividing 60 are 1, 2, 3, 4, 6, 12, and of these 1, 2, 3, 6 divide 90."
+    },
+    {
+     "block": "T1.2B",
+     "heading": "5 Buying equal numbers of fruit",
+     "questions": [
+      "Oranges are sold in bags of 18 and apples in boxes of 24. Amy wants to buy the same number of oranges and apples. What is the least number of each fruit she can buy? Explain your answer."
+     ],
+     "text": [
+      "Check your method",
+      "Whole bags give 18, 36, 54, 72, … oranges. Whole boxes give 24, 48, 72, … apples. The first equal total is 72.",
+      "72 ÷ 18 = 4 bags of oranges",
+      "72 ÷ 24 = 3 boxes of apples",
+      "Amy buys 72 oranges and 72 apples, using 4 bags and 3 boxes."
+     ],
+     "equations": [
+      "LCM(18, 24) = 72",
+      "72 ÷ 18 = 4",
+      "72 ÷ 24 = 3"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact SVG question illustration (no production note in the manuscript)",
+       "constraints": [
+        "if drawn: one closed bag labelled 18 and one closed box labelled 24 only (the question's data); no totals, no 72, no 4 bags or 3 boxes before 'Check your method'",
+        "if an answer-side figure is drawn after 'Check your method': exactly 4 bags of 18 and 3 boxes of 24, both totals 72; nothing else counted"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "'LCM(18, 24) = 72' tags 'The first equal total is 72.' The two [Equation] lines print with their words ('… = 4 bags of oranges'); data-math on the numeric part. Lists 18, 36, 54, 72 and 24, 48, 72 verified."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Practice 1B continues (P040–P044). Question 4's three parts as equal cards, then its strip; question 5's card, then its strip. Amy is a teaching-example name, not a ChandRush character: never draw her."
+  },
+  {
+   "page": "P043",
+   "category": "diagram-led",
+   "pattern": "free composition; question card + small question figure (V06), then 'Check your method' with the large partition grid (V07) as hero",
+   "theme": "B1 Ledger Plate, projector-kit bench border family (S04-D01 overhead materials: cream bench top, card stock, brass kit-box corners)",
+   "title": "6 Cutting the largest squares",
+   "purpose": "teaching (diagram-led): Practice 1B question 6, a word problem whose two exact SVG figures carry the page: the uncut cardboard (question figure, no solution) and the 16 × 7 partition (answer figure); HCF(64, 28) = 4, 112 squares.",
+   "beats": [
+    "Teaching block T1.2B Practice 1B 6 Cutting the largest squares",
+    "Teaching block T1.2B Practice 1B 6 Check your method"
+   ],
+   "panels": [],
    "teaching": [
     {
      "block": "T1.2B",
@@ -9317,9 +9407,15 @@
      "equations": [],
      "diagrams": [
       {
-       "type": "svg-rectangle",
-       "caption": "Cardboard before cutting",
-       "spec": "Production note V06. One rectangle, length 64 cm and width 28 cm (labels '64 cm' on the long side, '28 cm' on the short side), with a clear not-to-scale notice. Do NOT draw a solution grid or label the square side (this is the question figure: no answer leak). Plain cardboard surface, no countable decoration."
+       "type": "svg-rectangle (exact SVG, production note V06)",
+       "title": "Cardboard before cutting (the [SmallCaption]; prints as the figure caption)",
+       "constraints": [
+        "one rectangle, length 64 cm and width 28 cm; labels '64 cm' on the long side and '28 cm' on the short side",
+        "a clear not-to-scale notice",
+        "NO solution grid, no square side label, no 4 cm, 16, 7 or 112 (question figure: no answer leak)",
+        "plain cardboard surface, no countable decoration",
+        "ChandRush style only where it does not reduce clarity; teaching colours, contrast and accuracy take priority"
+       ]
       }
      ],
      "answers_on_page": false
@@ -9328,7 +9424,6 @@
      "block": "T1.2B",
      "heading": "Check your method",
      "text": [
-      "Check your method",
       "The side of a square must fit exactly along both 64 cm and 28 cm. We need the greatest common factor:",
       "Factors of 28: 1, 2, 4, 7, 14, 28. Of these, 1, 2 and 4 also divide 64. So HCF(64, 28) = 4: each square has side 4 cm.",
       "Now count squares in each direction:",
@@ -9346,55 +9441,2481 @@
      ],
      "diagrams": [
       {
-       "type": "svg-grid",
-       "caption": "Counting rows and columns",
-       "spec": "Production note V07. The 64 cm by 28 cm rectangle partitioned into exactly 16 columns and 7 rows of equal squares (all 112 cells visible, every cell square, overall proportions 16 to 7). Label a single square side '4 cm', the 16 columns ('16') and the 7 rows ('7'). Place it after/below the question in reading order."
+       "type": "svg-grid (exact SVG, production note V07)",
+       "title": "Counting rows and columns (the [SmallCaption]; prints as the figure caption, after the three equation lines and before 'The picture shows why…')",
+       "constraints": [
+        "the 64 cm by 28 cm rectangle partitioned into exactly 16 columns and 7 rows of equal squares; all 112 cells visible; every cell square; overall proportions 16 to 7",
+        "label a single square side '4 cm', the 16 columns ('16') and the 7 rows ('7')",
+        "placed after the question and after 'Check your method' in reading order",
+        "ChandRush style only where it does not reduce clarity"
+       ]
       }
      ],
-     "answers_on_page": true
+     "answers_on_page": true,
+     "notes": "'Check your method' is this block's heading (print it once). 'Factors of 28: 1, 2, 4, 7, 14, 28' is a list, not an equation (verified; 7, 14, 28 do not divide 64). The three [Equation] lines print with their words; data-math on the numeric part."
     }
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label: CHAPTER 01 - NUMBERS - PG 043. Location context: T1.2B sits inside the Projector-Kit Bench story (P035–P045, S04); border borrows S04-D01 (overhead sample kit: cream bench top, card stock, brass kit-box corners) and must differ from P039's S04-B01 royal-blue band. Diagram-led: the V07 partition grid is the hero (largest element, ~45–55% of the reading width); the V06 figure is smaller and sits with the question. Question card → figure V06 → Check your method → figure V07, in that reading order; nothing from the answer (4 cm, grid, 16, 7, 112) may appear before 'Check your method'. 'Factors of 28: …' is a list, not an equation. Both figures exact SVG; the rectangles share the 16:7 proportion. Print every line exactly; no added text except the figure labels and a not-to-scale notice required by V06.",
-   "art": {
-    "category_model": "diagram-led: the figure is the page; text wraps it",
-    "idea": "The Projector-Kit bench seen from above: the cardboard is a sheet laid on a cutting mat, and the page is the mat. Question figure V06 is the plain sheet; V07 is the same sheet cut into squares. The border is the kit bench's own edge.",
-    "scene": {
-     "plate": "S04-D01",
-     "grade": "none; no full-bleed scene. Paper #F7F1E3 field. Border strips are zoom crops of S04-D01 (cream veined marble bench top, brass corner caps and padded navy lining of the open kit box)",
-     "mirror": false,
-     "blank": [
-      "all painted lenses/rings in the open box if a crop includes them"
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Diagram-led: the V07 partition grid is the hero (largest element, about 45–55% of the reading width); the V06 figure is smaller and sits with the question. Reading order: question card → V06 → Check your method → V07; nothing from the answer (4 cm, grid, 16, 7, 112) may appear before 'Check your method'. Both rectangles share the 16:7 proportion. Print every line exactly; no added text except the figure labels and the not-to-scale notice V06 requires. Re-verified 2026-11-30 against src/P043.txt: the earlier plan's silent Vihaan companion (C-VIHAAN-LEAN-01) is removed (no manuscript quote on this page; LESSONS 2026-11-26), the duplicate 'Check your method' line is removed, and the page label follows LESSONS 2026-11-29."
+  },
+  {
+   "page": "P044",
+   "category": "practice-set",
+   "pattern": "free composition; one question card, then a 'Check your method' ledger with two multiples rails, the 7.5 check and the 600-second row; separable",
+   "theme": "B1 Ledger Plate, projector-kit bench border family",
+   "title": "",
+   "purpose": "teaching: Practice 1B question 7 (three cars, laps of 50, 60 and 40 seconds; LCM 600 s = 10 minutes → 10:10 a.m.), the last item of T1.2B, with its Check your method.",
+   "beats": [
+    "Teaching block T1.2B Practice 1B 7 Cars on a track"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.2B",
+     "heading": "7 Cars on a track",
+     "questions": [
+      "Three cars race around a circular track. Car A takes 50 seconds, Car B takes 60 seconds and Car C takes 40 seconds to complete one round. They start together at the same point at 10 a.m. At what time will they next meet?"
      ],
-     "crop": "border only: 26 pt marble band top and bottom (cream marble, warm lamp sheen), 14 pt navy velvet lining strip on the left and right edges with a 0.8 pt brass pinstripe; brass kit-box corner cap at the four corners (reuse S04-B01 cap cut-out or draw SVG brass L-brackets). Differs from P039 (royal-blue lacquer): this page is cream marble + navy velvet, light overall"
+     "text": [
+      "Check your method",
+      "We need a waiting time that lets every car complete a whole number of laps. First look for a time that fits both the 50-second and 60-second laps:",
+      "Multiples of 50: 50, 100, 150, 200, 250, 300, …",
+      "Multiples of 60: 60, 120, 180, 240, 300, …",
+      "Their first match is 300 seconds, so further shared returns come every 300 seconds. But 300 ÷ 40 = 7.5: the third car has not completed a whole number of laps. Try the next shared return:",
+      "600 ÷ 50 = 12;   600 ÷ 60 = 10;   600 ÷ 40 = 15",
+      "All three cars are back after 600 seconds. Convert that wait to minutes: 600 ÷ 60 = 10 minutes. Starting from 10 a.m., they next meet at 10:10 a.m."
+     ],
+     "equations": [
+      "LCM(50, 60) = 300",
+      "300 ÷ 40 = 7.5",
+      "600 ÷ 50 = 12",
+      "600 ÷ 60 = 10",
+      "600 ÷ 40 = 15",
+      "LCM(50, 60, 40) = 600"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact SVG (no production note in the manuscript)",
+       "constraints": [
+        "if drawn on the question side: three cars on one circular track with lap times 50 s, 60 s, 40 s only; no 300, 600, 10:10",
+        "if drawn after 'Check your method': a shared 0–600 s scale with marks every 50 (A), 60 (B), 40 (C); 300 shared by A and B only (C at 7.5 laps), 600 the first mark shared by all three; never highlight 300 as a triple match"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "'LCM(50, 60) = 300' tags 'Their first match is 300 seconds'; 'LCM(50, 60, 40) = 600' tags 'All three cars are back after 600 seconds'. '600 ÷ 60 = 10' also covers '600 ÷ 60 = 10 minutes' (same statement, tag both places). The two multiples lines are lists (verified). '10 a.m. … 10:10 a.m.' is a time statement (10 a.m. + 10 minutes = 10:10 a.m., correct), checked by hand. The three-part display line prints exactly with its spacing; tag each of its three statements separately."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P044), read after the P035 projector-kit bench scene and before the story resumes on P045; the alarm clocks, lighthouses, fruit, cardboard and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, border built from the S04 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P040 and the neighbouring teaching pages. No manuscript companion quote on this page (Q01–Q11 list in src/P107.txt), so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method' is a separable block after its question. Production notes, panel ids and field labels never print. Every text box in the .tbox style (LESSONS 2026-11-29). Last page of Teaching block T1.2B; the manuscript's 'End of teaching block T1.2B • Story resumes below' is a non-printing locator. The story resumes on P045 at the same bench: a quiet closing flourish of the bench border may lead the eye on, but nothing from P045 (15 kits) may appear here. Cars are teaching examples, not ChandRush incidents: no characters drive them."
+  },
+  {
+   "page": "P045",
+   "category": "dialogue-story",
+   "pattern": "free composition: one wide establishing panel across the top, two equal panels below (2 left, 3 right)",
+   "theme": "story page, projector-kit bench border family (indigo-and-brass stock-box straps, blue glass disc and brass ring studs); vary from P035",
+   "title": "",
+   "purpose": "story: Scene 06B opens after T1.2B: the answer to the bench problem (fifteen identical kits, three lenses and five rings each); Vihaan states the crews and the recipe; Tara shows the two ring jobs.",
+   "beats": [
+    "CH01 06B A",
+    "CH01 06B B",
+    "CH01 06B C"
+   ],
+   "panels": [
+    {
+     "id": "P045-1",
+     "beat": "CH01 06B A",
+     "box": [
+      24,
+      24,
+      816,
+      330
+     ],
+     "background": {
+      "record": "S04-B01",
+      "plate": "BagroundGenTask/out/plates/S04-B01.png",
+      "camera": "S04-B01 plate, closer above the sample board on the centre bench, keeping the plate's stock-label corners and pale bench edge as anchors; cast in the aisle along the near lip; wide enough for an empty blue-wall band above the stock boxes for the caption"
+     },
+     "characters": [
+      {
+       "name": "Vihaan",
+       "position": "left-centre, at the lip",
+       "action": "looks up from the record towards the group as he speaks",
+       "gaze": "the group",
+       "expression": "quietly sure",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "centre, at the lip",
+       "action": "has set her lamp on the cleared bench and checks the parts on the board",
+       "gaze": "the sample",
+       "expression": "focused",
+       "holding": "nothing (lamp on bench)"
+      },
+      {
+       "name": "Navya",
+       "position": "right of centre, at the lip",
+       "action": "holds the packing sheet",
+       "gaze": "Vihaan",
+       "expression": "attentive",
+       "holding": "packing sheet"
+      },
+      {
+       "name": "Tara",
+       "position": "right, beside the ring box",
+       "action": "listens, hands lightly together",
+       "gaze": "Vihaan",
+       "expression": "calm, composed, soft closed-mouth near-smile",
+       "holding": "nothing: staff against the blue wall"
+      },
+      {
+       "name": "helper",
+       "position": "far left side",
+       "action": "watches",
+       "gaze": "the sample",
+       "expression": "patient",
+       "holding": "-"
+      },
+      {
+       "name": "Tez",
+       "position": "lower right, on the paving at the side",
+       "action": "watches",
+       "gaze": "the group",
+       "expression": "curious",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "exactly one sample set on the sample board: 3 blue glass lenses + 5 separate brass rings (8 parts), all distinguishable; no second sample",
+      "the verified fifteen-kit record (Navya's packing sheet) lies beside the board, face blank or turned: no numbers painted (no maths in art)",
+      "stock boxes behind against the blue wall, front plates 45 BLUE GLASS LENSES and 75 BRASS RINGS (plate inscriptions); stock totals unchanged",
+      "the plate's padded kit box open and empty; closed padded kit boxes may stand behind (no count shown)",
+      "Ahana's brass lamp set on a clear solid part of the bench, away from the padded boxes; Tara's staff rests against the blue wall",
+      "corrected timing device stays at the left end of the bench (as plate); test rail above empty (no projector head yet)",
+      "bench task lamp and wall sconce OFF"
+     ],
+     "painted_text": [
+      "45 BLUE GLASS LENSES (stock-box plate, plate inscription)",
+      "75 BRASS RINGS (stock-box plate, plate inscription)"
+     ],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the blue wall above the lens box (labels, sample and faces clear)",
+       "w": 0.4,
+       "h": 0.28
+      },
+      {
+       "for": "bubble",
+       "where": "upper-centre, above Vihaan's head with a short tail down",
+       "w": 0.22,
+       "h": 0.17
+      }
+     ],
+     "captions": [
+      "The largest number that divides both 45 and 75 exactly is fifteen. They can make fifteen identical kits, each with three lenses and five rings."
+     ],
+     "bubbles": [
+      {
+       "speaker": "Vihaan",
+       "text": "Fifteen crews can start together.",
+       "where": "upper-centre",
+       "tail_to": "Vihaan's mouth"
+      }
+     ]
     },
-    "layout": "Reading order: (1) title row 'Cutting the largest squares' with number 6 as a brass disc; (2) question card (full width, top, #FBF7EE, brass hairline) with V06 small at its right (about 22% of width); (3) a 0.5 pt brass divider; (4) 'Check your method' working left column (about 38% width, factor list as prose, three equations as teal-tracked ledger lines) with the HERO V07 at right, about 52% of reading width and the tallest element. Answer area is visibly the lower half so the question stays first.",
-    "panes": {
-     "title": "flat paper, Source Sans 3 Semibold 19",
-     "question": "qcard (as P039) on #FBF7EE",
-     "working": "ablock on #EFE6D2 with brass top rule",
-     "figure V06": "sits inside the question card on paper",
-     "figure V07": "sits on a navy velvet 'cutting mat' rounded 3 pt panel so the gold grid reads like a drafting mat",
-     "label": "CHAPTER 01 - NUMBERS - PG 043 in tracked caps 10 pt, brass, centred on the bottom marble band"
+    {
+     "id": "P045-2",
+     "beat": "CH01 06B B",
+     "box": [
+      24,
+      362,
+      404,
+      258
+     ],
+     "background": {
+      "record": "S04-B01",
+      "plate": "BagroundGenTask/out/plates/S04-B01.png",
+      "camera": "S04-B01 plate, closer above the sample board on the centre bench, keeping the plate's stock-label corners and pale bench edge as anchors; cast in the aisle along the near lip; same camera and character locations as P045-1, cropped closer on Vihaan and the board"
+     },
+     "characters": [
+      {
+       "name": "Vihaan",
+       "position": "centre-left",
+       "action": "points with one finger towards the single sample set; his other hand rests lightly on the clear front edge of the bench, holding nothing, covering no lens, ring or lettering",
+       "gaze": "down at the parts",
+       "expression": "explaining",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "right edge, partly in crop",
+       "action": "watches the parts",
+       "gaze": "the sample",
+       "expression": "attentive",
+       "holding": "-"
+      },
+      {
+       "name": "Tara",
+       "position": "background right, partly in crop",
+       "action": "waits",
+       "gaze": "the sample",
+       "expression": "calm, composed",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "same single sample: 3 lenses + 5 rings, all visible and distinguishable",
+      "record beside the board, blank face",
+      "no second sample"
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the blue wall above Vihaan (his head clear)",
+       "w": 0.45,
+       "h": 0.21
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Vihaan",
+       "text": "Three lenses and five rings for each.",
+       "where": "upper-left",
+       "tail_to": "Vihaan's mouth"
+      }
+     ]
     },
-    "hero": "V07: exact SVG rectangle 64 x 28 cm cut into 16 columns and 7 rows (112 equal squares, 16:7 proportion, every cell visible), pale gold grid lines on navy mat; one cell filled terracotta-tinted and tagged 4 cm; bracket '16 columns' above, '7 rows' at the right; teal for the HCF side (4 cm), terracotta for the counts.",
-    "illustrate": {
-     "V06 (question)": "one plain cardboard-tan rectangle, labelled 64 cm (length) and 28 cm (width), with a small brass-stamped 'not to scale' notice. No grid, no 4 cm, no squares, no 16/7/112 anywhere before 'Check your method'.",
-     "V07 (answer)": "as hero; the caption 'Counting rows and columns' under it; 'there are 7 rows of 16 squares' sentence beside it."
+    {
+     "id": "P045-3",
+     "beat": "CH01 06B C",
+     "box": [
+      436,
+      362,
+      404,
+      258
+     ],
+     "background": {
+      "record": "S04-B01",
+      "plate": "BagroundGenTask/out/plates/S04-B01.png",
+      "camera": "close on Tara's hands at the sample board on the same bench (pale bench edge and a stock-label corner as anchors)"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "centre, hands at the board; face upper-right, partly in frame",
+       "action": "one hand indicates the three rings that hold the lenses, the other the two support rings, small slow gestures",
+       "gaze": "the parts",
+       "expression": "calm, composed",
+       "holding": "nothing: staff stays against the wall"
+      },
+      {
+       "name": "Vihaan",
+       "position": "edge, partly in crop",
+       "action": "has withdrawn his pointing hand",
+       "gaze": "Tara's hands",
+       "expression": "attentive",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "edge",
+       "action": "watches",
+       "gaze": "Tara's hands",
+       "expression": "attentive",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "edge",
+       "action": "watches",
+       "gaze": "Tara's hands",
+       "expression": "attentive",
+       "holding": "packing sheet"
+      }
+     ],
+     "props_state": [
+      "the same 8 parts: 3 lenses each seated in a brass ring (3 lens rings) + 2 separate support rings set apart at the support-joint positions; the two ring jobs clearly distinct",
+      "no assembled head on the test rail yet"
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the blue wall (Tara's head clear)",
+       "w": 0.6,
+       "h": 0.28
+      }
+     ],
+     "captions": [
+      "Tara shows them how those parts fit: three rings hold the lenses, and two join the projector head to its supports."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Story resumes after Teaching block T1.2B (P036–P044) at the same projector-kit bench as P035 (centre of the right-wall bench). This is the first solved kit view: one sample, exactly 3 lenses and 5 rings; the kits are fifteen kits, not fifteen items; stock totals stay 45 and 75. No numbers or maths painted in the art: the caption carries 45, 75 and fifteen. The 'verified fifteen-kit record' is the blank-faced packing sheet (P046 is where its text is shown). Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P044 ends T1.2B; P046 moves to the overhead S04-D01 view (same sample now in a padded box, board empty)."
+  },
+  {
+   "page": "P046",
+   "category": "action-story",
+   "pattern": "free composition: wide overhead strip on top (1), then a wide medium (2) with a small wall-board inset (3) on its right",
+   "theme": "story page, projector-kit bench border family; vary from P045",
+   "title": "",
+   "purpose": "story: Scenes 06C–06D: the sample kit is checked (3 lenses, 5 rings; 15 × 3 = 45, 15 × 5 = 75) and the packing instruction written; the other fourteen kits leave in closed boxes and the wooden crews begin fitting the heads; SUPPLIES stays dark.",
+   "beats": [
+    "CH01 06C A",
+    "CH01 06D A"
+   ],
+   "panels": [
+    {
+     "id": "P046-1",
+     "beat": "CH01 06C A",
+     "box": [
+      24,
+      24,
+      816,
+      300
+     ],
+     "background": {
+      "record": "S04-D01",
+      "plate": "BagroundGenTask/out/plates/S04-D01.png",
+      "camera": "the plate's near-overhead on the open padded sample kit, slightly wider so the stock-box edge (top), the empty sample board (right) and the near bench edge (aisle side, bottom) all show; hands and forearms enter from the near edge"
+     },
+     "characters": [
+      {
+       "name": "helper",
+       "position": "left, wooden hands at the padded box",
+       "action": "finishes placing the sample in its padded box",
+       "gaze": "the box",
+       "expression": "-",
+       "holding": "the padded box edge"
+      },
+      {
+       "name": "Ahana",
+       "position": "lower centre (seen from above)",
+       "action": "checks the three lenses and five rings with one finger without lifting the box",
+       "gaze": "the lenses",
+       "expression": "focused",
+       "holding": "-"
+      },
+      {
+       "name": "Vihaan",
+       "position": "lower right",
+       "action": "points to the two checks on the packing sheet",
+       "gaze": "the sheet",
+       "expression": "careful",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "right, at the near edge",
+       "action": "writes the packing instruction on her sheet",
+       "gaze": "the sheet",
+       "expression": "concentrating",
+       "holding": "pen and packing sheet"
+      },
+      {
+       "name": "Tara",
+       "position": "top-right edge, partly in frame",
+       "action": "watches the safe handling",
+       "gaze": "the box",
+       "expression": "calm, composed",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "the plate's open padded kit: exactly 3 blue lenses + 5 brass rings (as painted); this sample is one of the fifteen",
+      "sample board empty (as plate)",
+      "Ahana's lamp rests securely on a cleared bench surface",
+      "Tez below the bench, out of this overhead frame",
+      "Navya's packing sheet on the bench at the near edge with a blank face for overlay"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "15 KITS / 3 LENSES AND 5 RINGS PER KIT / 15 × 3 = 45 / 15 × 5 = 75",
+       "on": "the blank face of Navya's packing sheet (HTML, data-math on the two checks)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "right, over the empty sample board / bench top (sheet text and hands clear)",
+       "w": 0.36,
+       "h": 0.36
+      }
+     ],
+     "captions": [
+      "The helper makes one padded sample kit. Ahana checks its three lenses and five rings. Vihaan checks that fifteen kits use all 45 lenses and all 75 rings. Navya writes the packing instruction."
+     ],
+     "bubbles": []
     },
-    "cast": "Vihaan (C-VIHAAN-LEAN-01) leans on the marble bench lip at the bottom-left of the page, about 120 pt tall, cut off by the bottom band, looking at the figure. Entrance: LEANS ON THE BORDER (the bottom marble band is his counter); P-LEDGE-LONG-01 under his elbow; scenery fades into paper. Silent.",
-    "colour": "cream marble and brass against navy velvet; teal = HCF/side 4, terracotta = second role (counts); the navy mat is the only dark block and it holds only the figure.",
-    "delights": [
-     "Brass registration crosshair ticks (no numbers) at the four corners of the navy mat, like a draftsman's cutting mat",
-     "A single sliver of lamp glow on the marble band from the left, moving the eye toward the figure",
-     "A thin pencil line and a brass ruler edge lying along the V06 sheet, wordless, no ticks that can be counted"
-    ],
-    "folio": "moon waxes to 43/108 (about 40% lit), top-right, plus the page label",
-    "varies": "vs P039: cream marble + navy velvet instead of blue lacquer; figure-dominant two-zone layout instead of a ledger of nine packs; companion leans on the bottom band instead of a jharokha. vs P005: no scene.",
-    "needs_new_art": false,
-    "fonts": "V09 type only (Source Sans 3 / Source Serif 4, 14/18 body, 16-19 subheads); no display fonts, no Caveat; text on flat #F7F1E3"
-   }
+    {
+     "id": "P046-2",
+     "beat": "CH01 06D A",
+     "box": [
+      24,
+      332,
+      600,
+      288
+     ],
+     "background": {
+      "record": "M01-D02",
+      "plate": "BagroundGenTask/out/plates/M01-D02.png",
+      "camera": "the plate's view along the right-wall bench towards the nearby lantern arch, ALL lamps and lanterns OFF (no lit arches yet); open paving between bench and arches kept; any projector head on the arch shown only as being fitted by a crew"
+     },
+     "characters": [
+      {
+       "name": "helper",
+       "position": "foreground right, at the bench",
+       "action": "hands a closed kit box to a wooden crew member",
+       "gaze": "the crew",
+       "expression": "-",
+       "holding": "closed kit box"
+      },
+      {
+       "name": "wooden crews (wooden helpers from the helpers chart)",
+       "position": "foreground centre (receiving) and a small crew behind under the arch",
+       "action": "collect closed kit boxes; one crew begins fitting a projector head at the arch fitting",
+       "gaze": "their work",
+       "expression": "-",
+       "holding": "closed kit boxes"
+      },
+      {
+       "name": "Ahana",
+       "position": "left midground, clear of the handover route",
+       "action": "stands watching",
+       "gaze": "the crews",
+       "expression": "pleased, alert",
+       "holding": "-"
+      },
+      {
+       "name": "Tez",
+       "position": "beside Ahana, on the paving",
+       "action": "watches",
+       "gaze": "the crews",
+       "expression": "curious",
+       "holding": "-"
+      },
+      {
+       "name": "Vihaan",
+       "position": "left midground, beside Ahana",
+       "action": "stands clear, watching",
+       "gaze": "the crews",
+       "expression": "satisfied",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "left midground",
+       "action": "stands clear with her sheet",
+       "gaze": "the boxes",
+       "expression": "checking",
+       "holding": "packing sheet"
+      },
+      {
+       "name": "Tara",
+       "position": "left, nearest the bench",
+       "action": "has retrieved her staff",
+       "gaze": "the handover",
+       "expression": "calm, composed",
+       "holding": "staff upright in one hand"
+      }
+     ],
+     "props_state": [
+      "closed kit boxes only (the checked sample now closed too: no open box, nothing implying a sixteenth kit); not all fifteen crews need be visible",
+      "the crews, not the children, handle the high fittings",
+      "hooks not yet available: supports not fastened",
+      "all fixed lamps OFF; moonlit street"
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the dark arch-top / night sky (heads and the handover clear)",
+       "w": 0.45,
+       "h": 0.25
+      }
+     ],
+     "captions": [
+      "The other fourteen kits leave in closed boxes, and the crews begin fitting the projector heads."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P046-3",
+     "beat": "CH01 06D A",
+     "box": [
+      632,
+      332,
+      208,
+      288
+     ],
+     "art": {
+      "kind": "reuse",
+      "image": "FInalChangesTask/CH01/out/P028-4.png",
+      "overlay": "the same HTML/CSS lit-glass glow on RHYTHM used by P034-5 (LIFT and RHYTHM white); SUPPLIES, MIRROR and CUBE stay dark; crop on the board so SUPPLIES reads clearly"
+     },
+     "background": {
+      "record": "S07-D02",
+      "plate": "BagroundGenTask/out/plates/S07-D02.png",
+      "camera": "the existing approved P028-4 board insert, zoomed on the five-light board"
+     },
+     "characters": [],
+     "props_state": [
+      "LIFT and RHYTHM white; SUPPLIES dark (unlit glass); MIRROR and CUBE dark"
+     ],
+     "painted_text": [
+      "LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE (board labels, existing art inscriptions)"
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "bottom, over the dark wall below the board (labels clear)",
+       "w": 0.9,
+       "h": 0.19
+      }
+     ],
+     "captions": [
+      "The SUPPLIES light remains dark."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [],
+   "equations": [
+    "15 × 3 = 45",
+    "15 × 5 = 75"
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Two scenes on one page: 06C (overhead sample check, S04-D01) then 06D (handover, along the bench towards an arch). Navya's sheet text is the manuscript's 'Printable packing instruction': 15 KITS; 3 LENSES AND 5 RINGS PER KIT, with the checks 15 × 3 = 45 and 15 × 5 = 75; set it in HTML on the blank sheet (never painted) and tag the two checks with data-math (they are the page's only equations). Fifteen kits in total: one checked sample + fourteen that leave closed. P046-3 is the optional 'small separate wall-board detail' the manuscript allows because the wide cannot show SUPPLIES: free reuse of P028-4 with the P034-5 RHYTHM glow, no new image. Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P045 had the sample on the board; here it is in the padded box and the board is empty. P047 moves right to the sealed-hook rack (Ahana picks the lamp up again there)."
+  },
+  {
+   "page": "P047",
+   "category": "dialogue-story",
+   "pattern": "free composition: a tall wide establishing panel (1) carrying the two long captions over the blue wall, then a wide closer strip (2)",
+   "theme": "story page, sealed-hook rack border family (brass rack rail and upright, cream carton card with red seal tape, blue lacquer wall with gold sun medallion)",
+   "title": "",
+   "purpose": "story: opens Sequence 07 at the sealed-hook rack: four sealed hook cartons (348, 355, 414, 525) and four team cards (4, 5, 9, 25 workers), all wrongly placed; Navya notices the cards have been moved.",
+   "beats": [
+    "CH01 07A A",
+    "CH01 07A B"
+   ],
+   "panels": [
+    {
+     "id": "P047-1",
+     "beat": "CH01 07A A",
+     "box": [
+      24,
+      24,
+      816,
+      400
+     ],
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "the plate's medium facing the brass rack at the right end of the bench, from the aisle, pulled back for a wide angle so the blue wall above the card row is open on both sides for the captions; right brass upright and bench edge as anchors; cast in the aisle at the near edge, heads below the card row"
+     },
+     "characters": [
+      {
+       "name": "helper",
+       "position": "left of the cartons, in the aisle",
+       "action": "points to the four cartons",
+       "gaze": "the cartons",
+       "expression": "-",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "left-centre",
+       "action": "studies the movable team cards",
+       "gaze": "the card row",
+       "expression": "frowning slightly",
+       "holding": "packing sheet"
+      },
+      {
+       "name": "Vihaan",
+       "position": "centre",
+       "action": "compares the four quantities",
+       "gaze": "the carton labels",
+       "expression": "analytical",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "right-centre",
+       "action": "holds the work lamp up so the labels and clips can be seen",
+       "gaze": "the labels",
+       "expression": "intent",
+       "holding": "brass lamp"
+      },
+      {
+       "name": "Tez",
+       "position": "on the paving beside Ahana",
+       "action": "waits",
+       "gaze": "the cartons",
+       "expression": "curious",
+       "holding": "-"
+      },
+      {
+       "name": "Tara",
+       "position": "right, near the brass upright",
+       "action": "watches",
+       "gaze": "the cartons",
+       "expression": "calm, composed",
+       "holding": "staff"
+      },
+      {
+       "name": "wooden crews",
+       "position": "far background, small, out of focus",
+       "action": "continue fitting heads",
+       "gaze": "-",
+       "expression": "-",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "exactly four sealed cartons, labels 348 HOOKS, 355 HOOKS, 414 HOOKS, 525 HOOKS (plate inscriptions); seals intact",
+      "exactly four movable team cards clipped above them in the WRONG order, as the plate paints it: 5 WORKERS over 348, 4 WORKERS over 355, 25 WORKERS over 414, 9 WORKERS over 525",
+      "no loose hooks, no final matching, no V anywhere; no dust shown yet",
+      "rack lamp(s) OFF although the plate paints them lit; Ahana's lamp lights the labels and clips"
+     ],
+     "painted_text": [
+      "348 HOOKS, 355 HOOKS, 414 HOOKS, 525 HOOKS (carton labels, plate inscriptions)",
+      "5 WORKERS, 4 WORKERS, 25 WORKERS, 9 WORKERS (team cards, plate inscriptions, in that left-to-right order)"
+     ],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the blue wall left of the card row (cards, labels and heads clear)",
+       "w": 0.34,
+       "h": 0.26
+      },
+      {
+       "for": "caption",
+       "where": "upper-right, over the blue wall right of the card row (cards, labels and heads clear)",
+       "w": 0.34,
+       "h": 0.3
+      }
+     ],
+     "captions": [
+      "The helper points to four sealed hook cartons at the right end of the bench. The crews have their projector kits. They still need hooks to fasten the supports to the arches.",
+      "The carton labels read 348, 355, 414 and 525 HOOKS. Four movable cards name teams of 4, 5, 9 and 25 workers. Each team must receive one whole carton and share its hooks equally. Each team card is to be used once, but someone has moved all four."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P047-2",
+     "beat": "CH01 07A B",
+     "box": [
+      24,
+      432,
+      816,
+      188
+     ],
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "same rack and rack order from the aisle, closer and lower on Navya and one misplaced card; a strip of wall above the cards left open for the balloon"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre-left",
+       "action": "touches only the clean edge of one misplaced card (does not swap it) and turns to Tara",
+       "gaze": "Tara",
+       "expression": "brows drawn, puzzled",
+       "holding": "packing sheet (other hand)"
+      },
+      {
+       "name": "Tara",
+       "position": "right, partly in crop",
+       "action": "listens",
+       "gaze": "Navya",
+       "expression": "calm, composed",
+       "holding": "staff"
+      },
+      {
+       "name": "Ahana",
+       "position": "edge",
+       "action": "keeps the lamp on the cards",
+       "gaze": "the card",
+       "expression": "attentive",
+       "holding": "brass lamp"
+      }
+     ],
+     "props_state": [
+      "same wrong card order; seals intact; hidden dust undisturbed and not shown"
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the wall above Navya (her head clear)",
+       "w": 0.25,
+       "h": 0.29
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "Someone has moved the team cards too.",
+       "where": "upper-left",
+       "tail_to": "Navya's mouth"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "New sequence (07) and location: the sealed-hook rack at the right end of the same bench (kit area immediately to its left). S05-B01 already paints the exact wrong order (5/348, 4/355, 25/414, 9/525) and labels: keep them exactly; if the panel art garbles any label, paint that face blank and set the exact words in HTML. Never show the final matching, loose hooks or a V. The two long captions need the wide angle with open wall (LESSONS 2026-11-28/29). Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P046 crews began fitting heads (background crews continue here); P048 keeps this rack and the same wrong order."
+  },
+  {
+   "page": "P048",
+   "category": "dialogue-story",
+   "pattern": "free composition: 2 × 2 grid (1, 2 on top: Tara close; 3, 4 below: Navya with the card row)",
+   "theme": "story page, sealed-hook rack border family; vary from P047",
+   "title": "",
+   "purpose": "story: Tara says the sealed quantities can be trusted but not the cards and asks for quick checks (endings, digit sums); Navya states the one-carton-per-team rule and asks which choices divide without leftovers. Leads into T1.3.",
+   "beats": [
+    "CH01 07A C",
+    "CH01 07A D",
+    "CH01 07A E",
+    "CH01 07A F"
+   ],
+   "panels": [
+    {
+     "id": "P048-1",
+     "beat": "CH01 07A C",
+     "box": [
+      24,
+      24,
+      404,
+      294
+     ],
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "closer, including Tara's face, one intact seal and the card above it; rack order unchanged; open wall above for caption and balloon"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "right of centre beside one carton",
+       "action": "staff in her right hand; her free left finger indicates the printed quantity beneath the seal",
+       "gaze": "the group",
+       "expression": "calm, composed, soft closed-mouth near-smile",
+       "holding": "staff (right hand)"
+      }
+     ],
+     "props_state": [
+      "one intact seal and its printed quantity in view, with the (wrong) card above it",
+      "Ahana's lamp light from the side"
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the blue wall (Tara's head clear)",
+       "w": 0.5,
+       "h": 0.31
+      },
+      {
+       "for": "bubble",
+       "where": "upper-right, beside Tara's head with a short tail",
+       "w": 0.4,
+       "h": 0.25
+      }
+     ],
+     "captions": [
+      "The quantities are printed beneath intact packing seals. They can trust those quantities, but not the loose team cards."
+     ],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "Look for a quick check before doing four long divisions.",
+       "where": "upper-right",
+       "tail_to": "Tara's mouth"
+      }
+     ]
+    },
+    {
+     "id": "P048-2",
+     "beat": "CH01 07A D",
+     "box": [
+      436,
+      24,
+      404,
+      294
+     ],
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "same camera and Tara position as P048-1"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "as P048-1",
+       "action": "draws the indicating finger back into a small open palm, an inviting gesture",
+       "gaze": "towards Vihaan and Navya (off-panel left)",
+       "expression": "calm, composed, gentle invitation (no raised eyebrows)",
+       "holding": "staff (right hand)"
+      }
+     ],
+     "props_state": [
+      "carton, seal, card, lamp light and staff unchanged",
+      "no solved pairing"
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the blue wall (Tara's head clear)",
+       "w": 0.45,
+       "h": 0.25
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "Which endings or digit sums can tell you that a number divides exactly?",
+       "where": "upper-left",
+       "tail_to": "Tara's mouth"
+      }
+     ]
+    },
+    {
+     "id": "P048-3",
+     "beat": "CH01 07A E",
+     "box": [
+      24,
+      326,
+      404,
+      294
+     ],
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "medium of Navya and the whole card row from the aisle; wall above the cards open for the balloon"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "left-centre, feet planted",
+       "action": "indicates all four team cards with a flat hand as she speaks",
+       "gaze": "the card row",
+       "expression": "decisive",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "right",
+       "action": "keeps the lamp steady",
+       "gaze": "the cards",
+       "expression": "attentive",
+       "holding": "brass lamp"
+      },
+      {
+       "name": "Tara",
+       "position": "far right, partly in crop",
+       "action": "listens",
+       "gaze": "Navya",
+       "expression": "calm, composed",
+       "holding": "staff"
+      }
+     ],
+     "props_state": [
+      "all four cartons and cards in the wrong order, untouched"
+     ],
+     "painted_text": [
+      "348 HOOKS, 355 HOOKS, 414 HOOKS, 525 HOOKS; 5 WORKERS, 4 WORKERS, 25 WORKERS, 9 WORKERS (plate inscriptions)"
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the wall above Navya (her head clear)",
+       "w": 0.4,
+       "h": 0.19
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "We need one carton for each team.",
+       "where": "upper-left",
+       "tail_to": "Navya's mouth"
+      }
+     ]
+    },
+    {
+     "id": "P048-4",
+     "beat": "CH01 07A F",
+     "box": [
+      436,
+      326,
+      404,
+      294
+     ],
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "same medium framing as P048-3"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "as P048-3, same feet",
+       "action": "turns her gaze from the cards to the quantities and turns her free palm upwards towards the group; her other hand hangs relaxed beside her hip, fingers naturally curved, holding and touching nothing",
+       "gaze": "the carton quantities, then the group",
+       "expression": "questioning",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "as P048-3",
+       "action": "keeps the lamp steady",
+       "gaze": "Navya",
+       "expression": "attentive",
+       "holding": "brass lamp"
+      },
+      {
+       "name": "Tara",
+       "position": "as P048-3",
+       "action": "listens",
+       "gaze": "Navya",
+       "expression": "calm, composed",
+       "holding": "staff"
+      }
+     ],
+     "props_state": [
+      "all four wrong pairings untouched before the lesson"
+     ],
+     "painted_text": [
+      "carton and card inscriptions as P048-3"
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the wall above Navya (her head clear)",
+       "w": 0.4,
+       "h": 0.19
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "Which choices divide without leftovers?",
+       "where": "upper-left",
+       "tail_to": "Navya's mouth"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Same rack, same wrong order as P047 throughout; seals intact; no final matching, no loose hooks, no V, no dust. Tara's staff is in her right hand on this page (she points with her left). The manuscript asks for Tara's 'eyebrows raised in invitation' in 07A D: LESSONS 2026-11-29 (Tara never raises her eyebrows) overrides; show the invitation by the open palm and a calm glance. Panels 3–4 share one framing; 4 may be a fresh panel or a near-duplicate with only Navya's gesture changed. Lantern Street before the repair is moonlit only (LESSONS 2026-11-26): every fixed lamp OFF (wall sconces, bench task lamps, arch and hanging lanterns, distant canopy lights) although the plate paints them lit; the only warm light is Ahana's portable brass lamp; cool moon rim on roofs and edges. Never add, move or reshape plate objects (LESSONS 2026-11-25). Characters by name only, from their sheets and the size charts (LESSONS 2026-11-29); Tara always calm and composed. No text box or balloon tail on any face or hair; reserves sized by the LESSONS 2026-11-29 formula and painted empty (wide-angle camera). Continuity: P049 opens Teaching block T1.3 (divisibility tests), which answers Tara's question."
+  },
+  {
+   "page": "P049",
+   "category": "concept",
+   "pattern": "free composition; section opener band (1.3 heading + intro) then the 'Divisible by 2' pane with an exact tens-and-ones pairing figure",
+   "theme": "B1 Ledger Plate, sealed-hook rack border family (brass rack rail and upright, cream carton card, red seal tape, blue lacquer wall with gold sun medallion)",
+   "title": "1.3 Divisibility Tests",
+   "purpose": "teaching (concept): opens T1.3: what 'divides exactly' means (24 ÷ 2 = 12, 7 ÷ 2 = 3.5), then the test for 2 and why the last digit decides (452 = 45 × 10 + 2), odd and even numbers.",
+   "beats": [
+    "Teaching block T1.3 1.3 Divisibility Tests",
+    "Teaching block T1.3 Divisible by 2"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "1.3 Divisibility Tests",
+     "text": [
+      "Can we tell whether 452 divides exactly by 2 without doing the division? We can—and we’ll learn quick checks for other numbers too. First, let’s be clear about what “divides exactly” means.",
+      "24 ÷ 2 = 12, with no remainder. We say 24 is divisible by 2. But 7 ÷ 2 = 3.5, which is not a whole number, so 7 is not divisible by 2. We’ll use positive whole numbers in the tests that follow."
+     ],
+     "questions": [],
+     "equations": [
+      "24 ÷ 2 = 12",
+      "7 ÷ 2 = 3.5"
+     ],
+     "diagrams": [],
+     "answers_on_page": false,
+     "notes": "The opening question is rhetorical (answered in the text); it is prose, not a practice question."
+    },
+    {
+     "block": "T1.3",
+     "heading": "Divisible by 2",
+     "text": [
+      "The positive multiples of 2 are 2, 4, 6, 8, 10, 12, … . These are even numbers. Their final digits are always 0, 2, 4, 6 or 8. A number ending in any of these digits is divisible by 2.",
+      "Why does the last digit decide? Every complete ten splits into pairs: 10 = 2 × 5. In 452 = 45 × 10 + 2, we have 45 complete tens and 2 extra ones. The tens split into pairs, and the 2 extra ones make one more pair. So 452 divides exactly by 2.",
+      "452, 8204, 72436, 648360 and 12345678 are divisible by 2: they end in 2, 4, 6, 0 and 8. However, 69231 ends in 1 and 1234567 ends in 7, so neither is divisible by 2. Whole numbers that do not divide exactly by 2 are called odd numbers; pairing them leaves one over."
+     ],
+     "questions": [],
+     "equations": [
+      "10 = 2 × 5",
+      "452 = 45 × 10 + 2"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact SVG (no production note in the manuscript; drop if space is short)",
+       "constraints": [
+        "if drawn: 452 shown as 45 tens and 2 ones, each ten split into 5 pairs and the 2 ones forming one more pair; all counts exact (45 tens, not fewer drawn as 'stand-ins' unless clearly marked as a stack of 45)",
+        "or the last-digit idea as a set of digit tiles 0, 2, 4, 6, 8 (even endings) beside 1, 3, 5, 7, 9; no other numbers"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "'2, 4, 6, 8, 10, 12, …' and the endings '0, 2, 4, 6 or 8' are lists. Verified: 452, 8204, 72436, 648360, 12345678 end in 2, 4, 6, 0, 8 (even); 69231 and 1234567 end in 1 and 7 (odd). Endings/even-odd claims checked by hand (not mathcheck statements)."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Section opener of Teaching block T1.3 (Divisibility tests, P049 onward), entered from the sealed-hook rack scene (P047–P048): the border borrows S05-B01 rack materials, different from the T1.2B projector-kit borders. Production scope (non-printing): T1.3 includes all eleven tests, the 42-unit digit-sum model, Example 12, the 15-test reasoning and all five Practice 1C questions. The carton numbers (348, 355, 414, 525) must NOT be used or tested on this page: the manuscript keeps the matching for after the lesson. Look: B1 Ledger Plate, calm warm-cream reading field, manual V09 type and maths colours; '1.3 Divisibility Tests' is a section heading (largest subhead), 'Divisible by 2' a subsection. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26). Page mark per LESSONS 2026-11-29. Every text box in the .tbox style."
+  },
+  {
+   "page": "P050",
+   "category": "concept",
+   "pattern": "free composition; prose column + the exact V19 tens-split figure as hero, then the two bigger-number checks as worked lines",
+   "theme": "B1 Ledger Plate, sealed-hook rack border family; vary from P049",
+   "title": "",
+   "purpose": "teaching (concept): the test for 3: the 42-unit model (each ten = 9 blue + 1 gold) shows why adding the digits works; then 123456 (sum 21, divisible) and 682 (sum 16, not divisible).",
+   "beats": [
+    "Teaching block T1.3 Divisible by 3"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "Divisible by 3",
+     "text": [
+      "The multiples of 3 begin 3, 6, 9, 12, 15, … . For instance, 42 ÷ 3 = 14, but 44 ÷ 3 leaves a remainder. Let’s see a shortcut for checking this.",
+      "42 contains 4 tens and 2 ones. In the picture, each row of ten is split into 9 blue squares and 1 gold square.",
+      "The blue squares make 4 × 9 = 36. They split into groups of 3: 36 ÷ 3 = 12. What is left? One gold square from each of the 4 tens, plus the 2 original ones:",
+      "42 = 36 + (4 + 2) = 36 + 6",
+      "The remaining 6 also splits into groups of 3: 6 ÷ 3 = 2. So all 42 squares can be grouped in threes. Notice the 4 + 2: those are the digits of 42! For larger numbers, 100 = 99 + 1 and 1000 = 999 + 1 work the same way; 99 and 999 also divide by 3.",
+      "That gives our shortcut: add the digits. If their sum is divisible by 3, the original number is too.",
+      "For bigger numbers, the same test works:",
+      "123456: 1 + 2 + 3 + 4 + 5 + 6 = 21; 21 ÷ 3 = 7",
+      "So 123456 is divisible by 3.",
+      "682: 6 + 8 + 2 = 16; 16 is not divisible by 3",
+      "So 682 is not divisible by 3. Add the digits, not groups of digits such as 68 + 2."
+     ],
+     "questions": [],
+     "equations": [
+      "42 ÷ 3 = 14",
+      "4 × 9 = 36",
+      "4 + 2 = 6",
+      "36 ÷ 3 = 12",
+      "42 = 36 + (4 + 2) = 36 + 6",
+      "6 ÷ 3 = 2",
+      "100 = 99 + 1",
+      "1000 = 999 + 1",
+      "1 + 2 + 3 + 4 + 5 + 6 = 21",
+      "21 ÷ 3 = 7",
+      "6 + 8 + 2 = 16"
+     ],
+     "diagrams": [
+      {
+       "type": "tens-split unit grid (exact SVG, production note V19)",
+       "title": "Why adding the digits works (the [SmallCaption]; prints as the figure caption)",
+       "constraints": [
+        "exactly four rows of ten equal unit squares; in each row the first nine blue and the tenth gold",
+        "below those rows, two additional gold unit squares (same size)",
+        "label the blue part '4 × 9 = 36' and the gold part '4 + 2 = 6'; show that the two parts together are 42",
+        "all cells equal in size; label the colour roles (blue, gold) in words as well as colour",
+        "do not imply that four tens contain only four objects (all 40 + 2 = 42 squares drawn)",
+        "placed after '42 contains 4 tens and 2 ones…' and before 'The blue squares make…'",
+        "ChandRush style only where it does not reduce clarity; teaching colours, contrast and accuracy take priority"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "Verified by hand (not mathcheck statements): '44 ÷ 3 leaves a remainder' (44 = 3 × 14 + 2); '16 is not divisible by 3' (16 = 3 × 5 + 1) and 682 = 3 × 227 + 1, so 682 is not divisible by 3; 99 and 999 divide by 3 (33, 333). '3, 6, 9, 12, 15, …' is a list. 'Add the digits, not groups of digits such as 68 + 2' is advice, not an equation (68 + 2 = 70 is not printed). The figure labels 4 × 9 = 36 and 4 + 2 = 6 are tagged with data-math in the SVG."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching block T1.3 continues from P049 (same sealed-hook rack border family; vary the border and grid from P049). The V19 figure is the hero; blue/gold is the colour key for 'nines' and 'leftover ones' and must stay consistent in the text (tint 'blue' and 'gold' words or the two parts of the equation line). No carton numbers here. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26). Page mark per LESSONS 2026-11-29. Every text box in the .tbox style. The two [Equation] lines for 123456 and 682 print exactly as written (one statement each line, semicolon kept)."
+  },
+  {
+   "page": "P051",
+   "category": "concept",
+   "pattern": "free composition; three rule cards (By 4, By 5, By 6) down a reading field, each with one exact mini-figure",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "More divisibility tests",
+   "purpose": "teaching: T1.3 'More divisibility tests' opener: the 4-test (last two digits, because 100 = 4 × 25), the 5-test (endings 5 or 0), the 6-test (pass both the 2-test and the 3-test).",
+   "beats": [
+    "Teaching block T1.3 More divisibility tests (PAGE051 PANEL01–03)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "More divisibility tests",
+     "text": [
+      "Some tests look at the last digits; others use their sum. Let’s take them one at a time. You do not need to memorise all eleven in one heroic gulp.",
+      "By 4: Check the number formed by the last two digits. Why can we ignore the earlier digits? A complete hundred divides by 4: 100 = 4 × 25. For 37524, split off the complete hundreds:",
+      "37524 = 375 × 100 + 24",
+      "The hundreds already divide by 4. The remaining 24 = 4 × 6 does too, so 37524 passes. But 12345 ends in 45, which does not divide by 4, so 12345 fails."
+     ],
+     "questions": [],
+     "equations": [
+      "37524 = 375 × 100 + 24",
+      "100 = 4 × 25",
+      "24 = 4 × 6"
+     ],
+     "diagrams": [
+      {
+       "type": "place-value split (exact SVG, planner suggestion, no manuscript figure)",
+       "constraints": [
+        "37524 split as 375 complete hundreds | 24: the brace over 375 labelled 'hundreds' in words only if the label is manuscript text, otherwise unlabelled",
+        "show 24 = 4 × 6 only as the printed equation, no extra numbers"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "12345 fails because 45 is not a multiple of 4 (45 = 4 × 11 + 1); checked by hand, not printed as an equation."
+    },
+    {
+     "block": "T1.3",
+     "heading": "",
+     "text": [
+      "By 5: Count in fives: 5, 10, 15, 20, 25, 30, … . The last digits alternate between 5 and 0. So 1345 and 34070 pass, while 2344 and 16789 fail."
+     ],
+     "questions": [],
+     "equations": [],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "1345 and 34070 end in 5 / 0 (pass); 2344 and 16789 end in 4 / 9 (fail): verified."
+    },
+    {
+     "block": "T1.3",
+     "heading": "",
+     "text": [
+      "By 6: Look at the multiples of 3: 3, 6, 9, 12, 15, 18, … . Every second one is even; those are exactly the multiples of 6. So a number must pass both the 2-test and the 3-test.",
+      "For 3456, the last digit 6 is even and 3 + 4 + 5 + 6 = 18 is divisible by 3: both tests pass. For 482, the last digit is even, but 4 + 8 + 2 = 14 is not divisible by 3: the 6-test fails. Passing one test is only half the job."
+     ],
+     "questions": [],
+     "equations": [
+      "3 + 4 + 5 + 6 = 18",
+      "4 + 8 + 2 = 14"
+     ],
+     "diagrams": [
+      {
+       "type": "multiples strip (exact SVG, planner suggestion)",
+       "constraints": [
+        "the printed multiples of 3: 3, 6, 9, 12, 15, 18 with every second one (6, 12, 18) marked as the multiples of 6",
+        "no numbers beyond those printed"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "3456 = 6 × 576 (passes); 482 ÷ 6 is not whole (482 = 6 × 80 + 2): verified, not printed."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Story continuity: none (the team cards are still wrong on the rack; nothing story-side is shown). Equation display line '37524 = 375 × 100 + 24' prints as its own line between the By 4 paragraphs."
+  },
+  {
+   "page": "P052",
+   "category": "concept",
+   "pattern": "free composition; two rule panes (By 7 with a 4-line stair of applications, By 8 with a 4-line ledger), equal weight",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "",
+   "purpose": "teaching: T1.3 the 7-test (double the last digit, subtract from the remaining number; 126, 231, 155, 244) and the 8-test (last three digits, because 1000 = 8 × 125; 7656, 14824, 1273, 4825).",
+   "beats": [
+    "Teaching block T1.3 More divisibility tests: By 7 (PAGE052 PANEL01)",
+    "Teaching block T1.3 More divisibility tests: By 8 (PAGE052 PANEL02)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "",
+     "text": [
+      "By 7: Separate the last digit, double it, and subtract that doubled amount from the number made by the other digits. If the result is divisible by 7, the original number is too. Repeat the process if the new number is still large.",
+      "For 126, the last digit is 6 and the remaining number is 12. Double 6 to get 12, then subtract:",
+      "12 − (6 × 2) = 12 − 12 = 0",
+      "0 is divisible by 7 because 0 = 7 × 0. So 126 passes the 7-test. Here are three more applications:",
+      "231: 23 − (1 × 2) = 21 = 7 × 3 → yes",
+      "155: 15 − (5 × 2) = 5 → no",
+      "244: 24 − (4 × 2) = 16 → no",
+      "For 231, keep the 23 together. This test uses the remaining number, not the sum 2 + 3."
+     ],
+     "questions": [],
+     "equations": [
+      "12 − (6 × 2) = 12 − 12 = 0",
+      "0 = 7 × 0",
+      "23 − (1 × 2) = 21 = 7 × 3",
+      "15 − (5 × 2) = 5",
+      "24 − (4 × 2) = 16"
+     ],
+     "diagrams": [
+      {
+       "type": "split-and-double stair (exact SVG, planner suggestion)",
+       "constraints": [
+        "126 shown as 12 | 6 with the 6 doubled to 12 and subtracted, ending at 0",
+        "only the numbers printed in the four equation lines; '→ yes' / '→ no' stay as printed words"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "data-math forms drop the leading '231:' label and the '→ yes/no' words; print the manuscript lines whole. Verified: 126 = 7 × 18, 231 = 7 × 33, 155 and 244 not multiples of 7."
+    },
+    {
+     "block": "T1.3",
+     "heading": "",
+     "text": [
+      "By 8: Check the number formed by the last three digits. This is like the 4-test, using thousands: 1000 = 8 × 125. In 7656 = 7000 + 656, the 7000 already divides by 8. We only need to check 656:",
+      "7656: 656 ÷ 8 = 82 → yes",
+      "14824: 824 ÷ 8 = 103 → yes",
+      "1273: 273 ÷ 8 leaves a remainder of 1 → no",
+      "4825: 825 ÷ 8 leaves a remainder of 1 → no"
+     ],
+     "questions": [],
+     "equations": [
+      "1000 = 8 × 125",
+      "7656 = 7000 + 656",
+      "656 ÷ 8 = 82",
+      "824 ÷ 8 = 103",
+      "273 = 8 × 34 + 1",
+      "825 = 8 × 103 + 1"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "'273 ÷ 8 leaves a remainder of 1' and '825 ÷ 8 leaves a remainder of 1' are tagged with the data-math forms 273 = 8 × 34 + 1 and 825 = 8 × 103 + 1 (the quotients 34 and 103 are NOT printed; tag only). Verified exactly."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+  },
+  {
+   "page": "P053",
+   "category": "concept",
+   "pattern": "free composition; By 9 pane with its 4-line ledger, then a compact trio By 10 / By 25 / By 100, companion inset Q05 (Navya) after By 100",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "",
+   "purpose": "teaching: T1.3 the 9-test (digit sum; 42 passes 3, fails 9), the 10-, 25- and 100-tests (endings), closing companion inset Q05: Navya 'A quick check still needs a reason.'",
+   "beats": [
+    "Teaching block T1.3 By 9 (PAGE053 PANEL01)",
+    "Teaching block T1.3 By 10, By 25, By 100 (PAGE053 PANEL02)",
+    "Companion inset Q05 (PAGE053 PANEL03)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "",
+     "text": [
+      "By 9: Add the digits, then check whether their sum is divisible by 9. Use the same split: 42 = 36 + (4 + 2) = 36 + 6. The 36 divides by 9, but the remaining 6 does not. So 42 passes the 3-test and fails the 9-test. The shortcut works for larger numbers too: 9, 99 and 999 all divide by 9, leaving the digits to check.",
+      "4536: 4 + 5 + 3 + 6 = 18 = 9 × 2 → yes",
+      "125793: 1 + 2 + 5 + 7 + 9 + 3 = 27 = 9 × 3 → yes",
+      "149: 1 + 4 + 9 = 14 → no",
+      "62341: 6 + 2 + 3 + 4 + 1 = 16 → no"
+     ],
+     "questions": [],
+     "equations": [
+      "42 = 36 + (4 + 2) = 36 + 6",
+      "4 + 5 + 3 + 6 = 18 = 9 × 2",
+      "1 + 2 + 5 + 7 + 9 + 3 = 27 = 9 × 3",
+      "1 + 4 + 9 = 14",
+      "6 + 2 + 3 + 4 + 1 = 16"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "'42 = 36 + (4 + 2) = 36 + 6' sits inside the By 9 paragraph; tag it inline. Verified: 4536 = 9 × 504, 125793 = 9 × 13977; 149 and 62341 not multiples of 9."
+    },
+    {
+     "block": "T1.3",
+     "heading": "",
+     "text": [
+      "By 10: A number made of complete tens has 0 ones: 1230 = 123 × 10. So numbers ending in 0 pass. 1230 and 4570 pass; 1235 and 1489 fail.",
+      "By 25: Count in twenty-fives: 25, 50, 75, 100, then 125, 150, 175, 200. Four lots make a complete hundred: 4 × 25 = 100. The endings repeat: 25, 50, 75, 00.",
+      "So 6725, 3550, 8675 and 14500 pass. The endings 45 in 17345 and 20 in 68520 do not work.",
+      "By 100: Complete hundreds end in 00: 6800 = 68 × 100. So 6800 and 451200 pass; 6210 and 7505 fail. One final zero is enough for the 10-test; here we need two."
+     ],
+     "questions": [],
+     "equations": [
+      "1230 = 123 × 10",
+      "4 × 25 = 100",
+      "6800 = 68 × 100"
+     ],
+     "diagrams": [
+      {
+       "type": "endings ring (exact SVG, planner suggestion)",
+       "constraints": [
+        "the twenty-five count exactly as printed: 25, 50, 75, 100, then 125, 150, 175, 200, with the repeating endings 25, 50, 75, 00 picked out",
+        "no other numbers"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "Pass/fail lists verified: 1230, 4570 pass /10, 1235, 1489 fail; 6725, 3550, 8675, 14500 pass /25, 17345, 68520 fail; 6800, 451200 pass /100, 6210, 7505 fail."
+    }
+   ],
+   "asides": [
+    {
+     "speaker": "Navya",
+     "text": "A quick check still needs a reason.",
+     "art": "spot:V-NAVYA-P053 (fallback library:C-NAVYA-LEAN-01, small ≤140 pt wide; its arched-lane background differs from the manuscript's rack setting)",
+     "where": "after the completed By 100 explanation (manuscript order), balloon tail to Navya's mouth"
+    }
+   ],
+   "spot_art": [
+    {
+     "item": "V-NAVYA-P053",
+     "kind": "vignette",
+     "desc": "Companion inset Q05 (manuscript production instruction): Navya beside the brass rack at the right end of the pale bench (plate S05-B01 as Image 1, raw), pencil resting on a blank working sheet, looking thoughtfully towards the reader's left (the completed rules); brass rack upright and pale bench edge in frame; crop the team cards and carton labels OUT so the matching stays unanswered; no dust, no V; calm upper area empty for the balloon; letter-free; soft scenery edges to fade into paper.",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "size": "1024x1024",
+     "quality": "high",
+     "optional": "if no new art is wanted, use library C-NAVYA-LEAN-01 ($0, small only)"
+    }
+   ],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Companion inset Q05 is an independent side quote at a completed teaching boundary: it does not move the story or change equipment (cards still wrong, no dust, no V). Navya is drawn by NAME from her character sheet; never describe her looks."
+  },
+  {
+   "page": "P054",
+   "category": "worked-example",
+   "pattern": "free composition; Example 12 question card, then the 11-row divisor table as the ledger, conclusion plate; 'Think about 15' question + separable Check your thinking",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "",
+   "purpose": "teaching: T1.3 Example 12 (test 3840 against all eleven divisors, table → 2, 3, 4, 5, 6, 8, 10) and 'Think about 15' (15 = 3 × 5: pass both the 3-test and the 5-test).",
+   "beats": [
+    "Teaching block T1.3 Example 12 (PAGE054 PANEL01)",
+    "Teaching block T1.3 Think about 15 (PAGE054 PANEL02)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "Example 12",
+     "questions": [
+      "Check whether 3840 is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 or 100."
+     ],
+     "text": [
+      "Let’s work it through",
+      "Keep 3840 in sight while you use each test. Its digit sum is 3 + 8 + 4 + 0 = 15. In the table, divisor means the number we are dividing by: 2, 3, 4 and so on.",
+      "So 3840 is divisible by 2, 3, 4, 5, 6, 8 and 10 from the given list."
+     ],
+     "equations": [
+      "3 + 8 + 4 + 0 = 15",
+      "15 = 3 × 5",
+      "40 ÷ 4 = 10",
+      "384 − 2 × 0 = 384",
+      "38 − 2 × 4 = 30",
+      "840 ÷ 8 = 105"
+     ],
+     "diagrams": [
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Divisor",
+         "Working for 3840",
+         "Divisible"
+        ],
+        [
+         "2",
+         "Last digit 0 is even.",
+         "Yes"
+        ],
+        [
+         "3",
+         "Digit sum 15 = 3 × 5.",
+         "Yes"
+        ],
+        [
+         "4",
+         "Last two digits: 40 ÷ 4 = 10.",
+         "Yes"
+        ],
+        [
+         "5",
+         "Last digit is 0.",
+         "Yes"
+        ],
+        [
+         "6",
+         "Both the 2-test and the 3-test pass.",
+         "Yes"
+        ],
+        [
+         "7",
+         "384 − 2 × 0 = 384; then 38 − 2 × 4 = 30. 30 is not a multiple of 7.",
+         "No"
+        ],
+        [
+         "8",
+         "Last three digits: 840 ÷ 8 = 105.",
+         "Yes"
+        ],
+        [
+         "9",
+         "Digit sum 15 is not a multiple of 9.",
+         "No"
+        ],
+        [
+         "10",
+         "Last digit is 0.",
+         "Yes"
+        ],
+        [
+         "25",
+         "Ending 40 is not 00, 25, 50 or 75.",
+         "No"
+        ],
+        [
+         "100",
+         "Ending 40 is not 00.",
+         "No"
+        ]
+       ],
+       "constraints": [
+        "all 11 rows in this order, cell text verbatim",
+        "the table follows the question and the 'Keep 3840 in sight' paragraph (solution figure)"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "Table cell equations are tagged inline. Verified: 3840 = 2^8 × 3 × 5; not divisible by 7 (3840 = 7 × 548 + 4), 9, 25, 100."
+    },
+    {
+     "block": "T1.3",
+     "heading": "Think about 15",
+     "questions": [
+      "How could you test whether a number is divisible by 15?"
+     ],
+     "text": [
+      "Check your thinking",
+      "15 = 3 × 5. Check that the number is divisible by both 3 and 5: its digit sum must be divisible by 3, and its last digit must be 0 or 5.",
+      "To see why both matter, list multiples of 5: 5, 10, 15, 20, 25, 30, … . Every third one is divisible by 3, giving exactly the multiples of 15: 15, 30, 45, … ."
+     ],
+     "equations": [
+      "15 = 3 × 5"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "Multiples lists (5, 10, 15, 20, 25, 30; 15, 30, 45) verified."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+  },
+  {
+   "page": "P055",
+   "category": "diagram-led",
+   "pattern": "free composition; Now you try question card, then the 11-row table as the dominant figure, the five-line repeated 7-test chain beside or below it",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "",
+   "purpose": "teaching: T1.3 Now you try (test 3628800 against all eleven divisors; every test passes), with the full repeated 7-test chain ending at 21 = 7 × 3.",
+   "beats": [
+    "Teaching block T1.3 Now you try (PAGE055 PANEL01)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "Now you try",
+     "questions": [
+      "Check whether 3628800 is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 or 100."
+     ],
+     "text": [
+      "Check your method",
+      "The digit sum is 3 + 6 + 2 + 8 + 8 + 0 + 0 = 27.",
+      "Here is the 7-test. Each line names the number we are testing, then shows the subtraction:",
+      "3628800: 362880 − 2 × 0 = 362880",
+      "362880: 36288 − 2 × 0 = 36288",
+      "36288: 3628 − 2 × 8 = 3612",
+      "3612: 361 − 2 × 2 = 357",
+      "357: 35 − 2 × 7 = 21",
+      "Every test passes. So 3628800 is divisible by all eleven numbers in the list."
+     ],
+     "equations": [
+      "3 + 6 + 2 + 8 + 8 + 0 + 0 = 27",
+      "27 = 3 × 9",
+      "800 ÷ 8 = 100",
+      "21 = 7 × 3",
+      "27 = 9 × 3",
+      "362880 − 2 × 0 = 362880",
+      "36288 − 2 × 0 = 36288",
+      "3628 − 2 × 8 = 3612",
+      "361 − 2 × 2 = 357",
+      "35 − 2 × 7 = 21"
+     ],
+     "diagrams": [
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Divisor",
+         "Working for 3628800",
+         "Divisible"
+        ],
+        [
+         "2",
+         "Last digit 0 is even.",
+         "Yes"
+        ],
+        [
+         "3",
+         "27 = 3 × 9.",
+         "Yes"
+        ],
+        [
+         "4",
+         "Ending 00 represents 0, divisible by 4.",
+         "Yes"
+        ],
+        [
+         "5",
+         "Last digit is 0.",
+         "Yes"
+        ],
+        [
+         "6",
+         "Both the 2-test and the 3-test pass.",
+         "Yes"
+        ],
+        [
+         "7",
+         "The repeated 7-test ends at 21 = 7 × 3. Working is shown after this table.",
+         "Yes"
+        ],
+        [
+         "8",
+         "800 ÷ 8 = 100.",
+         "Yes"
+        ],
+        [
+         "9",
+         "27 = 9 × 3.",
+         "Yes"
+        ],
+        [
+         "10",
+         "Last digit is 0.",
+         "Yes"
+        ],
+        [
+         "25",
+         "Last two digits are 00.",
+         "Yes"
+        ],
+        [
+         "100",
+         "Last two digits are 00.",
+         "Yes"
+        ]
+       ],
+       "constraints": [
+        "all 11 rows in this order, cell text verbatim",
+        "the 7-row cell refers to the chain 'shown after this table': the five chain lines follow the table in reading order",
+        "Check your method (table + chain) is separable from the question card"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "data-math forms of the chain drop the leading 'NNN:' labels. Verified: 3628800 = 10! is divisible by all eleven."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+  },
+  {
+   "page": "P056",
+   "category": "practice-set",
+   "pattern": "free composition; Practice 1C opener, question 1 card (a)–(c) with separable answers, question 2 card then 'gather the facts' ledger for (a), (b), (c) with their 7-test chains",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "Practice 1C",
+   "purpose": "teaching: Practice 1C opener; Q1 (12349 by 9 no, 14565 by 5 yes, 448 by 7 yes) with Check your method; Q2 (28350, 15876, 7654320 against all eleven divisors) and the first part of its Check your method (digit sums, endings, 7-test chains); the table follows on P057.",
+   "beats": [
+    "Teaching block T1.3 Practice 1C 1 Use divisibility tests (PAGE056 PANEL01)",
+    "Teaching block T1.3 Practice 1C 2 Check all eleven divisors (PAGE056 PANEL02)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "Practice 1C",
+     "text": [
+      "Keep the tests beside you. When several tests use the digit sum, calculate that sum once and reuse it."
+     ],
+     "questions": [],
+     "equations": [],
+     "diagrams": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T1.3",
+     "heading": "1 Use divisibility tests",
+     "questions": [
+      "Check whether (a) 12349 is divisible by 9, (b) 14565 is divisible by 5 and (c) 448 is divisible by 7."
+     ],
+     "text": [
+      "Check your method",
+      "(a) 1 + 2 + 3 + 4 + 9 = 19. Since 19 is not divisible by 9, no.",
+      "(b) 14565 ends in 5, so yes.",
+      "(c) 44 − (8 × 2) = 44 − 16 = 28. Since 28 = 7 × 4, yes."
+     ],
+     "equations": [
+      "1 + 2 + 3 + 4 + 9 = 19",
+      "44 − (8 × 2) = 44 − 16 = 28",
+      "28 = 7 × 4"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "Verified: 12349 = 9 × 1372 + 1; 14565 = 5 × 2913; 448 = 7 × 64."
+    },
+    {
+     "block": "T1.3",
+     "heading": "2 Check all eleven divisors",
+     "questions": [
+      "For each number, check divisibility by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 and 100.",
+      "(a) 28350  (b) 15876  (c) 7654320"
+     ],
+     "text": [
+      "Check your method",
+      "First gather the few facts you will reuse:",
+      "(a) 28350 has digit sum 2 + 8 + 3 + 5 + 0 = 18, last two digits 50 and last three digits 350. For 7:",
+      "2835 − 2 × 0 = 2835",
+      "283 − 2 × 5 = 273",
+      "27 − 2 × 3 = 21",
+      "Since 21 is divisible by 7, 28350 passes that test.",
+      "(b) 15876 has digit sum 1 + 5 + 8 + 7 + 6 = 27, ending 76 and final three digits 876. For 7:",
+      "1587 − 2 × 6 = 1575",
+      "157 − 2 × 5 = 147",
+      "14 − 2 × 7 = 0",
+      "0 is divisible by 7, so 15876 passes.",
+      "(c) 7654320 has digit sum 7 + 6 + 5 + 4 + 3 + 2 + 0 = 27, ending 20 and final three digits 320. For 7:",
+      "765432 − 2 × 0 = 765432",
+      "76543 − 2 × 2 = 76539",
+      "7653 − 2 × 9 = 7635",
+      "763 − 2 × 5 = 753",
+      "75 − 2 × 3 = 69",
+      "69 is not divisible by 7, so 7654320 fails that test."
+     ],
+     "equations": [
+      "2 + 8 + 3 + 5 + 0 = 18",
+      "2835 − 2 × 0 = 2835",
+      "283 − 2 × 5 = 273",
+      "27 − 2 × 3 = 21",
+      "1 + 5 + 8 + 7 + 6 = 27",
+      "1587 − 2 × 6 = 1575",
+      "157 − 2 × 5 = 147",
+      "14 − 2 × 7 = 0",
+      "7 + 6 + 5 + 4 + 3 + 2 + 0 = 27",
+      "765432 − 2 × 0 = 765432",
+      "76543 − 2 × 2 = 76539",
+      "7653 − 2 × 9 = 7635",
+      "763 − 2 × 5 = 753",
+      "75 − 2 × 3 = 69"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "Question 2's answers continue on P057 (the table); keep this page's 'Check your method' separable from the question card. Verified: 28350 = 7 × 4050, 15876 = 7 × 2268, 7654320 = 7 × 1093474 + 2."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Dense page (about 1,300 printed characters plus 11 chain lines): three chains as three parallel columns (a) (b) (c) is the natural layout."
+  },
+  {
+   "page": "P057",
+   "category": "diagram-led",
+   "pattern": "free composition; one dominant 11 × 4 answer table (divisor + three number columns) on a calm field",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "",
+   "purpose": "teaching: Practice 1C question 2 continued: the completed 11-divisor table for 28350, 15876 and 7654320 (Yes/No with reasons).",
+   "beats": [
+    "Teaching block T1.3 Practice 1C 2 Check all eleven divisors, continued (PAGE057 PANEL01)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "",
+     "text": [
+      "Now use those facts to complete the checks:"
+     ],
+     "questions": [],
+     "equations": [
+      "76 = 4 × 19",
+      "20 = 4 × 5",
+      "350 = 8 × 43 + 6",
+      "876 = 8 × 109 + 4",
+      "320 = 8 × 40"
+     ],
+     "diagrams": [
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Divisor",
+         "28350",
+         "15876",
+         "7654320"
+        ],
+        [
+         "2",
+         "Yes: ends in 0.",
+         "Yes: ends in 6.",
+         "Yes: ends in 0."
+        ],
+        [
+         "3",
+         "Yes: sum 18.",
+         "Yes: sum 27.",
+         "Yes: sum 27."
+        ],
+        [
+         "4",
+         "No: 50 is not a multiple of 4.",
+         "Yes: 76 = 4 × 19.",
+         "Yes: 20 = 4 × 5."
+        ],
+        [
+         "5",
+         "Yes: ends in 0.",
+         "No: ends in 6.",
+         "Yes: ends in 0."
+        ],
+        [
+         "6",
+         "Yes: passes 2 and 3.",
+         "Yes: passes 2 and 3.",
+         "Yes: passes 2 and 3."
+        ],
+        [
+         "7",
+         "Yes: test ends at 21.",
+         "Yes: test ends at 0.",
+         "No: test ends at 69."
+        ],
+        [
+         "8",
+         "No: 350 = 8 × 43 + 6.",
+         "No: 876 = 8 × 109 + 4.",
+         "Yes: 320 = 8 × 40."
+        ],
+        [
+         "9",
+         "Yes: sum 18.",
+         "Yes: sum 27.",
+         "Yes: sum 27."
+        ],
+        [
+         "10",
+         "Yes: ends in 0.",
+         "No: ends in 6.",
+         "Yes: ends in 0."
+        ],
+        [
+         "25",
+         "Yes: ends in 50.",
+         "No: ends in 76.",
+         "No: ends in 20."
+        ],
+        [
+         "100",
+         "No: ends in 50.",
+         "No: ends in 76.",
+         "No: ends in 20."
+        ]
+       ],
+       "constraints": [
+        "all 11 rows × 4 columns in this order, cell text verbatim (Yes/No and reason)",
+        "column heads are the three numbers exactly as printed",
+        "Yes/No may take a colour only with a word as well (never colour alone)"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "This is the answer to the question printed on P056 (question before answer holds across the spread). No repeated heading is printed: the manuscript has none here. Every Yes/No verified exactly (28350: 2,3,5,6,7,9,10,25; 15876: 2,3,4,6,7,9; 7654320: 2,3,4,5,6,8,9,10)."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+  },
+  {
+   "page": "P058",
+   "category": "practice-set",
+   "pattern": "free composition; two question cards (3 missing digit, 4 Mary's rule), each followed by its separable answer",
+   "theme": "B1 Ledger Plate (calm warm-cream reading field #F7F1E3, manual V09 type), border from the sealed-hook rack materials (S05-B01: cream bench edge, indigo wall, brass rack upright and card clips, carton seal discs)",
+   "title": "",
+   "purpose": "teaching: Practice 1C Q3 (2345□ divisible by 3 not 9 → digit 1 or 7) and Q4 (Mary's digit-sum rule for 4 is wrong: counterexample 12).",
+   "beats": [
+    "Teaching block T1.3 Practice 1C 3 Find the missing digit (PAGE058 PANEL01)",
+    "Teaching block T1.3 Practice 1C 4 Check Mary’s rule (PAGE058 PANEL02)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "3 Find the missing digit",
+     "questions": [
+      "The five-digit number 2345□ is divisible by 3 but not by 9. What could the missing digit be?"
+     ],
+     "text": [
+      "Check your method",
+      "Add the known digits first: 2 + 3 + 4 + 5 = 14. The missing digit can be 0 to 9, so the full digit sum can be 14 to 23.",
+      "The multiples of 3 in that range are 15, 18 and 21. They give these possibilities:",
+      "14 + 1 = 15;   14 + 4 = 18;   14 + 7 = 21",
+      "But 18 is divisible by 9, so the digit 4 is not allowed. The possible digits are 1 or 7. They give 23451 and 23457, with digit sums 15 and 21: divisible by 3, but not by 9."
+     ],
+     "equations": [
+      "2 + 3 + 4 + 5 = 14",
+      "14 + 1 = 15",
+      "14 + 4 = 18",
+      "14 + 7 = 21"
+     ],
+     "diagrams": [
+      {
+       "type": "digit-slot strip (exact SVG, planner suggestion)",
+       "constraints": [
+        "question figure: 2 3 4 5 □ with the box EMPTY (no digit, no answer)",
+        "any solution figure (digit sums 14 to 23 with 15, 18, 21 marked and 18 struck as a multiple of 9) sits after the question, inside Check your method"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "The display line '14 + 1 = 15;   14 + 4 = 18;   14 + 7 = 21' prints as one line; tag its three statements separately. Verified: digits 0–9 give sums 14–23; multiples of 3 there: 15, 18, 21; 18 = 9 × 2 excluded; 23451 = 3 × 7817, 23457 = 3 × 7819, neither a multiple of 9."
+    },
+    {
+     "block": "T1.3",
+     "heading": "4 Check Mary’s rule",
+     "questions": [
+      "Mary checks whether a number is divisible by 4 by checking whether its digit sum is divisible by 4. How would you convince her that this rule is incorrect?"
+     ],
+     "text": [
+      "Check your thinking",
+      "Give Mary a number for which her test fails. For example, 12 ÷ 4 = 3, so 12 is divisible by 4. But its digit sum is 1 + 2 = 3, which is not divisible by 4.",
+      "Mary’s rule was meant to work every time. The number 12 shows that it does not. For the correct 4-test, check the last two digits."
+     ],
+     "equations": [
+      "12 ÷ 4 = 3",
+      "1 + 2 = 3"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "Mary is a name in the exercise, not a ChandRush character: never draw her."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.3 (divisibility tests, P047/48 story question → T1.3 → story resumes on P059). Teaching text is the friendly narrator to the reader, no character balloons. Production notes, panel ids and field labels never print. No scenic background behind lesson text, tables or diagrams (manuscript T1.3 visual requirements). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Keep every repeated 7-test stage and the intact question/solution tables (T1.3 production scope). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): use spare space for exact maths illustration. Do not show the carton/team matching on this page (story answer is on P059). Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn)."
+  },
+  {
+   "page": "P059",
+   "category": "story-maths",
+   "pattern": "top band: Practice 1C Q5 (question card + separable Check your thinking) with companion inset Q06 (Ahana) at its right; bottom: one wide story panel at the rack with the exact dispatch record as an SVG inset",
+   "theme": "B1 field for the teaching band; story panel on the sealed-hook rack border family (indigo wall, brass rack upright and clips, cream bench edge, carton seal discs)",
+   "title": "",
+   "purpose": "teaching → story: Practice 1C Q5 (John's 15-test: 345 passes, 350 fails), companion Q06 Ahana 'Asking for help…', end of T1.3; story resumes (Scene 07B A): the team identifies the four correct carton-team pairs and checks all four quotients.",
+   "beats": [
+    "Teaching block T1.3 Practice 1C 5 Help John find a test (PAGE059 PANEL01)",
+    "Companion inset Q06 (PAGE059 PANEL02)",
+    "CH01 07B A"
+   ],
+   "panels": [
+    {
+     "id": "P059-3",
+     "beat": "CH01 07B A",
+     "box": [
+      24,
+      300,
+      816,
+      320
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P059-3",
+      "size": "1536x1024"
+     },
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "the plate's front three-quarter view from the lane, pulled back a little and kept low-wide so the four cartons, four clips (cards still in their WRONG plate positions: 5/348, 4/355, 25/414, 9/525) and the right brass upright sit in the right two-thirds; the cleared kit area at frame-left stays as empty wall/bench for the caption group"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre-left, at the bench lip",
+       "action": "points to the final matching on a blank record sheet lying flat on the bench (the exact record is the SVG inset, never painted)",
+       "gaze": "the record sheet",
+       "expression": "focused, sure",
+       "holding": "pencil (other hand)"
+      },
+      {
+       "name": "Vihaan",
+       "position": "centre, beside Navya",
+       "action": "checks each quotient against the record, one finger on the sheet's edge",
+       "gaze": "the record sheet",
+       "expression": "concentrating",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "right-centre, in front of the cartons",
+       "action": "holds the portable brass lamp low so it lights the four intact quantity seals",
+       "gaze": "the carton seals",
+       "expression": "attentive",
+       "holding": "brass lamp (right hand)"
+      },
+      {
+       "name": "Tara",
+       "position": "right, beside the brass upright",
+       "action": "watches",
+       "gaze": "the children and the record",
+       "expression": "calm, composed",
+       "holding": "her staff"
+      },
+      {
+       "name": "helper",
+       "position": "far right edge, beside the carton row",
+       "action": "waits to distribute the cartons",
+       "gaze": "the cartons",
+       "expression": "patient",
+       "holding": "-"
+      },
+      {
+       "name": "Tez",
+       "position": "lower right foreground, on the paving clear of the bench",
+       "action": "sits",
+       "gaze": "the group",
+       "expression": "curious",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "four sealed cartons 348 HOOKS, 355 HOOKS, 414 HOOKS, 525 HOOKS, seals intact, none opened (plate inscriptions)",
+      "four team cards still on the rack in the plate's wrong positions (5 above 348, 4 above 355, 25 above 414, 9 above 525): the rack is not yet corrected",
+      "dust still hidden under the 25 WORKERS card; no V anywhere",
+      "a blank record sheet on the bench under Navya's finger",
+      "no loose hooks; no fifth card or carton",
+      "LIFT and RHYTHM white, SUPPLIES still dark (board not in frame)",
+      "fixed lamps OFF (plate paints them lit); Ahana's lamp the warm key"
+     ],
+     "painted_text": [
+      "348 HOOKS, 355 HOOKS, 414 HOOKS, 525 HOOKS, 4/5/9/25 WORKERS (plate inscriptions only)"
+     ],
+     "overlay_text": [
+      {
+       "text": "348 HOOKS → 4 WORKERS: 348 ÷ 4 = 87 | 355 HOOKS → 5 WORKERS: 355 ÷ 5 = 71 | 414 HOOKS → 9 WORKERS: 414 ÷ 9 = 46 | 525 HOOKS → 25 WORKERS: 525 ÷ 25 = 21",
+       "on": "exact SVG dispatch-record inset card (lower-right of the panel over bench foreground/paving, no head under it): each carton label joined by one line to one team card, each team once, with its quotient; production record, not a caption (the captions are not duplicated)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "left column over the cleared kit-area wall and bench (both caption boxes stacked: about 300 + 170 chars at 270 pt = 8 + 5 lines = 162 + 108 pt + 8 gap)",
+       "w": 0.35,
+       "h": 0.88
+      },
+      {
+       "for": "record inset",
+       "where": "lower-right over the paving/bench front, clear of Tez, Ahana and the carton seals",
+       "w": 0.3,
+       "h": 0.34
+      }
+     ],
+     "captions": [
+      "The last two digits of 348 are 48, so it divides by four. None of the other three cartons does. The digits of 414 add to nine, so that carton can serve the nine-worker team. The last two digits of 525 are 25, so it divides by twenty-five. That leaves 355, ending in five, for the five-worker team.",
+      "They check all four assignments: 348 ÷ 4 = 87 hooks each; 355 ÷ 5 = 71; 414 ÷ 9 = 46; and 525 ÷ 25 = 21. No hooks are left over, and every team card has been used once."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T1.3",
+     "heading": "5 Help John find a test",
+     "questions": [
+      "John wants a divisibility test for 15. Is there one? If so, explain it to him."
+     ],
+     "text": [
+      "Check your thinking",
+      "Yes. A number must be divisible by both 3 and 5. Check that its digit sum is divisible by 3 and that its final digit is 0 or 5.",
+      "For example, 345 ends in 5 and has digit sum 3 + 4 + 5 = 12, so it passes both tests. Check: 345 ÷ 15 = 23. But 350 ends in 0 and has digit sum 3 + 5 + 0 = 8. It fails the 3-test, so it is not divisible by 15."
+     ],
+     "equations": [
+      "3 + 4 + 5 = 12",
+      "345 ÷ 15 = 23",
+      "3 + 5 + 0 = 8"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "John is a name in the exercise, not a ChandRush character: never draw him."
+    }
+   ],
+   "equations": [
+    "348 ÷ 4 = 87",
+    "355 ÷ 5 = 71",
+    "414 ÷ 9 = 46",
+    "525 ÷ 25 = 21"
+   ],
+   "asides": [
+    {
+     "speaker": "Ahana",
+     "text": "Asking for help doesn’t make the discovery any less yours.",
+     "art": "spot:V-AHANA-P059 (fallback library:C-AHANA-LEAN-02; note it shows a sketchbook, which the manuscript says stays packed)",
+     "where": "after the completed Q5 Check your thinking, right of the teaching band; tail to Ahana's mouth"
+    }
+   ],
+   "spot_art": [
+    {
+     "item": "V-AHANA-P059",
+     "kind": "vignette",
+     "desc": "Companion inset Q06 (manuscript production instruction): Ahana at the rack end of the pale bench (plate S05-B01 as Image 1, raw), lamp held low in her RIGHT hand, free left palm open towards the reader, friendly and calm; sketchbook packed away; blue wall, rack edge and warm lamp light extending into free space; team cards, cartons' matching and the clip/dust kept OFF frame; calm upper area empty for the balloon; letter-free; soft scenery edges to fade into paper.",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "size": "1024x1024",
+     "quality": "high",
+     "optional": "if no new art is wanted, use library C-AHANA-LEAN-02 ($0)"
+    }
+   ],
+   "notes": "Ends Teaching block T1.3 ('End of teaching block T1.3 • Story resumes below' is a non-printing locator) and opens Scene CH01 07B (scene heading non-printing). Reading order: Q5 question → Check your thinking → Ahana companion Q06 → story panel captions (one caption group, in order, set once) → record inset. The two narration paragraphs are ONE caption group for the same solved state; do not duplicate them in the record. The record inset shows only the four verified pairings and four quotients (manuscript exact solution), each team once, no fifth card. Rack still wrong in the art (S05-B01 as painted); the cards are physically moved on P060. Seals intact, no carton opened, no loose hooks, no V. Lighting per P035 precedent: Lantern Street fixed lamps and bench task lamps OFF (plate paints them lit: switch off, change nothing else); Ahana's portable brass lamp the only warm key, in her RIGHT hand. Characters by NAME from their sheets (size chart: children 0.75 of Tara, Tez 0.22, Wooden Carrying Helper 0.89; the helper is a wooden fair helper, refs 'size reference wooden helpers + tara.png' / 'Wooden Fair Helpers Reference Sheet.png'). Tara calm and composed. No text box or tail over any face or hair. Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. New images: P059-3 and optionally V-AHANA-P059."
+  },
+  {
+   "page": "P060",
+   "category": "action-story",
+   "pattern": "two rows: close discovery + wide reaction on top; three medium-close handover panels below (07D A, B, C)",
+   "theme": "story page, sealed-hook rack border family (indigo wall, brass rack upright and card clips, cream bench edge; a fine black dust speck motif only in the border, never on faces)",
+   "title": "",
+   "purpose": "story: Ahana lifts the misplaced 25 WORKERS card and finds black dust under it, recognises it from the Bell's cloth and calls Tara; Tara sleeves the card as evidence for Ahana's backpack, warns her to keep it sleeved and links the dust to the Bell's cover.",
+   "beats": [
+    "CH01 07C A",
+    "CH01 07C B",
+    "CH01 07D A",
+    "CH01 07D B",
+    "CH01 07D C"
+   ],
+   "panels": [
+    {
+     "id": "P060-1",
+     "beat": "CH01 07C A",
+     "box": [
+      24,
+      24,
+      300,
+      290
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P060-1",
+      "size": "1024x1024"
+     },
+     "background": {
+      "record": "S05-D01",
+      "plate": "BagroundGenTask/out/plates/S05-D01.png",
+      "camera": "the plate's close three-quarter view of the 414 position exactly as painted (empty clip, dust on its pad, the 25 WORKERS card face up on the bench, right brass upright and cream bench strip); slightly wider at the top for the caption"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "hands only, entering from screen-right",
+       "action": "left hand just clear of the face-up 25 WORKERS card (having lifted it from the clip)",
+       "gaze": "-",
+       "expression": "-",
+       "holding": "brass lamp (right hand, lighting the card and clip)"
+      }
+     ],
+     "props_state": [
+      "414 HOOKS clip empty; fine black dust on its contact pad and along the card's contact edge",
+      "25 WORKERS card face up below the empty clip, flat and supported",
+      "414 carton sealed",
+      "other cards still 5 above 348, 4 above 355, 9 above 525 (outside or at the edges of the crop)",
+      "no V anywhere; no fifth card"
+     ],
+     "painted_text": [
+      "25 WORKERS, 414 HOOKS (plate inscriptions)"
+     ],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, over the indigo wall above the clip (about 105 chars at 270 pt = 3 lines = 72 pt)",
+       "w": 0.92,
+       "h": 0.27
+      }
+     ],
+     "captions": [
+      "Ahana lifts the 25 WORKERS card from above 414 HOOKS. Black dust marks its edge and the clip beneath it."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P060-2",
+     "beat": "CH01 07C B",
+     "box": [
+      332,
+      24,
+      508,
+      290
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P060-2",
+      "size": "1536x1024"
+     },
+     "background": {
+      "record": "S05-D01",
+      "plate": "BagroundGenTask/out/plates/S05-D01.png",
+      "camera": "same camera direction and card position as P060-1, widened to include Ahana's face and the group (S05-B01 attached as the continuity reference for the wider rack); attach P060-1 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "centre-left, foreground at the bench",
+       "action": "looks towards Tara as she speaks, left hand near the face-up card",
+       "gaze": "Tara",
+       "expression": "eyes wide with recognition",
+       "holding": "brass lamp (right hand)"
+      },
+      {
+       "name": "Tara",
+       "position": "right, stepping close",
+       "action": "turns towards Ahana",
+       "gaze": "Ahana",
+       "expression": "calm, composed",
+       "holding": "her staff"
+      },
+      {
+       "name": "Navya",
+       "position": "centre, behind the lip",
+       "action": "pauses, looking towards the clip",
+       "gaze": "the clip",
+       "expression": "alert",
+       "holding": "-"
+      },
+      {
+       "name": "Vihaan",
+       "position": "centre-right, behind the lip",
+       "action": "pauses, looking towards the clip",
+       "gaze": "the clip",
+       "expression": "alert",
+       "holding": "-"
+      },
+      {
+       "name": "helper",
+       "position": "far right edge",
+       "action": "has paused dispatch",
+       "gaze": "the group",
+       "expression": "still",
+       "holding": "-"
+      },
+      {
+       "name": "Tez",
+       "position": "lower left foreground, on clear paving",
+       "action": "stands still",
+       "gaze": "Ahana",
+       "expression": "alert",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "card still face up below the empty 414 clip; dust visible",
+      "no Bell flashback, no new label",
+      "other three cards unchanged; seals intact"
+     ],
+     "painted_text": [
+      "plate inscriptions only"
+     ],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left over the indigo wall (83 chars at 300 pt = 2 lines = 54 pt)",
+       "w": 0.6,
+       "h": 0.2
+      },
+      {
+       "for": "bubble",
+       "where": "beside Ahana's head on the open (wall) side, short tail",
+       "w": 0.22,
+       "h": 0.13
+      }
+     ],
+     "captions": [
+      "She has seen that dust once already—inside the cloth that covered the stolen Bell."
+     ],
+     "bubbles": [
+      {
+       "speaker": "Ahana",
+       "text": "Tara, look.",
+       "where": "beside Ahana's head, wall side",
+       "tail_to": "Ahana's mouth"
+      }
+     ]
+    },
+    {
+     "id": "P060-3",
+     "beat": "CH01 07D A",
+     "box": [
+      24,
+      322,
+      336,
+      298
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P060-3",
+      "size": "1024x1024"
+     },
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "medium close across the bench at the rack end from the aisle: the rack behind Tara, a clear bench corner with Ahana's open backpack; attach P060-2 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "right, rack behind her",
+       "action": "offers the sleeved card by its clean edge to Ahana",
+       "gaze": "Ahana",
+       "expression": "serious, calm",
+       "holding": "paper sleeve with the card (staff leaned against the blue wall)"
+      },
+      {
+       "name": "Ahana",
+       "position": "left, at the bench corner",
+       "action": "holds her backpack open to receive the sleeve",
+       "gaze": "the sleeve",
+       "expression": "careful",
+       "holding": "backpack (open, on the bench); lamp set down beside it"
+      },
+      {
+       "name": "Vihaan",
+       "position": "background centre",
+       "action": "watches without touching",
+       "gaze": "the sleeve",
+       "expression": "serious",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "background centre-left",
+       "action": "watches without touching",
+       "gaze": "the sleeve",
+       "expression": "serious",
+       "holding": "-"
+      },
+      {
+       "name": "Tez",
+       "position": "foot of frame beside Ahana's shoe",
+       "action": "sits",
+       "gaze": "Ahana",
+       "expression": "watchful",
+       "holding": "-"
+      },
+      {
+       "name": "helper",
+       "position": "edge of frame by the cartons (may be cropped)",
+       "action": "waits with the cartons",
+       "gaze": "the cartons",
+       "expression": "patient",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "one dusty original 25 WORKERS card inside one plain paper sleeve (dust not erased, washed or duplicated)",
+      "Ahana's backpack open on a clear bench corner; lamp resting beside it",
+      "Tara's staff leaned against the blue wall",
+      "414 clip empty (the card is no longer on the rack); other cards as in P060-1",
+      "seals intact"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top over the blue wall (128 chars at 306 pt = 3 lines = 72 pt)",
+       "w": 0.94,
+       "h": 0.25
+      }
+     ],
+     "captions": [
+      "Tara examines it. Her face becomes serious. She slips the label into a paper sleeve and gives it to Ahana to keep in her backpack."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P060-4",
+     "beat": "CH01 07D B",
+     "box": [
+      368,
+      322,
+      232,
+      298
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P060-4",
+      "size": "1024x1536"
+     },
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "same camera and placements as P060-3, tighter on Tara and Ahana (portrait); attach P060-3 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "right",
+       "action": "raises her free palm in a gentle stop gesture; other hand withdrawn from the sleeve",
+       "gaze": "Ahana",
+       "expression": "serious, calm",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "left",
+       "action": "holds the sleeved card at the open backpack",
+       "gaze": "Tara",
+       "expression": "attentive",
+       "holding": "sleeved card"
+      },
+      {
+       "name": "Tez",
+       "position": "foot of frame by Ahana's shoe (may be cropped)",
+       "action": "sits",
+       "gaze": "Tara",
+       "expression": "watchful",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "dust protected inside the sleeve",
+      "backpack open; lamp on the bench; staff against the wall"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top over the wall above Tara's head (22 chars at 190 pt = 1 line = 36 pt)",
+       "w": 0.8,
+       "h": 0.13
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "Keep it in the sleeve.",
+       "where": "top, above Tara",
+       "tail_to": "Tara's mouth"
+      }
+     ]
+    },
+    {
+     "id": "P060-5",
+     "beat": "CH01 07D C",
+     "box": [
+      608,
+      322,
+      232,
+      298
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P060-5",
+      "size": "1024x1536"
+     },
+     "background": {
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "same framing as P060-3/P060-4 (separate panel); attach P060-4 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "right",
+       "action": "has lowered her palm and indicates the sleeve with one finger, looking from it to Ahana",
+       "gaze": "the sleeve, then Ahana",
+       "expression": "thoughtful, calm",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "left",
+       "action": "holds the sleeve steady at the open backpack",
+       "gaze": "Tara",
+       "expression": "serious",
+       "holding": "sleeved card"
+      },
+      {
+       "name": "Vihaan",
+       "position": "background (as P060-3)",
+       "action": "watches",
+       "gaze": "the sleeve",
+       "expression": "serious",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "background (as P060-3)",
+       "action": "watches",
+       "gaze": "the sleeve",
+       "expression": "serious",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "as P060-4; no culprit named or shown; no Veer; no V"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top over the wall above both heads (38 chars at 190 pt = 2 lines = 54 pt)",
+       "w": 0.85,
+       "h": 0.19
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "That dust was on the Bell’s cover too.",
+       "where": "top, above Tara",
+       "tail_to": "Tara's mouth"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Scenes CH01 07C 'Dust under a clip' and 07D 'Keeping the evidence' (headings non-printing), at the same sealed-hook rack. Follows P059 (record solved, rack still wrong) and leads to P061 (crews take the corrected cartons; SUPPLIES comes on). The four cards are being moved to their checked positions; the dusty one is the 25 WORKERS card originally above 414 (manuscript): show only that card removed (414 clip empty), others still 5/348, 4/355, 9/525 as the manuscript's current-panel notes state. Its printed team number is genuine; no fifth card; no readable V. Seals untouched. After P060-3 the card is only in its sleeve (never back on the rack). Tara never names Veer or explains the powder; no Bell flashback. Ahana: lamp in RIGHT hand on P060-1/2, set on the bench for 07D; card lifted with her LEFT hand. Tara's staff in hand on P060-2, leaned against the blue wall from P060-3. Tara calm and composed (serious/thoughtful, never animated). Lighting per P035 precedent: Lantern Street fixed lamps and bench task lamps OFF (plates paint them lit: switch off, change nothing else); Ahana's lamp the warm key (resting on the bench in 07D). Characters by NAME from their sheets and size charts (children 0.75 of Tara, Tez 0.22, Wooden Carrying Helper 0.89; the helper is a wooden fair helper). Reading order: P060-1, P060-2 (top row), P060-3, P060-4, P060-5 (bottom row). Balloons and captions on the art, never over a face, hair or with a tail across one. New images: 5 (P060-4 and P060-5 differ in gesture, so they cannot be zooms). Panels inside x 24-840, y 24-620; page-mark zone clear."
   },
   {
    "page": "P064",
