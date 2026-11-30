@@ -7452,7 +7452,7 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scene CH01 05C (heading non-printing). Continuity from P030: both catches back at rest, start card 6, bird at its start mark; the blank cream sheet under Navya's hands is the same working strip on which the lists are written on P033. No 12 is shown or highlighted anywhere (plate strip's printed 1-16 only); Vihaan's finger never touches a number. The cycles stay 4 and 6. Reading order is set by the full-height vertical gutter at x 324-332: left column (P031-1), then the right column top to bottom; keep the horizontal gutter in the right column only. Raster: P031-1 1024x1536 at 300x596 pt is 185-245 ppi; P031-2 crop 1536x907 at 508 pt is about 218 ppi; P031-3 zoom z 1.4 is about 155 ppi (story zoom, accepted range). Category dialogue-story: varies from P029 (last dialogue-story) by using a tall portrait column instead of a row grid. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, hanging and arch lanterns, distant canopy/stall lights) and the bench task lamp above the bench OFF (plates paint it lit: switch it off in the prompt, change nothing else). Only warm light: Ahana's portable brass lamp (right hand), plus the small blue/gold catch lamps exactly as the state requires. Cool moonlight rims roofs and edges; main arches dark; moonline metallic, unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised. Ahana's portable brass lamp is always in her RIGHT hand. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb; when in frame attach the accepted helper panel P017-5 (or P030-1) as its look reference. Helper stays out of frame on this page (beside the bench, cart at left). Balloons and captions sit ON the art (never in gutters), boxes off faces, reading order = manuscript order. Gutters 8 pt; all panels inside x 24-840, y 24-620 (page-mark zone x 560-820, y 624-648 clear). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; any other number is HTML overlay on a blank surface. No lettering painted into new art.",
+   "notes": "Scene CH01 05C (heading non-printing). Continuity from P030: both catches back at rest, start card 6, bird at its start mark; the blank cream sheet under Navya's hands is the same working strip on which the lists are written on P033. No 12 is shown or highlighted anywhere (plate strip's printed 1-16 only); Vihaan's finger never touches a number. The cycles stay 4 and 6. Reading order is set by the full-height vertical gutter at x 324-332: left column (P031-1), then the right column top to bottom; keep the horizontal gutter in the right column only. Raster: P031-1 1024x1536 at 300x596 pt is 185-245 ppi; P031-2 crop 1536x907 at 508 pt is about 218 ppi; P031-3 zoom z 1.4 is about 155 ppi (story zoom, accepted range). Category dialogue-story: varies from P029 (last dialogue-story) by using a tall portrait column instead of a row grid. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, hanging and arch lanterns, distant canopy/stall lights) and the bench task lamp above the bench OFF (plates paint it lit: switch it off in the prompt, change nothing else). Only warm light: Ahana's portable brass lamp (right hand), plus the small blue/gold catch lamps exactly as the state requires. Cool moonlight rims roofs and edges; main arches dark; moonline metallic, unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; skin tone, faces, hair and clothes exactly as on the character sheets (warm-brown skin; LESSONS 2026-11-28, supersedes the old fair-skinned note). Tara always calm and wise, never animated or cartoon-surprised. Ahana's portable brass lamp is always in her RIGHT hand. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb; when in frame attach the accepted helper panel P017-5 (or P030-1) as its look reference. Helper stays out of frame on this page (beside the bench, cart at left). Balloons and captions sit ON the art (never in gutters), boxes off faces, reading order = manuscript order. Gutters 8 pt; all panels inside x 24-840, y 24-620 (page-mark zone x 560-820, y 624-648 clear). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; any other number is HTML overlay on a blank surface. No lettering painted into new art.",
    "art": {
     "idea": "Tara lays the problem out like a conductor: two counting patterns, one wrong start. A tall hero portrait of Tara beside the beat strip, then two quick answers from Ahana and Vihaan: the question the next page answers.",
     "structure": "Grid as planned: tall P031-1 [24,24,300,596]; right column P031-2 [332,24,508,300] over P031-3 [332,332,508,288]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: deep bottle-green ink (#0c2a22 top to #050f0d bottom) with one thin warm amber lift along the bottom edge; a 5 pt pale marble band (#e8dfcb at 40 percent) along the left edge of P031-1 only, with brass corner caps and one small blue and one small gold stud at its foot (decorative, never counted). Keep .pagemark clear.",
@@ -7513,16 +7513,7 @@
    ],
    "teaching": [
     {
-     "block": "T1.1",
-     "heading": "",
-     "text": [],
-     "equations": [],
-     "diagrams": [],
-     "questions": [],
-     "answers_on_page": false
-    },
-    {
-     "block": "T1.1",
+     "block": "T1.2A",
      "heading": "1.2 Multiples and Factors",
      "text": [
       "When will two repeating events happen together? How can we split a collection into equal groups with nothing left over? Multiples and factors will help us answer those questions. Let’s start by counting in threes.",
@@ -7539,27 +7530,23 @@
       "1 × 3 = 3",
       "2 × 3 = 6",
       "3 × 3 = 9",
-      "4 × 3 = 12"
+      "4 × 3 = 12",
+      "0 × 3 = 0",
+      "0 × 4 = 0"
      ],
      "diagrams": [],
      "questions": [],
-     "answers_on_page": false
+     "answers_on_page": false,
+     "notes": "Bold numbers: 12, 24 and 36 in both multiples lists (the manuscript's 'bold numbers'); lists are verified as lists (every entry k × 3 / k × 4, consecutive), not tagged as equations."
     },
     {
-     "block": "T1.1",
+     "block": "T1.2A",
      "heading": "Example 8",
-     "text": [
+     "questions": [
       "Find the LCM of 2, 3 and 5."
      ],
-     "equations": [],
-     "diagrams": [],
-     "questions": [],
-     "answers_on_page": false
-    },
-    {
-     "block": "T1.1",
-     "heading": "Let’s work it through",
      "text": [
+      "Let’s work it through",
       "We need the first positive number in all three lists. Let’s count in twos, threes and fives, without skipping a number:",
       "Multiples of 2: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30",
       "Multiples of 3: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30",
@@ -7567,9 +7554,13 @@
       "For example, 6 appears in the 2-list and 3-list, but not the 5-list. We need a match in all three. The first is 30, so LCM(2, 3, 5) = 30. That notation means “the LCM of 2, 3 and 5”.",
       "Check: 30 ÷ 2 = 15, 30 ÷ 3 = 10 and 30 ÷ 5 = 6. All divide exactly."
      ],
-     "equations": [],
+     "equations": [
+      "LCM(2, 3, 5) = 30",
+      "30 ÷ 2 = 15",
+      "30 ÷ 3 = 10",
+      "30 ÷ 5 = 6"
+     ],
      "diagrams": [],
-     "questions": [],
      "answers_on_page": true
     }
    ],
@@ -7871,7 +7862,7 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Page label on the border: CHAPTER 01 - NUMBERS - PG 033 (LESSONS 2026-11-25). Reading order: teaching block 1 (question before its 'Check your thinking'), teaching block 2 ('Now you try' question before 'Check your method'), then story panels P033-3, -4, -5. Teaching text sits on calm light paper (no busy background); story panels carry their balloons on the art. The beat-list overlay must align both 12s in one column (Navya's finger). Do not change the cycles to twelve. Same full-moon night. Main lantern arches dark, moonline unlit, fixed warm work lamps lit; Ahana carries the portable brass work lamp (right hand). Ahana, Navya and Vihaan are equally tall upright, crowns just below Tara's chest. All humans fair-skinned. Every character exactly as on their character sheet (attach each visible character's sheet); Tara always calm and wise, never animated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee; navy scarf with moon clasp; only the two shoulder stripes nearest the neck on each flank are pale grey, other markings blue. Continuity: P032 is the 1.2 Multiples teaching opener; P034 next: they set the start card to 12, Tara starts the counter, both catches rise at beat 12, bird bows, Tez bows back. Here the start card is still 6, the bird stationary, catches down, counter blank. Helper nearby but out of frame (no character sheet).",
+   "notes": "Page label on the border: CHAPTER 01 - NUMBERS - PG 033 (LESSONS 2026-11-25). Reading order: teaching block 1 (question before its 'Check your thinking'), teaching block 2 ('Now you try' question before 'Check your method'), then story panels P033-3, -4, -5. Teaching text sits on calm light paper (no busy background); story panels carry their balloons on the art. The beat-list overlay must align both 12s in one column (Navya's finger). Do not change the cycles to twelve. Same full-moon night. Main lantern arches dark, moonline unlit, fixed warm work lamps lit; Ahana carries the portable brass work lamp (right hand). Ahana, Navya and Vihaan are equally tall upright, crowns just below Tara's chest. Skin tone, faces, hair and clothes exactly as on the character sheets (warm-brown skin; LESSONS 2026-11-28, supersedes the old fair-skinned note). Every character exactly as on their character sheet (attach each visible character's sheet); Tara always calm and wise, never animated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee; navy scarf with moon clasp; only the two shoulder stripes nearest the neck on each flank are pale grey, other markings blue. Continuity: P032 is the 1.2 Multiples teaching opener; P034 next: they set the start card to 12, Tara starts the counter, both catches rise at beat 12, bird bows, Tez bows back. Here the start card is still 6, the bird stationary, catches down, counter blank. Helper nearby but out of frame (no character sheet).",
    "art": {
     "idea": "CATEGORY MODEL: story-maths = two voices on one page. The left column is the lesson on calm cream cards (the bench's marble top), the right column is the story at the same bench: Vihaan and Navya write the very lists the lesson asks about. The page's colour code is the bench's catches: blue = 4, gold = 6.",
     "structure": "Two columns, 10pt gutter. LEFT [24,24,406,600]: two cream cards (#F7F1E3, ink text, 14/18) with brass pinstripe top edge, brass corner studs, 12pt radius 0. Card A (24,24,406,~292): 'Think about the product' question (subhead 17pt Source Sans 3 Semibold teal) first, then 'Check your thinking' answer on a slightly darker cream inset below it, with 4 x 6 = 24 shown with a terracotta/second-role highlight on the 24. Card B (24,~326,406,~298): 'Now you try' question, then 'Check your method' answer: the three multiple lists, then the closing sentence. RIGHT story column [440,24,400,600] as planned: P033-3, P033-4, P033-5 stacked, gutters 8pt, panels sitting directly on the page ground. Page ground: deep warm walnut-navy (#1b1722 to #2a2030), a faint amber bench-lamp glow at the right column top; brass rail hairline separating the columns (the bench rail). Reading order: Card A question, Card A answer, Card B question, Card B answer, then P033-3 caption, P033-4 balloon, P033-5 balloon.",
@@ -8254,7 +8245,7 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scenes CH01 05D D and CH01 05E (headings non-printing). Continuity: P033 ended with card still 6, bird stationary, catches down, Navya at the strip; here the card is 12 (manuscript reveals it in P034-1's caption) and catches stay down until P034-2. The cycles stay 4 and 6 (cycle plates unchanged); never show a cycle of twelve. One bird, one platform; motion only by separate stills. P034-2 and P034-3 are the free raw plates S03-D01 and S03-D02 with one identical crop that excludes the plate's lit bench task lamp; their warm marble reads as Ahana's lamp just off frame (as in P030-2). P034-5 reuses P028-4 (LIFT white) with a CSS glow on RHYTHM; fallback is one small Batch edit. New images on this page: 2 (P034-1, P034-4). Reading order: P034-1, then the stacked pair P034-2 over P034-3, then P034-4, P034-5. Raster: P034-1 crop 1208x1024 at 410 pt about 212 ppi; plate crops 1024 px at 398 pt about 185 ppi; P034-4 crop 1536x658 at 560 pt about 197 ppi; P034-5 about 250 ppi. Category action-story: vary from P030 (wide+tall over small+wide, indigo-violet, marble-lip border): different grid (stacked twin strip), different ground and border. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, hanging and arch lanterns, distant canopy/stall lights) and the bench task lamp above the bench OFF (plates paint it lit: switch it off in the prompt, change nothing else). Only warm light: Ahana's portable brass lamp (right hand), plus the small blue/gold catch lamps exactly as the state requires. Cool moonlight rims roofs and edges; main arches dark; moonline metallic, unlit. Catch lamps: off in P034-1, on from P034-2. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised. Ahana's portable brass lamp is always in her RIGHT hand. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb; when in frame attach the accepted helper panel P017-5 (or P030-1) as its look reference. Balloons and captions sit ON the art (never in gutters), boxes off faces, reading order = manuscript order. Gutters 8 pt; all panels inside x 24-840, y 24-620 (page-mark zone x 560-820, y 624-648 clear). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; any other number is HTML overlay on a blank surface. No lettering painted into new art.",
+   "notes": "Scenes CH01 05D D and CH01 05E (headings non-printing). Continuity: P033 ended with card still 6, bird stationary, catches down, Navya at the strip; here the card is 12 (manuscript reveals it in P034-1's caption) and catches stay down until P034-2. The cycles stay 4 and 6 (cycle plates unchanged); never show a cycle of twelve. One bird, one platform; motion only by separate stills. P034-2 and P034-3 are the free raw plates S03-D01 and S03-D02 with one identical crop that excludes the plate's lit bench task lamp; their warm marble reads as Ahana's lamp just off frame (as in P030-2). P034-5 reuses P028-4 (LIFT white) with a CSS glow on RHYTHM; fallback is one small Batch edit. New images on this page: 2 (P034-1, P034-4). Reading order: P034-1, then the stacked pair P034-2 over P034-3, then P034-4, P034-5. Raster: P034-1 crop 1208x1024 at 410 pt about 212 ppi; plate crops 1024 px at 398 pt about 185 ppi; P034-4 crop 1536x658 at 560 pt about 197 ppi; P034-5 about 250 ppi. Category action-story: vary from P030 (wide+tall over small+wide, indigo-violet, marble-lip border): different grid (stacked twin strip), different ground and border. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, hanging and arch lanterns, distant canopy/stall lights) and the bench task lamp above the bench OFF (plates paint it lit: switch it off in the prompt, change nothing else). Only warm light: Ahana's portable brass lamp (right hand), plus the small blue/gold catch lamps exactly as the state requires. Cool moonlight rims roofs and edges; main arches dark; moonline metallic, unlit. Catch lamps: off in P034-1, on from P034-2. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; skin tone, faces, hair and clothes exactly as on the character sheets (warm-brown skin; LESSONS 2026-11-28, supersedes the old fair-skinned note). Tara always calm and wise, never animated or cartoon-surprised. Ahana's portable brass lamp is always in her RIGHT hand. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb; when in frame attach the accepted helper panel P017-5 (or P030-1) as its look reference. Balloons and captions sit ON the art (never in gutters), boxes off faces, reading order = manuscript order. Gutters 8 pt; all panels inside x 24-840, y 24-620 (page-mark zone x 560-820, y 624-648 clear). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; any other number is HTML overlay on a blank surface. No lettering painted into new art.",
    "art": {
     "idea": "The payoff. A start card is set, a hand presses the counter, and at the twelfth beat both catches rise together so the bird glides to its stop and bows; Tez bows back, and a second light wakes on the cube-end board. Stillness, then one clean motion in two stacked frames.",
     "structure": "Grid as planned: P034-1 [24,24,410,348] left; stacked pair P034-2 [442,24,398,170] over P034-3 [442,202,398,170]; below, P034-4 [24,380,560,240] beside small P034-5 [592,380,248,240]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: near-black ink (#07080f top to #030308 bottom) so every lit element glows, with a thin brass-gold lift along the bottom edge. Border motif: a 5 pt brass rail along the top edge of the pair P034-2/P034-3 only, with two small studs, one blue one gold, joined by a hairline (they have met). Keep .pagemark clear.",
@@ -8578,7 +8569,7 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Opens Sequence 06 and Scene CH01 06A (headings and location notes non-printing); a new section of the SAME right-wall bench, not a new workshop. Continuity: P034 left the bird bowed at its end stop with card 12 (S04-B01 shows it so at the left edge) and LIFT + RHYTHM white. Must not show before T1.2B (P036): a completed projector head, a 3-lens/5-ring recipe, fifteen kits, or any kit count; the stated question is the greatest number of identical kits. Do not scatter all 120 items. The numbers 45 and 75 print in the caption; in the art they exist only as the plate's own stock-box inscriptions. Tara's staff is leaned securely against the wall on this page (manuscript), so both her hands are free. Ahana's kit box is a second padded box she brings (manuscript: kit boxes available, plural); the plate's own open kit box is never moved. Reading order by the full-height vertical gutter at x 564-572: P035-1, P035-2 (left column), then P035-3 (right). New images: 2 (P035-1, P035-3); P035-2 is a free zoom. Raster: P035-1 crop 1536x939 at 540 pt about 205 ppi; P035-2 zoom about 146 ppi; P035-3 1024x1536 at 268x596 pt about 185-275 ppi. Category dialogue-story: varies from P031 (tall portrait at LEFT) by putting the portrait at the right as the closing question, and from P029. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, hanging and arch lanterns, distant canopy/stall lights) and the bench task lamp above the bench OFF (plates paint it lit: switch it off in the prompt, change nothing else). Only warm light: Ahana's portable brass lamp (right hand), plus the small blue/gold catch lamps exactly as the state requires. Cool moonlight rims roofs and edges; main arches dark; moonline metallic, unlit. Catch lamps not in frame (timing bird only at the left edge). Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; all humans fair-skinned. Tara always calm and wise, never animated or cartoon-surprised. Ahana's portable brass lamp is always in her RIGHT hand. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb; when in frame attach the accepted helper panel P017-5 (or P030-1) as its look reference. Balloons and captions sit ON the art (never in gutters), boxes off faces, reading order = manuscript order. Gutters 8 pt; all panels inside x 24-840, y 24-620 (page-mark zone x 560-820, y 624-648 clear). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; any other number is HTML overlay on a blank surface. No lettering painted into new art.",
+   "notes": "Opens Sequence 06 and Scene CH01 06A (headings and location notes non-printing); a new section of the SAME right-wall bench, not a new workshop. Continuity: P034 left the bird bowed at its end stop with card 12 (S04-B01 shows it so at the left edge) and LIFT + RHYTHM white. Must not show before T1.2B (P036): a completed projector head, a 3-lens/5-ring recipe, fifteen kits, or any kit count; the stated question is the greatest number of identical kits. Do not scatter all 120 items. The numbers 45 and 75 print in the caption; in the art they exist only as the plate's own stock-box inscriptions. Tara's staff is leaned securely against the wall on this page (manuscript), so both her hands are free. Ahana's kit box is a second padded box she brings (manuscript: kit boxes available, plural); the plate's own open kit box is never moved. Reading order by the full-height vertical gutter at x 564-572: P035-1, P035-2 (left column), then P035-3 (right). New images: 2 (P035-1, P035-3); P035-2 is a free zoom. Raster: P035-1 crop 1536x939 at 540 pt about 205 ppi; P035-2 zoom about 146 ppi; P035-3 1024x1536 at 268x596 pt about 185-275 ppi. Category dialogue-story: varies from P031 (tall portrait at LEFT) by putting the portrait at the right as the closing question, and from P029. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, hanging and arch lanterns, distant canopy/stall lights) and the bench task lamp above the bench OFF (plates paint it lit: switch it off in the prompt, change nothing else). Only warm light: Ahana's portable brass lamp (right hand), plus the small blue/gold catch lamps exactly as the state requires. Cool moonlight rims roofs and edges; main arches dark; moonline metallic, unlit. Catch lamps not in frame (timing bird only at the left edge). Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; skin tone, faces, hair and clothes exactly as on the character sheets (warm-brown skin; LESSONS 2026-11-28, supersedes the old fair-skinned note). Tara always calm and wise, never animated or cartoon-surprised. Ahana's portable brass lamp is always in her RIGHT hand. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb; when in frame attach the accepted helper panel P017-5 (or P030-1) as its look reference. Balloons and captions sit ON the art (never in gutters), boxes off faces, reading order = manuscript order. Gutters 8 pt; all panels inside x 24-840, y 24-620 (page-mark zone x 560-820, y 624-648 clear). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; any other number is HTML overlay on a blank surface. No lettering painted into new art.",
    "art": {
     "idea": "A new job at the same bench: two open stock boxes of glass and brass, an empty padded kit box between them, and Ahana asking the question the next lesson answers. A packed stock-room, not a bench of numbers.",
     "structure": "Grid as planned: left column P035-1 [24,24,540,330] over P035-2 [24,362,540,258]; right tall P035-3 [572,24,268,596]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: deep garnet-oxblood ink (#2b0e16 top to #0b0508 bottom) with a faint warm brass bloom at the lower left. Border motif: indigo stock-box straps, a 6 pt indigo (#1b2a6b) band with a 1 pt brass edge across the bottom of the left column and up the left of P035-3, a small blue glass disc stud and a brass ring stud at the strap end (decorative, never counted). Keep .pagemark clear.",
@@ -8615,6 +8606,207 @@
     "folio": ".pagemark standard, ring brass, coin indigo.",
     "varies": "vs P034 (near-black ground, stacked pair) and P033/P030: garnet ground, indigo strap border, wide+zoom left over a tall portrait right, helper-opens-boxes entry."
    }
+  },
+  {
+   "page": "P036",
+   "category": "concept",
+   "pattern": "free composition; nearest grid T1 (prose-led field + one figure)",
+   "theme": "B1 Ledger Plate, projector-kit bench border family",
+   "title": "",
+   "purpose": "teaching: T1.2B opener, Factors: factor pairs of 36 and 24, common factors and HCF 12.",
+   "beats": [
+    "Teaching block T1.2B Factors"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.2B",
+     "heading": "Factors",
+     "text": [
+      "We have been making multiples, such as 4 × 9 = 36. Now ask the question backwards: “Which positive whole numbers divide 36 exactly?” Those numbers are its factors. For example, 36 ÷ 4 = 9, with no remainder, so 4 is a factor of 36.",
+      "We can find factors in pairs. For 36, start with 1 and try the next whole numbers in order:",
+      "36 = 1 × 36 = 2 × 18 = 3 × 12 = 4 × 9 = 6 × 6",
+      "5 does not divide 36 exactly, so it gives no factor pair. At 6 × 6 the two factors meet; continuing would repeat the pairs in reverse. The complete list is 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+      "Now do the same for 24:",
+      "24 = 1 × 24 = 2 × 12 = 3 × 8 = 4 × 6",
+      "5 does not work, and 6 × 4 repeats 4 × 6. The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24.",
+      "Now compare the two factor lists. Both contain 1, 2, 3, 4, 6 and 12. These are their common factors. Choose the greatest, 12: their highest common factor, or HCF, is 12."
+     ],
+     "equations": [
+      "4 × 9 = 36",
+      "36 ÷ 4 = 9",
+      "36 = 1 × 36 = 2 × 18 = 3 × 12 = 4 × 9 = 6 × 6",
+      "24 = 1 × 24 = 2 × 12 = 3 × 8 = 4 × 6",
+      "HCF(36, 24) = 12"
+     ],
+     "diagrams": [
+      {
+       "type": "optional figure (builder's choice, no production note)",
+       "desc": "exact factor-pair 'rainbow' arcs for 36 (1–36, 2–18, 3–12, 4–9, 6 alone at the meeting point) and for 24 (1–24, 2–12, 3–8, 4–6), then the two factor lists with the common factors 1, 2, 3, 4, 6, 12 in deep teal and 12 marked as the HCF. Only numbers printed in the text; nothing new."
+      }
+     ],
+     "questions": [],
+     "answers_on_page": false,
+     "notes": "Untagged list claims (verified): factors of 36 = 1, 2, 3, 4, 6, 9, 12, 18, 36; factors of 24 = 1, 2, 3, 4, 6, 8, 12, 24; 5 divides neither; common = 1, 2, 3, 4, 6, 12. The equation 'HCF(36, 24) = 12' is for data-math tagging of the sentence '…their highest common factor, or HCF, is 12'; print the manuscript words, not this form."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Heading 'Factors' is a MathSubsection heading (the Teaching block label and SourceLocator do not print). Prose-led concept page: keep the two factor-pair equations as display lines with = aligned. Colour key: deep teal tracks the common factors and the HCF 12."
+  },
+  {
+   "page": "P037",
+   "category": "worked-example",
+   "pattern": "free composition; nearest grid T3 (three stacked question→method units)",
+   "theme": "B1 Ledger Plate, projector-kit bench border family",
+   "title": "",
+   "purpose": "teaching: T1.2B Example 9 (HCF of 12 and 15, worked), Now you try (HCF of 36 and 117) with Check your method, and 'A factor that always works' (1) with Check your thinking.",
+   "beats": [
+    "Teaching block T1.2B Example 9",
+    "Teaching block T1.2B Now you try",
+    "Teaching block T1.2B A factor that always works"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.2B",
+     "heading": "Example 9",
+     "questions": [
+      "Find the HCF of 12 and 15."
+     ],
+     "text": [
+      "Let’s work it through",
+      "12 = 1 × 12 = 2 × 6 = 3 × 4",
+      "15 = 1 × 15 = 3 × 5",
+      "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 15: 1, 3, 5, 15.",
+      "The common factors are 1 and 3. Choose the greater one: HCF(12, 15) = 3. Both 12 ÷ 3 = 4 and 15 ÷ 3 = 5 leave no remainder."
+     ],
+     "equations": [
+      "12 = 1 × 12 = 2 × 6 = 3 × 4",
+      "15 = 1 × 15 = 3 × 5",
+      "HCF(12, 15) = 3",
+      "12 ÷ 3 = 4",
+      "15 ÷ 3 = 5"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.2B",
+     "heading": "Now you try",
+     "questions": [
+      "Find the HCF of 36 and 117."
+     ],
+     "text": [
+      "Check your method",
+      "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36. For 117:",
+      "117 = 1 × 117 = 3 × 39 = 9 × 13",
+      "So the factors of 117 are 1, 3, 9, 13, 39, 117. Both 36 and 117 have factors 1, 3 and 9. The greatest is 9, so HCF(36, 117) = 9."
+     ],
+     "equations": [
+      "117 = 1 × 117 = 3 × 39 = 9 × 13",
+      "HCF(36, 117) = 9"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.2B",
+     "heading": "A factor that always works",
+     "questions": [
+      "One positive number is a common factor of every pair of positive integers. Which number is it, and why?"
+     ],
+     "text": [
+      "Check your thinking",
+      "It is 1. Every positive integer divides by 1 exactly: for example, 36 ÷ 1 = 36 and 117 ÷ 1 = 117. That is why a pair can have HCF 1, but cannot have “no common factor”."
+     ],
+     "equations": [
+      "36 ÷ 1 = 36",
+      "117 ÷ 1 = 117"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Three question→method units in manuscript order. Factor lists are lists, not equations (verified: 12 → 1, 2, 3, 4, 6, 12; 15 → 1, 3, 5, 15; 36 → 1, 2, 3, 4, 6, 9, 12, 18, 36; 117 → 1, 3, 9, 13, 39, 117). Colour key: deep teal traces the HCF (3, then 9). Vary from P039 (same category, worked-example) on grid, ground tint, border motif and hero position."
+  },
+  {
+   "page": "P038",
+   "category": "diagram-led",
+   "pattern": "free composition; one dominant exact SVG timeline band + side text",
+   "theme": "B1 Ledger Plate, projector-kit bench border family",
+   "title": "",
+   "purpose": "teaching: T1.2B Example 10 (three alarm clocks, LCM 180 min → 4 p.m.) with the required three-row timeline figure, then Now you try (two lighthouses, 9:36 p.m.) with Check your method.",
+   "beats": [
+    "Teaching block T1.2B Example 10",
+    "Teaching block T1.2B Now you try"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.2B",
+     "heading": "Example 10",
+     "questions": [
+      "Three alarm clocks ring every 12 minutes, 15 minutes and 18 minutes. They first ring together at 1 p.m. When will they next ring together?"
+     ],
+     "text": [
+      "Let’s work it through",
+      "All three clocks ring at 1 p.m. After that, the first rings every 12 minutes, the second every 15 and the third every 18. We need the first waiting time that fits all three patterns: their LCM.",
+      "Follow each row in the picture. Every dot is a ring. The numbers tell us how many minutes have passed since 1 p.m.; the top row goes 12, 24, 36, … because we add 12 each time.",
+      "When all three clocks ring together again",
+      "At 60 minutes, the 12-minute and 15-minute clocks line up, but the 18-minute clock does not. Follow all three rows: their first match after 0 is 180 minutes. Now turn that wait into a clock time:",
+      "180 ÷ 60 = 3 hours",
+      "1 p.m. + 3 hours = 4 p.m.",
+      "They next ring together at 4 p.m. The picture gives us the wait; adding it to 1 p.m. gives us the time."
+     ],
+     "equations": [
+      "180 ÷ 60 = 3"
+     ],
+     "diagrams": [
+      {
+       "type": "timeline (exact SVG, production note V20)",
+       "title": "When all three clocks ring together again (the [SmallCaption]; it prints as the figure caption)",
+       "constraints": [
+        "three aligned horizontal timelines on ONE shared linear scale, 0 to 180 minutes after 1 p.m.; no omitted intervals, no compressed scale, no false alignment",
+        "row 1 (12-minute clock): a dot and label at every multiple of 12 from 0 to 180: 0, 12, 24, 36, 48, 60, 72, 84, 96, 108, 120, 132, 144, 156, 168, 180 (16 dots)",
+        "row 2 (15-minute clock): 0, 15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165, 180 (13 dots)",
+        "row 3 (18-minute clock): 0, 18, 36, 54, 72, 90, 108, 126, 144, 162, 180 (11 dots)",
+        "rows labelled by their ringing intervals (12 minutes, 15 minutes, 18 minutes); a small alarm-clock icon at the left of each row as row identifier, faces showing 1 o'clock",
+        "vertical guides at 0 (shared start) and 180 (first shared return), labelled in words as well as colour",
+        "the learner should see pairs matching earlier (60 and 120 for 12 & 15; 36, 72, 108, 144 for 12 & 18; 90 for 15 & 18) but all three first together again only at 180: do not highlight pair matches as if they were triple matches",
+        "the figure sits after the question and the 'Follow each row' paragraph; it is a solution figure, so it is not placed beside the question card as a question figure",
+        "ChandRush style only where it does not reduce clarity; teaching colours, contrast and accuracy take priority"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "Time lines '1 p.m. + 3 hours = 4 p.m.' cannot be evaluated by mathcheck: tag it data-math=\"13 + 3 = 16\" only if the builder tags times as 24-h hours; otherwise leave for the math-checker to verify by hand (correct). Verification (not printed as equations): LCM(12, 15, 18) = 180; 60 = 5 × 12 = 4 × 15 but 60 ÷ 18 is not whole."
+    },
+    {
+     "block": "T1.2B",
+     "heading": "Now you try",
+     "questions": [
+      "Two lighthouses flash every 12 minutes and 18 minutes. Both first flash together at 9 p.m. When will they next flash together?"
+     ],
+     "text": [
+      "Check your method",
+      "Multiples of 12: 12, 24, 36",
+      "Multiples of 18: 18, 36",
+      "The first shared wait is 36 minutes. So 9 p.m. + 36 minutes = 9:36 p.m. The answer is a time of day, not merely “36”."
+     ],
+     "equations": [
+      "LCM(12, 18) = 36"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "'LCM(12, 18) = 36' is the data-math form of 'The first shared wait is 36 minutes'; print the manuscript words. '9 p.m. + 36 minutes = 9:36 p.m.' is a time statement (correct), checked by hand."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. The timeline is the hero and is drawn as exact SVG (no image call). The two equation display lines '180 ÷ 60 = 3 hours' and '1 p.m. + 3 hours = 4 p.m.' print as written (units included). The lighthouse 'Check your method' sits after its question and is separable. Do not draw lighthouses with a solution timeline."
   },
   {
    "page": "P039",
@@ -8788,7 +8980,70 @@
     "folio": "moonclock --t 0.364 bottom-centre",
     "varies": "jali stage + jali-band + nameplate, vs P005's cinema stage + deco-frame + lightstring",
     "style": "A3 'Lantern Street': same palette, materials and painterly light as the location plates (S04-B01, S03-B01)."
-   }
+   },
+   "category": "worked-example"
+  },
+  {
+   "page": "P040",
+   "category": "practice-set",
+   "pattern": "free composition; four equal question cards (a)–(d) + separable answer strip",
+   "theme": "B1 Ledger Plate, projector-kit bench border family",
+   "title": "",
+   "purpose": "teaching: Practice 1B opener and question 1 (list the first 10 multiples and find the LCM of four pairs), with its Check your method.",
+   "beats": [
+    "Teaching block T1.2B Practice 1B",
+    "Teaching block T1.2B Practice 1B 1 List multiples and find the LCM"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.2B",
+     "heading": "Practice 1B",
+     "text": [
+      "Before calculating, decide whether you need a shared multiple or a shared factor. “First together” and “equal groups” ask different questions."
+     ],
+     "questions": [],
+     "equations": [],
+     "diagrams": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T1.2B",
+     "heading": "1 List multiples and find the LCM",
+     "questions": [
+      "Write the first 10 multiples of each number in each pair. Then find the LCM.",
+      "(a) 3 and 7 (b) 9 and 12 (c) 8 and 64 (d) 35 and 14"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Multiples of 3: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
+      "Multiples of 7: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70.",
+      "For 3 and 7, the first common multiple is 21.",
+      "(b) Multiples of 9: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90.",
+      "Multiples of 12: 12, 24, 36, 48, 60, 72, 84, 96, 108, 120.",
+      "For 9 and 12, the first common multiple is 36.",
+      "(c) Multiples of 8: 8, 16, 24, 32, 40, 48, 56, 64, 72, 80.",
+      "Multiples of 64: 64, 128, 192, 256, 320, 384, 448, 512, 576, 640.",
+      "The first common multiple is 64: 64 = 8 × 8, so it is already in both lists.",
+      "(d) Multiples of 35: 35, 70, 105, 140, 175, 210, 245, 280, 315, 350.",
+      "Multiples of 14: 14, 28, 42, 56, 70, 84, 98, 112, 126, 140.",
+      "For 35 and 14, the first common multiple is 70."
+     ],
+     "equations": [
+      "64 = 8 × 8",
+      "LCM(3, 7) = 21",
+      "LCM(9, 12) = 36",
+      "LCM(8, 64) = 64",
+      "LCM(35, 14) = 70"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "The four LCM(…) forms are data-math tags for the sentences 'the first common multiple is …'; print the manuscript words. The eight multiples lists are verified as lists (first 10 multiples, all correct)."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Practice set: the intro line and question 1 first, the four parts (a)–(d) as equal cards, then 'Check your method' as a separable answer strip/flap after all four questions (answers never beside the question before it is read). Questions 2–7 of Practice 1B continue on P041–P042. Colour key: deep teal on each first common multiple."
   },
   {
    "page": "P043",
