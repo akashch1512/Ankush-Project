@@ -7401,11 +7401,11 @@
       "kind": "zoom",
       "of": "P031-2",
       "focus": [
-       0.7,
-       0.42
+       0.65,
+       0.5
       ],
-      "z": 1.4,
-      "note": "Vihaan's face and hovering finger beside the timing rows, Navya beside him; Ahana's pointing arm cropped out at the left edge. Accepted deviation: Vihaan's pose and gaze carry over from P031-2 (painted there already turning to the group), so no new image"
+      "z": 1.25,
+      "note": "Vihaan and Navya, hovering finger beside the strip rows; the upper 25% of the crop is empty wall for the balloon; accepted deviation: Vihaan's pose carries over from P031-2; about 174 ppi"
      },
      "characters": [
       {
@@ -7454,40 +7454,50 @@
    "spot_art": [],
    "notes": "Scene CH01 05C (heading non-printing). Continuity from P030: both catches back at rest, start card 6, bird at its start mark; the blank cream sheet under Navya's hands is the same working strip on which the lists are written on P033. No 12 is shown or highlighted anywhere (plate strip's printed 1-16 only); Vihaan's finger never touches a number. The cycles stay 4 and 6. Reading order is set by the full-height vertical gutter at x 324-332: left column (P031-1), then the right column top to bottom; keep the horizontal gutter in the right column only. Raster: P031-1 1024x1536 at 300x596 pt is 185-245 ppi; P031-2 crop 1536x907 at 508 pt is about 218 ppi; P031-3 zoom z 1.4 is about 155 ppi (story zoom, accepted range). Category dialogue-story: varies from P029 (last dialogue-story) by using a tall portrait column instead of a row grid. Same full-moon night. Lantern Street fixed lamps all OFF (wall sconces, hanging and arch lanterns, distant canopy/stall lights) and the bench task lamp above the bench OFF (plates paint it lit: switch it off in the prompt, change nothing else). Only warm light: Ahana's portable brass lamp (right hand), plus the small blue/gold catch lamps exactly as the state requires. Cool moonlight rims roofs and edges; main arches dark; moonline metallic, unlit. Every character exactly as on their character sheet (attach each visible character's sheet). Ahana, Navya and Vihaan equally tall upright, crowns just below Tara's chest; skin tone, faces, hair and clothes exactly as on the character sheets (warm-brown skin; LESSONS 2026-11-28, supersedes the old fair-skinned note). Tara always calm and wise, never animated or cartoon-surprised. Ahana's portable brass lamp is always in her RIGHT hand. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee, navy scarf with moon clasp, only the two shoulder stripes nearest the neck pale grey. The helper has NO character sheet: broad carved wooden figure in a blue waistcoat, painted eyes, visible wood grain, brass joints, a separate wooden thumb; when in frame attach the accepted helper panel P017-5 (or P030-1) as its look reference. Helper stays out of frame on this page (beside the bench, cart at left). Balloons and captions sit ON the art (never in gutters), boxes off faces, reading order = manuscript order. Gutters 8 pt; all panels inside x 24-840, y 24-620 (page-mark zone x 560-820, y 624-648 clear). Never alter or add plate objects; stage inside the plate as painted. Plate inscriptions stay as painted; any other number is HTML overlay on a blank surface. No lettering painted into new art.",
    "art": {
-    "idea": "Tara lays the problem out like a conductor: two counting patterns, one wrong start. A tall hero portrait of Tara beside the beat strip, then two quick answers from Ahana and Vihaan: the question the next page answers.",
-    "structure": "Grid as planned: tall P031-1 [24,24,300,596]; right column P031-2 [332,24,508,300] over P031-3 [332,332,508,288]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: deep bottle-green ink (#0c2a22 top to #050f0d bottom) with one thin warm amber lift along the bottom edge; a 5 pt pale marble band (#e8dfcb at 40 percent) along the left edge of P031-1 only, with brass corner caps and one small blue and one small gold stud at its foot (decorative, never counted). Keep .pagemark clear.",
+    "idea": "Tara lays the problem out like a conductor: two counting patterns, one wrong start. A tall hero portrait of Tara presenting the beat strip, then Ahana's condition and Vihaan's question: the question the next page answers.",
+    "structure": "Grid unchanged: tall P031-1 [24,24,300,596]; right column P031-2 [332,24,508,300] over P031-3 [332,332,508,288]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: deep bottle-green ink (#0c2a22 top to #050f0d bottom) with one thin amber lift along the bottom edge; a 5 pt pale marble band (#e8dfcb at 40 percent) along the left edge of P031-1 with brass corner caps and one small blue and one small gold stud at its foot (decorative, never beside anything countable). The bottom band stops at x 552; the page mark sits on a ground-coloured plaque.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S03-B01.png (P031-1, P031-2 new panel art on it; P031-3 is a free zoom of P031-2)",
-     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights). The bench task lamp above the timing bench is OFF (the plate shows it lit: switch it off, change nothing else). Ahana's right-hand brass lamp is the key light. Cool moon rim on roofs and edges. Never alter plate objects. Both catch lamps OFF, both catches down, start card as painted (6). Wall and lacquer stay deep blue; the bottle-green ground lives only in gutters and border, so the blue wall pops against it.",
+     "plate": "BagroundGenTask/out/plates/S03-B01.png (P031-1 and P031-2 new on it; P031-3 is a free zoom of P031-2)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says). Bench task lamp OFF. Both catch lamps dark, both catches down, start card 6, strip unfilled, counter dark. Blue wall stays deep; the green ground lives only in gutters and border.",
      "mirror": false,
      "blank": [
-      "no 12 anywhere; the plate's printed 1-16 strip stays as painted and nothing is highlighted",
-      "counter display blank"
+      "no 12 anywhere; the plate's printed 1-16 strip stays as painted, nothing highlighted",
+      "counter display dark"
      ],
-     "crop": "P031-1 portrait, Tara large in right half, strip behind her receding left; P031-2 wide crop of the aisle; P031-3 z 1.4 on Vihaan and Navya. No timing drums, one bird, one platform."
+     "crop": "P031-1 portrait, Tara 58% of frame height; P031-2 wide (Tara 34%); P031-3 zoom of P031-2 z 1.25 focus [0.65, 0.5] (image y 16-84%, x 22-100%), about 174 ppi."
     },
     "panes": {
-     "P031-1": "caption 'Tara shows the children the timing strip...' light matte box (cream #F7F1E3, ink text) at top over the dark blue wall above Tara's head, faces and strip clear",
-     "P031-2": "white balloon 'Both catches need to be up when it starts.' upper-left over the wall, tail to Ahana's mouth",
-     "P031-3": "white balloon 'When do the two opening patterns first meet?' upper-left, tail to Vihaan's mouth",
+     "P031-1": "caption 'Tara shows the children the timing strip. The blue catch opens every four beats. The gold one opens every six. A card tells the bird to start moving at beat six, when only one catch is clear.' .tbox 276 pt wide at the top (191 chars = 5 lines = 108 pt) over the empty upper 30% wall; heads start at 38%",
+     "P031-2": "white balloon 'Both catches need to be up when it starts.' upper-left over the empty wall (210 pt wide, 2 lines, 54 pt), tail to Ahana's mouth from above-right",
+     "P031-3": "white balloon 'When do the two opening patterns first meet?' upper-left (230 pt, 2 lines, 54 pt) over the wall above the strip (image y 16-33%), tail to Vihaan's mouth",
      "reading order": "1 caption, 2 balloon, 3 balloon"
     },
-    "hero": "P031-1: Tara, staff in her right hand, open left hand presenting the beat strip, with the blue and gold catches both down behind her.",
-    "illustrate": "All maths is the plate's own device: blue interval 4, gold interval 6, start card 6, strip unfilled. No printed answer, no highlight, Vihaan's finger never touches a number.",
-    "cast": "Tall-column entry: Tara standing full-height and calm in the aisle (a presenter's pose), Navya and Vihaan low at the lip in the foreground with Ahana's lamp raised at the left edge; then P031-2 Ahana pointing at the gap between the catches, Tez seated on the paving. Different from P030: people first, device behind.",
+    "hero": "P031-1: Tara, staff in her right hand, open left hand presenting the beat strip, both catches down behind the children.",
+    "illustrate": "All maths is the plate's own device: blue interval 4, gold 6, start card 6, strip unfilled. No printed answer, no highlight, Vihaan's finger hovers and never touches a number.",
+    "cast": "Characters by NAME from CharacterPack sheets: Tara (sheet; calm-Tara block), Navya, Vihaan (sheets), Ahana and Tez from the children chart. Entry: tall column, Tara full-height presenting, children low at the lip in front of the strip; P031-2 wide line-up with Ahana pointing. Heights vs Tara: children 0.75, Tez 0.22. Helper not in panel (not needed by the beats).",
     "colour": "Cool bottle-green ground and deep blue wall against one amber lamp pool on the strip; blue (4) and gold (6) catch colours as the only accents. Ground #0c2a22, blue #3b6fd8, gold #f7c684, marble #e8dfcb.",
     "panel_notes": {
-     "P031-1": "grade: cool moonlit night, Ahana's lamp warm on the strip and Tara's raised hand, both catch lamps unlit, bird at start mark, Tara calm and unhurried, low-key rim light on her staff",
-     "P031-2": "grade: medium-wide, same night, gold-warm pool on the bench front and Ahana's pointing hand, both catches down and unlit, strip unfilled, Tez on paving lower left",
-     "P031-3": "zoom of P031-2: Vihaan's thoughtful face lit by the lamp edge, Navya beside him, no number touched"
+     "P031-1": "Tara calm, unhurried; Ahana's lamp warm on the strip and Tara's raised hand; both catch lamps dark; Navya's hands on a BLANK sheet",
+     "P031-2": "wide, gold-warm pool on the bench front and Ahana's pointing hand; Tez seated lower-left; upper 33% empty",
+     "P031-3": "zoom of P031-2: Vihaan's thoughtful face and hovering finger, Navya beside him; balloon over the wall above the strip, strip and faces clear"
     },
     "delights": [
      "The border's blue and gold studs sit in the same left-right order as the catches.",
      "Navya's blank cream sheet under her hands is the very strip the next pages fill.",
-     "One thin moon-rim line runs the length of Tara's staff, matching the brass rail."
+     "One thin moon-rim line runs the length of Tara's staff."
     ],
-    "folio": ".pagemark standard, ring brass, coin bottle-green.",
-    "varies": "vs P030 (indigo-violet, wide+tall) and P029 (petrol): bottle-green ground, one tall portrait column left, people-first entry, marble band on the side not the bottom."
+    "varies": "vs P030 (walnut, device-first wide shots) and P032 (cream teaching): bottle-green ground, one tall portrait column, people-first entry, marble band on the side.",
+    "continuity": "Follows P030 (bench, bird, catches, nothing moves; Tez's 'Long night'). Same bench and lighting. Leads into P032 (multiples); wrong start card 6 stays until P034.",
+    "reserve_rule": "P031-1 191 chars at 276 = 5 lines = 108 pt (+8 margin, +12 clearance: heads from 128 pt = 21%; asked 38%); P031-2 balloon 40 chars at 210 = 2 lines = 54 pt; P031-3 balloon 44 chars at 230 = 2 lines = 54 pt. Wide cameras with the scale rules in the prompts keep every head >= 12 pt from every box.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says).",
+    "needs_new_art": true,
+    "new_art": [
+     "P031-1 (1024x1536)",
+     "P031-2 (1536x1024)"
+    ],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 31</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "folio": "Page mark per pagemark field (coin retired)."
    }
   },
   {
@@ -7578,12 +7588,12 @@
      "crop": "n/a"
     },
     "panes": {
-     "opener": "cream pane with the two questions and 'Let's start by counting in threes'",
-     "multiples of 3": "equation line '1 x 3 = 3; ...' on cream",
-     "two lists": "cream, bold shared numbers 12, 24, 36",
-     "hero band": "after the two lists and before the common-multiples sentence",
-     "Example 8": "light marble question card first, then 'Let's work it through' on the darker cream inset below it",
-     "answer": "Check line last",
+     "opener": ".tbox with the two questions and 'Let's start by counting in threes'",
+     "multiples of 3": ".tbox equation line '1 x 3 = 3; ...'",
+     "two lists": ".tbox, bold shared numbers 12, 24, 36",
+     "hero band": "SVG tapes after the two lists and before the common-multiples sentence",
+     "Example 8": ".tbox question first, then 'Let's work it through' .tbox below it (worked lists after the question; 30 appears only there)",
+     "answer": "Check line .tbox last",
      "reading order": "opener, threes, lists, hero, LCM sentence and zero note, Example 8 question, worked steps, check"
     },
     "hero": "Twin punched tapes: two horizontal brass-edged tapes (ink-black tape with punched holes) running through a small brass reader, drawn painterly in exact SVG.",
@@ -7598,8 +7608,16 @@
      "The gold pin throws a faint warm shadow on the cream under the band; nothing else on the page glows.",
      "The marble border's blue inner edge is slightly darker at the corner nearest the hero, like lacquer catching a lamp."
     ],
-    "folio": ".pagemark standard, ring brass, coin blue lacquer.",
-    "varies": "vs P027 balance, P025 ruler, P023 calculator, P022 pipes, P021 tubes, P019 racks: a horizontal paired punched-tape reader (two tracks with a coincidence pin), blue-lacquer and marble border rather than navy and brass plate."
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P031 (green story page): cream concept page, paired punched tapes and marble/blue-lacquer border; vs P033 walnut story-maths.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Text blocks: the opener (about 560 chars), the two lists (full width), the LCM paragraph, Example 8 question, worked lists and check. The tape band is 756 pt wide x about 120 pt tall and goes between the lists and the 'common multiples' sentence.",
+    "night": "n/a (teaching page; no plate scene).",
+    "needs_new_art": false,
+    "new_art": [],
+    "continuity": "Follows P031 (Vihaan: 'When do the two opening patterns first meet?'): the tapes are the bench's 4-and-6 timing turned into multiples of 3 and 4. P033 returns to the bench with 4 and 6.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 32</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "maths_check": "The hero shows only multiples of 3 and 4 (the page's own lists); it never shows Example 8's 2, 3, 5 lists or the answer 30."
    }
   },
   {
@@ -7627,37 +7645,20 @@
       170
      ],
      "art": {
-      "kind": "zoom",
-      "of": "P033-4",
+      "kind": "plate",
+      "image": "BagroundGenTask/out/plates/S03-B01.png",
       "focus": [
-       0.5,
-       0.78
+       0.45,
+       0.6
       ],
-      "z": 2.2,
-      "note": "the cream working strip on the bench with Vihaan's and Navya's writing hands; the exact lists are an overlay"
+      "z": 1.5,
+      "note": "bench-top marble lip crop; the working slip, pencils and digits are SVG/HTML overlays; no lamp or face in frame"
      },
-     "characters": [
-      {
-       "name": "Vihaan",
-       "position": "hand only, left",
-       "action": "finishing the blue list",
-       "gaze": "-",
-       "expression": "-",
-       "holding": "blue pencil"
-      },
-      {
-       "name": "Navya",
-       "position": "hand only, right",
-       "action": "finishing the gold list",
-       "gaze": "-",
-       "expression": "-",
-       "holding": "gold pencil"
-      }
-     ],
+     "characters": [],
      "overlay_text": [
       {
-       "text": "blue row: 4, 8, 12 / gold row: 6, 12 — placed by beat position so both 12s sit in one column",
-       "on": "the blank cream working strip (HTML/SVG)"
+       "text": "blue row 4, 8, 12 / gold row 6, 12, the two 12s in one column",
+       "on": "SVG cream slip (HTML digits)"
       }
      ],
      "reserve": [
@@ -7779,14 +7780,10 @@
       152
      ],
      "art": {
-      "kind": "zoom",
-      "of": "P033-4",
-      "focus": [
-       0.62,
-       0.4
-      ],
-      "z": 2.0,
-      "note": "Navya's face with both catches beside her; accepted deviation: her pointing pose carries over from P033-4 (no new image)"
+      "kind": "new",
+      "item": "P033-5",
+      "size": "1536x1024",
+      "note": "replaces the old zoom of P033-4 (a zoom cannot hold both Navya's face and the balloon reserve)"
      },
      "characters": [
       {
@@ -7811,7 +7808,7 @@
       {
        "speaker": "Navya",
        "text": "That is the first time they open together.",
-       "where": "left",
+       "where": "upper-left over the empty wall",
        "tail_to": "Navya's mouth"
       }
      ]
@@ -7864,36 +7861,50 @@
    "spot_art": [],
    "notes": "Page label on the border: CHAPTER 01 - NUMBERS - PG 033 (LESSONS 2026-11-25). Reading order: teaching block 1 (question before its 'Check your thinking'), teaching block 2 ('Now you try' question before 'Check your method'), then story panels P033-3, -4, -5. Teaching text sits on calm light paper (no busy background); story panels carry their balloons on the art. The beat-list overlay must align both 12s in one column (Navya's finger). Do not change the cycles to twelve. Same full-moon night. Main lantern arches dark, moonline unlit, fixed warm work lamps lit; Ahana carries the portable brass work lamp (right hand). Ahana, Navya and Vihaan are equally tall upright, crowns just below Tara's chest. Skin tone, faces, hair and clothes exactly as on the character sheets (warm-brown skin; LESSONS 2026-11-28, supersedes the old fair-skinned note). Every character exactly as on their character sheet (attach each visible character's sheet); Tara always calm and wise, never animated. Tez per TEZ CHARACTER SHEET.png: substantial four-pawed cub, crown just below a standing child's knee; navy scarf with moon clasp; only the two shoulder stripes nearest the neck on each flank are pale grey, other markings blue. Continuity: P032 is the 1.2 Multiples teaching opener; P034 next: they set the start card to 12, Tara starts the counter, both catches rise at beat 12, bird bows, Tez bows back. Here the start card is still 6, the bird stationary, catches down, counter blank. Helper nearby but out of frame (no character sheet).",
    "art": {
-    "idea": "CATEGORY MODEL: story-maths = two voices on one page. The left column is the lesson on calm cream cards (the bench's marble top), the right column is the story at the same bench: Vihaan and Navya write the very lists the lesson asks about. The page's colour code is the bench's catches: blue = 4, gold = 6.",
-    "structure": "Two columns, 10pt gutter. LEFT [24,24,406,600]: two cream cards (#F7F1E3, ink text, 14/18) with brass pinstripe top edge, brass corner studs, 12pt radius 0. Card A (24,24,406,~292): 'Think about the product' question (subhead 17pt Source Sans 3 Semibold teal) first, then 'Check your thinking' answer on a slightly darker cream inset below it, with 4 x 6 = 24 shown with a terracotta/second-role highlight on the 24. Card B (24,~326,406,~298): 'Now you try' question, then 'Check your method' answer: the three multiple lists, then the closing sentence. RIGHT story column [440,24,400,600] as planned: P033-3, P033-4, P033-5 stacked, gutters 8pt, panels sitting directly on the page ground. Page ground: deep warm walnut-navy (#1b1722 to #2a2030), a faint amber bench-lamp glow at the right column top; brass rail hairline separating the columns (the bench rail). Reading order: Card A question, Card A answer, Card B question, Card B answer, then P033-3 caption, P033-4 balloon, P033-5 balloon.",
+    "idea": "Story-maths: two voices on one page. The left column is the lesson on calm cream .tbox cards, the right column the story at the same bench, where Vihaan and Navya write the very lists the lesson asks about. The catches' colours carry the code: blue = 4, gold = 6.",
+    "structure": "Two columns, 10 pt gutter. LEFT [24,24,406,600]: two .tbox cards stacked. Card A (about 24,24,406,292): 'Think about the product' question first, then 'Check your thinking' answer .tbox directly after it (4 x 6 = 24 with the 24 in terracotta; 24 / 4 = 6 and 24 / 6 = 4; the 12 sentence). Card B (24,about 326,406,about 298): 'Now you try' question .tbox, then 'Check your method' answer .tbox: the three lists then the sentence; drawn beat axis only after the lists. RIGHT story column [440,24,400,600]: P033-3 [440,24,400,170], P033-4 [440,202,400,262], P033-5 [440,472,400,152], gutters 8 pt. Ground deep walnut-navy (#1b1722 to #2a2030), faint amber glow top-right; a brass rail hairline between the columns, ending at y 612. Page-mark plaque bottom right.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S03-B01.png",
-     "grade": "night, warm lamp, cool shadow; only used in the story panels as planned; maths cards sit on plain cream, no scenery behind text",
+     "plate": "BagroundGenTask/out/plates/S03-B01.png (P033-3 free plate crop; P033-4 and P033-5 new on it)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says). Both catches down, lamps dark, start card 6 throughout, bird at start mark.",
      "mirror": false,
-     "blank": [],
-     "crop": "P033-3 zoom of P033-4 focus [0.5,0.78] z2.2; P033-5 zoom focus [0.62,0.4] z2.0"
+     "blank": [
+      "painted slip in P033-4/P033-5 has blank ruled rows, no digits"
+     ],
+     "crop": "P033-3: raw plate crop of the bench-top marble lip and rail, focus [0.45, 0.6] z 1.5 (about 184 ppi), no lamp or faces in frame; the cream working slip is an SVG laid on the marble (paper edge, fold shadow, two ruled rows, a blue and a gold pencil lying beside it); the digits 4, 8, 12 / 6, 12 are HTML in Source Serif at about 18 pt, the two 12s in one column."
     },
     "panes": {
-     "questions": "cream card with a brass top rule; question text is the first element of each card",
-     "answers": "slightly deeper cream inset (#EFE6D0) with a left brass rule, after the question inside the same card",
-     "captions": "P033-3 caption: light matte box top-left over the bench (~220x44pt)",
-     "bubbles": "white balloons on the art: P033-4 'Twelve is on both lists.' upper-right over the wall above the bench, tail to Navya's mouth, clear of faces; P033-5 'That is the first time they open together.' left on the dark wall, tail to Navya's mouth"
+     "Card A": "question .tbox then answer .tbox",
+     "Card B": "question .tbox then answer .tbox then axis figure",
+     "P033-3": "caption 'Vihaan writes the blue opening beats: 4, 8, 12. Navya writes the gold ones: 6, 12.' .tbox (82 chars at 380 = 2 lines = 54 pt) at the top-left over the empty upper part of the crop, off the slip",
+     "P033-4": "white balloon 'Twelve is on both lists.' upper-right over the empty upper wall (23 chars at 170 = 1 line = 36 pt), tail to Navya's mouth",
+     "P033-5": "white balloon 'That is the first time they open together.' upper-left over the empty wall (44 chars at 230 = 2 lines = 54 pt), tail to Navya's mouth from the left",
+     "reading order": "Card A question, Card A answer, Card B question, Card B answer, P033-3 caption, P033-4 balloon, P033-5 balloon"
     },
-    "hero": "The paired lists on the working strip in P033-3/P033-4 (blue row 4, 8, 12 over gold row 6, 12 with the 12s aligned) and Navya's finger at the shared twelve.",
+    "hero": "P033-3: the cream working slip on the marble with the aligned lists, the two 12s in one column (blue row 4, 8, 12 over gold row 6, 12), then Navya's finger at the shared twelve in P033-4.",
     "illustrate": {
-     "figure1": "Card B answer: drawn beat strip under the three written lists, an HTML/SVG axis 4 to 36 with equal ticks per beat; rows 4, 6, 9 with filled dots exactly at their multiples (4: 4,8,12,16,20,24,28,32,36; 6: 6,12,18,24,30,36; 9: 9,18,27,36); blue dots for 4, gold for 6, terracotta for 9; only the 36 column is highlighted by a thin gold vertical bar. The figure comes after the lists, and only in the answer inset, never next to the question.",
-     "figure2": "P033-3 overlay: blue row 4, 8, 12 and gold row 6, 12 on the blank cream strip, both 12s in one column, hand-written look not allowed (use Source Serif digits), text sizes ~16pt",
-     "figure3": "Card A answer: simple 4 x 6 = 24 with 24 / 4 = 6 and 24 / 6 = 4 as typeset lines, then the sentence about 12; no extra drawn items"
+     "figure1": "Card B answer, after the three lists: SVG beat axis 0 to 36, equal ticks per beat; rows for 4, 6, 9 with filled dots exactly at their multiples (4: 4,8,12,16,20,24,28,32,36; 6: 6,12,18,24,30,36; 9: 9,18,27,36); blue dots for 4, gold for 6, terracotta for 9; only the 36 column marked by a thin gold bar. Never beside the question.",
+     "figure2": "P033-3 slip: blue row 4, 8, 12 and gold row 6, 12 in HTML digits on the SVG slip.",
+     "figure3": "Card A answer: typeset 4 x 6 = 24 with 24 / 4 = 6 and 24 / 6 = 4, no extra drawn items."
     },
-    "cast": "Story column only: Vihaan and Navya at the bench writing, Ahana holding the lamp, Tara at the counter end, as in the plan; Navya's face and both catches are the page's close crop. The lesson column has no characters, so the divide between lesson and story is clear.",
-    "colour": "blue (4) against gold (6), terracotta (9): the catches' colours, used only where the numbers are; cream cards against walnut-navy ground.",
+    "cast": "Story column: Navya, Vihaan, Tara (sheets), Ahana and Tez from the children chart (P033-4); Navya alone (P033-5). Heights vs Tara: children 0.75, Tez 0.22. Wooden Carrying Helper and cart out of frame. P033-3 has no figures (slip and marble), so the story column opens on the maths and then widens to people. Lesson column has no characters.",
+    "colour": "Blue (4) against gold (6), terracotta (9): the catches' colours used only where the numbers are; cream cards against walnut-navy.",
     "delights": [
-     "the border rail between the columns has a small blue catch stud on top and a gold one on the bottom: the two catches from the bench",
-     "in P033-5 both catches glow lit, blue and gold, as planned art, with the gold lamp bloom reaching the card edge",
-     "the carved bird silhouette sits on the page ground's top-right corner as a tiny brass emblem (not near the maths)"
+     "The rail between the columns carries a small blue catch stud near the top and a gold one near the bottom.",
+     "In P033-3 a blue pencil and a gold pencil lie beside the slip, tips pointing at the two 12s.",
+     "The marble in P033-3 carries a faint warm lamp reflection, as if Ahana's lamp is just off frame."
     ],
-    "folio": "brass-coin folio, moon 33/108; label `CHAPTER 01 - NUMBERS - PG 033` in small tracked caps, brass on the lower border rail, left of the folio coin",
-    "varies": "only page with cream maths cards plus a story column; ground is warm walnut, not blue or aubergine."
+    "folio": "Page mark per pagemark field.",
+    "varies": "Only page with cream lesson cards beside a story column; walnut ground, not blue, green or aubergine; P032 is cream and P034 near-black.",
+    "continuity": "Follows P032 (LCM) and P031 (wrong start 6): same bench, card still 6, bird at start mark. Next P034 sets the card to 12.",
+    "reserve_rule": "Cards: text first (lines = ceil(chars x 6.6 / 386), height = lines x 18 + 18). P033-3 caption 54 pt over the crop's upper area; P033-4 balloon 36 pt in the upper 30% wall; P033-5 balloon 54 pt in the upper-left 50% x 45% wall. Heads >= 12 pt from every box (Tara 34% rule in the P033-4 prompt).",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says).",
+    "needs_new_art": true,
+    "new_art": [
+     "P033-4 (1536x1024) - old approved art (2026-11-26) must be reset",
+     "P033-5 (1536x1024)"
+    ],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 33</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
    }
   },
   {
@@ -8208,7 +8219,7 @@
        "kind": "new",
        "item": "P034-5",
        "size": "1024x1024",
-       "note": "only if the overlay looks pasted: one Batch edit of P028-4 lighting RHYTHM white, changing nothing else"
+       "note": "only if the glow overlay looks pasted: one Batch edit of P028-4 (lighting RHYTHM white, nothing else); not queued"
       }
      },
      "background": {
@@ -8250,26 +8261,26 @@
     "idea": "The payoff. A start card is set, a hand presses the counter, and at the twelfth beat both catches rise together so the bird glides to its stop and bows; Tez bows back, and a second light wakes on the cube-end board. Stillness, then one clean motion in two stacked frames.",
     "structure": "Grid as planned: P034-1 [24,24,410,348] left; stacked pair P034-2 [442,24,398,170] over P034-3 [442,202,398,170]; below, P034-4 [24,380,560,240] beside small P034-5 [592,380,248,240]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: near-black ink (#07080f top to #030308 bottom) so every lit element glows, with a thin brass-gold lift along the bottom edge. Border motif: a 5 pt brass rail along the top edge of the pair P034-2/P034-3 only, with two small studs, one blue one gold, joined by a hairline (they have met). Keep .pagemark clear.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S03-D01.png (P034-1, P034-4 new on it), S03-D01 and S03-D02 raw crops (P034-2, P034-3), P028-4 reuse (P034-5)",
-     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights). The bench task lamp above the timing bench is OFF (the plate shows it lit: switch it off, change nothing else). Ahana's right-hand brass lamp is the key light. Cool moon rim on roofs and edges. Never alter plate objects. P034-1 and P034-4: both catches as the state requires (down in -1; raised in -4), catch lamps unlit in -1, lit in -2/-3/-4. P034-2 and P034-3 use the same crop that excludes the plate's lit bench lamp; their warm marble reads as Ahana's lamp off frame. P034-5: cold night paving, LIFT and RHYTHM white, other lights dark, arches dark.",
+     "plate": "BagroundGenTask/out/plates/S03-B01.png (P034-1 new); S03-D02 (P034-4 new); S03-D01 and S03-D02 raw crops (P034-2, P034-3); P028-4 reuse (P034-5)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says). P034-1 catches down, lamps dark, card 12, counter dark; P034-2/-3 catches up, both catch lamps on; P034-4 as S03-D02; P034-5 cold night, LIFT and RHYTHM white.",
      "mirror": false,
      "blank": [
-      "no cycle of twelve; cycles stay 4 and 6",
-      "P034-1 counter blank; 12 appears only on the plate's own card and counter as the manuscript reveals"
+      "cycles stay 4 and 6",
+      "12 only on the card/counter as the beat says"
      ],
-     "crop": "P034-1 left two-thirds, aisle low; P034-2 and P034-3 identical crop, tight on bird, platform and catches; P034-4 wide low with Tez large; P034-5 board with RHYTHM glow."
+     "crop": "P034-1 wide, essential action in x 12-88%; P034-2 and P034-3 identical crop (lit bench lamp out of frame); P034-4 wide low, essential content 20-80% of height; P034-5 board with an HTML/CSS glow on RHYTHM."
     },
     "panes": {
-     "P034-1": "caption 'They set the start card to twelve...' light matte box upper-left over the blue wall, card, counter, bird and faces clear",
-     "P034-2": "caption 'At beat twelve, both catches rise.' lower-right over the cream bench front",
-     "P034-3": "caption 'The bird's little platform slides forward and stops. The bird bows.' lower-left over the bench front",
-     "P034-4": "caption 'Tez bows back.' small matte box upper-left over the wall above Ahana",
-     "P034-5": "caption 'RHYTHM lights up beside LIFT.' bottom over the paving, labels clear",
-     "reading order": "1 caption, 2 caption, 3 caption, 4 caption, 5 caption"
+     "P034-1": "caption 'They set the start card to twelve. The bird is still at its mark. Tara starts the counter.' .tbox upper-left, 380 pt (90 chars = 2 lines = 54 pt) over the empty upper 26% wall",
+     "P034-2": ".tbox 'At beat twelve, both catches rise.' (34 chars) at the lower-right 30% of the bench front, width <= 118 pt (2 lines = 54 pt), off the card 12, counter 12 and both catches",
+     "P034-3": ".tbox 'The bird's little platform slides forward and stops. The bird bows.' (66 chars) lower-left, width <= 190 pt (3 lines = 72 pt), off the bird, catches and counter",
+     "P034-4": ".tbox 'Tez bows back.' upper-left (14 chars, 1 line, 120 pt wide, 36 pt) over the empty wall, above Ahana",
+     "P034-5": ".tbox 'RHYTHM lights up beside LIFT.' (29 chars at 220 = 2 lines = 54 pt) at the bottom over the paving, labels clear",
+     "reading order": "1, 2, 3, 4, 5 captions"
     },
     "hero": "P034-3: the white carved bird bowed at its end stop between two raised glowing catches, blue and gold.",
     "illustrate": "State comes from the plates exactly: card 12 and counter 12 as painted, both catches raised in -2/-3, platform at the end stop in -3, cycle plates 4 and 6 unchanged. No drums, no second bird, no motion lines.",
-    "cast": "Mixed: Tara frozen at the counter press, Navya's hand lifting from the card in -1; then device-only stills; then a low Tez entry in -4, forelegs flexed in a bow, face to the bird, the group small behind him; -5 empty street, no people. Different from P033 (hands only) and P035 (aisle line-up).",
+    "cast": "Characters by NAME from sheets: Tara, Navya, Vihaan, Tez, Ahana (P034-1 from sheets/chart: Tara, Navya, Vihaan sheets; Ahana, Tez chart; P034-4: Tez, Tara, Ahana sheets; Vihaan, Navya chart). Heights vs Tara: children 0.75, Tez 0.22. P034-2/-3/-5 have no people. Entry: P034-1 group in the aisle, Tara pressing the counter; P034-4 low camera with Tez bowing; helper out of frame.",
     "colour": "Warm against cold: near-black ground, cool blue wall, then two gold-white lamps and a brass lift. Gold #f7c684 and blue #3b6fd8 in the catch lamps, board whites #e8f1ff.",
     "panel_notes": {
      "P034-1": "grade: dim moonlit, Ahana's lamp as only warm key on card slot and counter, both catches down, both catch lamps off, counter display blank, bird at start, Tara's finger at the press, eyes on the bird",
@@ -8283,8 +8294,19 @@
      "The border studs, blue and gold, are joined by a hairline: the two patterns have met.",
      "In -4 the bird's beak and Tez's nose catch the same warm highlight."
     ],
-    "folio": ".pagemark standard, ring brass, coin ink-black.",
-    "varies": "vs P030 (indigo-violet, device-first) and P033 (walnut, text columns): near-black stage with gold payoff, stacked identical pair at right, Tez-low wide panel and an empty-street insert."
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P030 (indigo-violet, device-first) and P033 (walnut, text columns): near-black stage with gold payoff, stacked identical pair at right, Tez-low wide panel and an empty-street insert.",
+    "reserve_rule": "P034-1 90 chars at 380 = 2 lines = 54 pt (upper 26% empty); P034-4 caption 36 pt (upper-left 40% x 22% empty); plate-crop captions as stated, never covering evidence (12 card, counter, catches, bird). Wide-angle scale rules keep every head >= 12 pt from every box.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says).",
+    "needs_new_art": true,
+    "new_art": [
+     "P034-1 (1536x1024)",
+     "P034-4 (1536x1024)"
+    ],
+    "continuity": "Follows P033 (12 on both lists; card 6, catches down). Sets the card to 12; both catches rise at beat 12; the bird bows; Tez bows back; RHYTHM joins LIFT. Next P035 starts Sequence 06 at the projector-kit bench.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 34</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "ppi_note": "P034-2/-3 plate crops are about 185 ppi."
    }
   },
   {
@@ -8411,14 +8433,10 @@
       258
      ],
      "art": {
-      "kind": "zoom",
-      "of": "P035-1",
-      "focus": [
-       0.56,
-       0.42
-      ],
-      "z": 1.4,
-      "note": "Tara with both stock boxes and their labels; her open hands towards the stocks carry over from P035-1 (accepted deviation: the palm turning to the crews is not repainted). About 146 ppi (story zoom, accepted range)"
+      "kind": "new",
+      "item": "P035-2",
+      "size": "1536x1024",
+      "note": "replaces the old zoom of P035-1 (the stock boxes would sit under the caption in a zoom)"
      },
      "characters": [
       {
@@ -8574,24 +8592,24 @@
     "idea": "A new job at the same bench: two open stock boxes of glass and brass, an empty padded kit box between them, and Ahana asking the question the next lesson answers. A packed stock-room, not a bench of numbers.",
     "structure": "Grid as planned: left column P035-1 [24,24,540,330] over P035-2 [24,362,540,258]; right tall P035-3 [572,24,268,596]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: deep garnet-oxblood ink (#2b0e16 top to #0b0508 bottom) with a faint warm brass bloom at the lower left. Border motif: indigo stock-box straps, a 6 pt indigo (#1b2a6b) band with a 1 pt brass edge across the bottom of the left column and up the left of P035-3, a small blue glass disc stud and a brass ring stud at the strap end (decorative, never counted). Keep .pagemark clear.",
     "scene": {
-     "plate": "BagroundGenTask/out/plates/S04-B01.png (P035-1, P035-3 new on it; P035-2 is a free zoom of P035-1)",
-     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights). The bench task lamp above the timing bench is OFF (the plate shows it lit: switch it off, change nothing else). Ahana's right-hand brass lamp is the key light. Cool moon rim on roofs and edges. Never alter plate objects. Task lamp above the kit bench OFF too. The blue wall stays deep; the garnet ground lives in the gutters and border only.",
+     "plate": "BagroundGenTask/out/plates/S04-B01.png (P035-1, P035-2, P035-3 new on it)",
+     "grade": "night; Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says). Blue wall deep; garnet ground only in gutters and border. Kit box at the right end of the bench in P035-1 and P035-2 (as the plate); between the stocks only in P035-3 (as S04-D02).",
      "mirror": false,
      "blank": [
       "no kit counts, no finished head, no recipe; sample board blank",
-      "labels 45 BLUE GLASS LENSES and 75 BRASS RINGS stay as the plate's own paint, readable"
+      "plate brass plates 45 BLUE GLASS LENSES and 75 BRASS RINGS stay as painted"
      ],
-     "crop": "P035-1 medium pulled back half a step and lower; P035-2 zoom z 1.5 on Tara and the stocks; P035-3 portrait closer and slightly high on the empty kit box between the two stocks."
+     "crop": "P035-1 wide, upper 34% empty; P035-2 medium-wide low, upper 44% empty, essential content 16-84% of height; P035-3 portrait slightly high, upper 36% empty."
     },
     "panes": {
-     "P035-1": "caption 'The helper opens two boxes...' light matte box upper-right over the blue wall beside the dark lamp, labels and faces clear",
-     "P035-2": "caption 'There are 45 blue lenses and 75 brass rings...' light matte box upper-left over the wall; white balloon 'We want as many crews working at once as possible.' upper-right, tail to Tara's mouth",
-     "P035-3": "caption 'Ahana places an empty padded kit box between the stocks.' small matte box at top over the wall; white balloon 'What is the greatest number of identical kits we can make, with nothing left over? And what goes into each one?' below it, tail to Ahana's mouth",
+     "P035-1": "caption 'The helper opens two boxes. One holds blue glass lenses, the other brass rings. The crews need both to build the projector heads for the arches. Tara wants each crew to have an identical kit.' .tbox top-left over the empty wall (about 196 chars at 500 = 3 lines = 72 pt)",
+     "P035-2": "caption 'There are 45 blue lenses and 75 brass rings. They must use every piece and give every crew the same number of lenses and the same number of rings.' .tbox top-left (143 chars at 300 = 3 lines = 72 pt) over the empty wall, then a white balloon 'We want as many crews working at once as possible.' top-right (50 chars at 200 = 2 lines = 54 pt), tail to Tara's mouth",
+     "P035-3": "caption 'Ahana places an empty padded kit box between the stocks.' .tbox at the top (57 chars at 240 = 2 lines = 54 pt), then white balloon 'What is the greatest number of identical kits we can make, with nothing left over? And what goes into each one?' beneath it (112 chars at 240 = 4 lines = 90 pt), tail to Ahana's mouth; all in the upper 36% wall",
      "reading order": "1 caption, 2 caption, 2 balloon, 3 caption, 3 balloon"
     },
     "hero": "P035-3: Ahana, lamp held clear, with the empty padded kit box on the bench edge and the two stock boxes glowing behind.",
     "illustrate": "Only plate paint: stock labels 45 and 75, open boxes, empty padded kit box, blank sample board. No numerals added, no packs counted, nothing solved.",
-    "cast": "Group at an open shelf-room: the helper's wooden hand on the lens lid far left, Vihaan and Ahana at the lip reading the labels, Tara beside the ring box with open hands, Navya right with the blank sheet, Tez low and out of the way; then Ahana large in a tall close-up. Different from P034's Tez-low bow: this entry is the helper opening the boxes.",
+    "cast": "Characters by NAME: the Wooden Carrying Helper (helpers chart, 0.89 of Tara), Vihaan, Navya, Tez (children chart), Ahana and Tara (sheets). Tara's staff leaned on the wall (manuscript), calm-Tara block. Entry: the helper's lens-box lid opens the sequence (P034's was Tez-low); P035-2 is Tara alone at the right; P035-3 Ahana large, Vihaan and Navya small behind.",
     "colour": "Glass blue against brass: garnet ground, deep blue wall, lens-blue and brass-ring gold glowing in the boxes, Ahana's lamp the single warm key. Garnet #2b0e16, indigo #1b2a6b, lens blue #5b8de8, brass #d6a64e.",
     "panel_notes": {
      "P035-1": "grade: dim, Ahana's lamp as key light on the two labels, boxes open and contents catching light, blue lenses cool, brass rings warm, helper calm and patient, Tara's hands open, staff against the wall",
@@ -8603,8 +8621,19 @@
      "A single lens in the open box catches the lamp and throws one small blue star on the blue wall.",
      "The empty padded box is the only dark space in the warm frame, so the eye lands there."
     ],
-    "folio": ".pagemark standard, ring brass, coin indigo.",
-    "varies": "vs P034 (near-black ground, stacked pair) and P033/P030: garnet ground, indigo strap border, wide+zoom left over a tall portrait right, helper-opens-boxes entry."
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P034 (near-black ground, stacked pair) and P033/P030: garnet ground, indigo strap border, wide+zoom left over a tall portrait right, helper-opens-boxes entry.",
+    "reserve_rule": "P035-1 about 196 chars at 500 = 3 lines = 72 pt in the upper 34% (heads from 58%); P035-2 two boxes 72 + 54 pt side by side in the upper 44%; P035-3 54 + 90 pt stacked (+8 gap) in the upper 36% = 215 pt of 596. Scale rules in the prompts keep every head >= 12 pt from every box.",
+    "night": "Lantern Street fixed lamps OFF (sconces, bench and street task lamps, arch and hanging lanterns, distant canopy lights; the bench task lamp is painted lit in the plate, so prompts switch it off). Warm light only from Ahana's brass lamp (and the catch lamps as each beat says).",
+    "needs_new_art": true,
+    "new_art": [
+     "P035-1 (1536x1024)",
+     "P035-2 (1536x1024)",
+     "P035-3 (1024x1536)"
+    ],
+    "continuity": "Follows P034 (RHYTHM beside LIFT). New job at the right-wall bench centre: stock labels 45 and 75; the question leads into P036 onward (factors) and P039 (packs).",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 35</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
    }
   },
   {
@@ -8652,7 +8681,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Heading 'Factors' is a MathSubsection heading (the Teaching block label and SourceLocator do not print). Prose-led concept page: keep the two factor-pair equations as display lines with = aligned. Colour key: deep teal tracks the common factors and the HCF 12."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Heading 'Factors' is a MathSubsection heading (the Teaching block label and SourceLocator do not print). Prose-led concept page: keep the two factor-pair equations as display lines with = aligned. Colour key: deep teal tracks the common factors and the HCF 12.",
+   "art": {
+    "idea": "Every factor has a partner, and the pairs close like the halves of a kit box. Factor pairs of 36 and 24 are drawn as brass wire bridges over a number rail, with 6 standing alone under the apex of 36; the two lists then meet in a gold lens-disc at 12.",
+    "structure": "Single reading field #F7F1E3, text first. Concept column: heading 'Factors' (Source Sans 3 Semibold 19), paragraph, the 36 pair line as a display equation, 5-does-not-divide paragraph, the 24 pair line, the compare paragraph. Figure band (full text width, about 190 pt tall) sits after the 'complete list' sentences for 36 and 24 and before 'Now compare'.",
+    "border": {
+     "band": "The padded kit box seen from inside: a 15 pt indigo velvet band (#1b2a6b to #101a45) with quilted diamond stitching (0.4 pt, warm grey), brass piping 1 pt on both edges, brass kit-box corner caps (S04-D01).",
+     "studs": "one blue glass lens disc stud top-left and one brass ring stud top-right (decorative, away from any figure)",
+     "entry": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge).",
+     "bottom": "the bottom band stops at x 552; the page mark sits on a cream plaque"
+    },
+    "scene": {
+     "plate": "none (teaching page); border materials sampled from S04-B01 / S04-D01 (velvet, brass, lens and ring)",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "Factors": ".tbox concept text, pair lines as display equations in .tbox",
+     "figure": "SVG band after the lists' sentences",
+     "reading order": "heading text, 36 pairs, 36 list, 24 pairs, 24 list, figure, compare paragraph with HCF"
+    },
+    "hero": "SVG factor bridges: a brass rail with equally spaced number tags. Row for 36: tags 1, 2, 3, 4, 6, 9, 12, 18, 36 with brass wire arches joining 1-36, 2-18, 3-12, 4-9 and 6 alone at the centre under the last arch's apex (a small ring marks 'meeting'). Row for 24: tags 1, 2, 3, 4, 6, 8, 12, 24 with arches 1-24, 2-12, 3-8, 4-6. Below, the two lists as tags with the common factors 1, 2, 3, 4, 6, 12 in deep teal and 12 sealed with a gold lens-disc (HCF).",
+    "illustrate": "Only numbers printed in the text appear; tags equal-spaced (not to numeric scale); arches painterly brass wire with a highlight; teal #1F6F6B for the common factors; terracotta is not used on this page.",
+    "cast": "None (no manuscript quote on the page).",
+    "colour": "Indigo velvet and brass on warm cream; teal tracks the common factors; gold lens-disc for the HCF.",
+    "delights": [
+     "Each arch has a tiny brass rivet at both feet, like the stock rail's clasps",
+     "The gold HCF disc is a blue lens ringed in brass with a small star reflection",
+     "The border's velvet stitching changes diamond size slightly at the corner nearest the figure"
+    ],
+    "varies": "vs P035 (garnet story): light page; vs P037 (marble band and lens-trio Venn) and P039 (royal-blue lacquer): indigo velvet border, arch-bridge figure.",
+    "continuity": "After P035's stock question; the factor method for the next page's HCF examples.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Figure band 190 pt tall; keep >= 12 pt clear of every .tbox.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 36</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P037",
@@ -8730,7 +8799,48 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Three question→method units in manuscript order. Factor lists are lists, not equations (verified: 12 → 1, 2, 3, 4, 6, 12; 15 → 1, 3, 5, 15; 36 → 1, 2, 3, 4, 6, 9, 12, 18, 36; 117 → 1, 3, 9, 13, 39, 117). Colour key: deep teal traces the HCF (3, then 9). Vary from P039 (same category, worked-example) on grid, ground tint, border motif and hero position."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Three question→method units in manuscript order. Factor lists are lists, not equations (verified: 12 → 1, 2, 3, 4, 6, 12; 15 → 1, 3, 5, 15; 36 → 1, 2, 3, 4, 6, 9, 12, 18, 36; 117 → 1, 3, 9, 13, 39, 117). Colour key: deep teal traces the HCF (3, then 9). Vary from P039 (same category, worked-example) on grid, ground tint, border motif and hero position.",
+   "art": {
+    "idea": "Common factors as light passing through two blue glass lenses: two overlapping lens-discs, one per number, the overlap holding what they share, the greatest sealed in gold. 1 is the key every lock accepts.",
+    "structure": "Reading field #F7F1E3. Left-to-right entrance: 'Example 9' subhead (19), question .tbox, 'Let's work it through' (two factor lines with = aligned, factors lists, the common factors sentence), then the lens figure to the right of the working. 'Now you try' question .tbox in the lower band; its 'Check your method' .tbox after it with its own lens figure. 'A factor that always works' question .tbox, then 'Check your thinking' .tbox after it.",
+    "border": {
+     "band": "Pale marble lip: 14 pt cream-marble band (#e8dfcb with fine veining) top and bottom, a brass rail line 1.2 pt (#d6a64e) inside it and a 2 pt navy lacquer inner edge (#234d95); 6 pt navy lacquer strips left and right",
+     "medallion": "top-centre the brass bracket carrying three blue glass lenses (from S04-D02), about 60 pt wide, painterly",
+     "entry": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge).",
+     "bottom": "the bottom marble band and rail stop at x 552; the page mark sits on a cream plaque"
+    },
+    "scene": {
+     "plate": "none (teaching page); border materials from S04-B01 and S04-D02",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "Example 9": ".tbox question, then working .tbox after it",
+     "Now you try": ".tbox question, then 'Check your method' .tbox after it",
+     "A factor that always works": ".tbox question, then 'Check your thinking' .tbox after it",
+     "reading order": "as manuscript; each lens figure after its own question"
+    },
+    "hero": "SVG lens figure, glass drawn painterly (blue #5b8de8 at 35% opacity, brass rims, a soft lens highlight). Example 9: disc 'Factors of 12' holds 2, 4, 6, 12 alone and disc 'Factors of 15' holds 5, 15 alone; the overlap holds 1 and 3, with 3 ringed in gold (HCF 3). Check your method: disc 36 alone 2, 4, 6, 12, 18, 36; disc 117 alone 13, 39, 117; overlap 1, 3, 9, 9 ringed in gold (HCF 9). No figure appears next to either 'Now you try' or 'A factor that always works' questions.",
+    "illustrate": "Numbers exactly the manuscript's lists; teal on the shared numbers, terracotta on the per-share results (4, 5 in the 12 / 3 and 15 / 3 lines), gold ring for the HCF; operators and others in ink.",
+    "cast": "None (no companion quote on the page).",
+    "colour": "Pale marble and navy with teal tracking the shared factors; lens-blue only inside the figure.",
+    "delights": [
+     "The overlap of each lens pair shows a faint brighter lens-shaped glow",
+     "The top medallion's three lenses are tinted slightly differently, like the stock",
+     "The gold HCF ring has a tiny brass clasp"
+    ],
+    "varies": "vs P036 (indigo velvet) and P038 (brass pipe rail): light marble band and lens figure.",
+    "continuity": "After P036 (factor pairs). P038 returns to LCM.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Lens figure about 250 x 150 pt each; text columns plan first.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 37</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P038",
@@ -8806,7 +8916,47 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. The timeline is the hero and is drawn as exact SVG (no image call). The two equation display lines '180 ÷ 60 = 3 hours' and '1 p.m. + 3 hours = 4 p.m.' print as written (units included). The lighthouse 'Check your method' sits after its question and is separable. Do not draw lighthouses with a solution timeline."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. The timeline is the hero and is drawn as exact SVG (no image call). The two equation display lines '180 ÷ 60 = 3 hours' and '1 p.m. + 3 hours = 4 p.m.' print as written (units included). The lighthouse 'Check your method' sits after its question and is separable. Do not draw lighthouses with a solution timeline.",
+   "art": {
+    "idea": "Three alarm clocks as three rows of dots on one shared minute scale: some pairs line up early, all three only at 180. A diagram-led page whose figure IS the answer's evidence.",
+    "structure": "Reading field #F7F1E3. Example 10 subhead, question .tbox first (full width). 'Let's work it through' .tbox paragraphs, then the timeline figure full width (about 700 x 190 pt), then the 60-minute sentence and the two equations. Lower band: 'Now you try' question .tbox (lighthouses), then 'Check your method' .tbox after it with two list lines, the sentence and 9 p.m. + 36 minutes = 9:36 p.m.",
+    "border": {
+     "band": "The stock rail: a 12 pt pale marble band with a brass pipe rail along the top and one brass standpost at the top-right (S05-B01), a small cream-and-red ribbon tie at the post (red accent only there), a navy 2 pt inner edge",
+     "entry": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge).",
+     "bottom": "bottom band and rail stop at x 552; the page mark on a cream plaque"
+    },
+    "scene": {
+     "plate": "none (teaching page); border from S05-B01 brass rail and post",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "Example 10": ".tbox question first, then working text .tbox, then figure",
+     "Now you try": ".tbox question first (no figure), then 'Check your method' .tbox after it",
+     "reading order": "as manuscript"
+    },
+    "hero": "Exact SVG timeline (production note V20): one shared linear scale 0 to 180 minutes after 1 p.m., about 3.6 pt per minute across 650 pt. Three rows, each led by a small brass dial alarm clock (not a cartoon) with its face showing 1 o'clock. Row 'every 12 minutes': dots with labels at 0, 12, 24, ..., 180 (16 dots); row 'every 15 minutes': 0, 15, 30, ..., 180 (13); row 'every 18 minutes': 0, 18, 36, ..., 180 (11). Vertical guides at 0 (words: start, 1 p.m.) and 180 (words: ring together again), each in colour AND a word; thin pair-match hairlines at the earlier partial matches (36, 60, 72, 90, 108, 120, 144 where exactly two rows share a dot) without words; the figure caption 'When all three clocks ring together again' printed as the manuscript's small caption.",
+    "illustrate": "Every multiple of 12, 15 and 18 including 0; no omitted intervals; no compressed scale; no false alignment. Row colours: 12 teal #1F6F6B, 15 terracotta #B5603A, 18 navy #122A45, shared 180 gold; every row also labelled by words so greyscale works. The 'Now you try' lighthouse question has no figure; its two lists appear only in the Check method block.",
+    "cast": "None (no companion quote; the clocks are teaching examples).",
+    "colour": "Marble, brass and navy with three row hues; gold for the all-three return.",
+    "delights": [
+     "The three clock icons' hour hands all sit at 1 and their second hands at three slightly different angles",
+     "The standpost's brass catches one warm highlight where the ribbon ties",
+     "The 180 guide ends in a small brass bracket like the stock rail's"
+    ],
+    "varies": "vs P037 (lens figure, marble) and P039 (royal lacquer): brass pipe rail and standpost border; wide timeline as hero.",
+    "continuity": "After P037; leads to P039's packs.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Timeline label font >= 10 pt; dot labels may not overlap (12-row spacing 43 pt).",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 38</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "Question state of Example 10 (the question .tbox) is printed before the timeline; 180 and 4 p.m. appear only in the working. Lighthouses: no 36 or 9:36 before the Check block."
+   }
   },
   {
    "page": "P039",
@@ -8954,7 +9104,17 @@
      "Tez's empty kit box: nothing left over"
     ],
     "varies": "vs P005 (dark cinema stage): this page is light paper with a lacquer frame — the 'quiet worksheet' register of the family.",
-    "style": "Frame materials painterly (gradients + highlight) like the plate; the field flat and calm."
+    "style": "Frame materials painterly (gradients + highlight) like the plate; the field flat and calm.",
+    "pagemark_fix": "The old build used a number coin on a lacquer tab. Replace with the page mark label: cut the bottom lacquer band and the gold pinstripe between x 556 and 830 and set a cream (#F7F1E3) plaque there with a 0.8 pt brass outline; remove the rising tab; small brass end caps at the cut ends; pm-label 'CH 01 · NUMBERS · PG 39' colours --pm-ink #1d2433, --pm-bg #F7F1E3. No lacquer, pinstripe, cap or rail within x 556-830 y 624-648.",
+    "tez_text_check": "Tez inset (V-TEZ-P039 as built; no new art): the aside balloon (white #FFFFFF, 200 pt wide, 2 lines) must keep its body >= 12 pt above Tez's head, ears and the kit box's lid; only the short tail may come within 2-6 pt of his mouth, from above-right, without touching fur or ears. Current build: aside top 390, Tez image top 442; if the balloon's bottom edge is < 12 pt above his head top measured on the 2x crop, move the aside up to top 372 and shorten the tail. No other text box within 12 pt of his face.",
+    "tbox_note": "Every non-balloon text container (question cards #FBF7EE, answer block #EFE6D2) becomes .tbox (cream #f7f1e3, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow); keep the layout and the border as built.",
+    "reserve_rule": "Unchanged layout: question first then working, the Check block separable; Tez bottom right; text planned first as built.",
+    "night": "n/a (teaching page; Tez art has its own bench).",
+    "needs_new_art": false,
+    "new_art": [],
+    "folio": "Page mark per pagemark field (replaces the coin).",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 39</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair. P039's question card, working blocks and Check block use .tbox; the aside stays a white balloon."
    },
    "art_a3_v1": {
     "idea": "The gift-pack stock room, logged in a mission file. Salim's problem hangs as a cargo tag from an etched brass 'Example 11' nameplate; the working is in the crew's field notebook; the answer, 9 identical packages, sits in a brass-and-glass display rack lit like a museum case; Josephine's twin problem is a VIP pass; its method sits under a sealed answer panel; Tez watches from a carved jharokha.",
@@ -9043,7 +9203,49 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Practice set: the intro line and question 1 first, the four parts (a)–(d) as equal cards, then 'Check your method' as a separable answer strip/flap after all four questions (answers never beside the question before it is read). Questions 2–7 of Practice 1B continue on P041–P042. Colour key: deep teal on each first common multiple."
+   "notes": "Teaching-only page in Teaching block T1.2B (P036–P042), read after the P035 projector-kit bench scene and before the story resumes; the alarm clocks, lighthouses and cars are teaching examples, not ChandRush incidents (manuscript scope note). Look: B1 Ledger Plate (CH01 P039): calm warm-cream reading field, manual V09 type/colours, the border built from the S04-B01 projector-kit bench materials (pale bench, blue lacquered wall, brass kit-box corner caps, blue glass lens disc / brass ring studs); vary the border from P039. No manuscript companion quote on this page, so no companion figure (LESSONS 2026-11-26): use the space for exact maths illustration. Page mark per LESSONS 2026-11-29 (CH 01 · NUMBERS · PG nn). Every question precedes its working; 'Check your method/thinking' is a separable block after its question. Production notes, panel ids and field labels never print. Practice set: the intro line and question 1 first, the four parts (a)–(d) as equal cards, then 'Check your method' as a separable answer strip/flap after all four questions (answers never beside the question before it is read). Questions 2–7 of Practice 1B continue on P041–P042. Colour key: deep teal on each first common multiple.",
+   "art": {
+    "idea": "Practice 1B as a mission console: before calculating, decide which lever to pull. A two-way brass switch, neutral between a lamp for 'First together' (LCM) and a lamp for 'equal groups' (HCF), sits above four work-order cards.",
+    "structure": "Reading field #F7F1E3. Brass plaque 'Practice 1B' (subhead 19), the intro .tbox and the switch figure on the same row (switch right, about 190 x 120 pt). '1 List multiples and find the LCM' subhead, the instruction .tbox, then four equal .tbox question cards in a 2 x 2 grid: (a) 3 and 7, (b) 9 and 12, (c) 8 and 64, (d) 35 and 14, each about 195 x 70 pt with the pair in 20 pt Source Sans 3 Semibold. Below a brass rule, 'Check your method' answers in a 2 x 2 grid of .tbox blocks (each pair's two lists as two lines, the LCM sentence), read after all questions.",
+    "border": {
+     "band": "The lift control wall: a 12 pt royal-blue plank band (#1b3d7c) with a gold pinstripe, a gold moon + star medallion top-left (S01/S07), and one brass indicator plate in the top-right corner holding five round glass lamps in a vertical column (decorative, never beside the lists; all dark except the top one lit white, as LIFT)",
+     "entry": "Strongest accent at entry (top-left) and finish (bottom-right of the content area, stopping before x 552 on the bottom edge).",
+     "bottom": "bottom band and rule stop at x 552; the page mark on a plaque"
+    },
+    "scene": {
+     "plate": "none (teaching page); border sampled from S07-D02 (indicator plate, lever) and S01-B01 (moon medallion)",
+     "grade": "n/a",
+     "mirror": false,
+     "blank": [],
+     "crop": "n/a"
+    },
+    "panes": {
+     "Practice 1B": ".tbox intro",
+     "1 List multiples and find the LCM": ".tbox instruction then four .tbox cards (a)-(d)",
+     "Check your method": "four .tbox blocks AFTER all four question cards (separable)",
+     "reading order": "intro, instruction, (a)-(d) cards, then the answer blocks"
+    },
+    "hero": "SVG lever switch in brass (painterly), the handle upright at neutral between two glass lamps: left lamp labelled with the manuscript term 'LCM', right lamp 'HCF', unlit. Under the lamps in small tracked caps the manuscript's own phrases: 'First together' under LCM and 'equal groups' under HCF. It never shows a result.",
+    "illustrate": "No multiples, lists or answers appear before the Check block: the question cards print only the pairs. Answer lists in the Check block: teal for the first list, terracotta for the second, the LCM bold in teal (21, 36, 64, 70). No figure beside the lists; no decorative row that could be counted near them.",
+    "cast": "None (no companion quote on the page).",
+    "colour": "Royal blue lacquer with gold and one white indicator lamp; teal and terracotta only in the answers.",
+    "delights": [
+     "The lever's brass handle has a moon-rim highlight",
+     "The plaque 'Practice 1B' has two tiny rivets",
+     "The indicator column's top lamp glows white like LIFT, the rest stay dark"
+    ],
+    "varies": "vs P038 (marble/brass rail) and P039 (royal lacquer with caps): console border with a medallion and an indicator plate; hero is a lever, not a diagram.",
+    "continuity": "Follows P039; P041 continues Practice 1B.",
+    "folio": "Page mark per pagemark field.",
+    "reserve_rule": "Teaching page: the reserve is the layout itself. Plan text first at 14/18 (lines = ceil(chars x 6.6 / width pt), height = lines x 18 + 18), then figures. No text over any figure; question figures never carry the answer. Question cards 195 pt wide: 'Before calculating...' intro about 190 chars = about 7 lines at 190 pt, so give it 400 pt width; check blocks about 230 chars at 395 = 4 lines.",
+    "night": "n/a (teaching page).",
+    "needs_new_art": false,
+    "new_art": [],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 40</span></div>; --pm-bg: the page ground colour (a plaque). No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). No tickets, flaps, ledgers, insets or marble cards. Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth, approaching from the open side, never across a face or hair.",
+    "leak_check": "The four question cards carry only the pairs; every list and LCM (21, 36, 64, 70) is in the Check block, after the questions.",
+    "pattern_note": "free composition; four equal question cards (a)–(d) + separable answer strip"
+   }
   },
   {
    "page": "P043",
