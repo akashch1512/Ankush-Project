@@ -351,5 +351,32 @@
   "design": "2026-11-29 rules",
   "version": 1,
   "note": ""
+ },
+ "P031": {
+  "url": "https://claude.ai/artifact/LxKzScbcD24mrFH4gbCwZB",
+  "file_path": "PdfSheetsGenTask/CH01/P031/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P031.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
+ },
+ "P034": {
+  "url": "https://claude.ai/artifact/67YAXVsY9xGFhMrSxddYam",
+  "file_path": "PdfSheetsGenTask/CH01/P034/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P034.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
+ },
+ "P035": {
+  "url": "https://claude.ai/artifact/BAjS19w9yaLJkvxHZqwuuH",
+  "file_path": "PdfSheetsGenTask/CH01/P035/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P035.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
  }
 }
