@@ -239,7 +239,9 @@ def cmd_artifact(a):
     title = f"ChandRush {ch} Page {int(pg[1:])}"   # the <title> names the artifact
     styles = "\n".join(re.findall(r"<style>(.*?)</style>", src, re.S))
     body = re.search(r"<body[^>]*>(.*)</body>", src, re.S).group(1)
-    out = (f"<title>{title}</title>\n<style>\n{css}\n{styles}\n</style>\n" + body.strip() + "\n")
+    # The Artifact viewer adds img{max-width:100%;height:auto}: oversized zoom images would shrink and leave a blank strip.
+    guard = ".page img{max-width:none!important;max-height:none!important}"
+    out = (f"<title>{title}</title>\n<style>\n{css}\n{styles}\n{guard}\n</style>\n" + body.strip() + "\n")
     dst = os.path.join(page_dir, "artifact.html")
     with open(dst, "w", encoding="utf-8") as fh:
         fh.write(out)
@@ -258,6 +260,17 @@ def cmd_artifact(a):
         files[ref] = os.path.relpath(full, os.getcwd())
     if os.path.getsize(dst) > 16 * 2**20:
         sys.exit("artifact.html is over 16 MB")
+    # image-placement check as the viewer shows it: every panel's art must fill its panel
+    r = subprocess.run(["node", os.path.join(PIPE, "artcheck.js"), page_dir, "--hostile"], capture_output=True, text=True)
+    gaps = json.loads(r.stdout.strip() or "[]") if r.returncode == 0 else None
+    if gaps is None:
+        print("artcheck could not run: " + r.stderr.strip()[-300:], file=sys.stderr)
+    elif gaps:
+        for g in gaps:
+            print(f"BAD  panel {g['panel']} ({g['src']}) leaves blank space (pt): {g['gap']}", file=sys.stderr)
+        sys.exit(f"{len(gaps)} panel(s) not filled by their image: fix the placement (or mark an intended band data-gap-ok)")
+    else:
+        print("artcheck OK: every panel is filled", file=sys.stderr)
     print(json.dumps({"file_path": os.path.relpath(dst, os.getcwd()), "files": files,
                       "title": f"ChandRush {ch} Page {int(pg[1:])}", "icon": "book"}, indent=1))
     print(f"# artifact.html {os.path.getsize(dst) / 2**20:.1f} MB, {len(files)} image(s), total {total / 2**20:.1f} MB",

@@ -36,6 +36,10 @@ Be creative: the brief is the floor, not the ceiling. If you see a better idea t
 so. Before you finish, score the page with the ART-DIRECTION.md §10 scorecard and improve it, within the render cap,
 until it reaches **≥ 8/10 with all musts**.
 
+Every panel must be filled edge to edge by its art. Run `pagekit.py artifact <page_dir>` last: it checks the page as the published
+Artifact shows it (pipeline/artcheck.js) and prints `BAD … leaves blank space` for any panel its images do not cover. Fix every BAD
+(re-place or re-crop the art; a deliberate painted band behind text gets `data-gap-ok` on the panel) before you report the page done.
+
 When you get a math-checker or art-director fix list, apply every item exactly, re-render and re-run textcheck.
 
 Finish with a report per page:

@@ -42,3 +42,8 @@ The first text box in the fourth panel of page 29 is designed nicely. I want you
 The borderline is running over the chapter number and chapter name. On all the pages, if there is a border on the page, make sure that no border runs over chapter number, chapter name, and page number.
 Follow the design manual, read the page creation instruction, and create the first 10 pages again. Follow the character sheet for the character in the scene. Create the shape and size of the character after you have studied the comparison sheet of the characters. Make sure that there is continuity of the Chandra's story on all the pages. Keep the math teaching the story beat as it is in the manuscript. Make sure all the characters look consistent throughout all the pages of Chandrash.
 (Status: P029 rules approved → LESSONS 2026-11-29 entries; P001–P010 remake started.)
+
+## 2026-11-30 — P031 and P035 blank strips (user's words, with phone screenshots of the published pages)
+There are errors on pages 31 and 35 where some space has been left blank while placing images in a panel. Identify who is responsible for these errors and ensure the image placement is properly aligned. Make the necessary arrangements so that such image-placement errors do not occur again.
+Also fix the errors
+(Status: cause found — zoomed panel art (img wider than its panel) shrank in the Artifact viewer, whose img{max-width:100%} reset the PDF render does not have; P031, P033, P035 fixed and republished; guard + automatic artcheck added; LESSONS rule 2026-11-30.)
