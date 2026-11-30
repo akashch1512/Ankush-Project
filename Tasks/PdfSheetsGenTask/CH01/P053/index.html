@@ -7,20 +7,97 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger .col { position: absolute; display: flex; flex-direction: column; gap: 10pt; }
+  .page img.nav { position: absolute; display: block; }
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P053">
+<img class="nav" src="assets/img/V-NAVYA-P053.png" alt="" style="left:581pt; top:213pt; width:270pt; height:405pt; -webkit-mask-image:linear-gradient(to right,transparent 0,#000 30pt),linear-gradient(to top,transparent 0,#000 16pt); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right,transparent 0,#000 30pt),linear-gradient(to top,transparent 0,#000 16pt); mask-composite:intersect; ">
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+  <defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient><linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient><linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".55"/><stop offset=".5" stop-color="#f7c684" stop-opacity=".18"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+    
+  </defs>
+  <rect x="13" y="13" width="838" height="622" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+  <polygon points="0,0 864,0 851,13 13,13" fill="url(#gT)"/>
+  <polygon points="0,648 556,648 556,635 13,635" fill="url(#gB)"/>
+  <polygon points="0,0 13,13 13,635 0,648" fill="url(#gL)"/>
+  
+  <g fill="none" stroke="#050b18" stroke-opacity=".3" stroke-width=".4">
+    <path d="M0 4 H864 M0 8 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/>
+    <path d="M0 644 H556 M0 640 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/>
+    <path d="M4 0 V648 M8 0 V648" stroke-dasharray="64 11 140 6 50 9"/>
+    <path d="M860 0 V648 M856 0 V648" stroke-dasharray="110 8 46 13 90 6"/>
+  </g>
+  <rect x="11.6" y="11.6" width="840.8" height="624.8" fill="none" stroke="#8fb0e6" stroke-opacity=".4" stroke-width=".6"/>
+  <rect x="13" y="13" width="838" height="622" fill="none" stroke="#0c1933" stroke-width=".6"/>
+  <path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/>
+  <rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <path fill="none" stroke="#c9a24a" stroke-width=".8" d="M846 9.5 H9.5 V638.5 H546"/>
+  <g>
+    <path d="M1.6 1.6 H49 V16 L42 23 H23 V42 L16 49 H1.6 Z" fill="#3d240b" fill-opacity=".28" transform="translate(1.4 1.6)" filter="url(#soft)"/>
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M2 2 H46 M2 2 V46" fill="none" stroke="#fff0c4" stroke-width=".8" stroke-opacity=".8"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="9.2" cy="9.1" r=".9" fill="#fff0c4"/>
+  </g>
+  <g transform="translate(864 648) scale(-1 -1)">
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brassR)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".6"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="10.8" cy="10.9" r=".9" fill="#fff0c4"/>
+  </g>
+  <g transform="translate(864 0) scale(-1 1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+  <g transform="translate(0 648) scale(1 -1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+  <path d="M392 13 V22 H472 V13" fill="none" stroke="#b3722f" stroke-width="1"/><path d="M392 22 H472" stroke="#f3d58f" stroke-width=".4"/><circle cx="412" cy="22" r="6" fill="#2f6fc8" stroke="#6e4318" stroke-width=".9"/><circle cx="412" cy="22" r="4.2" fill="#163d7a"/><circle cx="410.6" cy="20.4" r=".9" fill="#bcd8ff"/><circle cx="432" cy="22" r="6" fill="#2f6fc8" stroke="#6e4318" stroke-width=".9"/><circle cx="432" cy="22" r="4.2" fill="#163d7a"/><circle cx="433" cy="21.4" r="2.6" fill="#fbe7b4"/><circle cx="434.2" cy="20.6" r="2.2" fill="#163d7a"/><circle cx="452" cy="22" r="6" fill="#2f6fc8" stroke="#6e4318" stroke-width=".9"/><circle cx="452" cy="22" r="4.2" fill="#163d7a"/><circle cx="450.6" cy="20.4" r=".9" fill="#bcd8ff"/><circle cx="60" cy="641" r="3.2" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/><circle cx="200" cy="641" r="3.2" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/><circle cx="400" cy="641" r="3.2" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/><circle cx="834" cy="12" r="3.2" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/><circle cx="14" cy="440" r="3.2" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/><circle cx="850" cy="300" r="3.2" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/>
 
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+  <linearGradient id="post" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5a3510"/><stop offset=".3" stop-color="#d9a55a"/><stop offset=".5" stop-color="#f3d58f"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+  <!-- brass upright (rack post) along the right edge: collars, cap, one cool moon streak -->
+  <rect x="852" y="13" width="12" height="622" fill="url(#post)"/>
+  <rect x="850.5" y="13" width="1.6" height="622" fill="#0c1933" fill-opacity=".6"/>
+  <path d="M858 40 V600" stroke="#cfe0ff" stroke-opacity=".7" stroke-width="1" stroke-linecap="round"/>
+  <rect x="849" y="150" width="15" height="7" rx="2" fill="#b3722f" stroke="#6e4318" stroke-width=".5"/><rect x="849" y="152" width="15" height="1.6" fill="#f3d58f"/>
+  <rect x="849" y="540" width="15" height="7" rx="2" fill="#b3722f" stroke="#6e4318" stroke-width=".5"/><rect x="849" y="542" width="15" height="1.6" fill="#f3d58f"/>
+  <circle cx="858" cy="18" r="5.2" fill="#d9a55a" stroke="#6e4318" stroke-width=".5"/><circle cx="856.4" cy="16.2" r="1.5" fill="#fff0c4"/>
+  <!-- blank cream tag on a brass clip, swinging slightly left -->
+  <g transform="rotate(-7 560 13)">
+    <rect x="555" y="13" width="10" height="9" rx="2" fill="#b3722f" stroke="#6e4318" stroke-width=".5"/>
+    <path d="M560 22 V28" stroke="#6e4318" stroke-width=".8"/>
+    <path d="M548 28 H572 L575 46 H545 Z" fill="#F7F1E3" stroke="#b3722f" stroke-width=".9"/><circle cx="560" cy="33" r="2" fill="#122A45"/>
+  </g>
+</svg>
+<div class="blk" style="left:583pt; top:617.5pt; width:267pt; height:3.2pt; background:linear-gradient(to right,rgba(179,114,47,0),#c98f45 14%,#f3d58f 50%,#b3722f 90%); border-radius:1pt"></div>
+<div class="col" style="left:40pt; top:28pt; width:500pt">
+<div class="tbox flow"><p>By 9: Add the digits, then check whether their sum is divisible by 9. Use the same split: <b data-math="42 = 36 + (4 + 2) = 36 + 6" style="font-weight:inherit">42 = 36 + (4 + 2) = 36 + 6</b>. The 36 divides by 9, but the remaining 6 does not. So 42 passes the 3-test and fails the 9-test. The shortcut works for larger numbers too: 9, 99 and 999 all divide by 9, leaving the digits to check.</p></div>
+<div class="blk" style="position:static; display:grid; grid-template-columns:1fr 1fr; gap:10pt; align-items:start"><div class="tbox flow"><b>4536:</b> <b data-math="4 + 5 + 3 + 6 = 18 = 9 × 2" style="font-weight:inherit">4 + 5 + 3 + 6 = 18 = 9 × 2</b> → <span class="mt">yes</span></div><div class="tbox flow"><b>125793:</b> <b data-math="1 + 2 + 5 + 7 + 9 + 3 = 27 = 9 × 3" style="font-weight:inherit">1 + 2 + 5 + 7 + 9 + 3 = 27 = 9 × 3</b> → <span class="mt">yes</span></div><div class="tbox flow"><b>149:</b> <b data-math="1 + 4 + 9 = 14" style="font-weight:inherit">1 + 4 + 9 = 14</b> → <span class="mr">no</span></div><div class="tbox flow"><b>62341:</b> <b data-math="6 + 2 + 3 + 4 + 1 = 16" style="font-weight:inherit">6 + 2 + 3 + 4 + 1 = 16</b> → <span class="mr">no</span></div></div>
+<div class="tbox flow"><p>By 10: A number made of complete tens has 0 ones: <b data-math="1230 = 123 × 10" style="font-weight:inherit">1230 = 123 × 10</b>. So numbers ending in 0 pass. <span class="mt">1230</span> and <span class="mt">4570</span> pass; <span class="mr">1235</span> and <span class="mr">1489</span> fail.</p></div>
+<div class="tbox flow"><p>By 25: Count in twenty-fives: 25, 50, 75, 100, then 125, 150, 175, 200. Four lots make a complete hundred: <b data-math="4 × 25 = 100" style="font-weight:inherit">4 × 25 = 100</b>. The endings repeat: 25, 50, 75, 00.</p></div>
+<svg class="blk" style="position:static" width="500pt" height="70pt" viewBox="0 0 500 70" aria-hidden="true"><g font-family="Source Sans 3, sans-serif" text-anchor="middle"><path d="M6 8 H494" stroke="#6e4318" stroke-width="1.2"/><path d="M33 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="33" cy="8" r="2.2" fill="#b3722f"/><rect x="6" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="33" y="35" font-size="16" font-weight="700"><tspan fill="#122A45"></tspan><tspan fill="#1F6F6B">25</tspan></text><path d="M94 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="94" cy="8" r="2.2" fill="#b3722f"/><rect x="67" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="94" y="35" font-size="16" font-weight="700"><tspan fill="#122A45"></tspan><tspan fill="#1F6F6B">50</tspan></text><path d="M155 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="155" cy="8" r="2.2" fill="#b3722f"/><rect x="128" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="155" y="35" font-size="16" font-weight="700"><tspan fill="#122A45"></tspan><tspan fill="#1F6F6B">75</tspan></text><path d="M216 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="216" cy="8" r="2.2" fill="#b3722f"/><rect x="189" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="216" y="35" font-size="16" font-weight="700"><tspan fill="#122A45">1</tspan><tspan fill="#1F6F6B">00</tspan></text><path d="M277 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="277" cy="8" r="2.2" fill="#b3722f"/><rect x="250" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="277" y="35" font-size="16" font-weight="700"><tspan fill="#122A45">1</tspan><tspan fill="#1F6F6B">25</tspan></text><path d="M338 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="338" cy="8" r="2.2" fill="#b3722f"/><rect x="311" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="338" y="35" font-size="16" font-weight="700"><tspan fill="#122A45">1</tspan><tspan fill="#1F6F6B">50</tspan></text><path d="M399 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="399" cy="8" r="2.2" fill="#b3722f"/><rect x="372" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="399" y="35" font-size="16" font-weight="700"><tspan fill="#122A45">1</tspan><tspan fill="#1F6F6B">75</tspan></text><path d="M460 8 V16" stroke="#6e4318" stroke-width="1"/><circle cx="460" cy="8" r="2.2" fill="#b3722f"/><rect x="433" y="16" width="54" height="26" rx="4" fill="#FBF7EE" stroke="#b3722f" stroke-width="1"/><text x="460" y="35" font-size="16" font-weight="700"><tspan fill="#122A45">2</tspan><tspan fill="#1F6F6B">00</tspan></text><path d="M6 50 V56 H237 V50" fill="none" stroke="#1F6F6B" stroke-width="1.4"/><text data-math="4 × 25 = 100" x="121" y="68" font-size="13" font-weight="700" fill="#122A45">4 × 25 = 100</text><path d="M250 50 V56 H488 V50" fill="none" stroke="#b3722f" stroke-width="1" stroke-dasharray="3 3"/></g></svg>
+<div class="tbox flow"><p>So <span class="mt">6725</span>, <span class="mt">3550</span>, <span class="mt">8675</span> and <span class="mt">14500</span> pass. The endings 45 in <span class="mr">17345</span> and 20 in <span class="mr">68520</span> do not work.</p></div>
+<div class="tbox flow"><p>By 100: Complete hundreds end in 00: <b data-math="6800 = 68 × 100" style="font-weight:inherit">6800 = 68 × 100</b>. So <span class="mt">6800</span> and <span class="mt">451200</span> pass; <span class="mr">6210</span> and <span class="mr">7505</span> fail. One final zero is enough for the 10-test; here we need two.</p></div>
+</div>
+<div class="tbox" style="left:576pt; top:30pt; width:262pt; text-align:center; padding-bottom:8pt">
+<div style="font:600 24pt/30pt 'Source Sans 3',sans-serif; white-space:nowrap"><b data-math="42 = 36 + 6" style="font-weight:inherit">42 = 36 + 6</b></div>
+<svg width="216pt" height="58pt" viewBox="0 0 216 58" aria-hidden="true"><circle cx="8" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="22" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="36" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="50" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="64" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="78" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="92" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="106" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="120" cy="8" r="5.4" fill="#1F6F6B"/><circle cx="8" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="22" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="36" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="50" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="64" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="78" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="92" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="106" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="120" cy="22" r="5.4" fill="#1F6F6B"/><circle cx="8" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="22" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="36" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="50" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="64" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="78" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="92" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="106" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="120" cy="36" r="5.4" fill="#1F6F6B"/><circle cx="8" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="22" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="36" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="50" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="64" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="78" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="92" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="106" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="120" cy="50" r="5.4" fill="#1F6F6B"/><circle cx="170" cy="8" r="5.4" fill="#B5603A"/><circle cx="184" cy="8" r="5.4" fill="#B5603A"/><circle cx="198" cy="8" r="5.4" fill="#B5603A"/><circle cx="170" cy="22" r="5.4" fill="#B5603A"/><circle cx="184" cy="22" r="5.4" fill="#B5603A"/><circle cx="198" cy="22" r="5.4" fill="#B5603A"/><path d="M2 62 H126 M164 62 H214" stroke="#b3722f" stroke-width="0"/></svg></div>
+<div class="blk" style="left:590pt; top:160pt; width:224pt; background:#fff; border:.8pt solid #2a2f3a; border-radius:14pt; padding:7pt 14pt 8pt; font:600 14pt/18pt 'Source Sans 3',sans-serif; color:#1d2433; text-align:center; box-shadow:0 1pt 3pt rgba(0,0,0,.25); box-sizing:border-box">A quick check still needs a reason.<svg class="tl" style="left:95pt; bottom:-14pt; width:14pt; height:15pt; position:absolute; overflow:visible" viewBox="0 0 14 14" preserveAspectRatio="none" aria-hidden="true"><path d="M1 0 C4 5 4.5 9 5 14 C7.5 9 10 5 12 0" fill="#fff" stroke="#2a2f3a" stroke-width=".8"/><path d="M1.6 -.2 H11.4" stroke="#fff" stroke-width="1.8"/></svg></div>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 53</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {
