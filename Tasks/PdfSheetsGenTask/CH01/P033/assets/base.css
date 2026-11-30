@@ -89,6 +89,12 @@ html, body { margin: 0; padding: 0; }
   padding: 5pt 8pt; border-radius: 5pt; box-shadow: 0 1pt 3pt rgba(0,0,0,.35); }
 .cap.plain { position: static; display: inline-block; }
 
+/* text box (user rule 2026-11-29, model = CH01 P029 panel-4 caption): use for every caption, narration and text pane */
+.tbox { position: absolute; background: var(--tb-bg, #f7f1e3); color: var(--tb-ink, #1d2433); font: 400 14pt/18pt "Source Serif 4", Georgia, serif;
+  padding: 5pt 10pt 6pt; border-radius: 3pt; border: .7pt solid var(--tb-line, #b3722f); border-top: 1.2pt solid var(--tb-line, #b3722f);
+  box-shadow: 0 2pt 6pt rgba(2,5,14,.55); box-sizing: border-box; }
+.tbox.flow { position: static; }
+
 /* speech bubble: white, sans semibold, tail via --tx (tail x position) and a tail class */
 .bubble { position: absolute; background: var(--bubble); color: var(--bubble-ink); font: 600 var(--bubble-size)/1.25 var(--sans);
   padding: 6pt 10pt; border-radius: 12pt; text-align: center; box-shadow: 0 1pt 3pt rgba(0,0,0,.35); border: .8pt solid #2a2f3a; }
@@ -199,9 +205,10 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 /* ------------------------------------------------------------------ page mark (user rule 2026-11-26)
    Chapter label + page number at ONE fixed place on every page (bottom-right). Never move it per page; only
    recolour with --pm-ink / --pm-ring / --pm-coin. Markup:
-   <div class="pagemark"><span class="pm-label">CHAPTER 01 - NUMBERS - PG 043</span><span class="pm-no">43</span></div>
+   <div class="pagemark"><span class="pm-label">CH 01 · NUMBERS · PG 43</span></div>  (2026-11-29: chapter no · name · page no)
+   No border/rail/rule may run under or through it: stop rails before x 560 on the bottom edge; --pm-bg = page ground.
    Keep x 560–820 pt, y 624–648 pt clear of panels, captions and ornaments. */
-.page .pagemark { position: absolute; right: 48pt; bottom: 5pt; height: 16pt; display: flex; align-items: center; gap: 7pt;
+.page .pagemark { position: absolute; right: 48pt; bottom: 5pt; height: 16pt; padding: 0 8pt; background: var(--pm-bg, transparent); border-radius: 3pt; display: flex; align-items: center; gap: 7pt;
   z-index: 60; white-space: nowrap; font: 600 9pt/16pt "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: .16em;
   text-transform: uppercase; color: var(--pm-ink, #e0b65e); text-shadow: var(--pm-shadow, 0 1pt 2pt rgba(0,0,0,.55)); }
 .page .pagemark .pm-no { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;

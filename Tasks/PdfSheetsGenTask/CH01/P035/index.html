@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P035</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+
+  .page.act { overflow:hidden; background:radial-gradient(ellipse 60% 50% at 8% 95%,rgba(214,166,78,.22) 0%,rgba(214,166,78,0) 70%),linear-gradient(180deg,#2b0e16 0%,#0b0508 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #d6a64e; box-sizing:border-box; background:#0f1d4a; box-shadow:0 2pt 8pt rgba(0,0,0,.6); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { inset:0; width:100%; height:100%; object-fit:cover; }
+  .act .bb { position:absolute; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3", sans-serif; text-align:center;
+     border-radius:16pt; box-sizing:border-box; padding:0 9pt; display:flex; align-items:center; justify-content:center; box-shadow:0 3pt 8pt rgba(2,5,14,.5); }
+  .act .bb svg.tl { position:absolute; left:0; top:0; width:1pt; height:1pt; overflow:visible; }
+  .act .bb svg.tl path { fill:#fff; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; }
+
+</style>
+</head>
+<body>
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P035">
+<div class="pagemark" style="--pm-bg:#0b0508"><span class="pm-label">CH 01 · NUMBERS · PG 35</span></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true">
+ <rect x="24" y="624" width="528" height="6" fill="#1b2a6b" stroke="#d6a64e" stroke-width=".8"/>
+ <rect x="565" y="24" width="6" height="596" fill="#1b2a6b" stroke="#d6a64e" stroke-width=".8"/>
+ <path d="M24 627 H552" stroke="#3b4f9e" stroke-width=".6" stroke-dasharray="10 6"/>
+ <circle cx="40" cy="627" r="5.5" fill="#5b8de8" stroke="#d6a64e" stroke-width="1"/><circle cx="38.4" cy="625.4" r="1.5" fill="#d8e6ff"/>
+ <circle cx="62" cy="627" r="5.5" fill="none" stroke="#d6a64e" stroke-width="2.2"/><circle cx="62" cy="627" r="2" fill="#0b0508"/>
+</svg>
+<div class="pn" style="left:24pt;top:24pt;width:540pt;height:330pt"><img class="cv" src="assets/img/P035-1.jpg" alt="" style="object-position:50% 0%"><div class="tbox" style="left:164pt;top:6pt;width:248pt">The helper opens two boxes. One holds blue glass lenses, the other brass rings.</div><div class="tbox" style="left:16pt;bottom:8pt;width:440pt">The crews need both to build the projector heads for the arches. Tara wants each crew to have an identical kit.</div></div><div class="pn" style="left:24pt;top:362pt;width:540pt;height:258pt"><img src="assets/img/P035-2.jpg" alt="" style="left:-81pt;top:0;width:621pt;height:414pt"><div class="tbox" style="left:8pt;top:6pt;width:300pt">There are 45 blue lenses and 75 brass rings. They must use every piece and give every crew the same number of lenses and the same number of rings.</div><div class="bb" style="left:441pt;top:10pt;width:94pt;height:98pt;padding:0 6pt">We want as many crews working at once as possible.<svg class="tl" viewBox="0 0 1 1"><path d="M2 62 Q-5 72 -11 82 Q-4 84 2 84 Z"/></svg></div></div><div class="pn" style="left:572pt;top:24pt;width:268pt;height:596pt"><img src="assets/img/P035-3.jpg" alt="" style="left:-39.7pt;top:120pt;width:397pt;height:596pt;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 70pt);mask-image:linear-gradient(to bottom,transparent 0,#000 70pt)"><div class="tbox" style="left:14pt;top:8pt;width:240pt">Ahana places an empty padded kit box between the stocks.</div><div class="bb" style="left:14pt;top:96pt;width:240pt;height:90pt">What is the greatest number of identical kits we can make, with nothing left over? And what goes into each one?<svg class="tl" viewBox="0 0 1 1"><path d="M96 89 Q122 150 147 212 Q130 150 126 89 Z"/></svg></div></div>
+</div>
+<script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>
