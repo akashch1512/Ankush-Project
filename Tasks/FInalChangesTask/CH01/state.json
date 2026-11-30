@@ -659,14 +659,38 @@
    ]
   },
   "P033-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering",
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "2e6d3e14d8b6",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0476
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
    "qc": [
     {
      "at": "2026-11-26T04:20:24",
      "verdict": "pass",
      "note": "contact-sheet QC: plate objects, cast, sheets, reserves ok; no lettering"
+    },
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
     }
    ],
    "prior_attempts": [
@@ -689,8 +713,7 @@
      "instruction": null,
      "usd": 0.0552
     }
-   ],
-   "prev_status": "todo"
+   ]
   },
   "V-AHANA-P005": {
    "status": "approved",
@@ -1480,46 +1503,194 @@
    ]
   },
   "P031-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo",
-   "prior_attempts": []
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "6f3d760cb2e0",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0479
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "prior_attempts": [],
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   },
   "P031-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo",
-   "prior_attempts": []
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "8a2d78db06b9",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0481
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "prior_attempts": [],
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   },
   "P034-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo",
-   "prior_attempts": []
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "16de478becd1",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0476
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "prior_attempts": [],
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   },
   "P034-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo",
-   "prior_attempts": []
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "d96e60d33399",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0479
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "prior_attempts": [],
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   },
   "P035-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo",
-   "prior_attempts": []
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "ecb06c251157",
+     "refs": [
+      "BagroundGenTask/out/plates/S04-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0453
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "prior_attempts": [],
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   },
   "P035-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo",
-   "prior_attempts": []
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "8c820b4b95ff",
+     "refs": [
+      "BagroundGenTask/out/plates/S04-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0358
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "prior_attempts": [],
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   },
   "P029-2": {
    "status": "approved",
@@ -1928,16 +2099,62 @@
    ]
   },
   "P033-5": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "c61e46ab286f",
+     "refs": [
+      "BagroundGenTask/out/plates/S03-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0354
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   },
   "P035-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P031-P035",
+     "at": "2026-11-30T05:58:24",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "2a708107de1b",
+     "refs": [
+      "BagroundGenTask/out/plates/S04-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0355
+    }
+   ],
+   "note": "sheet-true cast, calm Tara, wide with text band",
+   "qc": [
+    {
+     "at": "2026-11-30T05:58:47",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara, wide with text band"
+    }
+   ]
   }
  },
  "fix_queue": []
