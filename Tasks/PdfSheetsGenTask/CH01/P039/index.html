@@ -74,20 +74,20 @@
 
   <!-- lacquer band: navy at the trim, royal at the inner edge -->
   <polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/>
-  <polygon points="0,648 864,648 848,632 16,632" fill="url(#gB)"/>
+  <polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/>
   <polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/>
   <polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/>
   <!-- timber grain -->
   <g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4">
     <path d="M0 4.2 H864 M0 7.6 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/>
-    <path d="M0 643.8 H864 M0 640.4 H864" stroke-dasharray="90 7 54 14 130 6 66 10"/>
+    <path d="M0 643.8 H556 M0 640.4 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/>
     <path d="M4.2 0 V648 M7.6 0 V648" stroke-dasharray="64 11 140 6 50 9"/>
     <path d="M859.8 0 V648 M856.4 0 V648" stroke-dasharray="110 8 46 13 90 6"/>
   </g>
   <!-- plank seams (every 60 pt) -->
   <g stroke="#0a1730" stroke-width=".5" stroke-opacity=".8">
     <path d="M60 0V16 M120 0V16 M180 0V16 M240 0V16 M300 0V16 M360 0V16 M504 0V16 M564 0V16 M624 0V16 M684 0V16 M744 0V16 M804 0V16"/>
-    <path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M504 632V648 M564 632V648 M624 632V648 M684 632V648 M744 632V648 M804 632V648"/>
+    <path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M504 632V648"/>
     <path d="M0 84H16 M0 144H16 M0 204H16 M0 264H16 M0 324H16 M0 384H16 M0 444H16 M0 504H16 M0 564H16"/>
     <path d="M848 84H864 M848 144H864 M848 204H864 M848 264H864 M848 324H864 M848 384H864 M848 444H864 M848 504H864 M848 564H864"/>
   </g>
@@ -95,13 +95,12 @@
   <rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".55" stroke-width=".6"/>
   <rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/>
 
-  <!-- page-mark tab: the lacquer band rises to carry the fixed page mark (2026-11-26) -->
-  <polygon points="790,648 794,621 822,621 826,648" fill="url(#tab)"/>
-  <path d="M794.6 621.6 H821.4" stroke="#c9a24a" stroke-width=".8" fill="none"/>
-  <path d="M794 621 L790 648 M822 621 L826 648" stroke="#0c1933" stroke-width=".6" fill="none"/>
+  <!-- page-mark plaque: band cut x556-816, cream plaque with brass outline and end caps -->
+  <path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/>
+  <rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
   <!-- gold pinstripe 4 pt inside the band, broken at medallion, folio and under Tez -->
   <path fill="none" stroke="#c9a24a" stroke-width=".8"
-        d="M408 12 H12 V636 H792 M826 636 H852 V12 H456"/>
+        d="M408 12 H12 V636 H546 M852 636 V12 H456"/>
 
   <!-- ===== top-centre medallion: banner tab with gold moon + star ===== -->
   <path d="M411 0 H453 V44 L432 56 L411 44 Z" fill="url(#tab)" stroke="#0c1933" stroke-width=".6"/>
@@ -152,20 +151,14 @@
     <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".6"/>
     <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="10.8" cy="10.9" r=".9" fill="#fff0c4"/>
   </g>
-  <g fill="none" stroke="#b3722f" stroke-width="1" stroke-linecap="round">
-    <path d="M836 592 C836 610 829 620 808 620"/>
-  </g>
-  <circle cx="836" cy="590.6" r="1.9" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
-  <rect x="802" y="616.2" width="4" height="7.6" rx="1.4" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
-
-</svg>
+  </svg>
 
 
 <!-- ========== Example 11 ========== -->
 <div class="blk" style="left:40pt; top:38pt; width:784pt">
   <div class="sh big">Example 11</div>
 </div>
-<div class="blk qcard" style="left:40pt; top:66pt; width:784pt">
+<div class="tbox" style="left:40pt; top:66pt; width:784pt">
   <p>Salim wants to pack 171 pencils, 27 erasers and 63 pens into gift packs. Every pack must contain the same number of pencils, the same number of erasers and the same number of pens, with nothing left over. Find the greatest number of packs and the number of each item in one pack.</p>
 </div>
 
@@ -195,20 +188,19 @@
 
 <!-- separator: brass rule with a small moon at its centre -->
 <svg class="blk" id="sep" style="left:40pt; top:370pt; width:784pt; height:10pt" viewBox="0 0 784 10" aria-hidden="true">
-  <path d="M0 5 H380 M404 5 H784" stroke="#b3722f" stroke-width=".8"/>
+  <path d="M0 5 H380 M404 5 H540" stroke="#b3722f" stroke-width=".8"/>
   <circle cx="392" cy="5" r="3.6" fill="url(#moonG)" stroke="#a8702c" stroke-width=".4"/>
   <circle cx="392" cy="5" r="6.2" fill="none" stroke="#c9a24a" stroke-width=".5"/>
 </svg>
 
 <!-- ========== Now you try ========== -->
-<div class="blk qcard" id="nyt" style="left:40pt; top:392pt; width:218pt">
-  <svg class="blk" style="left:-5pt; top:-5pt; width:20pt; height:20pt; overflow:visible" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 18 V1 H18" fill="none" stroke="#b3722f" stroke-width="1.1"/><circle cx="1" cy="1" r="1.6" fill="#b3722f"/></svg>
+<div class="tbox" id="nyt" style="left:40pt; top:392pt; width:218pt">
   <div class="sh">Now you try</div>
   <p>Josephine has 28 candies, 49 stickers and 35 magnets. She wants identical goodie bags with nothing left over. Find the greatest number of bags and how many of each item go in one bag.</p>
 </div>
 
 <!-- ========== Check your method (read after the attempt) ========== -->
-<div class="blk ablock" id="cym" style="left:272pt; top:392pt; width:362pt">
+<div class="tbox" id="cym" style="left:272pt; top:392pt; width:362pt">
   <div class="sh">Check your method</div>
   <p style="margin-bottom:2pt">Factors of 28: 1, 2, 4, <span class="mt">7</span>, 14, 28.</p>
   <p style="margin-bottom:2pt">Factors of 49: 1, <span class="mt">7</span>, 49. Factors of 35: 1, 5, <span class="mt">7</span>, 35.</p>
@@ -222,9 +214,9 @@
 
 <!-- ========== Tez on the bench, fading into the paper ========== -->
 <div class="tez" style="left:640pt; top:442pt; width:204pt"><img src="assets/img/TEZB1.png" alt=""></div>
-<div class="aside-b" id="aside" style="left:640pt; top:390pt; width:200pt"><b style="font-weight:400; white-space:nowrap">I like “nothing left over”.</b> <b style="font-weight:400; white-space:nowrap">Especially at dinner.</b><svg class="tl" style="left:72pt; bottom:-13pt; width:14pt; height:14pt" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 0 C4 5 4.5 9 5 14 C7.5 9 10 5 12 0" fill="#FFFDF6" stroke="#1d2433" stroke-width=".8"/><path d="M1.6 -.2 H11.4" stroke="#FFFDF6" stroke-width="1.6"/></svg></div>
+<div class="aside-b" id="aside" style="left:640pt; top:370pt; width:200pt"><b style="font-weight:400; white-space:nowrap">I like “nothing left over”.</b> <b style="font-weight:400; white-space:nowrap">Especially at dinner.</b><svg class="tl" style="left:72pt; bottom:-11pt; width:14pt; height:12pt" viewBox="0 0 14 14" preserveAspectRatio="none" aria-hidden="true"><path d="M1 0 C4 5 4.5 9 5 14 C7.5 9 10 5 12 0" fill="#FFFDF6" stroke="#1d2433" stroke-width=".8"/><path d="M1.6 -.2 H11.4" stroke="#FFFDF6" stroke-width="1.6"/></svg></div>
 
-<div class="pagemark" style="--pm-ink:#f3d58f; --pm-ring:#c9a24a; --pm-coin:rgba(12,25,51,.8)"><span class="pm-no">39</span></div>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 39</span></div>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */

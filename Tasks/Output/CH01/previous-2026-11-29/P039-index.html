@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P039</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  /* B1 "Ledger Plate": calm cream field, lacquer-and-brass border from S04-B01 */
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif;
+                 font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 6pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45;
+                font-size: 17pt; line-height: 21pt; margin: 0 0 6pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 19pt; line-height: 23pt; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger .eq { font-size: 21pt; line-height: 27pt; font-weight: 600; color: #1d2433; white-space: nowrap; margin: 0; }
+  .ledger .eq .op { font-weight: 400; }
+
+  .qcard { background: #FBF7EE; border: .8pt solid #b3722f; padding: 9pt 14pt 7pt; }
+  .qcard p { margin: 0; }
+  .ablock { background: #EFE6D2; border-top: .8pt solid #b3722f; padding: 9pt 13pt 6pt; }
+
+  /* factor lines: lhs | = a | = b | = c, the = signs aligned in columns */
+  .fgrid { display: grid; grid-template-columns: auto auto auto auto; justify-content: start; column-gap: 7pt; margin: 2pt 0 4pt; }
+  .fgrid > div { display: contents; }
+  .fgrid span.c { font-size: 21pt; line-height: 28pt; font-weight: 600; white-space: nowrap; }
+  .fgrid span.c.l { text-align: right; }
+  /* sharing lines: label | expression */
+  .sgrid { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 12pt; row-gap: 2pt; align-items: baseline; margin: 0 0 8pt; }
+  .sgrid > div { display: contents; }
+  .sgrid .lbl { font-size: 14pt; color: #1d2433; }
+  /* bag lines: expression | words */
+  .bgrid { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10pt; align-items: baseline; }
+  .bgrid > div { display: contents; }
+  .bgrid .eq { font-size: 20pt; line-height: 25pt; }
+  .bgrid .lbl { font-size: 14pt; }
+
+  .divider { position: absolute; width: 0; border-left: .5pt solid #b3722f; opacity: .7; }
+
+  .aside-b { position: absolute; background: #FFFDF6; border: .8pt solid #1d2433; border-radius: 50% / 46%;
+             padding: 9pt 16pt 10pt; font-family: "Source Serif 4", serif; font-weight: 400; font-size: 14pt; line-height: 18pt;
+             color: #1d2433; text-align: center; }
+  .aside-b svg.tl { position: absolute; overflow: visible; }
+
+  .tez { position: absolute; }
+  .tez img { display: block; width: 100%; }
+</style>
+</head>
+<body>
+<div class="page ledger" id="page" data-chapter="CH01" data-page="P039">
+
+<!-- ========== border: royal lacquer band, gold pinstripe, brass corner caps (S04-B01) ========== -->
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+  <defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <linearGradient id="tab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122A45"/><stop offset=".5" stop-color="#1e4589"/><stop offset="1" stop-color="#234d95"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".55"/><stop offset=".5" stop-color="#f7c684" stop-opacity=".18"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  </defs>
+
+  <!-- soft shadow the frame casts onto the paper -->
+  <rect x="16" y="16" width="832" height="616" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+
+  <!-- lacquer band: navy at the trim, royal at the inner edge -->
+  <polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/>
+  <polygon points="0,648 864,648 848,632 16,632" fill="url(#gB)"/>
+  <polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/>
+  <polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/>
+  <!-- timber grain -->
+  <g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4">
+    <path d="M0 4.2 H864 M0 7.6 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/>
+    <path d="M0 643.8 H864 M0 640.4 H864" stroke-dasharray="90 7 54 14 130 6 66 10"/>
+    <path d="M4.2 0 V648 M7.6 0 V648" stroke-dasharray="64 11 140 6 50 9"/>
+    <path d="M859.8 0 V648 M856.4 0 V648" stroke-dasharray="110 8 46 13 90 6"/>
+  </g>
+  <!-- plank seams (every 60 pt) -->
+  <g stroke="#0a1730" stroke-width=".5" stroke-opacity=".8">
+    <path d="M60 0V16 M120 0V16 M180 0V16 M240 0V16 M300 0V16 M360 0V16 M504 0V16 M564 0V16 M624 0V16 M684 0V16 M744 0V16 M804 0V16"/>
+    <path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M504 632V648 M564 632V648 M624 632V648 M684 632V648 M744 632V648 M804 632V648"/>
+    <path d="M0 84H16 M0 144H16 M0 204H16 M0 264H16 M0 324H16 M0 384H16 M0 444H16 M0 504H16 M0 564H16"/>
+    <path d="M848 84H864 M848 144H864 M848 204H864 M848 264H864 M848 324H864 M848 384H864 M848 444H864 M848 504H864 M848 564H864"/>
+  </g>
+  <!-- lacquer sheen at the inner edge, then a fine dark lip onto the paper -->
+  <rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".55" stroke-width=".6"/>
+  <rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/>
+
+  <!-- page-mark tab: the lacquer band rises to carry the fixed page mark (2026-11-26) -->
+  <polygon points="790,648 794,621 822,621 826,648" fill="url(#tab)"/>
+  <path d="M794.6 621.6 H821.4" stroke="#c9a24a" stroke-width=".8" fill="none"/>
+  <path d="M794 621 L790 648 M822 621 L826 648" stroke="#0c1933" stroke-width=".6" fill="none"/>
+  <!-- gold pinstripe 4 pt inside the band, broken at medallion, folio and under Tez -->
+  <path fill="none" stroke="#c9a24a" stroke-width=".8"
+        d="M408 12 H12 V636 H792 M826 636 H852 V12 H456"/>
+
+  <!-- ===== top-centre medallion: banner tab with gold moon + star ===== -->
+  <path d="M411 0 H453 V44 L432 56 L411 44 Z" fill="url(#tab)" stroke="#0c1933" stroke-width=".6"/>
+  <path d="M414.5 0 V42 L432 52 L449.5 42 V0" fill="none" stroke="#c9a24a" stroke-width=".6"/>
+  <path d="M422.4 30.6 A12.2 12.2 0 1 1 441.6 30.6" fill="none" stroke="#d9b25f" stroke-width=".7"/>
+  <circle cx="432" cy="21" r="7.4" fill="url(#moonG)"/>
+  <circle cx="429.4" cy="18.4" r="2.2" fill="#fff3cf" fill-opacity=".55"/>
+  <path d="M432 34.6 L433.1 38.9 L437.4 40 L433.1 41.1 L432 45.4 L430.9 41.1 L426.6 40 L430.9 38.9 Z" fill="#e8c06a"/>
+
+  <!-- ===== top-left (entry): big brass kit-box cap + lantern-bracket arm ===== -->
+  <g>
+    <path d="M1.6 1.6 H49 V16 L42 23 H23 V42 L16 49 H1.6 Z" fill="#3d240b" fill-opacity=".28" transform="translate(1.4 1.6)" filter="url(#soft)"/>
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#5a3510" stroke-width=".9" stroke-opacity=".7"/>
+    <path d="M2 2 H46 M2 2 V46" fill="none" stroke="#fff0c4" stroke-width=".8" stroke-opacity=".8"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="9.2" cy="9.1" r=".9" fill="#fff0c4"/>
+  </g>
+  <!-- lantern bracket: curved brace from the cap meeting the brass rail along the top margin -->
+  <g fill="none" stroke="#b3722f" stroke-linecap="round">
+    <path d="M27 56 C27 38 35 28 56 28" stroke-width="1.1"/>
+    <path d="M44 27.6 H292" stroke-width="1.1"/>
+    <path d="M44 29.2 H292" stroke="#f3d58f" stroke-width=".5" stroke-opacity=".7"/>
+    <path d="M292 28.4 C299 28.4 301.6 23.8 298.6 21.4 C296.2 19.6 293.4 21.4 294.6 23.6" stroke-width="1"/>
+  </g>
+  <rect x="58" y="24.6" width="4" height="7.6" rx="1.4" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <circle cx="27" cy="57.4" r="1.9" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <!-- the little hanging lamp, lit -->
+  <circle cx="262" cy="45" r="22" fill="url(#glow)"/>
+  <path d="M262 28.6 V36" stroke="#8a5a22" stroke-width=".7"/>
+  <path d="M255.2 43.6 C255.6 38.6 258.4 36 262 36 C265.6 36 268.4 38.6 268.8 43.6 Z" fill="url(#brass)" stroke="#6e4318" stroke-width=".5"/>
+  <ellipse cx="262" cy="44.4" rx="4.4" ry="1.6" fill="#ffe7a8"/>
+  <circle cx="262" cy="35.6" r="1.2" fill="#b3722f"/>
+
+  <!-- ===== top-right: plain small cap ===== -->
+  <g transform="translate(864 0) scale(-1 1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+  <!-- ===== bottom-left: plain small cap ===== -->
+  <g transform="translate(0 648) scale(1 -1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+
+  <!-- ===== bottom-right (finish): big cap + short return ===== -->
+  <g transform="translate(864 648) scale(-1 -1)">
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brassR)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".6"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="10.8" cy="10.9" r=".9" fill="#fff0c4"/>
+  </g>
+  <g fill="none" stroke="#b3722f" stroke-width="1" stroke-linecap="round">
+    <path d="M836 592 C836 610 829 620 808 620"/>
+  </g>
+  <circle cx="836" cy="590.6" r="1.9" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <rect x="802" y="616.2" width="4" height="7.6" rx="1.4" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+
+</svg>
+
+
+<!-- ========== Example 11 ========== -->
+<div class="blk" style="left:40pt; top:38pt; width:784pt">
+  <div class="sh big">Example 11</div>
+</div>
+<div class="blk qcard" style="left:40pt; top:66pt; width:784pt">
+  <p>Salim wants to pack 171 pencils, 27 erasers and 63 pens into gift packs. Every pack must contain the same number of pencils, the same number of erasers and the same number of pens, with nothing left over. Find the greatest number of packs and the number of each item in one pack.</p>
+</div>
+
+<div class="blk" id="work" style="left:40pt; top:146pt; width:784pt">
+  <div class="sh">Let’s work it through</div>
+  <div style="display:grid; grid-template-columns:396pt 348pt; column-gap:40pt">
+    <div>
+      <p>Each kind of item must be shared equally, with none left over. So the number of packs must divide 171, 27 and 63 exactly. We want as many packs as possible: that means finding their HCF.</p>
+      <div class="fgrid">
+        <div data-math="171 = 1 × 171 = 3 × 57 = 9 × 19"><span class="c l">171</span><span class="c"><span class="op">=</span> 1 <span class="op">×</span> 171</span><span class="c"><span class="op">=</span> 3 <span class="op">×</span> 57</span><span class="c"><span class="op">=</span> <span class="mt">9</span> <span class="op">×</span> 19</span></div>
+        <div data-math="27 = 1 × 27 = 3 × 9"><span class="c l">27</span><span class="c"><span class="op">=</span> 1 <span class="op">×</span> 27</span><span class="c"><span class="op">=</span> 3 <span class="op">×</span> <span class="mt">9</span></span><span class="c"></span></div>
+        <div data-math="63 = 1 × 63 = 3 × 21 = 7 × 9"><span class="c l">63</span><span class="c"><span class="op">=</span> 1 <span class="op">×</span> 63</span><span class="c"><span class="op">=</span> 3 <span class="op">×</span> 21</span><span class="c"><span class="op">=</span> 7 <span class="op">×</span> <span class="mt">9</span></span></div>
+      </div>
+      <p style="margin:0">The common factors are 1, 3 and 9. The greatest is <span class="mt">9</span>, so Salim can make <span class="mt">9</span> packs. Now share each kind of item among those <span class="mt">9</span> packs:</p>
+    </div>
+    <div>
+      <div class="sgrid">
+        <div data-math="171 ÷ 9 = 19"><span class="lbl">Pencils per pack:</span><span class="eq">171 <span class="op">÷</span> <span class="mt">9</span> <span class="op">=</span> <span class="mr">19</span></span></div>
+        <div data-math="27 ÷ 9 = 3"><span class="lbl">Erasers per pack:</span><span class="eq">27 <span class="op">÷</span> <span class="mt">9</span> <span class="op">=</span> <span class="mr">3</span></span></div>
+        <div data-math="63 ÷ 9 = 7"><span class="lbl">Pens per pack:</span><span class="eq">63 <span class="op">÷</span> <span class="mt">9</span> <span class="op">=</span> <span class="mr">7</span></span></div>
+      </div>
+      <p>Each pack contains 19 pencils, 3 erasers and 7 pens. Every pack has that same mixture; the numbers 19, 3 and 7 do not have to match each other. Check the pencils, for example: <b data-math="9 × 19 = 171" style="white-space:nowrap"><span class="mt">9</span> × <span class="mr">19</span> = 171</b>.</p>
+    </div>
+  </div>
+</div>
+<i class="divider" id="vdiv" style="left:456pt; top:178pt; height:178pt"></i>
+
+<!-- separator: brass rule with a small moon at its centre -->
+<svg class="blk" id="sep" style="left:40pt; top:370pt; width:784pt; height:10pt" viewBox="0 0 784 10" aria-hidden="true">
+  <path d="M0 5 H380 M404 5 H784" stroke="#b3722f" stroke-width=".8"/>
+  <circle cx="392" cy="5" r="3.6" fill="url(#moonG)" stroke="#a8702c" stroke-width=".4"/>
+  <circle cx="392" cy="5" r="6.2" fill="none" stroke="#c9a24a" stroke-width=".5"/>
+</svg>
+
+<!-- ========== Now you try ========== -->
+<div class="blk qcard" id="nyt" style="left:40pt; top:392pt; width:218pt">
+  <svg class="blk" style="left:-5pt; top:-5pt; width:20pt; height:20pt; overflow:visible" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 18 V1 H18" fill="none" stroke="#b3722f" stroke-width="1.1"/><circle cx="1" cy="1" r="1.6" fill="#b3722f"/></svg>
+  <div class="sh">Now you try</div>
+  <p>Josephine has 28 candies, 49 stickers and 35 magnets. She wants identical goodie bags with nothing left over. Find the greatest number of bags and how many of each item go in one bag.</p>
+</div>
+
+<!-- ========== Check your method (read after the attempt) ========== -->
+<div class="blk ablock" id="cym" style="left:272pt; top:392pt; width:362pt">
+  <div class="sh">Check your method</div>
+  <p style="margin-bottom:2pt">Factors of 28: 1, 2, 4, <span class="mt">7</span>, 14, 28.</p>
+  <p style="margin-bottom:2pt">Factors of 49: 1, <span class="mt">7</span>, 49. Factors of 35: 1, 5, <span class="mt">7</span>, 35.</p>
+  <p style="margin-bottom:3pt">The common factors are 1 and 7, so the HCF is <span class="mt">7</span>. She can make <span class="mt">7</span> bags:</p>
+  <div class="bgrid">
+    <div data-math="28 ÷ 7 = 4"><span class="eq">28 <span class="op">÷</span> <span class="mt">7</span> <span class="op">=</span> <span class="mr">4</span></span><span class="lbl">candies per bag</span></div>
+    <div data-math="49 ÷ 7 = 7"><span class="eq">49 <span class="op">÷</span> <span class="mt">7</span> <span class="op">=</span> <span class="mr">7</span></span><span class="lbl">stickers per bag</span></div>
+    <div data-math="35 ÷ 7 = 5"><span class="eq">35 <span class="op">÷</span> <span class="mt">7</span> <span class="op">=</span> <span class="mr">5</span></span><span class="lbl">magnets per bag</span></div>
+  </div>
+</div>
+
+<!-- ========== Tez on the bench, fading into the paper ========== -->
+<div class="tez" style="left:640pt; top:442pt; width:204pt"><img src="assets/img/TEZB1.png" alt=""></div>
+<div class="aside-b" id="aside" style="left:640pt; top:390pt; width:200pt"><b style="font-weight:400; white-space:nowrap">I like “nothing left over”.</b> <b style="font-weight:400; white-space:nowrap">Especially at dinner.</b><svg class="tl" style="left:72pt; bottom:-13pt; width:14pt; height:14pt" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 0 C4 5 4.5 9 5 14 C7.5 9 10 5 12 0" fill="#FFFDF6" stroke="#1d2433" stroke-width=".8"/><path d="M1.6 -.2 H11.4" stroke="#FFFDF6" stroke-width="1.6"/></svg></div>
+
+<div class="pagemark" style="--pm-ink:#f3d58f; --pm-ring:#c9a24a; --pm-coin:rgba(12,25,51,.8)"><span class="pm-no">39</span></div>
+</div>
+<script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>
