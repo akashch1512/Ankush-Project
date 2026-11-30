@@ -7,18 +7,29 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.act { overflow:hidden; background:linear-gradient(180deg,#1a1730 0%,#0a0814 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #d6a64e; box-sizing:border-box; background:#0a0814; box-shadow:0 2pt 8pt rgba(0,0,0,.6); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { inset:0; width:100%; height:100%; object-fit:cover; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; }
+  .sheet { position:absolute; font:600 10pt/12.5pt "Source Sans 3",sans-serif; color:#1d2433; letter-spacing:.2pt; transform-origin:0 0; }
+  .sheet .k { font-weight:800; letter-spacing:.6pt; }
+  .bln { position:absolute; background:#fff; color:#1d2433; border:.7pt solid #b3722f; border-radius:14pt; padding:6pt 14pt 7pt; text-align:center; font:500 14pt/18pt "Source Sans 3",sans-serif; box-shadow:0 2pt 6pt rgba(0,0,0,.45); }
 </style>
 </head>
 <body>
-<div class="page ledger" id="page" data-chapter="CH01" data-page="P047">
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P047">
+<div class="pagemark" style="--pm-bg:#0a0814"><span class="pm-label">CH 01 · NUMBERS · PG 47</span></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f5a22"/><stop offset=".5" stop-color="#f6dca0"/><stop offset="1" stop-color="#8f5a22"/></linearGradient></defs>
+ <path d="M24 634 H552" stroke="url(#bg)" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".85"/>
+</svg>
+<div class="pn" style="left:24pt;top:24pt;width:816pt;height:400pt"><img src="assets/img/P047-1.jpg" alt="" style="left:-24.5pt;top:0;width:865pt;height:424pt"><div class="tbox" style="left:123pt;top:5pt;width:262pt">The helper points to four sealed hook cartons at the right end of the bench. The crews have their projector kits. They still need hooks to fasten the supports to the arches.</div><div class="tbox" style="left:393pt;top:4pt;width:290pt">The carton labels read 348, 355, 414 and 525 HOOKS. Four movable cards name teams of 4, 5, 9 and 25 workers. Each team must receive one whole carton and share its hooks equally. Each team card is to be used once, but someone has moved all four.</div></div><div class="pn" style="left:24pt;top:432pt;width:816pt;height:188pt"><img class="cv" src="assets/img/P047-2.jpg" alt="" style="object-position:50% 50%"><div class="bln" style="left:306pt;top:5pt;width:292pt">Someone has moved the team cards too.</div><svg style="position:absolute;left:0;top:0;width:816pt;height:188pt;overflow:visible;pointer-events:none" viewBox="0 0 816 188"><path d="M326 34 C320 46 298 59 271 65 C292 53 303 44 308 34 Z" fill="#fff" stroke="#b3722f" stroke-width=".6"/></svg></div><svg class="rail" viewBox="0 0 864 648" aria-hidden="true" style="z-index:5">
+ <rect x="24" y="425.5" width="816" height="5" rx="2.5" fill="#d6a64e" stroke="#f6dca0" stroke-width=".5"/>
+ <path d="M52 427.8 H832" stroke="#fff0c4" stroke-width=".5" opacity=".55"/>
+ <rect x="24" y="419" width="30" height="18" rx="2.5" fill="#9d2b2b" stroke="#d6a64e" stroke-width=".9"/>
+ <rect x="35" y="419" width="8" height="18" fill="#efe3c4"/>
+</svg>
 
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
-</div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {

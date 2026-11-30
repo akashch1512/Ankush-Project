@@ -2189,16 +2189,65 @@
    ]
   },
   "P045-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1536x976",
+     "prompt_sha": "9d3075637193",
+     "refs": [
+      "BagroundGenTask/out/plates/S04-B01.png",
+      "FInalChangesTask/CH01/out/P045-1.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0443
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "P045-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1536x976",
+     "prompt_sha": "86712bc2ae2b",
+     "refs": [
+      "BagroundGenTask/out/plates/S04-B01.png",
+      "FInalChangesTask/CH01/out/P045-1.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.038
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "P046-1": {
    "status": "approved",
@@ -2357,10 +2406,34 @@
    ]
   },
   "P048-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1472x1072",
+     "prompt_sha": "8167ffec4e5a",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "FInalChangesTask/CH01/out/P048-1.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0433
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "P048-3": {
    "status": "approved",
@@ -2394,10 +2467,35 @@
    ]
   },
   "P048-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1472x1072",
+     "prompt_sha": "ff8436668578",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "FInalChangesTask/CH01/out/P048-3.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0495
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "P059-3": {
    "status": "approved",
@@ -2460,28 +2558,128 @@
    ]
   },
   "P060-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1536x880",
+     "prompt_sha": "0f08a999c875",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-D01.png",
+      "FInalChangesTask/CH01/out/P060-1.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0424
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "P060-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1232x1088",
+     "prompt_sha": "4156adc7cf49",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P060-1.png"
+     ],
+     "instruction": null,
+     "usd": 0.0506
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "P060-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1024x1312",
+     "prompt_sha": "5f6ed32b79a1",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "FInalChangesTask/CH01/out/P060-1.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0474
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "P060-5": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P045-P060-w2",
+     "at": "2026-11-30T16:53:36",
+     "quality": "high",
+     "size": "1024x1312",
+     "prompt_sha": "c90a0267a982",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "FInalChangesTask/CH01/out/P060-1.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0473
+    }
+   ],
+   "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML",
+   "qc": [
+    {
+     "at": "2026-11-30T16:53:57",
+     "verdict": "pass",
+     "note": "sheet-true cast, calm Tara; P060-5 25-card on 414 clip to be covered in HTML"
+    }
+   ]
   },
   "V-NAVYA-P053": {
    "status": "approved",

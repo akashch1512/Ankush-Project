@@ -126,3 +126,11 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-11-30T16:48:59	chandrush-ch01-panels	P060-1	gen	batch:CH01-P045-P060-w1	1031	2304	1665	0.0368
 2026-11-30T16:48:59	chandrush-ch01-panels	V-NAVYA-P053	gen	batch:CH01-P045-P060-w1	453	2220	1372	0.0306
 2026-11-30T16:48:59	chandrush-ch01-panels	V-AHANA-P059	gen	batch:CH01-P045-P060-w1	449	2304	1372	0.0309
+2026-11-30T16:53:36	chandrush-ch01-panels	P045-2	gen	batch:CH01-P045-P060-w2	1375	5484	1260	0.0443
+2026-11-30T16:53:36	chandrush-ch01-panels	P045-3	gen	batch:CH01-P045-P060-w2	1331	3948	1260	0.0380
+2026-11-30T16:53:36	chandrush-ch01-panels	P048-2	gen	batch:CH01-P045-P060-w2	1126	4473	1503	0.0433
+2026-11-30T16:53:36	chandrush-ch01-panels	P048-4	gen	batch:CH01-P045-P060-w2	1183	6009	1503	0.0495
+2026-11-30T16:53:36	chandrush-ch01-panels	P060-2	gen	batch:CH01-P045-P060-w2	1388	5516	1127	0.0424
+2026-11-30T16:53:36	chandrush-ch01-panels	P060-3	gen	batch:CH01-P045-P060-w2	1323	5516	1684	0.0506
+2026-11-30T16:53:36	chandrush-ch01-panels	P060-4	gen	batch:CH01-P045-P060-w2	1210	5516	1485	0.0474
+2026-11-30T16:53:36	chandrush-ch01-panels	P060-5	gen	batch:CH01-P045-P060-w2	1184	5516	1485	0.0473
