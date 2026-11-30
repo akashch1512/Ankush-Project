@@ -7,20 +7,63 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.ledger { background: #0d1424; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 3pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .tbox .sh { font-size: 16pt; line-height: 20pt; }
+  .ledger .col { position: absolute; display: flex; flex-direction: column; gap: 10pt; }
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P059">
 
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
+<!-- top reading card: cream, lacquer strip + gold pinstripe at left, brass upright at right -->
+<div class="blk" style="left:24pt; top:24pt; width:816pt; height:266pt; background:#F7F1E3; box-shadow:0 2pt 8pt rgba(0,0,0,.6)"></div>
+<div class="blk" style="left:24pt; top:24pt; width:6pt; height:266pt; background:linear-gradient(to right,#0d1f3d,#1b3d7c 60%,#2a58a3)"></div>
+<div class="blk" style="left:32pt; top:24pt; width:0; height:266pt; border-left:.8pt solid #c9a24a"></div>
+<div class="blk" style="left:832pt; top:24pt; width:8pt; height:266pt; background:linear-gradient(to right,#5a3510,#d9a55a 35%,#f3d58f 50%,#b3722f 80%,#6e4318)"></div>
+<div class="blk" style="left:830pt; top:70pt; width:12pt; height:6pt; border-radius:2pt; background:#b3722f"></div>
+<div class="blk" style="left:830pt; top:240pt; width:12pt; height:6pt; border-radius:2pt; background:#b3722f"></div>
+<div class="blk" style="left:836pt; top:24pt; width:1pt; height:266pt; background:#cfe0ff; opacity:.55"></div>
+<!-- lamp glow behind Ahana -->
+<div class="blk" style="left:640pt; top:190pt; width:150pt; height:110pt; background:radial-gradient(ellipse at 50% 60%, rgba(247,198,132,.55), rgba(247,198,132,0) 70%)"></div>
+<img src="assets/img/V-AHANA-P059.png" alt="" style="position:absolute; left:690pt; top:90pt; width:133pt; height:200pt; display:block">
 
+<div class="blk" style="left:44pt; top:38pt"><div class="sh" style="font-size:19pt; line-height:23pt; margin:0">5 Help John find a test</div></div>
+<div class="col" style="left:44pt; top:76pt; width:490pt">
+<div class="tbox flow"><p>John wants a divisibility test for 15. Is there one? If so, explain it to him.</p></div>
+<div class="tbox flow"><div class="sh">Check your thinking</div>
+<p style="margin-bottom:6pt">Yes. A number must be divisible by both 3 and 5. Check that its digit sum is divisible by 3 and that its final digit is 0 or 5.</p>
+<p>For example, 345 ends in 5 and has digit sum <b data-math="3 + 4 + 5 = 12" style="font-weight:inherit">3 + 4 + 5 = 12</b>, so it passes both tests. Check: <b data-math="345 ÷ 15 = 23" style="font-weight:inherit">345 ÷ 15 = 23</b>. But 350 ends in 0 and has digit sum <b data-math="3 + 5 + 0 = 8" style="font-weight:inherit">3 + 5 + 0 = 8</b>. It fails the 3-test, so it is not divisible by 15.</p></div>
+</div>
+<div class="blk" style="left:548pt; top:138pt; width:124pt; height:52pt; background:#FBF7EE; border:1.2pt solid #1F6F6B; border-left:6pt solid #1F6F6B; box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; padding:0 12pt 0 10pt; font:600 24pt/28pt 'Source Sans 3',sans-serif; color:#1d2433"><span>345</span><svg width="24pt" height="22pt" viewBox="0 0 24 22" aria-hidden="true"><path d="M3 11 L9 17 L21 4" fill="none" stroke="#1F6F6B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="blk" style="left:548pt; top:202pt; width:124pt; height:52pt; background:#FBF7EE; border:1.2pt solid #B5603A; border-left:6pt solid #B5603A; box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; padding:0 12pt 0 10pt; font:600 24pt/28pt 'Source Sans 3',sans-serif; color:#1d2433"><span>350</span><svg width="24pt" height="22pt" viewBox="0 0 24 22" aria-hidden="true"><path d="M4 4 L20 18 M20 4 L4 18" fill="none" stroke="#B5603A" stroke-width="3.2" stroke-linecap="round"/></svg></div>
+<div class="blk" style="left:566pt; top:30pt; width:262pt; background:#fff; border:.8pt solid #2a2f3a; border-radius:14pt; padding:7pt 14pt 8pt; font:600 14pt/18pt 'Source Sans 3',sans-serif; color:#1d2433; text-align:center; box-shadow:0 1pt 3pt rgba(0,0,0,.25); box-sizing:border-box">Asking for help doesn’t make the discovery any less yours.<svg style="position:absolute; left:135pt; bottom:-14pt; width:14pt; height:15pt; overflow:visible" viewBox="0 0 14 14" preserveAspectRatio="none" aria-hidden="true"><path d="M1 0 C4 5 4.5 9 5 14 C7.5 9 10 5 12 0" fill="#fff" stroke="#2a2f3a" stroke-width=".8"/><path d="M1.6 -.2 H11.4" stroke="#fff" stroke-width="1.8"/></svg></div>
+
+<!-- entry: gold moon-and-star in a ring -->
+<svg class="blk" style="left:6pt; top:6pt; width:34pt; height:34pt" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#122A45" stroke="#c9a24a" stroke-width="1.6"/><circle cx="17" cy="17" r="12" fill="none" stroke="#6e4318" stroke-width=".6"/><path d="M15.5 9 A8 8 0 1 0 24 19 A6.4 6.4 0 1 1 15.5 9 Z" fill="#e8c06a"/><path d="M23 9 L24 12 L27 13 L24 14 L23 17 L22 14 L19 13 L22 12 Z" fill="#fbe7b4"/></svg>
+
+<!-- story panel: art fills the panel (blurred wide copy behind, sharp scene right/bottom) -->
+<div class="blk" id="panel" style="left:24pt; top:300pt; width:816pt; height:320pt; overflow:hidden; background:#0d1424">
+  <img src="assets/img/P059-3.jpg" alt="" style="position:absolute; left:-30pt; top:-20pt; width:876pt; height:344pt; filter:blur(7pt) brightness(.5) saturate(1.1); display:block">
+  <div style="position:absolute; left:144pt; top:56pt; width:672pt; height:264pt; -webkit-mask-image:linear-gradient(to right,transparent 0,#000 28pt); mask-image:linear-gradient(to right,transparent 0,#000 28pt)">
+    <div style="position:absolute; inset:0; -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 22pt); mask-image:linear-gradient(to bottom,transparent 0,#000 22pt)">
+      <img src="assets/img/P059-3.jpg" alt="" style="position:absolute; left:0; top:0; width:672pt; height:264pt; display:block">
+    </div>
+  </div>
+</div>
+<div class="blk" style="left:24pt; top:300pt; width:816pt; height:320pt; box-sizing:border-box; border:1.4pt solid #c98f45; box-shadow:0 0 0 .6pt #f3d58f inset; pointer-events:none"></div>
+<div class="col" style="left:34pt; top:308pt; width:272pt">
+<div class="tbox flow"><p>The last two digits of 348 are 48, so it divides by four. None of the other three cartons does. The digits of 414 add to nine, so that carton can serve the nine-worker team. The last two digits of 525 are 25, so it divides by twenty-five. That leaves 355, ending in five, for the five-worker team.</p></div>
+<div class="tbox flow"><p>They check all four assignments: <b data-math="348 ÷ 4 = 87" style="font-weight:inherit">348 ÷ 4 = 87</b> hooks each; <b data-math="355 ÷ 5 = 71" style="font-weight:inherit">355 ÷ 5 = 71</b>; <b data-math="414 ÷ 9 = 46" style="font-weight:inherit">414 ÷ 9 = 46</b>; and <b data-math="525 ÷ 25 = 21" style="font-weight:inherit">525 ÷ 25 = 21</b>. No hooks are left over, and every team card has been used once.</p></div>
+</div>
+<div class="tbox" style="left:628pt; top:518pt; width:208pt; padding:4pt 8pt; display:flex; gap:4pt; align-items:center; font:700 14pt/22pt 'Source Sans 3',sans-serif"><svg width="104pt" height="88pt" viewBox="0 0 104 88" aria-hidden="true" style="flex:none"><g font-family="Source Sans 3, sans-serif" text-anchor="middle" font-weight="700"><path d="M40 11 C54 11 54 33 68 33" fill="none" stroke="#b3722f" stroke-width="1.5"/><path d="M40 33 C54 33 54 11 68 11" fill="none" stroke="#b3722f" stroke-width="1.5"/><path d="M40 55 C54 55 54 77 68 77" fill="none" stroke="#b3722f" stroke-width="1.5"/><path d="M40 77 C54 77 54 55 68 55" fill="none" stroke="#b3722f" stroke-width="1.5"/><rect x="2" y="2" width="38" height="18" rx="3" fill="#FBF7EE" stroke="#6e4318" stroke-width="1"/><text x="21" y="15.2" font-size="12" fill="#122A45">348</text><circle cx="40" cy="11" r="3" fill="#b3722f" stroke="#6e4318" stroke-width=".6"/><rect x="2" y="24" width="38" height="18" rx="3" fill="#FBF7EE" stroke="#6e4318" stroke-width="1"/><text x="21" y="37.2" font-size="12" fill="#122A45">355</text><circle cx="40" cy="33" r="3" fill="#b3722f" stroke="#6e4318" stroke-width=".6"/><rect x="2" y="46" width="38" height="18" rx="3" fill="#FBF7EE" stroke="#6e4318" stroke-width="1"/><text x="21" y="59.2" font-size="12" fill="#122A45">414</text><circle cx="40" cy="55" r="3" fill="#b3722f" stroke="#6e4318" stroke-width=".6"/><rect x="2" y="68" width="38" height="18" rx="3" fill="#FBF7EE" stroke="#6e4318" stroke-width="1"/><text x="21" y="81.2" font-size="12" fill="#122A45">525</text><circle cx="40" cy="77" r="3" fill="#b3722f" stroke="#6e4318" stroke-width=".6"/><rect x="68" y="2" width="32" height="18" rx="3" fill="#122A45" stroke="#b3722f" stroke-width="1"/><text x="84" y="15.4" font-size="12.5" fill="#F7F1E3">5</text><rect x="68" y="24" width="32" height="18" rx="3" fill="#122A45" stroke="#b3722f" stroke-width="1"/><text x="84" y="37.4" font-size="12.5" fill="#F7F1E3">4</text><rect x="68" y="46" width="32" height="18" rx="3" fill="#122A45" stroke="#b3722f" stroke-width="1"/><text x="84" y="59.4" font-size="12.5" fill="#F7F1E3">25</text><rect x="68" y="68" width="32" height="18" rx="3" fill="#122A45" stroke="#b3722f" stroke-width="1"/><text x="84" y="81.4" font-size="12.5" fill="#F7F1E3">9</text></g></svg><div><div style="height:22pt; line-height:22pt; white-space:nowrap"><b data-math="355 ÷ 5 = 71" style="font-weight:inherit">355 ÷ 5 = <span style=&quot;color:#8a5a14&quot;>71</span></b></div><div style="height:22pt; line-height:22pt; white-space:nowrap"><b data-math="348 ÷ 4 = 87" style="font-weight:inherit">348 ÷ 4 = <span style=&quot;color:#8a5a14&quot;>87</span></b></div><div style="height:22pt; line-height:22pt; white-space:nowrap"><b data-math="525 ÷ 25 = 21" style="font-weight:inherit">525 ÷ 25 = <span style=&quot;color:#8a5a14&quot;>21</span></b></div><div style="height:22pt; line-height:22pt; white-space:nowrap"><b data-math="414 ÷ 9 = 46" style="font-weight:inherit">414 ÷ 9 = <span style=&quot;color:#8a5a14&quot;>46</span></b></div></div></div>
+<div class="blk" style="left:24pt; top:633pt; width:528pt; height:2pt; background:linear-gradient(to right,rgba(201,143,63,0),#c98f45 20%,#f3d58f 55%,#b3722f 95%)"></div>
+<div class="pagemark" style="--pm-bg:#0d1424"><span class="pm-label">CH 01 · NUMBERS · PG 59</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {
