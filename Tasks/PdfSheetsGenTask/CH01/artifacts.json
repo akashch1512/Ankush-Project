@@ -309,47 +309,47 @@
  },
  "P032": {
   "url": "https://claude.ai/artifact/6kCc8TGArqTXZdjGqTtZCC",
-  "file_path": "PdfSheetsGenTask/CH01/P005/artifact.html",
-  "math": "PASS 2026-11-25 (Two Towns redesign; maths unchanged 2026-11-26, mathcheck 4/4)",
-  "pdf": "Output/CH01/CH01-P005.pdf",
-  "design": "book-design: Two Towns, One Line (from branch art-direction-a1)",
-  "version": "1795701386-201e",
-  "note": "2026-11-26: sharp new Ahana (V-AHANA-P005, 362 ppi as placed), page mark bottom-right; client-seen version kept in Output/CH01/previous-2026-11-26/CH01-P005-v1.pdf"
+  "file_path": "PdfSheetsGenTask/CH01/P032/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P032.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
  },
  "P036": {
   "url": "https://claude.ai/artifact/8XgsALiqLJqCaAk9J3QDxZ",
-  "file_path": "PdfSheetsGenTask/CH01/P005/artifact.html",
-  "math": "PASS 2026-11-25 (Two Towns redesign; maths unchanged 2026-11-26, mathcheck 4/4)",
-  "pdf": "Output/CH01/CH01-P005.pdf",
-  "design": "book-design: Two Towns, One Line (from branch art-direction-a1)",
-  "version": "1795701386-201e",
-  "note": "2026-11-26: sharp new Ahana (V-AHANA-P005, 362 ppi as placed), page mark bottom-right; client-seen version kept in Output/CH01/previous-2026-11-26/CH01-P005-v1.pdf"
+  "file_path": "PdfSheetsGenTask/CH01/P036/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P036.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
  },
  "P037": {
   "url": "https://claude.ai/artifact/Mg5XoSP2xRjTkuqnLYeLyJ",
-  "file_path": "PdfSheetsGenTask/CH01/P005/artifact.html",
-  "math": "PASS 2026-11-25 (Two Towns redesign; maths unchanged 2026-11-26, mathcheck 4/4)",
-  "pdf": "Output/CH01/CH01-P005.pdf",
-  "design": "book-design: Two Towns, One Line (from branch art-direction-a1)",
-  "version": "1795701386-201e",
-  "note": "2026-11-26: sharp new Ahana (V-AHANA-P005, 362 ppi as placed), page mark bottom-right; client-seen version kept in Output/CH01/previous-2026-11-26/CH01-P005-v1.pdf"
+  "file_path": "PdfSheetsGenTask/CH01/P037/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P037.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
  },
  "P038": {
   "url": "https://claude.ai/artifact/M7jXtK15fRJiTz2HmRcqPN",
-  "file_path": "PdfSheetsGenTask/CH01/P005/artifact.html",
-  "math": "PASS 2026-11-25 (Two Towns redesign; maths unchanged 2026-11-26, mathcheck 4/4)",
-  "pdf": "Output/CH01/CH01-P005.pdf",
-  "design": "book-design: Two Towns, One Line (from branch art-direction-a1)",
-  "version": "1795701386-201e",
-  "note": "2026-11-26: sharp new Ahana (V-AHANA-P005, 362 ppi as placed), page mark bottom-right; client-seen version kept in Output/CH01/previous-2026-11-26/CH01-P005-v1.pdf"
+  "file_path": "PdfSheetsGenTask/CH01/P038/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P038.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
  },
  "P040": {
   "url": "https://claude.ai/artifact/K3hvteHzFmvygT3R95jR5w",
-  "file_path": "PdfSheetsGenTask/CH01/P005/artifact.html",
-  "math": "PASS 2026-11-25 (Two Towns redesign; maths unchanged 2026-11-26, mathcheck 4/4)",
-  "pdf": "Output/CH01/CH01-P005.pdf",
-  "design": "book-design: Two Towns, One Line (from branch art-direction-a1)",
-  "version": "1795701386-201e",
-  "note": "2026-11-26: sharp new Ahana (V-AHANA-P005, 362 ppi as placed), page mark bottom-right; client-seen version kept in Output/CH01/previous-2026-11-26/CH01-P005-v1.pdf"
+  "file_path": "PdfSheetsGenTask/CH01/P040/artifact.html",
+  "math": "PASS",
+  "pdf": "Output/CH01/CH01-P040.pdf",
+  "design": "2026-11-29 rules",
+  "version": 1,
+  "note": ""
  }
 }
