@@ -7,17 +7,36 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.act { overflow:hidden; background:radial-gradient(ellipse 50% 40% at 6% 98%,rgba(214,166,78,.20) 0%,rgba(214,166,78,0) 70%),linear-gradient(180deg,#082a31 0%,#040f14 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #d6a64e; box-sizing:border-box; background:#0f1d4a; box-shadow:0 2pt 8pt rgba(0,0,0,.6); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { inset:0; width:100%; height:100%; object-fit:cover; }
+  .act .bb { position:absolute; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3", sans-serif; text-align:center;
+     border-radius:16pt; box-sizing:border-box; padding:0 9pt; display:flex; align-items:center; justify-content:center; box-shadow:0 3pt 8pt rgba(2,5,14,.5); }
+  .act .bb svg.tl { position:absolute; left:0; top:0; width:1pt; height:1pt; overflow:visible; }
+  .act .bb svg.tl path { fill:#fff; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; pointer-events:none; }
 </style>
 </head>
 <body>
-<div class="page ledger" id="page" data-chapter="CH01" data-page="P045">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P045">
+<div class="pagemark" style="--pm-bg:#040f14"><span class="pm-label">CH 01 · NUMBERS · PG 45</span></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true">
+ <rect x="24" y="624" width="528" height="5" fill="#8a5a22" stroke="#d6a64e" stroke-width=".8"/>
+ <path d="M24 626.5 H552" stroke="#f3d58f" stroke-width=".5" stroke-opacity=".6"/>
+ <circle cx="40" cy="626.5" r="5" fill="#5b8de8" stroke="#d6a64e" stroke-width="1"/><circle cx="38.6" cy="625" r="1.4" fill="#d8e6ff"/>
+ <circle cx="62" cy="626.5" r="5" fill="none" stroke="#d6a64e" stroke-width="2"/><circle cx="62" cy="626.5" r="1.8" fill="#040f14"/>
+</svg>
+<div class="pn" style="left:24pt;top:24pt;width:816pt;height:330pt"><img class="cv" src="assets/img/P045-1.jpg" alt="" style="object-position:50% 50%;"><div class="tbox" style="left:340pt;top:4pt;width:262pt"><b data-math="HCF(45, 75) = 15" style="font-weight:inherit">The largest number that divides both 45 and 75 exactly is fifteen.</b> They can make fifteen identical kits, each with three lenses and five rings.</div><div class="bb" style="left:148pt;top:4pt;width:150pt;height:48pt">Fifteen crews can start together.<svg class="tl" viewBox="0 0 1 1"><path d="M93 47 Q94 86.7 96 108 Q103.2 86.7 107 47 Z"/></svg></div></div>
+<div class="pn" style="left:24pt;top:362pt;width:404pt;height:258pt"><img class="cv" src="assets/img/P045-2.jpg" alt="" style="object-position:50% 50%;"><div class="bb" style="left:196pt;top:2pt;width:120pt;height:66pt">Three lenses and five rings for each.<svg class="tl" viewBox="0 0 1 1"><path d="M15 65 Q12.2 100.8 7 120 Q21.3 100.8 29 65 Z"/></svg></div></div>
+<div class="pn" style="left:436pt;top:362pt;width:404pt;height:258pt"><img class="cv" src="assets/img/P045-3.jpg" alt="" style="object-position:50% 50%;transform:scale(1.1);transform-origin:60% 0"><div class="tbox" style="left:4pt;top:1pt;width:262pt">Tara shows them how those parts fit: three rings hold the lenses, and two join the projector head to its supports.</div></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true">
+ <rect x="429.5" y="362" width="5" height="258" fill="#8a5a22" stroke="#d6a64e" stroke-width=".6"/>
+ <path d="M432 362 V620" stroke="#f3d58f" stroke-width=".4" stroke-opacity=".6"/>
+ <path d="M432 470 V520" stroke="#d6a64e" stroke-width=".7"/>
+ <circle cx="432" cy="470" r="3.6" fill="#5b8de8" stroke="#d6a64e" stroke-width=".8"/><circle cx="431" cy="469" r=".9" fill="#d8e6ff"/>
+ <circle cx="432" cy="520" r="3.4" fill="none" stroke="#d6a64e" stroke-width="1.5"/>
+</svg>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */

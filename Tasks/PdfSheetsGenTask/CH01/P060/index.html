@@ -7,17 +7,31 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.act { overflow:hidden; background:linear-gradient(180deg,#07080d 0%,#020306 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #b3722f; box-sizing:border-box; background:#0f1d4a; box-shadow:0 2pt 8pt rgba(0,0,0,.6); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { inset:0; width:100%; height:100%; object-fit:cover; }
+  .act .bb { position:absolute; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3", sans-serif; text-align:center;
+     border-radius:16pt; box-sizing:border-box; padding:0 9pt; display:flex; align-items:center; justify-content:center; box-shadow:0 3pt 8pt rgba(2,5,14,.5); }
+  .act .bb svg.tl { position:absolute; left:0; top:0; width:1pt; height:1pt; overflow:visible; }
+  .act .bb svg.tl path { fill:#fff; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; pointer-events:none; }
 </style>
 </head>
 <body>
-<div class="page ledger" id="page" data-chapter="CH01" data-page="P060">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P060">
+<div class="pagemark" style="--pm-bg:#020306"><span class="pm-label">CH 01 · NUMBERS · PG 60</span></div>
+<div class="pn" style="left:24pt;top:24pt;width:300pt;height:290pt"><img class="cv" src="assets/img/P060-1.jpg" alt="" style="object-position:50% 50%;"><div class="tbox" style="left:10pt;top:2pt;width:280pt">Ahana lifts the 25 WORKERS card from above 414 HOOKS. Black dust marks its edge and the clip beneath it.</div></div>
+<div class="pn" style="left:332pt;top:24pt;width:508pt;height:290pt"><img class="cv" src="assets/img/P060-2.jpg" alt="" style="object-position:50% 50%;"><div class="tbox" style="left:185pt;top:239pt;width:304pt">She has seen that dust once already—inside the cloth that covered the stolen Bell.</div><div class="bb" style="left:156pt;top:4pt;width:100pt;height:30pt">Tara, look.<svg class="tl" viewBox="0 0 1 1"><path d="M9 29 Q7.2 68.7 4 90 Q16.4 68.7 23 29 Z"/></svg></div></div>
+<div class="pn" style="left:24pt;top:322pt;width:336pt;height:298pt"><img class="cv" src="assets/img/P060-3.jpg" alt="" style="object-position:50% 50%;"><div class="tbox" style="left:80pt;top:211pt;width:254pt">Tara examines it. Her face becomes serious. She slips the label into a paper sleeve and gives it to Ahana to keep in her backpack.</div></div>
+<div class="pn" style="left:368pt;top:322pt;width:232pt;height:298pt"><img class="cv" src="assets/img/P060-4.jpg" alt="" style="object-position:50% 50%;"><div class="bb" style="left:6pt;top:2pt;width:120pt;height:48pt">Keep it in the sleeve.<svg class="tl" viewBox="0 0 1 1"><path d="M119 27 Q126.3 53.7 140 68 Q126.3 58.5 119 41 Z"/></svg></div></div>
+<div class="pn" style="left:608pt;top:322pt;width:232pt;height:298pt"><img class="cv" src="assets/img/P060-5.jpg" alt="" style="object-position:50% 50%;"><div style="position:absolute;left:153.3pt;top:54.9pt;width:21.1pt;height:20.7pt;background-image:url(assets/img/P060-5.jpg);background-size:580pt 298pt;background-position:-361.4pt -55pt;background-repeat:no-repeat;clip-path:polygon(0 0,7.2pt 0,7.2pt 3.6pt,13.9pt 3.6pt,13.9pt 0,21.1pt 0,21.1pt 20.7pt,12.4pt 20.7pt,12.4pt 18.6pt,8pt 18.6pt,8pt 20.7pt,0 20.7pt)"></div><div class="bb" style="left:92pt;top:2pt;width:136pt;height:48pt">That dust was on the Bell’s cover too.<svg class="tl" viewBox="0 0 1 1"><path d="M1 31 Q-2.8 64.2 -10 82 Q-2.8 69 1 45 Z"/></svg></div></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true">
+ <rect x="24" y="316.5" width="800" height="3" fill="#8a4f1c" stroke="#b3722f" stroke-width=".5"/>
+ <path d="M24 317.6 H824" stroke="#e9b878" stroke-width=".3" stroke-opacity=".7"/>
+ <path d="M822 313 H840 V322 L831 327 H822 Z" fill="#efe4c8" stroke="#b3722f" stroke-width=".7"/>
+ <path d="M822 313 L831 327" stroke="#b3722f" stroke-width=".4" stroke-opacity=".6"/>
+</svg>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
