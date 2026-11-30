@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P056</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 6pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .tbox p:last-child { margin-bottom: 0; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 4pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 19pt; line-height: 23pt; }
+  .ledger .tbox .sh { font-size: 16pt; line-height: 20pt; margin-bottom: 3pt; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger .col { position: absolute; display: flex; flex-direction: column; gap: 8pt; }
+  .ledger .col > .tbox, .ledger .col > .blk { position: static; }
+  .ledger .tbox.flow { position: static; }
+  table.lg { border-collapse: collapse; font-family: "Source Sans 3", sans-serif; table-layout: fixed; }
+  table.lg th { background: #122A45; color: #F7F1E3; font-weight: 600; font-size: 13pt; line-height: 15pt; text-align: left; padding: 3pt 8pt; border: .8pt solid #b3722f; }
+  table.lg td { border: .8pt solid #b3722f; padding: 2pt 8pt; font-size: 12pt; line-height: 14.5pt; color: #1d2433; vertical-align: middle; }
+  table.lg td.dv { font-weight: 700; font-size: 14pt; color: #122A45; background: #EFE6D2; text-align: center; }
+  table.lg td.y { background: #D3E9E2; } table.lg td.n { background: #F3D9CB; }
+  table.lg .yw, table.lg .nw { font-weight: 600; font-size: 13pt; }
+  table.lg .yw { color: #1F6F6B; } table.lg .nw { color: #B5603A; }
+  table.lg td svg { vertical-align: -1pt; margin-left: 3pt; }
+  .eqb { font-weight: inherit; }
+</style>
+</head>
+<body>
+<div class="page ledger" id="page" data-chapter="CH01" data-page="P056">
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+  <defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient><linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#10141c"/><stop offset=".55" stop-color="#232a37"/><stop offset="1" stop-color="#394253"/></linearGradient><linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10141c"/><stop offset=".55" stop-color="#232a37"/><stop offset="1" stop-color="#394253"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".55"/><stop offset=".5" stop-color="#f7c684" stop-opacity=".18"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+    
+  </defs>
+  <rect x="13" y="13" width="838" height="622" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+  <polygon points="0,0 864,0 851,13 13,13" fill="url(#gT)"/>
+  <polygon points="0,648 556,648 556,635 13,635" fill="url(#gB)"/>
+  <polygon points="0,0 13,13 13,635 0,648" fill="url(#gL)"/>
+  <polygon points="864,0 851,13 851,635 864,648" fill="url(#gR)"/>
+  <g fill="none" stroke="#050b18" stroke-opacity=".3" stroke-width=".4">
+    <path d="M0 4 H864 M0 8 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/>
+    <path d="M0 644 H556 M0 640 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/>
+    <path d="M4 0 V648 M8 0 V648" stroke-dasharray="64 11 140 6 50 9"/>
+    <path d="M860 0 V648 M856 0 V648" stroke-dasharray="110 8 46 13 90 6"/>
+  </g>
+  <rect x="11.6" y="11.6" width="840.8" height="624.8" fill="none" stroke="#8fb0e6" stroke-opacity=".4" stroke-width=".6"/>
+  <rect x="13" y="13" width="838" height="622" fill="none" stroke="#0c1933" stroke-width=".6"/>
+  <path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/>
+  <rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <path fill="none" stroke="#c9a24a" stroke-width=".8" d="M854.5 638.5 V9.5 H9.5 V638.5 H546"/>
+  
+  <g transform="translate(864 648) scale(-1 -1)">
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brassR)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".6"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="10.8" cy="10.9" r=".9" fill="#fff0c4"/>
+  </g>
+  
+  <g transform="translate(0 648) scale(1 -1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+  <rect x="690" y="1.5" width="104" height="10" rx="2" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/><circle cx="702" cy="6.5" r="12" fill="url(#glow)"/><circle cx="702" cy="6.5" r="3.6" fill="#fffbe8" stroke="#6e4318" stroke-width=".5"/><circle cx="718" cy="6.5" r="3.6" fill="#0f1a2e" stroke="#6e4318" stroke-width=".5"/><circle cx="717" cy="5.5" r=".9" fill="#6f93c8" fill-opacity=".6"/><circle cx="734" cy="6.5" r="3.6" fill="#0f1a2e" stroke="#6e4318" stroke-width=".5"/><circle cx="733" cy="5.5" r=".9" fill="#6f93c8" fill-opacity=".6"/><circle cx="750" cy="6.5" r="3.6" fill="#0f1a2e" stroke="#6e4318" stroke-width=".5"/><circle cx="749" cy="5.5" r=".9" fill="#6f93c8" fill-opacity=".6"/><circle cx="766" cy="6.5" r="3.6" fill="#0f1a2e" stroke="#6e4318" stroke-width=".5"/><circle cx="765" cy="5.5" r=".9" fill="#6f93c8" fill-opacity=".6"/><g><circle cx="25" cy="25" r="14.5" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/><circle cx="25" cy="25" r="11.3" fill="#122A45" stroke="#6e4318" stroke-width=".5"/>
+ <circle cx="23.5" cy="24.5" r="5.8" fill="url(#moonG)"/><circle cx="26.3" cy="23" r="5" fill="#122A45"/>
+ <path d="M30.5 27 L31.4 29.6 L34 30.5 L31.4 31.4 L30.5 34 L29.6 31.4 L27 30.5 L29.6 29.6 Z" fill="#e8c06a"/></g>
+ <ellipse cx="300" cy="641.5" rx="9" ry="1.8" fill="#cfd9ee" fill-opacity=".55"/><ellipse cx="300" cy="641.5" rx="4" ry=".9" fill="#fff" fill-opacity=".8"/>
+</svg>
+
+<div class="blk" style="left:46pt; top:36pt"><div class="sh big">Practice 1C</div></div>
+<div class="tbox" style="left:46pt; top:66pt; width:440pt"><p>Keep the tests beside you. When several tests use the digit sum, calculate that sum once and reuse it.</p></div>
+<svg class="blk" style="left:500pt; top:62pt; width:330pt; height:50pt" viewBox="0 0 330 50" aria-hidden="true">
+<defs><linearGradient id="kb0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset="1" stop-color="#c98f45"/></linearGradient><linearGradient id="kb1" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dca0"/><stop offset="1" stop-color="#b98238"/></linearGradient><linearGradient id="kb2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e5bd70"/><stop offset="1" stop-color="#d9a55a"/></linearGradient></defs>
+<rect x="0" y="0.5" width="330" height="5" rx="2" fill="url(#brass)" stroke="#5a3510" stroke-width=".5"/><path d="M20.0 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M7.0 6 H33.0 V40 L20.0 46 L7.0 40 Z" fill="url(#kb0)" stroke="#5a3510" stroke-width=".6"/><circle cx="20.0" cy="12" r="1.6" fill="#7a4a18"/><text x="20.0" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">2</text><path d="M49.2 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M36.2 6 H62.2 V40 L49.2 46 L36.2 40 Z" fill="url(#kb1)" stroke="#5a3510" stroke-width=".6"/><circle cx="49.2" cy="12" r="1.6" fill="#7a4a18"/><text x="49.2" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">3</text><path d="M78.4 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M65.4 6 H91.4 V40 L78.4 46 L65.4 40 Z" fill="url(#kb2)" stroke="#5a3510" stroke-width=".6"/><circle cx="78.4" cy="12" r="1.6" fill="#7a4a18"/><text x="78.4" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">4</text><path d="M107.6 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M94.6 6 H120.6 V40 L107.6 46 L94.6 40 Z" fill="url(#kb0)" stroke="#5a3510" stroke-width=".6"/><circle cx="107.6" cy="12" r="1.6" fill="#7a4a18"/><text x="107.6" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">5</text><path d="M136.8 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M123.8 6 H149.8 V40 L136.8 46 L123.8 40 Z" fill="url(#kb1)" stroke="#5a3510" stroke-width=".6"/><circle cx="136.8" cy="12" r="1.6" fill="#7a4a18"/><text x="136.8" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">6</text><path d="M166.0 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M153.0 6 H179.0 V40 L166.0 46 L153.0 40 Z" fill="url(#kb2)" stroke="#5a3510" stroke-width=".6"/><circle cx="166.0" cy="12" r="1.6" fill="#7a4a18"/><text x="166.0" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">7</text><path d="M195.2 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M182.2 6 H208.2 V40 L195.2 46 L182.2 40 Z" fill="url(#kb0)" stroke="#5a3510" stroke-width=".6"/><circle cx="195.2" cy="12" r="1.6" fill="#7a4a18"/><text x="195.2" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">8</text><path d="M224.4 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M211.4 6 H237.4 V40 L224.4 46 L211.4 40 Z" fill="url(#kb1)" stroke="#5a3510" stroke-width=".6"/><circle cx="224.4" cy="12" r="1.6" fill="#7a4a18"/><text x="224.4" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">9</text><path d="M253.6 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M240.6 6 H266.6 V40 L253.6 46 L240.6 40 Z" fill="url(#kb2)" stroke="#5a3510" stroke-width=".6"/><circle cx="253.6" cy="12" r="1.6" fill="#7a4a18"/><text x="253.6" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">10</text><path d="M282.8 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M269.8 6 H295.8 V40 L282.8 46 L269.8 40 Z" fill="url(#kb0)" stroke="#5a3510" stroke-width=".6"/><circle cx="282.8" cy="12" r="1.6" fill="#7a4a18"/><text x="282.8" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="11" fill="#122A45">25</text><path d="M312.0 0 V6" stroke="#6e4318" stroke-width="1"/><path d="M299.0 6 H325.0 V40 L312.0 46 L299.0 40 Z" fill="url(#kb1)" stroke="#5a3510" stroke-width=".6"/><circle cx="312.0" cy="12" r="1.6" fill="#7a4a18"/><text x="312.0" y="32" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="10" fill="#122A45">100</text></svg>
+<div class="blk" style="left:40pt; top:122pt"><div class="sh">1 Use divisibility tests</div></div>
+<div class="tbox" style="left:40pt; top:152pt; width:330pt"><p>Check whether (a) 12349 is divisible by 9, (b) 14565 is divisible by 5 and (c) 448 is divisible by 7.</p></div>
+<div class="tbox" style="left:384pt; top:122pt; width:440pt"><div class="sh">Check your method</div>
+  <p style="margin-bottom:2pt">(a) <b class="mt" data-math="1 + 2 + 3 + 4 + 9 = 19" style="font-weight:inherit">1 + 2 + 3 + 4 + 9 = 19</b>. Since 19 is not divisible by 9, no.</p>
+  <p style="margin-bottom:2pt">(b) 14565 ends in 5, so yes.</p>
+  <p>(c) <b class="mt" data-math="44 − (8 × 2) = 44 − 16 = 28" style="font-weight:inherit">44 − (8 × 2) = 44 − 16 = 28</b>. Since <b class="mt" data-math="28 = 7 × 4" style="font-weight:inherit">28 = 7 × 4</b>, yes.</p></div>
+<div class="blk" style="left:40pt; top:232pt"><div class="sh">2 Check all eleven divisors</div></div>
+<div class="tbox" style="left:40pt; top:262pt; width:784pt"><p>For each number, check divisibility by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 and 100.</p>
+  <p style="font-size:20pt; line-height:24pt; font-weight:600; color:#122A45">(a) 28350&nbsp;&nbsp; (b) 15876&nbsp;&nbsp; (c) 7654320</p></div>
+<div class="tbox" style="left:40pt; top:338pt; width:784pt"><div class="sh">Check your method</div>
+  <p style="margin-bottom:4pt">First gather the few facts you will reuse:</p>
+  <div style="display:grid; grid-template-columns:1fr 1fr 1fr; column-gap:18pt">
+   <div><p>(a) 28350 has digit sum <b class="mt" data-math="2 + 8 + 3 + 5 + 0 = 18" style="font-weight:inherit">2 + 8 + 3 + 5 + 0 = 18</b>, last two digits 50 and last three digits 350. For 7:</p>
+     <p style="margin:0"><b class="mt" data-math="2835 − 2 × 0 = 2835" style="font-weight:inherit">2835 − 2 × 0 = 2835</b><br><b class="mt" data-math="283 − 2 × 5 = 273" style="font-weight:inherit">283 − 2 × 5 = 273</b><br><b class="mt" data-math="27 − 2 × 3 = 21" style="font-weight:inherit">27 − 2 × 3 = 21</b></p>
+     <p style="margin-top:6pt">Since 21 is divisible by 7, 28350 passes that test.</p></div>
+   <div><p>(b) 15876 has digit sum <b class="mt" data-math="1 + 5 + 8 + 7 + 6 = 27" style="font-weight:inherit">1 + 5 + 8 + 7 + 6 = 27</b>, ending 76 and final three digits 876. For 7:</p>
+     <p style="margin:0"><b class="mt" data-math="1587 − 2 × 6 = 1575" style="font-weight:inherit">1587 − 2 × 6 = 1575</b><br><b class="mt" data-math="157 − 2 × 5 = 147" style="font-weight:inherit">157 − 2 × 5 = 147</b><br><b class="mt" data-math="14 − 2 × 7 = 0" style="font-weight:inherit">14 − 2 × 7 = 0</b></p>
+     <p style="margin-top:6pt">0 is divisible by 7, so 15876 passes.</p></div>
+   <div><p>(c) 7654320 has digit sum <b class="mt" data-math="7 + 6 + 5 + 4 + 3 + 2 + 0 = 27" style="font-weight:inherit">7 + 6 + 5 + 4 + 3 + 2 + 0 = 27</b>, ending 20 and final three digits 320. For 7:</p>
+     <p style="margin:0"><b class="mt" data-math="765432 − 2 × 0 = 765432" style="font-weight:inherit">765432 − 2 × 0 = 765432</b><br><b class="mt" data-math="76543 − 2 × 2 = 76539" style="font-weight:inherit">76543 − 2 × 2 = 76539</b><br><b class="mt" data-math="7653 − 2 × 9 = 7635" style="font-weight:inherit">7653 − 2 × 9 = 7635</b><br><b class="mt" data-math="763 − 2 × 5 = 753" style="font-weight:inherit">763 − 2 × 5 = 753</b><br><b class="mt" data-math="75 − 2 × 3 = 69" style="font-weight:inherit">75 − 2 × 3 = 69</b></p>
+     <p style="margin-top:6pt">69 is not divisible by 7, so 7654320 fails that test.</p></div>
+  </div></div>
+
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 56</span></div>
+</div>
+<script>
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>

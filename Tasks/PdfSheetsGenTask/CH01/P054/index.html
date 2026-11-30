@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P054</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 6pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .tbox p:last-child { margin-bottom: 0; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 4pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 19pt; line-height: 23pt; }
+  .ledger .tbox .sh { font-size: 16pt; line-height: 20pt; margin-bottom: 3pt; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger .col { position: absolute; display: flex; flex-direction: column; gap: 8pt; }
+  .ledger .col > .tbox, .ledger .col > .blk { position: static; }
+  .ledger .tbox.flow { position: static; }
+  table.lg { border-collapse: collapse; font-family: "Source Sans 3", sans-serif; table-layout: fixed; }
+  table.lg th { background: #122A45; color: #F7F1E3; font-weight: 600; font-size: 13pt; line-height: 15pt; text-align: left; padding: 3pt 8pt; border: .8pt solid #b3722f; }
+  table.lg td { border: .8pt solid #b3722f; padding: 2pt 8pt; font-size: 12pt; line-height: 14.5pt; color: #1d2433; vertical-align: middle; }
+  table.lg td.dv { font-weight: 700; font-size: 14pt; color: #122A45; background: #EFE6D2; text-align: center; }
+  table.lg td.y { background: #D3E9E2; } table.lg td.n { background: #F3D9CB; }
+  table.lg .yw, table.lg .nw { font-weight: 600; font-size: 13pt; }
+  table.lg .yw { color: #1F6F6B; } table.lg .nw { color: #B5603A; }
+  table.lg td svg { vertical-align: -1pt; margin-left: 3pt; }
+  .eqb { font-weight: inherit; }
+</style>
+</head>
+<body>
+<div class="page ledger" id="page" data-chapter="CH01" data-page="P054">
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+  <defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient><linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient><linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#07142b"/><stop offset=".55" stop-color="#122a45"/><stop offset="1" stop-color="#1f4066"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".55"/><stop offset=".5" stop-color="#f7c684" stop-opacity=".18"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+    
+  </defs>
+  <rect x="13" y="13" width="838" height="622" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+  <polygon points="0,0 864,0 851,13 13,13" fill="url(#gT)"/>
+  <polygon points="0,648 556,648 556,635 13,635" fill="url(#gB)"/>
+  <polygon points="0,0 13,13 13,635 0,648" fill="url(#gL)"/>
+  <polygon points="864,0 851,13 851,635 864,648" fill="url(#gR)"/>
+  <g fill="none" stroke="#050b18" stroke-opacity=".3" stroke-width=".4">
+    <path d="M0 4 H864 M0 8 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/>
+    <path d="M0 644 H556 M0 640 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/>
+    <path d="M4 0 V648 M8 0 V648" stroke-dasharray="64 11 140 6 50 9"/>
+    <path d="M860 0 V648 M856 0 V648" stroke-dasharray="110 8 46 13 90 6"/>
+  </g>
+  <rect x="11.6" y="11.6" width="840.8" height="624.8" fill="none" stroke="#8fb0e6" stroke-opacity=".4" stroke-width=".6"/>
+  <rect x="13" y="13" width="838" height="622" fill="none" stroke="#0c1933" stroke-width=".6"/>
+  <path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/>
+  <rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <path fill="none" stroke="#c9a24a" stroke-width=".8" d="M854.5 638.5 V9.5 H9.5 V638.5 H546"/>
+  <g>
+    <path d="M1.6 1.6 H49 V16 L42 23 H23 V42 L16 49 H1.6 Z" fill="#3d240b" fill-opacity=".28" transform="translate(1.4 1.6)" filter="url(#soft)"/>
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M2 2 H46 M2 2 V46" fill="none" stroke="#fff0c4" stroke-width=".8" stroke-opacity=".8"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="9.2" cy="9.1" r=".9" fill="#fff0c4"/>
+  </g>
+  <g transform="translate(864 648) scale(-1 -1)">
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brassR)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".6"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="10.8" cy="10.9" r=".9" fill="#fff0c4"/>
+  </g>
+  
+  <g transform="translate(0 648) scale(1 -1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+  
+  <g>
+    <path d="M836 12 V24" stroke="#b3722f" stroke-width=".9"/><path d="M834.4 15 h3.2 M834.4 19 h3.2" stroke="#6e4318" stroke-width=".8"/>
+    <path d="M829 26 H843 L841.6 24 H830.4 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/>
+    <path d="M830 26 V42 Q836 49 842 42 V26 Z" fill="#101d33" stroke="#b3722f" stroke-width=".8"/>
+    <path d="M832 27 V40" stroke="#6f93c8" stroke-opacity=".5" stroke-width=".7"/>
+    <circle cx="837.4" cy="35" r="3.1" fill="#fbe7b4" fill-opacity=".85"/><circle cx="838.8" cy="34" r="2.7" fill="#101d33"/>
+    <path d="M829.4 43 H842.6 V46 Q836 51 829.4 46 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".4"/>
+  </g>
+  <path d="M27 56 C27 38 35 28 56 28 H210" fill="none" stroke="#b3722f" stroke-width="1" stroke-linecap="round"/>
+  <rect x="58" y="24.6" width="4" height="7.6" rx="1.4" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <path d="M120 28 V34 M121 34 a1.6 1.6 0 1 1 -2 0" fill="none" stroke="#b3722f" stroke-width=".8"/>
+  <path d="M96 60 v14" stroke="none"/>
+
+</svg>
+
+<div class="blk" style="left:40pt; top:36pt"><div class="sh big">Example 12</div></div>
+<div class="col" style="left:40pt; top:66pt; width:290pt">
+  <div class="tbox"><p>Check whether 3840 is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 or 100.</p></div>
+  <div class="tbox"><div class="sh">Let’s work it through</div>
+    <p>Keep 3840 in sight while you use each test. Its digit sum is <b data-math="3 + 8 + 4 + 0 = 15" style="font-weight:inherit">3 + 8 + 4 + 0 = 15</b>. In the table, divisor means the number we are dividing by: 2, 3, 4 and so on.</p></div>
+  <svg class="blk" style="position:static; width:290pt; height:124pt" viewBox="0 0 290 124" aria-hidden="true">
+  <defs><linearGradient id="tl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e4589"/><stop offset="1" stop-color="#122A45"/></linearGradient></defs>
+  <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+  <g fill="#122A45" stroke="#b3722f" stroke-width="1.2">
+    <rect x="14" y="8" width="46" height="50" rx="4"/><rect x="82" y="8" width="46" height="50" rx="4"/><rect x="150" y="8" width="46" height="50" rx="4"/><rect x="218" y="8" width="46" height="50" rx="4"/></g>
+  <g fill="#F7F1E3" font-size="30" font-weight="700"><text x="37" y="43">3</text><text x="105" y="43">8</text><text x="173" y="43">4</text><text x="241" y="43">0</text></g>
+  <g fill="#b3722f" font-size="20" font-weight="700"><text x="71" y="42">+</text><text x="139" y="42">+</text><text x="207" y="42">+</text></g>
+  <path d="M37 62 V74 Q37 80 50 80 H125 M105 62 V80 M173 62 V80 M241 62 V74 Q241 80 228 80 H165 M145 80 V88" fill="none" stroke="#b3722f" stroke-width="1.3"/>
+  <rect x="112" y="88" width="66" height="30" rx="5" fill="#F6E3A8" stroke="#c9a24a" stroke-width="1.6"/>
+  <text x="145" y="110" font-size="22" font-weight="700" fill="#122A45">15</text>
+  <circle cx="117" cy="93" r="1.6" fill="#b3722f"/></g>
+</svg>
+</div>
+<div class="col" style="left:344pt; top:38pt; width:480pt">
+  <table class="lg" style="width:480pt"><colgroup><col style="width:62pt"><col style="width:328pt"><col style="width:90pt"></colgroup><thead><tr style="height:24pt"><th style="">Divisor</th><th style="">Working for 3840</th><th style="">Divisible</th></tr></thead><tbody><tr style="height:25pt"><td class="dv">2</td><td>Last digit 0 is even.</td><td class="y"><span class="yw">Yes</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 6 L4.4 9 L9.6 2" fill="none" stroke="#1F6F6B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">3</td><td>Digit sum <b data-math="15 = 3 × 5" style="font-weight:inherit">15 = 3 × 5</b>.</td><td class="y"><span class="yw">Yes</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 6 L4.4 9 L9.6 2" fill="none" stroke="#1F6F6B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">4</td><td>Last two digits: <b data-math="40 ÷ 4 = 10" style="font-weight:inherit">40 ÷ 4 = 10</b>.</td><td class="y"><span class="yw">Yes</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 6 L4.4 9 L9.6 2" fill="none" stroke="#1F6F6B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">5</td><td>Last digit is 0.</td><td class="y"><span class="yw">Yes</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 6 L4.4 9 L9.6 2" fill="none" stroke="#1F6F6B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">6</td><td>Both the 2-test and the 3-test pass.</td><td class="y"><span class="yw">Yes</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 6 L4.4 9 L9.6 2" fill="none" stroke="#1F6F6B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr><tr style="height:34pt"><td class="dv">7</td><td><b data-math="384 − 2 × 0 = 384" style="font-weight:inherit">384 − 2 × 0 = 384</b>; then <b data-math="38 − 2 × 4 = 30" style="font-weight:inherit">38 − 2 × 4 = 30</b>. 30 is not a multiple of 7.</td><td class="n"><span class="nw">No</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M2 2 L9 9 M9 2 L2 9" fill="none" stroke="#B5603A" stroke-width="1.9" stroke-linecap="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">8</td><td>Last three digits: <b data-math="840 ÷ 8 = 105" style="font-weight:inherit">840 ÷ 8 = 105</b>.</td><td class="y"><span class="yw">Yes</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 6 L4.4 9 L9.6 2" fill="none" stroke="#1F6F6B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">9</td><td>Digit sum 15 is not a multiple of 9.</td><td class="n"><span class="nw">No</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M2 2 L9 9 M9 2 L2 9" fill="none" stroke="#B5603A" stroke-width="1.9" stroke-linecap="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">10</td><td>Last digit is 0.</td><td class="y"><span class="yw">Yes</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1.5 6 L4.4 9 L9.6 2" fill="none" stroke="#1F6F6B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">25</td><td>Ending 40 is not 00, 25, 50 or 75.</td><td class="n"><span class="nw">No</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M2 2 L9 9 M9 2 L2 9" fill="none" stroke="#B5603A" stroke-width="1.9" stroke-linecap="round"/></svg></td></tr><tr style="height:25pt"><td class="dv">100</td><td>Ending 40 is not 00.</td><td class="n"><span class="nw">No</span><svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M2 2 L9 9 M9 2 L2 9" fill="none" stroke="#B5603A" stroke-width="1.9" stroke-linecap="round"/></svg></td></tr></tbody></table>
+  <div class="tbox"><p>So 3840 is divisible by 2, 3, 4, 5, 6, 8 and 10 from the given list.</p></div>
+</div>
+<div class="tbox" style="left:40pt; top:432pt; width:250pt"><div class="sh">Think about 15</div><p>How could you test whether a number is divisible by 15?</p></div>
+<div class="tbox" style="left:304pt; top:432pt; width:520pt"><div class="sh">Check your thinking</div>
+  <p><b data-math="15 = 3 × 5" style="font-weight:inherit">15 = 3 × 5</b>. Check that the number is divisible by both 3 and 5: its digit sum must be divisible by 3, and its last digit must be 0 or 5.</p>
+  <p>To see why both matter, list multiples of 5: 5, 10, 15, 20, 25, 30, … . Every third one is divisible by 3, giving exactly the multiples of 15: 15, 30, 45, … .</p>
+  <div style="margin-top:4pt"><svg class="blk" style="position:static; width:330pt; height:62pt" viewBox="0 0 330 62" aria-hidden="true">
+  <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+  <rect x="0" y="4" width="326" height="30" rx="3" fill="#EFE6D2" stroke="#b3722f" stroke-width=".8"/>
+  <g stroke="#b3722f" stroke-width=".8" fill="none"><path d="M54 4 V34 M108 4 V34 M162 4 V34 M216 4 V34 M270 4 V34"/></g>
+  <g fill="#122A45" font-size="17" font-weight="700"><text x="27" y="26">5</text><text x="81" y="26">10</text><text x="189" y="26">20</text><text x="243" y="26">25</text></g>
+  <g font-size="17" font-weight="700" fill="#122A45"><text x="135" y="26">15</text><text x="297" y="26">30</text></g>
+  <rect x="111" y="1" width="48" height="36" rx="5" fill="none" stroke="#c9a24a" stroke-width="2.4"/>
+  <rect x="273" y="1" width="48" height="36" rx="5" fill="none" stroke="#c9a24a" stroke-width="2.4"/>
+  <path d="M135 38 C135 58 297 58 297 38" fill="none" stroke="#c9a24a" stroke-width="1.4"/>
+  <circle cx="216" cy="52" r="4.4" fill="url(#moonG)" stroke="#a8702c" stroke-width=".5"/></g>
+</svg></div>
+</div>
+
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 54</span></div>
+</div>
+<script>
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>
