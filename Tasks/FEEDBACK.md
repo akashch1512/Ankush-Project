@@ -52,3 +52,5 @@ Also fix the errors
 I have already share you the charactor pack but it is not on the main branch.. https://github.com/akashch1512/Ankush-Project/tree/ccr-189dd01c-kbgrsm/Tasks%2FCharacterPack-2026-11-28
 First open a pr to master branch and then write strong instructions to use this charactor pack
 (Status: pack README rewritten as mandatory rules; CLAUDE.md files, agents, skills, PANEL-GUIDE, chapter.json cast and setup_chapter.py point to the pack; imggen.py refuses Charactors/ refs; LESSONS 2026-12-01.)
+
+- 2026-12-01 · "From now on you can directly work on master branch" · "Start prapreing the next 10 pages" (CH01 P061–P070, scenes first).
