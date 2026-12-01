@@ -120,3 +120,8 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-01T04:33:07	chandrush-ch01-panels	P063-1	gen	batch:CH01-P061-P070	1367	5976	1389	0.0482
 2026-12-01T04:33:07	chandrush-ch01-panels	P063-3	gen	batch:CH01-P061-P070	1448	7428	1195	0.0513
 2026-12-01T04:33:07	chandrush-ch01-panels	V-AHANA-P066	gen	batch:CH01-P061-P070	1187	4524	1551	0.0443
+2026-12-01T07:05:23	chandrush-ch01-panels	P062-2	gen	batch:CH01-P061-P070-w2b	1212	4428	1450	0.0425
+2026-12-01T07:05:23	chandrush-ch01-panels	P062-3	gen	batch:CH01-P061-P070-w2b	1224	4428	1104	0.0373
+2026-12-01T07:05:23	chandrush-ch01-panels	P063-2	gen	batch:CH01-P061-P070-w2b	1259	7448	1756	0.0593
+2026-12-01T07:05:23	chandrush-ch01-panels	P063-4	gen	batch:CH01-P061-P070-w2b	1067	3924	1245	0.0370
+2026-12-01T07:05:23	chandrush-ch01-panels	P063-5	gen	batch:CH01-P061-P070-w2b	1227	6912	1388	0.0515
