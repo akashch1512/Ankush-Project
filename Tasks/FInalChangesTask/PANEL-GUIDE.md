@@ -25,7 +25,7 @@ The order is fixed. Declare each image in the prompt by its number:
 1. **Image 1 = the background plate** from stage 1, always the *raw* plate (`BagroundGenTask/out/plates/<ID>.png`, `ch02/out/plates/`, `ch03/out/plates/`). Never use the composed `out/final/` version, which has a title band and callouts that would leak.
 2. **Image 2…n = one character sheet for every character visible in the panel**, in the order they are named in the prompt:
 
-| Character | Sheet (in `Tasks/Charactors/CHANDRUSH CHARACTERS/`) |
+| Character | Sheet (in `Tasks/CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/`) |
 |---|---|
 | Ahana | `AHANA CHARACTER SHEET.png` |
 | Navya | `NAVYA CHARACTER SHEET.png` |

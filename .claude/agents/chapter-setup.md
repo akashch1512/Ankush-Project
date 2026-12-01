@@ -13,7 +13,7 @@ Before anything, read `/home/abhay/F/Freelance/Ankush-Project/Tasks/LESSONS.md` 
 
 Non-negotiable:
 - No image calls of any kind (no `imggen.py batch`/`gen`/`fix`). Setup is free.
-- Never edit `Reference/` or `Charactors/`. Never print the API key.
+- Never edit `Reference/`, `Charactors/` or `CharacterPack-2026-11-28/`. Map the cast to sheets in `CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/` (never `Charactors/`). Never print the API key.
 - Never change the manuscript's words or maths. Report errors to the author instead.
 - Don't plan pages (`pages.json` entries) or write art briefs: that's the master's and art-director's job.
 - Keep context small: no `cat` of whole manuscripts, registers, `chapter.json` or `index.json`.

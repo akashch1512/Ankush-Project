@@ -47,3 +47,8 @@ Follow the design manual, read the page creation instruction, and create the fir
 There are errors on pages 31 and 35 where some space has been left blank while placing images in a panel. Identify who is responsible for these errors and ensure the image placement is properly aligned. Make the necessary arrangements so that such image-placement errors do not occur again.
 Also fix the errors
 (Status: cause found — zoomed panel art (img wider than its panel) shrank in the Artifact viewer, whose img{max-width:100%} reset the PDF render does not have; P031, P033, P035 fixed and republished; guard + automatic artcheck added; LESSONS rule 2026-11-30.)
+
+## 2026-12-01 — character pack (user's words)
+I have already share you the charactor pack but it is not on the main branch.. https://github.com/akashch1512/Ankush-Project/tree/ccr-189dd01c-kbgrsm/Tasks%2FCharacterPack-2026-11-28
+First open a pr to master branch and then write strong instructions to use this charactor pack
+(Status: pack README rewritten as mandatory rules; CLAUDE.md files, agents, skills, PANEL-GUIDE, chapter.json cast and setup_chapter.py point to the pack; imggen.py refuses Charactors/ refs; LESSONS 2026-12-01.)

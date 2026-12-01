@@ -7,4 +7,6 @@ you are the **master agent**. Read `Tasks/CLAUDE.md` once if it is not already i
 
 Subagents: `Tasks/CLAUDE.md` is auto-loaded for you; never re-read it. Read only your own `LESSONS.md` sections.
 
-Never make an immediate (non-batch) image call unless the user says so in this conversation. Never edit `Tasks/Reference/` or `Tasks/Charactors/`.
+Never make an immediate (non-batch) image call unless the user says so in this conversation. Never edit `Tasks/Reference/`, `Tasks/Charactors/` or `Tasks/CharacterPack-2026-11-28/`.
+
+**Characters:** every character image, brief and QC uses ONLY `Tasks/CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/` and follows `Tasks/CharacterPack-2026-11-28/README.md` (by name, one sheet per visible character, size charts, calm Tara, wooden helpers). `Tasks/Charactors/` is superseded.

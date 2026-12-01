@@ -11,7 +11,7 @@ Work from `/home/abhay/F/Freelance/Ankush-Project/Tasks` (every path below is re
 3. Only your pages' entries of `PdfSheetsGenTask/<CHxx>/pages.json`, never the whole file:
    `python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print(json.dumps([p for p in d['pages'] if p['page'] in sys.argv[2:]],indent=1))" PdfSheetsGenTask/<CHxx>/pages.json P039 P040`
 
-**Character sheets** are `Charactors/CHANDRUSH CHARACTERS/<NAME> CHARACTER SHEET.png` for AHANA, NAVYA, TARA, TEZ, VIHAAN (e.g. `Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png`). Write refs in `jobs.json` exactly like that. There is no `Charactors` folder above `Tasks/`; if a path in another file points there, use this one instead. `ls "Charactors/CHANDRUSH CHARACTERS"` once if unsure, never retry a missing path.
+**Character sheets** are `CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/<NAME> CHARACTER SHEET.png` for AHANA, NAVYA, TARA, TEZ, VIHAAN (e.g. `CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png`). Write refs in `jobs.json` exactly like that. There is no `Charactors` folder above `Tasks/`; if a path in another file points there, use this one instead. `ls "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS"` once if unsure, never retry a missing path.
 
 **Image budget.** Read an image only when you must judge it. Prefer one contact sheet over many images. Never re-read an image already in your context.
 - Plates and character sheets are *attached* to the request by `jobs.json` refs; you do not need to Read them to attach them. Read a plate only when you must judge something specific (free space, screen sides, where a prop sits), and a sheet only when you must judge an identity detail the manuscript text doesn't give. At most once each per session.

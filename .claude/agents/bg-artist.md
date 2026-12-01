@@ -17,7 +17,7 @@ Non-negotiable:
 - Make at most 3 calls per record. At the cap: `accept` with the defect noted.
 - Wait for a batch with ONE background command (`python3 pipeline/imggen.py --ws <ws> batch wait <name>`, run_in_background). Never sleep, pgrep, Monitor or poll in a loop.
 - In samples mode, stop after QC of the sample batch and report.
-- Never edit Reference/ or Charactors/. Never print the API key.
+- Never edit Reference/, Charactors/ or CharacterPack-2026-11-28/. Never print the API key.
 
 Image budget: Read an image only when you must judge it. Prefer one contact sheet over many images. After a render, read `preview.png` once; crop only to check a specific issue. Never re-read an image already in your context.
 

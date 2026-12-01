@@ -6,7 +6,7 @@ This file is loaded automatically: don't re-read it. Your role's procedure is in
 
 ## Where things are
 - `Reference/<folder>/`: the author's manuscript, location register, reference images (read-only).
-- `Charactors/CHANDRUSH CHARACTERS/`: character sheets (read-only).
+- `CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/`: **the character pack, the ONLY source for how characters look** (sheets + size charts; read-only). Its `README.md` rules are mandatory. `Charactors/` is superseded: never use it.
 - `PdfSheetsGenTask/<CHxx>/`: `chapter.json` (manifest: every path), `src/Pxxx.txt`, `index.json`, `pages.json` (the plan), `Pxxx/index.html` + `preview.png`, `artifacts.json`, `review.json`.
 - `PdfSheetsGenTask/design/`: `ART-DIRECTION.md` (A4 "Step Inside" + approved B1 note), `kit.css`, `base.css`, `manual-v09.md`, `patterns.md`. Old A3 kit is archived in `design/archive-a3/`.
 - `BagroundGenTask/`: stage-1 location plates (`out/plates/`, `ch02/`, `ch03/`).
@@ -20,10 +20,10 @@ This file is loaded automatically: don't re-read it. Your role's procedure is in
 2. Manuscript words are verbatim (`textcheck.py`). Production notes, speaker names and field labels never print. A question precedes its solution; question figures never leak answers.
 3. Images: `gpt-image-2.5-sunburst` via the OpenAI Batch API only (samples and fixes too). No immediate calls unless the user says so in this conversation. Quality `high`; `xhigh` only for genuinely hard images (with a note); `max` never without the user. At most 3 calls per image, then accept and log in `ACCEPTED-AT-CAP.md`.
 4. No lettering in images: bubbles, captions, maths, titles, labels are HTML. Exact text on a physical card goes over a blank painted card.
-5. References: raw background plate is Image 1, then one sheet per visible character from `Charactors/CHANDRUSH CHARACTERS/`; never composed plates with callouts, never `archive/`.
+5. References: raw background plate is Image 1, Image 2 the matching size chart, then one sheet per visible character from `CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/` (pick by the manuscript NAME, never by its description; never describe looks in words); never `Charactors/`, composed plates with callouts, `archive/` or old cut-outs as a face source. Follow `CharacterPack-2026-11-28/README.md`.
 6. Reuse before generating: zoom crop (free) < library vignette/prop (free) < new image.
 7. Artifacts contain only the page: no notes, headings or controls.
-8. Never edit `Reference/` or `Charactors/`. Never print the API key (`BagroundGenTask/.env`, `CHATGPT_API`).
+8. Never edit `Reference/`, `Charactors/` or `CharacterPack-2026-11-28/`. Never print the API key (`BagroundGenTask/.env`, `CHATGPT_API`).
 
 ## Gates (whole-chapter runs only)
 A single page or sample request has no gate: it is the sample. A chapter run waits for the user after the 2-panel sample batch (and new-chapter background samples) and after the first finished page; details in `comic-master`.

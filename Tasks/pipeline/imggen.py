@@ -39,7 +39,7 @@ SCHEMA of jobs.json:
   "items": {
     "P003-1": {"prompt": "prompts/P003-1.md",
                "refs": ["BagroundGenTask/ch02/out/plates/L02_B.png",            # paths relative to Tasks/
-                        "../Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+                        "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
                         "item:P002-2"],                                         # approved output of another item
                "size": "1536x1024", "quality": "high", "note": "why xhigh, if set"}
   }
@@ -282,6 +282,11 @@ def make_job(ws, rid, kind, instruction=None, extra_refs=(), allow_max=False):
         prompt = FIX.format(rid=rid, instruction=instruction.strip(), extra=extra)
         refs = [f"item:{rid}"] + list(extra_refs)
     files = [ws.ref_file(r) for r in refs]
+    # The character pack is the only source for characters (CharacterPack-2026-11-28/README.md).
+    old_sheets = [r for r in refs if "Charactors/" in r]
+    if old_sheets:
+        raise RuntimeError(f"{rid}: reference(s) {old_sheets} come from the superseded Charactors/ folder; "
+                           "use CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/ (see its README.md)")
     for r, f in zip(refs, files):
         if not os.path.exists(f):
             raise RuntimeError(f"{rid}: reference {r} -> {f} is missing" +

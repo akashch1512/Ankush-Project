@@ -47,7 +47,7 @@ sys.path.insert(0, os.path.join(TASKS, "pipeline"))
 import mathcheck  # noqa: E402
 
 REF = os.path.join(TASKS, "Reference")
-SHEETS = "Charactors/CHANDRUSH CHARACTERS"     # relative to Tasks/
+SHEETS = "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS"     # relative to Tasks/
 IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")
 # CH01 predates the per-chapter layout; its plates live at the top of BagroundGenTask.
 LEGACY_PLATES = {"CH01": ("BagroundGenTask/", "BagroundGenTask/out/plates/")}

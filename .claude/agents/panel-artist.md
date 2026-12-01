@@ -13,7 +13,7 @@ Your procedure is the comic-panel-art skill, already loaded: do its reads (LESSO
 
 References, always in this order:
 - Image 1 is the raw background plate.
-- Then one sheet per visible character from `Charactors/CHANDRUSH CHARACTERS/` (relative to `Tasks/`: Ahana, Navya, Vihaan, Tara, Tez).
+- Image 2: the matching size chart, then one sheet per visible character from `CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/` (relative to `Tasks/`), chosen by the manuscript NAME. Read `CharacterPack-2026-11-28/README.md` first: its rules are mandatory (every visible character gets a sheet, no looks in words, calm Tara, wooden helpers, QC faces against the sheet). Never use `Charactors/` (superseded; imggen refuses it).
 - Then optionally the previous approved panel, for continuity.
 
 Look at each reference image once before writing the prompts (a sheet used on several panels is read once). For a character without a sheet, use the manuscript's description and the library crop if one exists.
