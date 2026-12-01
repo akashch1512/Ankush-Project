@@ -12793,54 +12793,902 @@
    }
   },
   {
-   "page": "P064",
-   "category": "concept",
-   "pattern": "free composition; nearest grid T2 split / T1 vignette (hint only)",
-   "theme": "b1 (calm light paper #F7F1E3, decorated border)",
-   "title": "1.4 Squares and Square Roots",
-   "purpose": "teaching (concept / explainer): section opener that builds the idea of squaring from a 5 × 5 tile square — prose-led, one exact tile figure, notation, perfect squares, area units, calculator note.",
+   "page": "P061",
+   "category": "action-story",
+   "pattern": "one wide handover strip on top (07E A); below, the secured arch supports (07E B) with the readiness-board insert beside it as a separate still of the same beat",
+   "theme": "story page, Lantern Street rack-to-arches family (indigo wall, brass rack upright, cream bench edge; the bottom row cooler, with the five-light board's brass plate)",
+   "title": "",
+   "purpose": "story: the wooden crews take the four sealed cartons by the checked record (348→4, 355→5, 414→9, 525→25); later the lantern supports are secure and SUPPLIES comes on beside LIFT and RHYTHM; main arches still dark.",
    "beats": [
-    "T1.4 1.4 Squares and Square Roots"
+    "CH01 07E A",
+    "CH01 07E B"
    ],
    "panels": [
     {
-     "id": "P064-1",
-     "beat": "T1.4 section opener",
-     "box": "builder decides",
+     "id": "P061-1",
+     "beat": "CH01 07E A",
+     "box": [
+      24,
+      24,
+      816,
+      330
+     ],
      "art": {
-      "kind": "none",
-      "note": "teaching area: prose + equations + SVG figure V08"
-     }
-    },
-    {
-     "id": "P064-2",
-     "beat": "silent companion",
-     "box": "builder decides; small, away from the tile figure",
-     "art": {
-      "kind": "reuse",
-      "item": "C-NAVYA-LEAN-01",
-      "src": "FInalChangesTask/library/C-NAVYA-LEAN-01.png",
-      "style": "silent; arched lane behind fades irregularly into the paper"
+      "kind": "new",
+      "item": "P061-1",
+      "size": "1792x720"
      },
      "background": {
-      "record": "S06-D01",
-      "plate": "BagroundGenTask/out/plates/S06-D01.png",
-      "camera": "border materials only"
+      "record": "S05-B01",
+      "plate": "BagroundGenTask/out/plates/S05-B01.png",
+      "camera": "the plate's view of the rack from the aisle, pulled back and low-wide: rack, cartons and right brass upright in the centre-right, the clear handover route along the bench at frame-right; the cleared kit-area wall at upper-left left empty for the caption. Attach P060-3 as continuity reference (Tara, Ahana, bench corner)."
      },
      "characters": [
       {
-       "name": "Navya",
-       "position": "page edge, small",
-       "action": "stands with satchel",
-       "gaze": "the tile square",
-       "expression": "thoughtful",
-       "holding": "satchel"
+       "name": "helper",
+       "position": "centre-right at the bench, in front of the rack",
+       "action": "lifts one sealed carton (525 HOOKS) off the bench and hands it to a wooden crew member",
+       "gaze": "the crew member",
+       "expression": "steady",
+       "holding": "sealed 525 HOOKS carton"
+      },
+      {
+       "name": "wooden crew",
+       "position": "far right, entering along the handover route (one or two wooden helpers, as on the helpers sheet)",
+       "action": "receives the sealed carton with both hands",
+       "gaze": "the carton",
+       "expression": "steady",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "left-centre, beside the clear handover route, out of its path",
+       "action": "watches the handover; backpack closed and worn (evidence sleeve inside)",
+       "gaze": "the cartons",
+       "expression": "attentive",
+       "holding": "brass lamp (RIGHT hand)"
+      },
+      {
+       "name": "Tara",
+       "position": "centre-left, a step behind Ahana",
+       "action": "watches the handover",
+       "gaze": "the cartons",
+       "expression": "calm, composed",
+       "holding": "her staff (back in her hand)"
+      },
+      {
+       "name": "Tez",
+       "position": "lower left foreground beside Ahana's shoe, on clear paving",
+       "action": "sits",
+       "gaze": "the carton in motion",
+       "expression": "alert",
+       "holding": "-"
       }
      ],
+     "props_state": [
+      "cards now on their checked clips: 4 WORKERS above 348 HOOKS, 5 WORKERS above 355 HOOKS, 9 WORKERS above 414 HOOKS; the 525 clip empty (the original 25 WORKERS card is in its sleeve in Ahana's backpack)",
+      "four cartons sealed at handover: 348, 355 and 414 still on the bench under their cards; 525 in the helper's hands",
+      "Ahana's backpack closed on her back; the sleeve not visible",
+      "LIFT and RHYTHM white, SUPPLIES still dark (board not in frame)",
+      "no loose hooks; no V; no fifth card or carton"
+     ],
+     "painted_text": [
+      "348 HOOKS, 355 HOOKS, 414 HOOKS, 525 HOOKS, 4/5/9 WORKERS (plate inscriptions, cards moved to their checked clips)"
+     ],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left over the cleared kit-area wall (43 chars at 330 pt = 1 line = 36 pt); every head below it by >= 12 pt",
+       "w": 0.42,
+       "h": 0.13
+      }
+     ],
+     "captions": [
+      "The crews take the corrected supplies away."
+     ],
+     "bubbles": [],
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "cast_note": "Vihaan and Navya watch from the clear lane behind the camera (out of frame: 6-image cap)."
+    },
+    {
+     "id": "P061-2",
+     "beat": "CH01 07E B (supports secured)",
+     "box": [
+      24,
+      362,
+      540,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P061-2",
+      "size": "1536x736"
+     },
+     "background": {
+      "record": "M01-D02",
+      "plate": "BagroundGenTask/out/plates/M01-D02.png",
+      "camera": "same as plate (bench and secured arch fittings, the existing sightline down the street), slightly wider at the top so the sky inside the arch opening stays empty for the caption"
+     },
+     "characters": [
+      {
+       "name": "wooden crew",
+       "position": "small, mid-distance under the nearest arch (optional, may be omitted)",
+       "action": "steps back from a secured bracket",
+       "gaze": "the fitting",
+       "expression": "steady",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "lantern supports on the actual arches visibly secure (brackets and clamps seated as painted in the plate; nothing new added)",
+      "main arches and every hanging/arch lantern DARK (plate paints them lit: switch off, change nothing else)",
+      "the four cartons gone from view; no light switched on by the cards"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top-centre over the night sky inside the arch opening (60 chars at 330 pt = 2 lines = 54 pt)",
+       "w": 0.62,
+       "h": 0.22
+      }
+     ],
+     "captions": [
+      "Soon the lantern supports are secure, and SUPPLIES comes on."
+     ],
+     "bubbles": [],
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ]
+    },
+    {
+     "id": "P061-3",
+     "beat": "CH01 07E B (readiness-board insert)",
+     "box": [
+      572,
+      362,
+      268,
+      258
+     ],
+     "art": {
+      "kind": "reuse",
+      "image": "FInalChangesTask/CH01/out/P028-4.png",
+      "focus": [
+       0.5,
+       0.48
+      ],
+      "z": 1.1,
+      "overlay": "the HTML/CSS lit-glass glow used on P034-5/P046-3, now on RHYTHM AND SUPPLIES (second and third lights) matching LIFT's white; MIRROR and CUBE stay dark"
+     },
+     "background": {
+      "record": "S07-D02",
+      "plate": "BagroundGenTask/out/plates/S07-D02.png",
+      "camera": "P028-4's framing: the five-light board on the cube-end right wall, the raised handle at right"
+     },
+     "characters": [],
+     "props_state": [
+      "LIFT, RHYTHM and SUPPLIES white; MIRROR and CUBE dark",
+      "lamp above the handle OFF",
+      "no people"
+     ],
+     "painted_text": [
+      "LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE (plate inscriptions)"
+     ],
+     "overlay_text": [],
+     "reserve": [],
      "captions": [],
      "bubbles": []
     }
    ],
+   "equations": [],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Scene CH01 07E 'The supports are secured' (heading non-printing). Follows P060 (card sleeved; backpack open on the bench, lamp set down, Tara's staff against the wall): here Ahana has closed the backpack and retrieved the lamp (RIGHT hand), Tara has her staff again. Dispatch by the checked record (P059): 348→4, 355→5, 414→9, 525→25; seals intact at handover. SUPPLIES lights only in P061-3, after the supports are secure (P061-2): never show a light responding to the card move. MIRROR and CUBE dark; main arches dark. Leads to P062 (cross the lane to the square mirror). Lantern Street fixed lamps OFF (wall sconces incl. the alcove's left wall lamp, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: P061-1 caption, P061-2 caption, P061-3 (no text). New images: 2 (P061-1 handover with cast; P061-2 lamps-off version of the M01-D02 plate, no main cast); P061-3 free (P028-4 + CSS glow).",
+   "questions": [
+    "Minor, non-maths: after the cards are corrected the 525 clip has no card (the original 25 WORKERS card travels in the sleeve, manuscript); planned as an EMPTY 525 clip, no replacement card. Confirm."
+   ]
+  },
+  {
+   "page": "P062",
+   "category": "dialogue-story",
+   "pattern": "top row: wide establishing of the crooked mirror alcove + tall medium on Tara; bottom row: Tara's fan gesture towards the scattered light, then the helper clearing the frame",
+   "theme": "story page, Square Mirror Recess family (blue alcove wall, shallow brass frame, ivy, crescent-moon pilaster medallions, padded tray and crate); scattered pale moon-flecks as the border motif, never countable",
+   "title": "",
+   "purpose": "story: the group crosses to the square mirror recess; broken moonlight comes from crooked tiles; Tara points them out and explains the mirror feeds the far arches; the helper secures the frame and packs 80 tiles in the crate, one on the tray.",
+   "beats": [
+    "CH01 08A A",
+    "CH01 08A B",
+    "CH01 08A C",
+    "CH01 08A D"
+   ],
+   "panels": [
+    {
+     "id": "P062-1",
+     "beat": "CH01 08A A",
+     "box": [
+      24,
+      24,
+      528,
+      330
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P062-1",
+      "size": "1536x960"
+     },
+     "background": {
+      "record": "S06-B01",
+      "plate": "BagroundGenTask/out/plates/S06-B01.png",
+      "camera": "cross-lane medium towards the far-left mirror alcove as painted (blue rear wall, left wall lamp, open canopy gap, shallow brass frame with crooked tiles, paving seam, padded tray left, opaque crate right), pulled back a step and lower so the cast stands on the aisle side in the lower half; top band (banner/ivy/upper wall) left empty for the caption"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "right of the frame, by the crate side, having crossed the lane",
+       "action": "leads the trio to the alcove",
+       "gaze": "the crooked frame",
+       "expression": "calm, composed",
+       "holding": "staff (RIGHT hand)"
+      },
+      {
+       "name": "Ahana",
+       "position": "centre-left foreground, aisle side",
+       "action": "holds the portable brass work lamp up so its glow brightens",
+       "gaze": "the scattered patches",
+       "expression": "intent",
+       "holding": "brass lamp (RIGHT hand)"
+      },
+      {
+       "name": "Navya",
+       "position": "centre, nearest the frame",
+       "action": "looks into the frame",
+       "gaze": "the crooked tiles",
+       "expression": "focused",
+       "holding": "-"
+      },
+      {
+       "name": "Vihaan",
+       "position": "centre-right, half turned to the lane",
+       "action": "looks at the scattered reflections",
+       "gaze": "the moon-flecks",
+       "expression": "curious",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "tiles still piled crookedly in the shallow brass frame (as plate; not countable; no 9 x 9 grid); none broken",
+      "scattered small pale moonlight patches thrown by the tiles across the paving, the pilaster and stall front at frame-right and on the cast's clothes (existing plate surfaces only; no new wall invented)",
+      "helper not yet emptying the frame (out of frame)",
+      "tray and crate outside the walking lane; V hidden in dust (not visible)",
+      "evidence sleeve in Ahana's backpack"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top band across the upper wall, banner and ivy (205 chars at 480 pt = 3 lines = 72 pt); heads below by >= 12 pt",
+       "w": 0.92,
+       "h": 0.24
+      }
+     ],
+     "captions": [
+      "As the work lamps brighten, broken patches of moonlight appear on the opposite wall. They come from a shallow square mirror frame near the floor. Its tiles have been piled crookedly instead of fitted flat."
+     ],
+     "bubbles": [],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "cast_note": "Tez beside Ahana just out of frame at the lower-left edge, helper out of frame (6-image cap)."
+    },
+    {
+     "id": "P062-2",
+     "beat": "CH01 08A B",
+     "box": [
+      560,
+      24,
+      280,
+      330
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P062-2",
+      "size": "1024x1216"
+     },
+     "background": {
+      "record": "S06-B01",
+      "plate": "BagroundGenTask/out/plates/S06-B01.png",
+      "camera": "medium on Tara beside the alcove (frame edge with crooked tiles at screen-left, left wall lamp behind), portrait; the upper wall above her head empty for the balloon; attach P062-1 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "screen-right, beside the alcove",
+       "action": "staff in her RIGHT hand; LEFT index finger points down at the crooked tiles in the frame",
+       "gaze": "towards the children (off-frame left/front)",
+       "expression": "calm, composed",
+       "holding": "staff (RIGHT hand)"
+      }
+     ],
+     "props_state": [
+      "misplaced tiles untouched, crooked",
+      "moon-flecks on her robe and the paving"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper area over the blue wall above Tara's head (20 chars at 150 pt = 1 line = 36 pt)",
+       "w": 0.6,
+       "h": 0.13
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "Look at these tiles.",
+       "where": "upper area, beside Tara's head on the wall side",
+       "tail_to": "Tara's mouth"
+      }
+     ],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P062-1.png (continuity only)"
+     ]
+    },
+    {
+     "id": "P062-3",
+     "beat": "CH01 08A C",
+     "box": [
+      24,
+      362,
+      404,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P062-3",
+      "size": "1536x976"
+     },
+     "background": {
+      "record": "S06-B01",
+      "plate": "BagroundGenTask/out/plates/S06-B01.png",
+      "camera": "same camera direction and Tara position as P062-2 but wider (landscape): Tara and the crooked frame at left, the scattered patches on the paving and the pilaster/stall front at right; staff and feet unchanged; top band empty for the balloon; attach P062-2 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "left-centre, same spot as P062-2",
+       "action": "free LEFT hand turns from pointing into a small fan-like gesture towards the scattered patches; head turns towards them",
+       "gaze": "the scattered patches",
+       "expression": "calm, thoughtful",
+       "holding": "staff (RIGHT hand)"
+      }
+     ],
+     "props_state": [
+      "frame still crooked; no repaired full-moon reflection",
+      "helper still waiting (out of frame)",
+      "patches only on existing plate surfaces"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top band over the upper wall/canopy gap (102 chars at 360 pt = 2 lines = 54 pt), balloon at the side nearest Tara's head",
+       "w": 0.9,
+       "h": 0.22
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "That mirror sends moonlight into the far arches. At the moment, every tile points somewhere different.",
+       "where": "top, near Tara's head",
+       "tail_to": "Tara's mouth"
+      }
+     ],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P062-2.png (continuity only)"
+     ]
+    },
+    {
+     "id": "P062-4",
+     "beat": "CH01 08A D",
+     "box": [
+      436,
+      362,
+      404,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P062-4",
+      "size": "1536x976"
+     },
+     "background": {
+      "record": "S06-D01",
+      "plate": "BagroundGenTask/out/plates/S06-D01.png",
+      "camera": "same as plate (empty frame, tray left, open crate right), a touch wider at the top for the caption"
+     },
+     "characters": [
+      {
+       "name": "helper",
+       "position": "at the frame, centre-left",
+       "action": "steadies the secured empty frame with one hand and sets the last misplaced tile on the padded tray with the other",
+       "gaze": "the tray",
+       "expression": "careful",
+       "holding": "one mirror tile"
+      }
+     ],
+     "props_state": [
+      "frame empty and secured at its shallow tilt (as plate)",
+      "80 tiles stacked in the opaque crate at right (crate open as painted; tiles not countable)",
+      "one tile on the padded tray at left",
+      "all 81 tiles intact; none in the walking lane",
+      "children stand clear (out of frame)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top band over the upper wall and banner (95 chars at 360 pt = 2 lines = 54 pt)",
+       "w": 0.9,
+       "h": 0.22
+      }
+     ],
+     "captions": [
+      "The helper secures the frame and packs eighty tiles in the padded crate. One rests on the tray."
+     ],
+     "bubbles": [],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ]
+    }
+   ],
+   "equations": [],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Opens Sequence 08 and Scene CH01 08A (headings non-printing). Follows P061 (SUPPLIES on, supports secure, arches dark); the group has crossed the lane from the rack to the far-left mirror alcove (S06). Ahana carries the lamp (RIGHT hand), evidence sleeve in her backpack; Tara's staff in her RIGHT hand, pointing with her LEFT (manuscript). The plate's frame and mounting are used exactly as painted (wall alcove, shallow frame; never the older floor-mounted 3-by-27 array); no completed 9 x 9 arrangement anywhere on this page; the V stays hidden. Caption 1 says 'As the work lamps brighten': shown by Ahana's portable brass work lamp turned up (see questions). Lantern Street fixed lamps OFF (wall sconces incl. the alcove's left wall lamp, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: 1 caption, 2 balloon, 3 balloon, 4 caption. New images: 4 (P062-1 establishing; P062-2 Tara pointing: a zoom of P062-1 would be under 200 ppi at this panel size; P062-3 new gesture; P062-4 helper clearing the frame). Leads to P063 (Tez and the loose tile, same S06-D01 setup).",
+   "questions": [
+    "Lighting: the printed caption says 'As the work lamps brighten'. Master precedent (2026-11-28) keeps all Lantern Street fixed lamps OFF. Planned: fixed lamps stay OFF and the brightening is Ahana's portable work lamp. Alternative if the master prefers: from P062 on, light only the alcove's left wall lamp (the manuscript's 'warm lamp on the left'), with arches, hanging lanterns and distant canopy lights still dark.",
+    "Minor, non-maths: P062-4 caption says 'packs eighty tiles in the padded crate', while the scene notes call it the 'opaque crate' and the 'padded tray'. Text printed verbatim; art follows the notes (80 in the opaque crate, 1 on the padded tray). 80 + 1 = 81 checks."
+   ]
+  },
+  {
+   "page": "P063",
+   "category": "dialogue-story",
+   "pattern": "top row: low close-up of Tez turning from his reflection + same camera as Ahana lays the tile flat; bottom row: group at the empty frame (Navya's equal sides), Navya close at the crate, Ahana's root question",
+   "theme": "story page, Square Mirror Recess family (blue alcove wall, brass frame corner, padded tray, opaque crate); quieter, lower and warmer at the top (the Tez moment), opening to the frame below",
+   "title": "",
+   "purpose": "story: Tez sees his pale shoulder in a loose tile and turns away; Ahana lays the tile flat and stays with him; Navya sets the problem (equal sides, use all 81); Ahana asks how to find the side from the total, leading into T1.4.",
+   "beats": [
+    "CH01 08B A",
+    "CH01 08B B",
+    "CH01 08C A",
+    "CH01 08C B",
+    "CH01 08C C"
+   ],
+   "panels": [
+    {
+     "id": "P063-1",
+     "beat": "CH01 08B A",
+     "box": [
+      24,
+      24,
+      476,
+      330
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P063-1",
+      "size": "1472x1024"
+     },
+     "background": {
+      "record": "S06-D01",
+      "plate": "BagroundGenTask/out/plates/S06-D01.png",
+      "camera": "low emotional close-up beside the padded tray (left of the alcove): frame corner, blue wall and the left wall lamp above; the top 36% (wall and frame top) empty for the two captions; Tez and Ahana in the lower half, Navya small behind at the empty frame"
+     },
+     "characters": [
+      {
+       "name": "Tez",
+       "position": "lower centre foreground beside the tray",
+       "action": "head beginning to turn away from the tile, ears lowered, pale shoulder towards the tile",
+       "gaze": "away from the tile",
+       "expression": "hurt, quiet",
+       "holding": "-"
+      },
+      {
+       "name": "Ahana",
+       "position": "left, kneeling/crouching beside Tez",
+       "action": "has set the lamp on stable paving beside the alcove, outside the lane",
+       "gaze": "Tez",
+       "expression": "gentle, concerned",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "background centre, at the empty frame",
+       "action": "studies the empty frame",
+       "gaze": "the frame",
+       "expression": "focused",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "one loose tile on the padded tray, tilted, reflecting Tez's pale shoulder",
+      "Tez's navy scarf and moon clasp; only the two shoulder stripes nearest the neck on each flank pale grey (continuity from 01B/P002); no broken glass",
+      "frame empty and secured; 80 tiles in the opaque crate at right (may be cropped); inventory 81",
+      "Ahana's lamp on the paving (warm key, low); evidence sleeve in her backpack"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top over the wall and frame top, two stacked boxes (106 + 76 chars at 440 pt = 2 + 2 lines = 54 + 54 pt + 8 gap); heads below by >= 12 pt",
+       "w": 0.93,
+       "h": 0.37
+      }
+     ],
+     "captions": [
+      "There are 81 matching square tiles altogether, counted before they were packed for travel. None is broken.",
+      "Tez catches his reflection in a loose tile. He turns his pale shoulder away."
+     ],
+     "bubbles": [],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ]
+    },
+    {
+     "id": "P063-2",
+     "beat": "CH01 08B B",
+     "box": [
+      508,
+      24,
+      332,
+      330
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P063-2",
+      "size": "1024x1024"
+     },
+     "background": {
+      "record": "S06-D01",
+      "plate": "BagroundGenTask/out/plates/S06-D01.png",
+      "camera": "same low camera and placements as P063-1, framed square on Ahana and Tez; upper wall empty for the caption; attach P063-1 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "left of Tez, settled beside him",
+       "action": "her hand rests on the tile she has laid flat on the tray (no reflection now)",
+       "gaze": "Tez",
+       "expression": "gentle",
+       "holding": "-"
+      },
+      {
+       "name": "Tez",
+       "position": "centre, beside Ahana",
+       "action": "still facing away, pale shoulder stripes as in P063-1",
+       "gaze": "away",
+       "expression": "quiet",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "background, at the frame",
+       "action": "keeps studying the empty frame",
+       "gaze": "the frame",
+       "expression": "focused",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "tile flat on the tray (laid flat to stop the reflection, not to hide damage)",
+      "lamp on the paving",
+      "frame empty"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top over the wall (100 chars at 300 pt = 3 lines = 72 pt)",
+       "w": 0.92,
+       "h": 0.23
+      }
+     ],
+     "captions": [
+      "Ahana sees Tez turn away. She lays the tile flat and stays beside him while Navya studies the frame."
+     ],
+     "bubbles": [],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P063-1.png (continuity only)"
+     ]
+    },
+    {
+     "id": "P063-3",
+     "beat": "CH01 08C A",
+     "box": [
+      24,
+      362,
+      360,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P063-3",
+      "size": "1424x1024"
+     },
+     "background": {
+      "record": "S06-D01",
+      "plate": "BagroundGenTask/out/plates/S06-D01.png",
+      "camera": "medium at the empty frame as plate, pulled back: frame and opaque crate clearly visible; upper wall above the frame left empty for the balloon"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre, at the frame's aisle side",
+       "action": "one hand on the frame's vertical edge, the other along its horizontal edge, looking along the square (no lengths drawn)",
+       "gaze": "along the frame",
+       "expression": "focused",
+       "holding": "-"
+      },
+      {
+       "name": "Vihaan",
+       "position": "right, near the crate",
+       "action": "looks from the crate to the frame",
+       "gaze": "the frame",
+       "expression": "thinking",
+       "holding": "-"
+      },
+      {
+       "name": "Tara",
+       "position": "right background",
+       "action": "watches",
+       "gaze": "Navya",
+       "expression": "calm, composed",
+       "holding": "staff (RIGHT hand)"
+      },
+      {
+       "name": "Ahana",
+       "position": "left foreground, low beside Tez (Tez just below/beside her at the frame edge, may be cropped)",
+       "action": "stays close to Tez",
+       "gaze": "Navya",
+       "expression": "attentive",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "frame empty",
+      "80 tiles in the opaque crate at right; the single loose tile flat on the tray at left",
+      "lamp on the paving beside Ahana",
+      "no grid, no 9 x 9, no side numbers"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper wall above the frame, near Navya's head (50 chars at 200 pt = 2 lines = 54 pt)",
+       "w": 0.58,
+       "h": 0.22
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "We need the same number of tiles along both sides.",
+       "where": "above Navya, upper wall",
+       "tail_to": "Navya's mouth"
+      }
+     ],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "cast_note": "Tez cropped at the lower-left edge beside Ahana; helper beside the tray just out of frame (6-image cap)."
+    },
+    {
+     "id": "P063-4",
+     "beat": "CH01 08C B",
+     "box": [
+      392,
+      362,
+      212,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P063-4",
+      "size": "1024x1248"
+     },
+     "background": {
+      "record": "S06-D01",
+      "plate": "BagroundGenTask/out/plates/S06-D01.png",
+      "camera": "same camera direction as P063-3, closer on Navya, the frame edge and the opaque crate (portrait); upper wall empty for the balloon; attach P063-3 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre, between the frame edge and the crate",
+       "action": "lowers one hand towards the opaque tile crate, the other still at the frame edge; turns her gaze to the group (towards the viewer side)",
+       "gaze": "the group",
+       "expression": "determined",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "frame empty; count unsolved",
+      "crate with the stacked tiles (not countable)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top over the wall above Navya's head (31 chars at 170 pt = 2 lines = 54 pt)",
+       "w": 0.82,
+       "h": 0.22
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "And we must use all eighty-one.",
+       "where": "top, above Navya",
+       "tail_to": "Navya's mouth"
+      }
+     ],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P063-3.png (continuity only)"
+     ]
+    },
+    {
+     "id": "P063-5",
+     "beat": "CH01 08C C",
+     "box": [
+      612,
+      362,
+      228,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P063-5",
+      "size": "1024x1152"
+     },
+     "background": {
+      "record": "S06-D01",
+      "plate": "BagroundGenTask/out/plates/S06-D01.png",
+      "camera": "new speaking image at the alcove: Ahana low beside Tez in the foreground, Navya behind at the frame; upper wall empty for the balloon; attach P063-3 as continuity reference"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "foreground left, beside Tez",
+       "action": "turns towards Navya, one open palm towards a single side of the empty frame (lamp left on the paving, hand free)",
+       "gaze": "Navya",
+       "expression": "curious, asking",
+       "holding": "-"
+      },
+      {
+       "name": "Tez",
+       "position": "foreground beside Ahana",
+       "action": "sits close to her",
+       "gaze": "Ahana",
+       "expression": "quiet",
+       "holding": "-"
+      },
+      {
+       "name": "Navya",
+       "position": "midground right, at the frame",
+       "action": "looks back at Ahana and lowers her gesture",
+       "gaze": "Ahana",
+       "expression": "listening",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "frame empty; no nine-by-nine answer; no numbers",
+      "lamp on the paving",
+      "Tez's pale shoulder state unchanged"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top over the wall, on Ahana's side (57 chars at 190 pt = 2 lines = 54 pt)",
+       "w": 0.84,
+       "h": 0.22
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Ahana",
+       "text": "How can we find the number along one side from the total?",
+       "where": "top, near Ahana's head",
+       "tail_to": "Ahana's mouth"
+      }
+     ],
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P063-3.png (continuity only)"
+     ]
+    }
+   ],
+   "equations": [],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Scenes CH01 08B 'Tez looks away' and 08C 'All eighty one in a square' (headings non-printing). Follows P062 (frame cleared: 80 tiles in the crate, 1 on the tray). Not a joke; no restored moon. Inventory 81, no broken glass. LIFT, RHYTHM and SUPPLIES white, MIRROR and CUBE dark (board not in frame). No 9 x 9 grid or side count anywhere before teaching; T1.4's 5 x 5 square is not this mirror. Lamp: on stable paving beside Ahana from P063-1 on. Leads directly into T1.4 (P064). Lantern Street fixed lamps OFF (wall sconces incl. the alcove's left wall lamp, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: 1 captions (inventory first, then Tez), 2 caption, 3 balloon, 4 balloon, 5 balloon. New images: 5 (each panel is a different action; the small bottom panels need full-resolution art, a zoom would fall below 200 ppi)."
+  },
+  {
+   "page": "P064",
+   "category": "concept",
+   "pattern": "free composition; prose-led reading field with the 5 x 5 tile square (V08) as hero beside the opening paragraph and the x² calculator drawn beside the calculator paragraph (concept reference: this page)",
+   "theme": "b1 (calm light paper #F7F1E3, border from the Square Mirror Recess materials: shallow brass frame rails, blue alcove wall band, crescent-moon medallion; no tiles or countable grid in the border)",
+   "title": "1.4 Squares and Square Roots",
+   "purpose": "teaching (concept): T1.4 opener: build squaring from a 5 x 5 tile square, notation 5², the 5 x 2 misreading, perfect squares 1 to 100, area in cm², and the x² calculator key.",
+   "beats": [
+    "Teaching block T1.4 1.4 Squares and Square Roots (PAGE064 PANEL01)"
+   ],
+   "panels": [],
    "teaching": [
     {
      "block": "T1.4",
@@ -12865,55 +13713,1068 @@
      ],
      "diagrams": [
       {
-       "type": "svg-tile-square",
-       "caption": "Five rows of five",
-       "spec": "Production note V08. A square divided into exactly 5 rows and 5 columns; each small tile represents 1 cm by 1 cm. Label two adjacent outer sides '5 cm' and the total area '25 cm²'. Identify one small tile as '1 cm²'. Keep every cell square; no countable decoration. Place it right after the opening paragraph / '5 × 5 = 25'."
+       "type": "svg-tile-square (exact SVG, production note V08)",
+       "title": "Five rows of five (the [SmallCaption]; prints as the figure caption)",
+       "constraints": [
+        "a square divided into exactly 5 rows and 5 columns (25 cells), every cell square",
+        "each small tile 1 cm by 1 cm; label two adjacent outer sides '5 cm' and the total area '25 cm²'; identify one small tile as '1 cm²'",
+        "placed after the opening paragraph and '5 × 5 = 25' (the paragraph's question 'How many tiles fill the square?' precedes its answer)",
+        "no countable decoration; ChandRush style only where it keeps clarity; teaching colours and accuracy take priority"
+       ]
+      },
+      {
+       "type": "svg-calculator (exact SVG; LESSONS 2026-11-26 'draw the instrument the text names', P064)",
+       "constraints": [
+        "a plain scientific-calculator face beside the 'On a calculator' paragraph",
+        "key sequence shown: 7 then x² (both keys highlighted, in order)",
+        "display shows the expression 7² and the result 49",
+        "no other numbers on the display; keys legible; no brand"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "Paragraph text prints exactly as listed; the three [Equation] lines print as display lines (data-math). 'Squaring 1 to 10 gives 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100' is a list, not an equation (verified). '5 × 2 … would give 10' stays prose (verified: 10 tiles = two rows of five). Real superscripts for 5², 7², 0², cm², x²."
+    }
+   ],
+   "equations": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Opens Teaching block T1.4 ('Squares and square roots' locator and the production scope line are non-printing). Teaching-only page, the narrator to the reader; no balloons. No companion: the manuscript has no companion quote on P064 (LESSONS 2026-11-26); the space goes to the calculator drawing. The old entry's silent Navya (C-NAVYA-LEAN-01) is dropped. Story context: follows P063 at the Square Mirror Recess (Ahana's question); the border may borrow S06-D01 materials (brass frame rails, blue wall, crescent medallion), but no tiles, no 9 x 9 grid and no countable decoration near the figure. No scenic background behind text, tables or figures: flat #F7F1E3. V09 type (Source Sans 3 / Source Serif 4, 14/18 body, 16-19 subheads); text panes .tbox. Page mark 'CH 01 · NUMBERS · PG 64' at the fixed .pagemark place, no border through it. Next page P065 continues T1.4 ('Finding the side from the square'). New images: none (both figures are exact SVG)."
+  },
+  {
+   "page": "P065",
+   "category": "concept",
+   "pattern": "free composition; 'Finding the side from the square' prose with an area-to-side figure and the √ calculator, then Example 13 (question → worked lines) and Now you try (question → separable Check your method)",
+   "theme": "b1 (calm light paper #F7F1E3); border from the Square Mirror Recess materials re-worked to differ from P064 (e.g. blue-wall side band with a brass rail instead of a full frame)",
+   "title": "",
+   "purpose": "teaching (concept + worked example): square root as the reverse of squaring (√25, √4, √100, √169; √ gives the non-negative root), the √ calculator key (√121 = 11), Example 13 (5² + 7², 9² − 35) and Now you try (4² + 6², 8² − 55).",
+   "beats": [
+    "Teaching block T1.4 Finding the side from the square (PAGE065 PANEL01)",
+    "Teaching block T1.4 Example 13 (PAGE065 PANEL02)",
+    "Teaching block T1.4 Now you try (PAGE065 PANEL03)"
+   ],
+   "panels": [],
+   "teaching": [
+    {
+     "block": "T1.4",
+     "heading": "Finding the side from the square",
+     "text": [
+      "Now reverse the question. If a square has 25 little tiles in all, how many go along one side? We want a number that multiplies by itself to give 25. Since 5 × 5 = 25, the side has 5 tiles.",
+      "That reverse operation is a square root. The symbol √ means “square root”.",
+      "√25 = 5 because 5² = 25",
+      "√4 = 2 because 2² = 4",
+      "√100 = 10 because 10² = 100",
+      "√169 = 13 because 13² = 169",
+      "For a square of area 25 cm², the side length is √25 = 5 cm. Notice how the answer returns to a length in centimetres.",
+      "There is one sign detail to watch. Both 2 × 2 and (−2) × (−2) equal 4, but √4 asks for the positive answer, 2. The √ symbol gives the root that is positive or zero; it does not give −2 here.",
+      "On a calculator: find the √ key and enter the number under the root. For √121, the display should give 11. Check it by squaring: 11 × 11 = 121."
+     ],
+     "questions": [],
+     "equations": [
+      "5 × 5 = 25",
+      "√25 = 5",
+      "5² = 25",
+      "√4 = 2",
+      "2² = 4",
+      "√100 = 10",
+      "10² = 100",
+      "√169 = 13",
+      "13² = 169",
+      "√25 = 5 cm",
+      "11 × 11 = 121"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-area-to-side (exact SVG, planner suggestion)",
+       "constraints": [
+        "the same 5 x 5 tile square as P064 (25 cells, every cell square), area label '25 cm²', one side bracketed with its length",
+        "placed after the paragraph 'Now reverse the question…' (which answers '5 tiles' itself), so the side label '5 cm' is not a leak; may carry '√25 = 5 cm' only after the 'For a square of area 25 cm²…' line in reading order",
+        "no countable decoration"
+       ]
+      },
+      {
+       "type": "svg-calculator (exact SVG; LESSONS 2026-11-26 draw the instrument)",
+       "constraints": [
+        "beside the 'On a calculator' paragraph; √ key highlighted, then 1 2 1 entered",
+        "display shows √121 and the result 11",
+        "a small check line 11 × 11 = 121 may sit under it (it is in the text)",
+        "must look different from P064's calculator placement (other side/size), same instrument"
+       ]
+      }
+     ],
+     "answers_on_page": true,
+     "notes": "The four '[Equation] √n = r because r² = n' lines print as display lines; tag each half. '(−2) × (−2)' is prose ('Both 2 × 2 and (−2) × (−2) equal 4'): verified (−2) × (−2) = 4; √4 = 2, never −2. Real √ with the bar covering only its number."
+    },
+    {
+     "block": "T1.4",
+     "heading": "Example 13",
+     "questions": [
+      "Evaluate (a) 5² + 7² and (b) 9² − 35."
+     ],
+     "text": [
+      "Let’s work it through",
+      "Calculate each square before adding or subtracting.",
+      "(a) 5² + 7² = 5 × 5 + 7 × 7 = 25 + 49 = 74",
+      "(b) 9² − 35 = 9 × 9 − 35 = 81 − 35 = 46",
+      "In (a), 5² + 7² means two separate squares. Adding 5 + 7 first would change the calculation."
+     ],
+     "equations": [
+      "5² + 7² = 5 × 5 + 7 × 7 = 25 + 49 = 74",
+      "9² − 35 = 9 × 9 − 35 = 81 − 35 = 46"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "Question first, then 'Let’s work it through' and the two worked lines as a ledger; (a)/(b) labels print as in the text."
+    },
+    {
+     "block": "T1.4",
+     "heading": "Now you try",
+     "questions": [
+      "Evaluate (a) 4² + 6² and (b) 8² − 55."
+     ],
+     "text": [
+      "Check your method",
+      "(a) 4² + 6² = 16 + 36 = 52",
+      "(b) 8² − 55 = 64 − 55 = 9"
+     ],
+     "equations": [
+      "4² + 6² = 16 + 36 = 52",
+      "8² − 55 = 64 − 55 = 9"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "notes": "'Check your method' and its two lines are a separable answer block placed AFTER the question (fold/flap or a separate strip)."
+    }
+   ],
+   "equations": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Continues T1.4 from P064; P066 continues with Example 14, Now you try, Ahana's companion Q07 and the negative-root note. Teaching-only page; no companion quote on P065, so no companion (LESSONS 2026-11-26): spare space goes to the area-to-side figure and the calculator. Category: concept (the subsection prose is the largest element) with a worked-example ledger below; must differ from P064 on at least three of grid, ground colour, border motif, hero position, companion entry. No scenic background behind text; flat #F7F1E3; V09 type; .tbox panes; page mark 'CH 01 · NUMBERS · PG 65'. Every question precedes its working. New images: none (all exact SVG)."
+  },
+  {
+   "page": "P066",
+   "category": "worked-example",
+   "pattern": "free composition; 2 x 2: Example 14 (top-left, with the √-key calculator) | Now you try (top-right); companion Q07 vignette (bottom-left) | What happens with a negative number (bottom-right, with a squares-never-negative number-line figure)",
+   "theme": "b1 (calm light paper #F7F1E3, decorated border from S06-D01: the mirror alcove)",
+   "title": "Example 14",
+   "purpose": "teaching (worked example, T1.4): Example 14 √289 and √625 with the square-root key and squaring checks → Now you try √256, √441 → companion Q07 (Ahana) → why √(−4) has no real-number answer.",
+   "beats": [
+    "T1.4 Example 14 (PAGE066 PANEL01)",
+    "T1.4 Now you try (PAGE066 PANEL02)",
+    "Companion inset Q07 (PAGE066 PANEL03)",
+    "T1.4 What happens with a negative number (PAGE066 PANEL04)"
+   ],
+   "panels": [
+    {
+     "id": "P066-1",
+     "beat": "T1.4 Example 14",
+     "box": [
+      24,
+      24,
+      400,
+      276
+     ],
+     "art": {
+      "kind": "none",
+      "note": "teaching area: Example 14 question .tbox, worked steps, calculator SVG C1 at the right of the worked steps"
+     }
+    },
+    {
+     "id": "P066-2",
+     "beat": "T1.4 Now you try",
+     "box": [
+      432,
+      24,
+      408,
+      276
+     ],
+     "art": {
+      "kind": "none",
+      "note": "teaching area: Now you try question .tbox, then Check your method .tbox"
+     }
+    },
+    {
+     "id": "P066-3",
+     "beat": "Companion inset Q07",
+     "box": [
+      24,
+      308,
+      250,
+      310
+     ],
+     "art": {
+      "kind": "new",
+      "item": "V-AHANA-P066",
+      "as": "vignette (spot_art), scenery fading into the paper; balloon = asides[0]"
+     },
+     "background": {
+      "record": "S06-D01",
+      "plate": "BagroundGenTask/out/plates/S06-D01.png",
+      "camera": "low, child-crouch height at the physical-left alcove: lower brass frame edge (empty) and paving seam locate the pair; blue alcove wall, the left warm lamp and the padded tray edge in frame; wide enough that the top 22% is calm blue wall for the balloon"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "centre-left, crouched on stable paving in front of the empty frame",
+       "action": "one hand resting gently on the paving near Tez; she looks out of frame screen-right, towards the teaching",
+       "gaze": "screen-right (the negative-number block / reader side)",
+       "expression": "warm, thoughtful",
+       "holding": "nothing (lamp set down on the paving beside her; sketchbook stays packed)"
+      },
+      {
+       "name": "Tez",
+       "position": "right of Ahana, sitting low beside the padded tray",
+       "action": "sits, head turned a little away from the loose tile, ears lowered",
+       "gaze": "down and away",
+       "expression": "subdued",
+       "holding": "-"
+      }
+     ],
+     "props_state": [
+      "brass frame EMPTY (no tiles fitted)",
+      "the single loose tile lies flat on the padded tray (P063 08B B state)",
+      "opaque tile crate out of frame or at the far right edge, closed",
+      "Ahana's portable brass lamp on stable paving beside her",
+      "no sketchbook, no pencil, no 9 x 9 grid anywhere",
+      "the V on the inner rim stays concealed (dust)",
+      "Tez keeps his story state from 01B/08B: the pale-grey shoulder patches (state, not looks: paint as in the accepted Tez story panels)",
+      "main lantern arches dark; the left alcove work lamp warm (manuscript setting)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top of the vignette over calm blue wall (62 chars at 220 pt = 2 lines = 54 pt), tail down to Ahana's mouth from the open side",
+       "w": 0.9,
+       "h": 0.22
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P066-4",
+     "beat": "T1.4 What happens with a negative number",
+     "box": [
+      282,
+      308,
+      558,
+      310
+     ],
+     "art": {
+      "kind": "none",
+      "note": "teaching area: question .tbox, Check your thinking .tbox, number-line figure F1 and the calculator error strip C2 after the answer"
+     }
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T1.4",
+     "heading": "Example 14",
+     "questions": [
+      "Evaluate (a) √289 and (b) √625."
+     ],
+     "text": [
+      "Let’s work it through",
+      "We’re looking for a number that multiplies by itself to give 289, and another that does the same for 625. You can use the square-root key to find them, then check:",
+      "(a) √289 = 17; check: 17 × 17 = 289",
+      "(b) √625 = 25; check: 25 × 25 = 625"
+     ],
+     "equations": [
+      "√289 = 17",
+      "17 × 17 = 289",
+      "√625 = 25",
+      "25 × 25 = 625"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-calculator",
+       "id": "C1",
+       "spec": "After the two worked lines (answer already shown, no leak). Calculator about 120 x 190 pt to the right of the worked steps. Display top line '√(289)', bottom line '17'. The √ key highlighted teal with a press arrow, the x² key outlined terracotta (the check key). One display state only. Calculator SVG style (same instrument on P066-P070): a slim scientific calculator, navy-lacquer body (#234d95 to #0c1933 gradient) with a brass bezel hairline, cream LCD with two lines (top = expression, bottom = result, right aligned, seven-segment-like digits drawn as text in a mono face), a 5 x 6 key grid: 7 8 9 DEL AC / 4 5 6 × ÷ / 1 2 3 + − / 0 . (−) ( ) / x² √ = ; the named keys are drawn exactly with their real labels; a highlighted key carries a soft glow ring and a small press arrow. Exact, letter-perfect, no brand name."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.4",
+     "heading": "Now you try",
+     "questions": [
+      "Evaluate (a) √256 and (b) √441."
+     ],
+     "text": [
+      "Check your method",
+      "(a) √256 = 16, because 16 × 16 = 256",
+      "(b) √441 = 21, because 21 × 21 = 441"
+     ],
+     "equations": [
+      "√256 = 16",
+      "16 × 16 = 256",
+      "√441 = 21",
+      "21 × 21 = 441"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.4",
+     "heading": "What happens with a negative number",
+     "questions": [
+      "Use a calculator to try √(−4). What happens? Can you explain why?"
+     ],
+     "text": [
+      "Check your thinking",
+      "The calculator usually reports an error. Why? No number on our number line has square −4. A positive number squared is positive; a negative number squared is also positive; and zero squared is zero.",
+      "For example, (−2) × (−2) = 4, not −4. So √(−4) has no real-number answer. The calculator is flagging the mathematical problem, not asking for fresh batteries."
+     ],
+     "equations": [
+      "(−2) × (−2) = 4"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-numberline",
+       "id": "F1",
+       "spec": "Placed AFTER the Check your thinking text (it illustrates the answer). A horizontal number line from −4 to 4 (ticks at every whole number, labels ≥ 10 pt). Three terracotta 'squaring' arcs above the line, each from an input to its square: from −2 to 4, from 2 to 4, and a small loop at 0 (0 to 0). The non-negative half (0 to 4) is shaded pale teal; the point −4 carries an open teal ring with a dashed arc that ends short of it (no arrow lands there). Numbers used: only −4, −2, 0, 2, 4 (all from the text). No new equation printed. Width about 230 pt."
+      },
+      {
+       "type": "svg-calculator-display",
+       "id": "C2",
+       "spec": "Inside/after Check your thinking: a cropped strip of the same calculator (display + top key row only, about 150 x 60 pt): top line '√(−4)', bottom line 'Math ERROR'. Never beside the question (the answer is 'it reports an error'). Calculator SVG style (same instrument on P066-P070): a slim scientific calculator, navy-lacquer body (#234d95 to #0c1933 gradient) with a brass bezel hairline, cream LCD with two lines (top = expression, bottom = result, right aligned, seven-segment-like digits drawn as text in a mono face), a 5 x 6 key grid: 7 8 9 DEL AC / 4 5 6 × ÷ / 1 2 3 + − / 0 . (−) ( ) / x² √ = ; the named keys are drawn exactly with their real labels; a highlighted key carries a soft glow ring and a small press arrow. Exact, letter-perfect, no brand name."
       }
      ],
      "answers_on_page": true
     }
    ],
-   "asides": [],
-   "spot_art": [],
-   "notes": "Page label: CHAPTER 01 - NUMBERS - PG 064. Section opener: '1.4 Squares and Square Roots' is the page title (V09 chapter-section heading). Location context: T1.4 follows P063 at the Square Mirror Recess (S06, Navya asked for equal sides); border borrows S06-D01 materials (mirror frame, staged tiles, blue wall, brass) but must NOT show a completed 9 × 9 mirror or any countable tile grid near the figure (story state: tiles still crooked/staged). 'Squares of whole numbers…' list is prose, not an equation. The question in paragraph 1 ('How many tiles fill the square?') is answered immediately by the manuscript ('5 × 5 = 25') — keep that order. 'cm²', '5²', 'x²' use real superscripts. The tile figure is the only figure; prose dominates (~255 words) in two calm columns or one column + figure.",
+   "equations": [
+    "√289 = 17",
+    "17 × 17 = 289",
+    "√625 = 25",
+    "25 × 25 = 625",
+    "√256 = 16",
+    "16 × 16 = 256",
+    "√441 = 21",
+    "21 × 21 = 441",
+    "(−2) × (−2) = 4"
+   ],
+   "asides": [
+    {
+     "speaker": "Ahana",
+     "text": "Draw what you know. Leave room for what you haven’t found yet.",
+     "art": "spot:V-AHANA-P066 (fallback library:C-AHANA-LEAN-02, small; it shows a sketchbook, which the manuscript forbids before P071: use only if the new vignette fails at cap)",
+     "where": "P066-3 after the completed Now you try / Check your method, before 'What happens with a negative number'; white balloon over the vignette's calm top wall, tail to Ahana's mouth"
+    }
+   ],
+   "spot_art": [
+    {
+     "item": "V-AHANA-P066",
+     "kind": "vignette",
+     "desc": "Companion inset Q07 (manuscript production instruction). Plate S06-D01 as Image 1 (raw). Ahana crouches on stable paving beside Tez at the EMPTY brass frame of the physical-left alcove, one hand resting gently on the paving near him, gaze directed out of frame screen-right (towards the teaching). Tez sits low beside the padded tray edge, head turned a little away, ears lowered, keeping his story-state pale shoulder patches. Blue alcove wall, the left warm lamp, padded tray edge with one tile lying flat, Ahana's portable brass lamp on the paving. No sketchbook, no pencil, no tiles in the frame, no 9 x 9 grid, V concealed. Top 22% calm blue wall for the balloon; soft scenery edges so it fades into paper; letter-free. Characters only from their sheets; heights from the size chart (Ahana about 0.75 of Tara standing height, shown crouched; Tez about 0.22).",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "size": "1024x1024",
+     "quality": "high",
+     "why_new": "manuscript stages a specific two-character companion moment (Ahana crouched beside Tez, no sketchbook); no library vignette shows Tez or Ahana without her sketchbook"
+    }
+   ],
+   "notes": "Mid T1.4 at the Square Mirror Recess (story state between P063 and P071: frame EMPTY, 81 tiles in the crate, one tile flat on the tray, no 9 x 9 plan yet: the sketchbook first appears on P071). Reading order: Example 14 question → Let’s work it through (prose + 2 lines) → calculator C1 → Now you try question → Check your method → Ahana Q07 balloon → negative-number question → Check your thinking → F1 → C2. Equation lines print as the manuscript gives them ('(a) √289 = 17; check: 17 × 17 = 289'); tag each half separately with data-math (√289 = 17 and 17 × 17 = 289). Radicals drawn with the bar over the radicand only. '(−2) × (−2) = 4, not −4' : tag only (−2) × (−2) = 4. The text names the square-root key and a calculator: C1 and C2 draw them (LESSONS 2026-11-26). No companion other than Ahana; she is not silent filler: her quote is Q07. Text reserves: Example 14 prose 175 chars at 230 pt = 6 lines = 126 pt; negative-number Check text about 370 chars at 300 pt = 9 lines = 180 pt (+ F1 70 pt, C2 60 pt beside it). New image: V-AHANA-P066 only.",
    "art": {
-    "category_model": "concept: one big idea, two calm columns, one exact figure, prose broken by large notation plaques",
-    "idea": "The Square Mirror Recess: a mirror frame is a picture of 'equal sides'. The page is a mirror-frame: a brass picture frame drawn around the reading area with the blue wall behind it.",
+    "idea": "The mirror alcove as a measuring instrument: the page is framed like the recess (blue wall, warm lamp at the left, paving seam at the foot), and the hero is the calculator's √ key: the tool the example names, then the same tool 'refusing' √(−4).",
+    "structure": "Border: 18 pt royal-blue alcove wall band (#234d95, gold pinstripe) on top and right; at the left a 22 pt band with the alcove's warm work lamp cut from S06-D01 (zoom crop) spilling a soft radial glow onto the top-left of the paper; the bottom is a 20 pt pale paving band with the paving seam drawn as a 0.8 pt line, stopping at x 552. Field cream #F7F1E3 with a hairline brass rule between the four zones.",
     "scene": {
      "plate": "S06-D01",
-     "grade": "none; paper field #F7F1E3 inside the frame",
+     "grade": "border crops only",
      "mirror": false,
      "blank": [
-      "the empty navy mirror panel keeps no reflection; no figures or tiles in any crop"
+      "no tiles in the frame, no countable tile grid in any crop",
+      "no V on the rim"
      ],
-     "crop": "border only: (a) a mitred brass frame 12 pt wide (zoom crop of the recess frame, warm highlight on the top and left edges, shadow on the bottom and right) surrounding the whole reading field; (b) outside it a 22 pt blue wall band with the banner moon-and-star medallion at top-left and bottom-right (cut-outs); (c) at the left edge the brass wall lantern/sconce cut out, cropped by the trim, with a soft warm glow spilling onto the paper (radial gradient, 70 pt); (d) an ivy sprig from the plate over the top-right frame corner. No crooked tiles, no countable grid"
+     "crop": "lamp + wall strip for the left band; paving strip for the bottom band"
     },
-    "layout": "Reading order: title '1.4 Squares and Square Roots' as a large Source Serif 4 heading with a brass underline; opening paragraph then the question 'How many tiles fill the square?' (the question sits in a qcard) and immediately '5 x 5 = 25' in a teal-tracked line; figure V08 in the right column beside it; below, two columns of prose: squaring notation, then perfect squares, then area units, then the calculator note. Large brass plaque (#FBF7EE, 0.8 pt brass rule) carries '5^2 = 5 x 5 = 25' and '7^2 = 7 x 7 = 49' side by side. Calculator note sits in an ablock tinted #EFE6D2 with a brass top rule.",
     "panes": {
-     "title": "flat paper, serif heading 19-24",
-     "opening+question": "qcard",
-     "key equations": "brass-ruled plaque (the 'plaque/slate' role)",
-     "prose": "flat paper, two columns, 14/18",
-     "calculator note": "ablock",
-     "label": "CHAPTER 01 - NUMBERS - PG 064 tracked caps, set on the lower frame rail, centred"
+     "P066-1": "question .tbox, then worked .tbox with the two equation lines, C1 right",
+     "P066-2": "question .tbox, Check .tbox below (separable)",
+     "P066-3": "vignette + white balloon",
+     "P066-4": "question .tbox, Check .tbox, F1 and C2 in the right third",
+     "reading order": "Ex14 → Now you try → Ahana → negative number"
     },
-    "hero": "The V08 tile square: exact SVG 5 x 5 grid, every cell square, about 200 pt wide, warm stone tile fill with gold grout lines and a slight diagonal sheen across it; right-hand column, top.",
-    "illustrate": {
-     "V08": "exactly 25 cells (5 rows of 5). Outer sides labelled 5 cm on two adjacent sides; the area labelled 25 cm2 (real superscript); one cell filled teal at an edge, with a leader to 'one tile = 1 cm2'. Caption 'Five rows of five'. No countable decoration around it.",
-     "notation": "5 squared shown as 5 with a raised 2 on the plaque; the '5 x 2 = 10' misreading stays in prose only"
-    },
-    "cast": "Navya (C-NAVYA-LEAN-01) steps in from the right, standing beside the frame at the bottom-right, about 140 pt tall, with her satchel, her shoulder overlapping the frame so the border gets broken by her. Entrance: STEPS THROUGH A GAP in the right frame rail; arched lane behind her fades into the paper. Looks at the tile square. Silent.",
-    "colour": "blue wall and brass frame against warm lantern glow; tracked value teal (cell and side), second role terracotta (the misreading 5 x 2).",
+    "hero": "Calculator C1 (exact SVG, √ key glowing teal) beside the worked steps; F1 number line as the second figure.",
+    "illustrate": "√ bars exactly over 289, 625, 256, 441, −4 only; check products in terracotta; results 17, 25, 16, 21 in teal.",
+    "cast": "Ahana + Tez vignette V-AHANA-P066 (new), bottom-left, about 250 x 250 pt at ≥ 200 ppi; entrance: crouched at the paving band, the scenery fading irregularly into the paper. Characters by NAME from their sheets; Tez from the size chart.",
+    "colour": "Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink. Warm lamp glow top-left, cool blue wall top/right.",
     "delights": [
-     "The sconce light spills warm onto the paper and lights the left of the heading",
-     "The tile figure's cells carry a gentle diagonal mirror-sheen, so the 'mirror recess' feels reflective",
-     "An ivy sprig overlaps one frame corner and the top rail, as in the plate"
+     "The left lamp's glow lands on the Example 14 heading",
+     "The calculator's LCD carries a faint moon reflection (no number)",
+     "In F1 the dashed arc towards −4 fades out like a reflection that cannot form"
     ],
-    "folio": "moon 64/108 (about 59% lit), top-right inside the frame corner, plus label",
-    "varies": "vs P043 (marble/navy, figure-centred): brass picture-frame border with blue wall, prose-led two columns, lantern glow, companion steps in from the right. vs P039: not a lacquer band; the border is a frame around the field, with a lantern not a bracket.",
+    "varies": "vs P076 (worked-example: canopy posts, brass rails + tags, Vihaan standing): no tags, a 2 x 2 zone grid, alcove wall + lamp border, the companion crouched in the lower-left rather than standing on the right; vs P064 (brass picture frame).",
+    "needs_new_art": true,
+    "new_art": [
+     "V-AHANA-P066 (1024x1024 vignette)"
+    ],
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 66</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament or figure under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
+    "leak_check": "Example 14 and Now you try questions sit above their answers; C1 shows 17 only after the worked lines; C2 ('Math ERROR') and F1 sit after the negative-number question's Check heading.",
+    "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font ≥ 10 pt."
+   },
+   "questions": [
+    "None: Example 14, Now you try and the negative-number block recomputed and correct (17² = 289, 25² = 625, 16² = 256, 21² = 441, (−2) × (−2) = 4)."
+   ]
+  },
+  {
+   "page": "P067",
+   "category": "practice-set",
+   "pattern": "title band (Practice 1D + intro) over two tall question cards side by side: card 1 (Evaluate, with the scope callout for (d)) | card 2 (Use a calculator, with calculator C3 beside the question)",
+   "theme": "b1 (calm light paper #F7F1E3, decorated border from the padded tile tray of S06-D01)",
+   "title": "Practice 1D",
+   "purpose": "teaching (practice set, T1.4): Practice 1D opens: Q1 squares and order of operations (raised 2 belongs to 9), Q2 calculator squares; each with a separable Check your method.",
+   "beats": [
+    "T1.4 Practice 1D 1 Evaluate (PAGE067 PANEL01)",
+    "T1.4 Practice 1D 2 Use a calculator (PAGE067 PANEL02)"
+   ],
+   "panels": [
+    {
+     "id": "P067-1",
+     "beat": "T1.4 Practice 1D 1",
+     "box": [
+      24,
+      24,
+      404,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "title band spans both cards at the top (x 24-840, y 24-96); card 1 below it on the left: question, Check, scope callout F2"
+     }
+    },
+    {
+     "id": "P067-2",
+     "beat": "T1.4 Practice 1D 2",
+     "box": [
+      436,
+      104,
+      404,
+      514
+     ],
+     "art": {
+      "kind": "none",
+      "note": "card 2: question with calculator C3 beside it, then Check"
+     }
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T1.4",
+     "heading": "Practice 1D",
+     "questions": [],
+     "text": [
+      "Watch which number the raised 2 or root sign belongs to. Some questions ask for several separate calculations."
+     ],
+     "equations": [],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.4",
+     "heading": "1 Evaluate",
+     "questions": [
+      "(a) 3² (b) 7² (c) 5² + 6² (d) 8 × 9² − 5²"
+     ],
+     "text": [
+      "Check your method",
+      "(a) 3² = 3 × 3 = 9",
+      "(b) 7² = 7 × 7 = 49",
+      "(c) 5² + 6² = 25 + 36 = 61",
+      "(d) This time we have squares, multiplication and subtraction together. Work out 9² and 5² first, then multiply by 8, then subtract:",
+      "8 × 9² − 5² = 8 × 81 − 25 = 648 − 25 = 623",
+      "The raised 2 belongs to 9, so square 9 before multiplying by 8. Squaring 8 × 9 would answer a different question."
+     ],
+     "equations": [
+      "3² = 3 × 3 = 9",
+      "7² = 7 × 7 = 49",
+      "5² + 6² = 25 + 36 = 61",
+      "8 × 9² − 5² = 8 × 81 − 25 = 648 − 25 = 623"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-scope-callout",
+       "id": "F2",
+       "spec": "After the (d) note: the expression 8 × 9² set large (24 pt); the raised 2 in terracotta with a short terracotta bracket hugging only the 9 (base) and a small arrow from the 2 to the 9; the '8 ×' in ink with a thin dashed outline (waits its turn). No other numbers, no (8 × 9)² drawn. About 150 x 60 pt."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.4",
+     "heading": "2 Use a calculator",
+     "questions": [
+      "Evaluate (a) 52², (b) 67², (c) 35² + 17² and (d) 7 × 19² − 14²."
+     ],
+     "text": [
+      "Check your method",
+      "(a) 52² = 52 × 52 = 2704",
+      "(b) 67² = 67 × 67 = 4489",
+      "(c) 35² + 17² = 1225 + 289 = 1514",
+      "(d) 7 × 19² − 14² = 7 × 361 − 196 = 2527 − 196 = 2331"
+     ],
+     "equations": [
+      "52² = 52 × 52 = 2704",
+      "67² = 67 × 67 = 4489",
+      "35² + 17² = 1225 + 289 = 1514",
+      "7 × 19² − 14² = 7 × 361 − 196 = 2527 − 196 = 2331"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-calculator",
+       "id": "C3",
+       "spec": "Beside the Q2 question (before the answers), about 110 x 175 pt: display top line '52²', bottom line EMPTY with a blinking-cursor bar (no result: never leak 2704). Keys 5, 2 and x² highlighted in order with small numbered press dots 1-2-3; x² in terracotta. Calculator SVG style (same instrument on P066-P070): a slim scientific calculator, navy-lacquer body (#234d95 to #0c1933 gradient) with a brass bezel hairline, cream LCD with two lines (top = expression, bottom = result, right aligned, seven-segment-like digits drawn as text in a mono face), a 5 x 6 key grid: 7 8 9 DEL AC / 4 5 6 × ÷ / 1 2 3 + − / 0 . (−) ( ) / x² √ = ; the named keys are drawn exactly with their real labels; a highlighted key carries a soft glow ring and a small press arrow. Exact, letter-perfect, no brand name."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "equations": [
+    "3² = 3 × 3 = 9",
+    "7² = 7 × 7 = 49",
+    "5² + 6² = 25 + 36 = 61",
+    "8 × 9² − 5² = 8 × 81 − 25 = 648 − 25 = 623",
+    "52² = 52 × 52 = 2704",
+    "67² = 67 × 67 = 4489",
+    "35² + 17² = 1225 + 289 = 1514",
+    "7 × 19² − 14² = 7 × 361 − 196 = 2527 − 196 = 2331"
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "No companion quote on this page: no character art; the spare space goes to F2 and C3 (LESSONS 2026-11-26). Each card: question .tbox first (printed WITHOUT answers), then its 'Check your method' .tbox visibly separate (lighter tone #EFE6D2 with a dashed 0.5 pt brass fold rule on top) so the reader can cover it. The (d) prose and 'The raised 2 belongs to 9…' note stay inside card 1's Check, in manuscript order: (a) (b) (c) lines → (d) prose → (d) equation → note → F2. Question lines use the manuscript's em-space separators; superscripts real. Text estimate: card 1 ≈ 420 chars of answer text at 370 pt = 8 lines + 4 equation lines ≈ 260 pt; card 2 ≈ 4 equation lines + question 2 lines ≈ 170 pt + C3 175 pt. Story state untouched (teaching page). No new images.",
+   "art": {
+    "idea": "The padded tile tray: the tray keeps every tile flat and separate, as a practice set keeps each calculation separate. Two cards rest on a quilted tray like two tiles laid flat.",
+    "structure": "Ground: deep indigo quilted padding (#1b2a55 with a soft diamond quilting pattern drawn as 0.4 pt lines, from the tray in S06-D01) as a 16 pt surround; brass corner studs at the four page corners; the two cards are cream (#F7F1E3) with a thin brass tray-lip rule; title band cream with a brass underline.",
+    "scene": {
+     "plate": "S06-D01",
+     "grade": "border texture only",
+     "mirror": false,
+     "blank": [
+      "no tiles, no reflections, no countable grid"
+     ],
+     "crop": "padding texture sampled from the tray; no figures"
+    },
+    "panes": {
+     "title": "Practice 1D heading + intro line",
+     "cards": "qcard-style question .tbox then answer .tbox (fold)",
+     "reading order": "title → card 1 → card 2"
+    },
+    "hero": "The two cards and calculator C3 (the tool the question names).",
+    "illustrate": "Squares in terracotta (raised 2s), results in teal; F2 scope callout; C3 key order 5, 2, x².",
+    "cast": "none (no manuscript quote on this page).",
+    "colour": "Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink. Indigo quilted surround (cool) with brass studs (warm).",
+    "delights": [
+     "A tiny brass card-number disc (1, 2) at each card's top-left like a tray slot marker",
+     "The quilting lines bend slightly around the cards as if they press into the padding",
+     "C3's press dots step 1-2-3 in brass"
+    ],
+    "varies": "vs P077 (practice-set: paving + moonline, 2 x 2 cards, cool silver): two tall cards, indigo quilted surround, calculator hero; vs P076: no tags.",
     "needs_new_art": false,
-    "fonts": "V09 type only (Source Sans 3 / Source Serif 4, 14/18 body, 16-19 subheads); no display fonts, no Caveat; text on flat #F7F1E3"
-   }
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 67</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament or figure under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
+    "leak_check": "Each question above its Check; C3 shows only the entered expression."
+   },
+   "questions": [
+    "None: 8 × 81 − 25 = 623; 52² = 2704; 67² = 4489; 1225 + 289 = 1514; 7 × 361 − 196 = 2331 all correct."
+   ]
+  },
+  {
+   "page": "P068",
+   "category": "practice-set",
+   "pattern": "two horizontal bands: band 3 (question left | Check right | root-bar scope callout F3 under it) over band 4 (question + calculator C4 left | Check right)",
+   "theme": "b1 (calm light paper #F7F1E3, decorated border from the opaque tile crate of S06-D01)",
+   "title": "",
+   "purpose": "teaching (practice set, T1.4): Practice 1D continues: Q3 square roots (root bar scope), Q4 calculator roots and squares; each with a separable Check your method.",
+   "beats": [
+    "T1.4 Practice 1D 3 Evaluate (PAGE068 PANEL01)",
+    "T1.4 Practice 1D 4 Use a calculator (PAGE068 PANEL02)"
+   ],
+   "panels": [
+    {
+     "id": "P068-1",
+     "beat": "T1.4 Practice 1D 3",
+     "box": [
+      24,
+      24,
+      816,
+      280
+     ],
+     "art": {
+      "kind": "none",
+      "note": "band: question .tbox left (x 24-330), Check .tbox right (x 338-840) with F3 at its right end"
+     }
+    },
+    {
+     "id": "P068-2",
+     "beat": "T1.4 Practice 1D 4",
+     "box": [
+      24,
+      312,
+      816,
+      306
+     ],
+     "art": {
+      "kind": "none",
+      "note": "band: question .tbox + C4 left (x 24-330), Check .tbox right (x 338-840)"
+     }
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T1.4",
+     "heading": "3 Evaluate",
+     "questions": [
+      "(a) √100 (b) √144 (c) √81 − √49 (d) 3 + √36 + 4²"
+     ],
+     "text": [
+      "Check your method",
+      "(a) √100 = 10, because 10² = 100",
+      "(b) √144 = 12, because 12² = 144",
+      "(c) √81 − √49 = 9 − 7 = 2",
+      "(d) 3 + √36 + 4² = 3 + 6 + 16 = 9 + 16 = 25",
+      "The bar of a root sign shows what belongs under it. In (d), only 36 is under √; the separate 3 and 4² stay outside."
+     ],
+     "equations": [
+      "√100 = 10",
+      "10² = 100",
+      "√144 = 12",
+      "12² = 144",
+      "√81 − √49 = 9 − 7 = 2",
+      "3 + √36 + 4² = 3 + 6 + 16 = 9 + 16 = 25"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-scope-callout",
+       "id": "F3",
+       "spec": "After the note 'The bar of a root sign…': 3 + √36 + 4² set large (24 pt); the √ and its bar in teal, the bar spanning ONLY 36, with a pale teal wash under the bar; the separate 3 and 4² in ink, each with a small brass caret beneath; the raised 2 terracotta. No results shown in the figure. About 190 x 60 pt."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.4",
+     "heading": "4 Use a calculator",
+     "questions": [
+      "Evaluate:",
+      "(a) √1225 − √900 (b) 76² + √2304",
+      "(c) 47² + 21² + √625 (d) 423² − 21² − √10404"
+     ],
+     "text": [
+      "Check your method",
+      "(a) √1225 − √900 = 35 − 30 = 5",
+      "(b) 76² + √2304 = 5776 + 48 = 5824",
+      "(c) 47² + 21² + √625 = 2209 + 441 + 25 = 2650 + 25 = 2675",
+      "(d) 423² − 21² − √10404 = 178929 − 441 − 102",
+      "= 178488 − 102 = 178386"
+     ],
+     "equations": [
+      "√1225 − √900 = 35 − 30 = 5",
+      "76² + √2304 = 5776 + 48 = 5824",
+      "47² + 21² + √625 = 2209 + 441 + 25 = 2650 + 25 = 2675",
+      "423² − 21² − √10404 = 178929 − 441 − 102 = 178488 − 102 = 178386"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-calculator",
+       "id": "C4",
+       "spec": "Under the Q4 question (before the answers), about 110 x 175 pt: display top line '√(2304)', bottom line EMPTY with a cursor bar (never leak 48). Keys √, 2, 3, 0, 4 highlighted in order with press dots 1-5; √ teal, x² outlined terracotta (used for the squared terms). Calculator SVG style (same instrument on P066-P070): a slim scientific calculator, navy-lacquer body (#234d95 to #0c1933 gradient) with a brass bezel hairline, cream LCD with two lines (top = expression, bottom = result, right aligned, seven-segment-like digits drawn as text in a mono face), a 5 x 6 key grid: 7 8 9 DEL AC / 4 5 6 × ÷ / 1 2 3 + − / 0 . (−) ( ) / x² √ = ; the named keys are drawn exactly with their real labels; a highlighted key carries a soft glow ring and a small press arrow. Exact, letter-perfect, no brand name."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "equations": [
+    "√100 = 10",
+    "10² = 100",
+    "√144 = 12",
+    "12² = 144",
+    "√81 − √49 = 9 − 7 = 2",
+    "3 + √36 + 4² = 3 + 6 + 16 = 9 + 16 = 25",
+    "√1225 − √900 = 35 − 30 = 5",
+    "76² + √2304 = 5776 + 48 = 5824",
+    "47² + 21² + √625 = 2209 + 441 + 25 = 2650 + 25 = 2675",
+    "423² − 21² − √10404 = 178929 − 441 − 102 = 178488 − 102 = 178386"
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Continues Practice 1D (no page title; never print 'continued'). No companion quote: no character art; spare space to F3 and C4. Questions print WITHOUT answers; Q4's question is three lines exactly as the manuscript (Evaluate: / (a)(b) / (c)(d)). Q4(d) prints on TWO lines as the manuscript ('… = 178929 − 441 − 102' then '= 178488 − 102 = 178386'); tag the whole chain once as one data-math (the second line alone has no left side). Q3 '(a) √100 = 10, because 10² = 100': tag √100 = 10 and 10² = 100 separately (same for (b)). Large numbers (178929) must not wrap mid-number. Text estimate: band 3 Check ≈ 4 equation lines + 2-line note ≈ 150 pt; band 4 Check ≈ 5 equation lines ≈ 120 pt. No new images.",
+   "art": {
+    "idea": "The opaque tile crate: the crate holds the 81 tiles safely until the plan is ready, as each root waits under its bar until it is worked out. Two bands like two crate slats.",
+    "structure": "Ground: dark walnut crate wood (#3b2a1e to #2a1d14) as a 14 pt surround with vertical slat seams; a brass latch plate at the middle of the left edge and a brass rope-handle bracket at the right; the two bands are cream (#F7F1E3) slats separated by an 8 pt wood rail.",
+    "scene": {
+     "plate": "S06-D01",
+     "grade": "border texture only",
+     "mirror": false,
+     "blank": [
+      "crate stays CLOSED: no tiles visible"
+     ],
+     "crop": "wood grain + latch sampled from the crate"
+    },
+    "panes": {
+     "band 3": "question .tbox | Check .tbox | F3",
+     "band 4": "question .tbox + C4 | Check .tbox",
+     "reading order": "band 3 left→right, then band 4 left→right"
+    },
+    "hero": "F3 root-bar scope callout and calculator C4.",
+    "illustrate": "Root bars exact (only the radicand under the bar: 100, 144, 81, 49, 36, 1225, 900, 2304, 625, 10404); squares terracotta.",
+    "cast": "none (no manuscript quote).",
+    "colour": "Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink. Warm walnut and brass surround, cream slats.",
+    "delights": [
+     "The crate latch at the left edge is closed (the tiles wait for P071)",
+     "A blank brass shipping-label plate on the right edge (no text, no number)",
+     "C4's press dots run 1-5 in brass"
+    ],
+    "varies": "vs P067 (columns, indigo quilting, title band): horizontal bands, walnut crate wood, latch motif; vs P077 (2 x 2, paving).",
+    "needs_new_art": false,
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 68</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament or figure under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
+    "leak_check": "Question .tbox before its Check in each band; C4 shows only the entered expression; F3 shows no results."
+   },
+   "questions": [
+    "None in the maths (√1225 − √900 = 5, 5776 + 48 = 5824, 2209 + 441 + 25 = 2675, 423² = 178929, √10404 = 102, 178929 − 441 − 102 = 178386). Tooling: Q4(d) is split over two manuscript lines; tag the full chain once."
+   ]
+  },
+  {
+   "page": "P069",
+   "category": "diagram-led",
+   "pattern": "left column: question card (with small calculator C5) then the six (a) answers as a 2 x 3 tile grid; right two-thirds: (b) explanation around the dominant L-border figure F4, then (c)",
+   "theme": "b1 (calm light paper #F7F1E3, border from the canopy gap moonlight of S06-D01)",
+   "title": "",
+   "purpose": "teaching (diagram-led, T1.4): Practice 1D Q5: neighbouring squares differ by the sum of the two numbers; the 4 x 4 square minus its 3 x 3 corner leaves an L of 4 + 3 = 7; 200² − 199² = 399.",
+   "beats": [
+    "T1.4 5 Explore neighbouring squares: question (PAGE069 PANEL01)",
+    "T1.4 5 Check your method (a) (PAGE069 PANEL02)",
+    "T1.4 5 (b) rule, figure, (c) (PAGE069 PANEL03)"
+   ],
+   "panels": [
+    {
+     "id": "P069-1",
+     "beat": "T1.4 5 question",
+     "box": [
+      24,
+      24,
+      320,
+      236
+     ],
+     "art": {
+      "kind": "none",
+      "note": "question .tbox (heading + (a) + (i)-(vi) + (b) + (c)); small calculator C5 at its right/bottom"
+     }
+    },
+    {
+     "id": "P069-2",
+     "beat": "T1.4 5 Check (a)",
+     "box": [
+      24,
+      268,
+      320,
+      350
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Check your method .tbox: six equation lines as a 2 x 3 grid of cream tiles"
+     }
+    },
+    {
+     "id": "P069-3",
+     "beat": "T1.4 5 (b) and (c)",
+     "box": [
+      352,
+      24,
+      488,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "(b) paragraph → 'Look at…' paragraph → F4 with its caption → 'The same border idea…' → (c) line → equation → calculator check line"
+     }
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T1.4",
+     "heading": "5 Explore neighbouring squares",
+     "questions": [
+      "(a) Use a calculator to evaluate:",
+      "(i) 2² − 1² (ii) 3² − 2² (iii) 4² − 3²",
+      "(iv) 10² − 9² (v) 12² − 11² (vi) 15² − 14²",
+      "(b) What subtraction rule do you notice?",
+      "(c) Use your rule to find 200² − 199², then check with a calculator."
+     ],
+     "text": [
+      "Check your method",
+      "(a)(i) 2² − 1² = 4 − 1 = 3",
+      "(ii) 3² − 2² = 9 − 4 = 5",
+      "(iii) 4² − 3² = 16 − 9 = 7",
+      "(iv) 10² − 9² = 100 − 81 = 19",
+      "(v) 12² − 11² = 144 − 121 = 23",
+      "(vi) 15² − 14² = 225 − 196 = 29",
+      "(b) Each pair uses neighbouring whole numbers. The difference between their squares equals the sum of those two numbers: 4² − 3² = 4 + 3 = 7, for example.",
+      "Look at a 4-by-4 square with its 3-by-3 corner removed. The remaining L-shaped border has 4 tiles along the bottom and 3 more up the side. That gives 4 + 3 = 7; we count the corner tile only once.",
+      "The difference between neighbouring squares",
+      "The same border idea works whenever the bigger square has one extra row and one extra column. The bottom row has the bigger number of tiles; the remaining side has the smaller number.",
+      "(c) 200 and 199 are neighbours, so:",
+      "200² − 199² = 200 + 199 = 399",
+      "Calculator check: 40000 − 39601 = 399. The border saved us from working out two large squares first."
+     ],
+     "equations": [
+      "2² − 1² = 4 − 1 = 3",
+      "3² − 2² = 9 − 4 = 5",
+      "4² − 3² = 16 − 9 = 7",
+      "10² − 9² = 100 − 81 = 19",
+      "12² − 11² = 144 − 121 = 23",
+      "15² − 14² = 225 − 196 = 29",
+      "4² − 3² = 4 + 3 = 7",
+      "4 + 3 = 7",
+      "200² − 199² = 200 + 199 = 399",
+      "40000 − 39601 = 399"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-L-border",
+       "id": "F4",
+       "caption": "The difference between neighbouring squares",
+       "spec": "Production note V09, exact. After the 'Look at a 4-by-4 square…' paragraph, about 230 x 230 pt, the page's hero. A 4 x 4 grid of square cells (each about 44 pt, gold grout lines). Top-left 3 x 3 region: pale grey cells with a single label '9 removed' centred on it. Bottom row: all 4 cells royal blue (#3a6fc4). Right-hand column ABOVE the bottom row: 3 amber cells (#e9a93b). The bottom-right corner cell is blue only (counted once, in the row). Outside labels: '4' under the blue row (with a bracket spanning the 4 cells) and '3' beside the amber column (bracket spanning 3 cells). Side notes: '16 cells' with a thin bracket on the left side spanning the full grid height, and '7 cells' with a leader to the L. No other numbers. Labels ≥ 11 pt, never overlapping cells. Caption under it: 'The difference between neighbouring squares' (printed once)."
+      },
+      {
+       "type": "svg-calculator",
+       "id": "C5",
+       "spec": "Small (about 90 x 140 pt) beside/below the question card (before the answers): display top line '15² − 14²', bottom line EMPTY with a cursor bar (no result). x² key terracotta, − key outlined. Calculator SVG style (same instrument on P066-P070): a slim scientific calculator, navy-lacquer body (#234d95 to #0c1933 gradient) with a brass bezel hairline, cream LCD with two lines (top = expression, bottom = result, right aligned, seven-segment-like digits drawn as text in a mono face), a 5 x 6 key grid: 7 8 9 DEL AC / 4 5 6 × ÷ / 1 2 3 + − / 0 . (−) ( ) / x² √ = ; the named keys are drawn exactly with their real labels; a highlighted key carries a soft glow ring and a small press arrow. Exact, letter-perfect, no brand name."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "equations": [
+    "2² − 1² = 4 − 1 = 3",
+    "3² − 2² = 9 − 4 = 5",
+    "4² − 3² = 16 − 9 = 7",
+    "10² − 9² = 100 − 81 = 19",
+    "12² − 11² = 144 − 121 = 23",
+    "15² − 14² = 225 − 196 = 29",
+    "4² − 3² = 4 + 3 = 7",
+    "4 + 3 = 7",
+    "200² − 199² = 200 + 199 = 399",
+    "40000 − 39601 = 399"
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "The figure caption 'The difference between neighbouring squares' is listed in text (manuscript position) AND as F4's caption: print it ONCE, as the caption directly under F4. Question card prints (a) (i)-(vi), (b), (c) WITHOUT any answer; (b)'s rule appears only in P069-3 after the Check (a) block. Inline equations inside prose ('4² − 3² = 4 + 3 = 7', '4 + 3 = 7', '40000 − 39601 = 399') get their own data-math spans. '(a)(i) 2² − 1² = …' and '(ii) …' labels print; tag the pure expression. No companion quote: no character art. Do not show any 9 x 9 grid (P071 reveals the plan). Text estimate: P069-3 prose ≈ 640 chars at 470 pt = 9 lines + paragraph gaps ≈ 230 pt, F4 + caption ≈ 270 pt, (c) lines ≈ 72 pt: fits 594 pt. No new images.",
+   "art": {
+    "idea": "Moonlight through the canopy gap falls on the paving as a square patch; the L-border is the strip of light that is left when a smaller square shadow covers its corner. The figure sits on a pale marble slab like a lit paving stone.",
+    "structure": "Ground: cool night blue (#16233f) 16 pt surround with a jagged canopy-gap edge along the top (silhouette from S06-D01) and a soft moonlight #a6c6f5 wash falling diagonally onto the right column; F4 on a pale cream-marble slab (#efe9dc) with a 0.8 pt brass edge; left column cards cream; the six answers as six small cream tiles in a 2 x 3 grid.",
+    "scene": {
+     "plate": "S06-D01",
+     "grade": "cool moonlit on the border only",
+     "mirror": false,
+     "blank": [
+      "no tiles in the frame, no 9 x 9 grid; no characters"
+     ],
+     "crop": "canopy-gap silhouette strip for the top border"
+    },
+    "panes": {
+     "P069-1": "question .tbox + C5",
+     "P069-2": "Check .tbox as 6 tiles",
+     "P069-3": "prose .tbox paragraphs around F4 on the slab",
+     "reading order": "question → Check (a) → (b) → F4 → border idea → (c)"
+    },
+    "hero": "F4, the exact L-border figure (right column, upper-middle), lit by the moonlight wash.",
+    "illustrate": "Blue row = the bigger number (4), amber column = the smaller (3); in the (a) tiles, the result of each line in teal; squares terracotta.",
+    "cast": "none (no manuscript quote).",
+    "colour": "Cool moonlit blue border; figure blue + amber (manuscript teaching colours kept for clarity) on cream marble; Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink.",
+    "delights": [
+     "The six answer tiles carry results 3, 5, 7, 19, 23, 29 in teal so the odd-number staircase is visible at a glance",
+     "The moonlight wash's edge lines up with the L's outer edge",
+     "A thin brass bracket joins the '4' and '3' labels to the sentence '4 + 3 = 7'"
+    ],
+    "varies": "vs P043 (diagram-led: marble/navy, figure-centred): figure right with a left question column, cool moonlit canopy border; vs P064 (brass frame).",
+    "needs_new_art": false,
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 69</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament or figure under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
+    "leak_check": "Question card first; the rule (b), the figure and 399 appear only after the Check (a) block; C5 shows no result."
+   },
+   "questions": [
+    "None in the maths (3, 5, 7, 19, 23, 29; 200² − 199² = 399 = 40000 − 39601).",
+    "P069 production note asks to show '16' cells and '7' in the L; the plan prints them as '16 cells' / '7 cells' labels (no new equation). Confirm that is acceptable."
+   ]
+  },
+  {
+   "page": "P070",
+   "category": "diagram-led",
+   "pattern": "top band: Q6 (question + Check left two-thirds | two-bar comparison figure F5 and calculator displays C6 right); bottom band: Q7 question with the triangle figure F6 (left) | Check your method (right)",
+   "theme": "b1 (calm light paper #F7F1E3, border from the shallow brass mirror rim of S06-D01)",
+   "title": "",
+   "purpose": "teaching (diagram-led, T1.4 close): Q6 Susan's false claim √32 + √25 = √(32 + 25) tested numerically (≈ 10.66 vs ≈ 7.55); Q7 c = √(5² + 12²) = 13 on a right triangle. End of T1.4; story resumes on P071.",
+   "beats": [
+    "T1.4 6 Check Susan’s claim (PAGE070 PANEL01)",
+    "T1.4 7 Find the missing length (PAGE070 PANEL02)",
+    "T1.4 7 Check your method (PAGE070 PANEL03)"
+   ],
+   "panels": [
+    {
+     "id": "P070-1",
+     "beat": "T1.4 6",
+     "box": [
+      24,
+      24,
+      816,
+      318
+     ],
+     "art": {
+      "kind": "none",
+      "note": "question .tbox, Check your thinking .tbox (x 24-520); F5 and C6 at the right (x 530-840), after the Check heading"
+     }
+    },
+    {
+     "id": "P070-2",
+     "beat": "T1.4 7 question",
+     "box": [
+      24,
+      350,
+      380,
+      268
+     ],
+     "art": {
+      "kind": "none",
+      "note": "question .tbox, then F6 triangle with its caption"
+     }
+    },
+    {
+     "id": "P070-3",
+     "beat": "T1.4 7 Check",
+     "box": [
+      412,
+      350,
+      428,
+      268
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Check your method .tbox"
+     }
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T1.4",
+     "heading": "6 Check Susan’s claim",
+     "questions": [
+      "Susan claims that √32 + √25 = √(32 + 25) = √57. Is she correct? Explain."
+     ],
+     "text": [
+      "Check your thinking",
+      "No. In √32 + √25, we need two separate roots and then their sum. Let’s compare that with Susan’s √57:",
+      "Use a calculator to compare the two results. √32 is about 5.66; the symbol ≈ means “is approximately equal to”. So:",
+      "√32 + √25 ≈ 5.66 + 5 = 10.66",
+      "√(32 + 25) = √57 ≈ 7.55",
+      "About 10.66 is quite different from about 7.55. Susan’s first equals sign is the mistake: adding two roots is not the same as adding first and taking one root."
+     ],
+     "equations": [
+      "√32 + √25 = √(32 + 25)",
+      "√32 ≈ 5.66",
+      "5.66 + 5 = 10.66",
+      "√32 + √25 ≈ 10.66",
+      "√(32 + 25) = √57 ≈ 7.55"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-bar-compare",
+       "id": "F5",
+       "spec": "After the two Check equations. Two horizontal bars on one scale 0-12 (ticks every 1, labels at 0, 5, 10; about 280 pt long): top bar '√32 + √25' made of a teal segment to 5.66 then a teal-dark segment of length 5 ending at 10.66, label '≈ 10.66' at its end; bottom bar '√(32 + 25) = √57' one terracotta segment to 7.55, label '≈ 7.55'. A thin dashed gap marker between 7.55 and 10.66 (no number on it). Only manuscript values; scale exact."
+      },
+      {
+       "type": "svg-calculator-display",
+       "id": "C6",
+       "spec": "Two stacked LCD strips of the calculator (no keypad, about 150 x 50 pt each), in the answer area only: strip 1 top '√(32)', bottom '5.656854249'; strip 2 top '√(57)', bottom '7.549834435' (true 10-digit values: √32 = 5.656854249…, √57 = 7.549834435…; the text rounds them to 5.66 and 7.55). Calculator SVG style (same instrument on P066-P070): a slim scientific calculator, navy-lacquer body (#234d95 to #0c1933 gradient) with a brass bezel hairline, cream LCD with two lines (top = expression, bottom = result, right aligned, seven-segment-like digits drawn as text in a mono face), a 5 x 6 key grid: 7 8 9 DEL AC / 4 5 6 × ÷ / 1 2 3 + − / 0 . (−) ( ) / x² √ = ; the named keys are drawn exactly with their real labels; a highlighted key carries a soft glow ring and a small press arrow. Exact, letter-perfect, no brand name."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T1.4",
+     "heading": "7 Find the missing length",
+     "questions": [
+      "In this triangle, c = √(5² + 12²). Find c in its simplest form."
+     ],
+     "text": [
+      "The triangle for Question 7",
+      "Check your method",
+      "The bar of √ covers the whole sum 5² + 12². Work out that sum before taking its root:",
+      "c = √(5² + 12²) = √(25 + 144) = √169 = 13",
+      "So c = 13. Check: 13² = 169 and 5² + 12² = 169. The sloping side is longer than both 5 and 12, as the triangle suggests."
+     ],
+     "equations": [
+      "√(5² + 12²) = √(25 + 144) = √169 = 13",
+      "13² = 169",
+      "5² + 12² = 169"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-right-triangle",
+       "id": "F6",
+       "caption": "The triangle for Question 7",
+       "spec": "Production note V10, exact. Right triangle to scale 5 : 12 (base about 216 pt, vertical leg 90 pt): vertical LEFT leg labelled '5', horizontal BASE labelled '12', sloping side labelled 'c' (italic), a right-angle square at the BOTTOM-LEFT. No answer on c, no unit. Fill pale cream marble, edges brass 1.2 pt; labels ≥ 12 pt outside the edges. Caption under it: 'The triangle for Question 7' (printed once). Placed after the question, before the Check."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "equations": [
+    "√32 ≈ 5.66",
+    "5.66 + 5 = 10.66",
+    "√32 + √25 ≈ 10.66",
+    "√(32 + 25) = √57 ≈ 7.55",
+    "√(5² + 12²) = √(25 + 144) = √169 = 13",
+    "13² = 169",
+    "5² + 12² = 169"
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Susan is a name in the exercise, not a ChandRush character: never draw her. Susan's claim in the question is a deliberately FALSE statement: tag '√32 + √25 = √(32 + 25)' with data-math-expect=\"false\" (the '√(32 + 25) = √57' half is true). The manuscript line '√32 + √25 ≈ 5.66 + 5 = 10.66' prints exactly, but mathcheck reads '√32 + √25 ≈ 5.66 + 5' with 6-decimal tolerance and FAILS it; tag it as '√32 ≈ 5.66', '5.66 + 5 = 10.66' and '√32 + √25 ≈ 10.66' (all pass) rather than the literal chain. Every root bar covers the whole radicand: in √(5² + 12²) and √(32 + 25) the bar spans the full sum (manuscript V10 note). The figure captions print once (under F6; F5 has none). The printed line keeps 'c = …'; tag it with data-math-vars=\"c=13\" (mathcheck needs c declared) or tag the chain from √(5² + 12²). Teaching block T1.4 ends here ('End of teaching block T1.4 • Story resumes below' is a non-printing locator); P071 opens the story with Ahana's 9 x 9 sketch, so P070 must not show any 9 x 9 grid or the completed mirror. No companion quote: no character art. Text estimate: Q6 Check ≈ 400 chars at 480 pt = 6 lines + 2 equations + gaps ≈ 200 pt; Q7 Check ≈ 260 chars at 410 pt = 5 lines + 1 equation ≈ 140 pt. No new images.",
+   "art": {
+    "idea": "The shallow brass mirror rim: a mirror only shows a true picture when its pieces are fitted correctly, and Susan's shortcut 'fits' the roots wrongly. The page is closed by the brass rim; the last block of T1.4 hands over to the story's mirror on P071.",
+    "structure": "Ground: navy (#0c1933) 18 pt surround; inside it a 6 pt polished brass rim (warm highlight top-left, shadow bottom-right) set at the plate's shallow tilt only as a lighting cue (rectangle stays square); a single gold moon-and-star medallion at the top-left corner as the entry accent; the two bands cream (#F7F1E3) separated by a 0.8 pt brass rule. The bottom rim stops at x 552.",
+    "scene": {
+     "plate": "S06-D01",
+     "grade": "border only",
+     "mirror": false,
+     "blank": [
+      "empty rim: no tiles, no reflection, no V"
+     ],
+     "crop": "brass rim colour/highlight sampled from the frame"
+    },
+    "panes": {
+     "P070-1": "question .tbox → Check .tbox → F5 + C6 right",
+     "P070-2": "question .tbox → F6 + caption",
+     "P070-3": "Check .tbox",
+     "reading order": "Q6 left → F5/C6 → Q7 question → F6 → Q7 Check"
+    },
+    "hero": "F6 right triangle (bottom-left) and F5 bar comparison (top-right).",
+    "illustrate": "Radicals with bars over whole sums; teal = roots, terracotta = squares; in F5 the gap between the bars is the visual 'mistake'.",
+    "cast": "none (no manuscript quote).",
+    "colour": "Navy + polished brass (warm, closing) against cream; Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink.",
+    "delights": [
+     "The brass rim catches one moon glint at the top-right corner (no reflection image)",
+     "F6's right-angle square is a tiny brass inlay",
+     "F5's dashed gap marker is drawn like a crack line between two tiles"
+    ],
+    "varies": "vs P069 (diagram-led: left column + right hero, moonlit canopy border): two horizontal bands, hero bottom-left, navy + brass rim; vs P043.",
+    "needs_new_art": false,
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 70</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament or figure under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
+    "leak_check": "Q6 question (with Susan's claim) before 'Check your thinking'; C6 and F5 only after it. F6 never shows 13; c labelled only 'c'."
+   },
+   "questions": [
+    "None in the maths (√32 = 5.6569…, √57 = 7.5498…, c = √169 = 13).",
+    "Tooling, not manuscript: P070 '√32 + √25 ≈ 5.66 + 5 = 10.66' fails mathcheck as one literal chain (≈ against an expression uses 6-decimal tolerance); the plan tags it as three passing statements. P068 Q4(d) is split over two manuscript lines; tag the full chain once."
+   ]
   },
   {
    "page": "P076",
