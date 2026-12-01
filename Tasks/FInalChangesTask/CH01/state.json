@@ -2738,71 +2738,249 @@
    ]
   },
   "P061-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P061-P070",
+     "at": "2026-12-01T04:33:07",
+     "quality": "high",
+     "size": "2048x832",
+     "prompt_sha": "132c707b9fa0",
+     "refs": [
+      "BagroundGenTask/out/plates/S05-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0476
+    }
+   ],
+   "note": "cards legible and correct (4/5/9 WORKERS, 348/355/414/525 HOOKS); cast sizes OK",
+   "qc": [
+    {
+     "at": "2026-12-01T04:33:31",
+     "verdict": "pass",
+     "note": "cards legible and correct (4/5/9 WORKERS, 348/355/414/525 HOOKS); cast sizes OK"
+    }
+   ]
   },
   "P061-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P061-P070",
+     "at": "2026-12-01T04:33:07",
+     "quality": "high",
+     "size": "1536x736",
+     "prompt_sha": "fed2e4befc56",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0278
+    }
+   ],
+   "note": "lamps dark, one small wooden helper",
+   "qc": [
+    {
+     "at": "2026-12-01T04:33:31",
+     "verdict": "pass",
+     "note": "lamps dark, one small wooden helper"
+    }
+   ]
   },
   "P062-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P061-P070",
+     "at": "2026-12-01T04:33:07",
+     "quality": "high",
+     "size": "1536x960",
+     "prompt_sha": "bc5f2803182d",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0524
+    }
+   ],
+   "note": "alcove left wall lamp lit; crooked tiles; cast matches sheets; a far-right street lamp faintly warm (minor)",
+   "qc": [
+    {
+     "at": "2026-12-01T04:33:31",
+     "verdict": "pass",
+     "note": "alcove left wall lamp lit; crooked tiles; cast matches sheets; a far-right street lamp faintly warm (minor)"
+    }
+   ]
   },
   "P062-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P061-P070",
+     "at": "2026-12-01T04:33:07",
+     "quality": "high",
+     "size": "1232x784",
+     "prompt_sha": "f01d033b44a3",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0314
+    }
+   ],
+   "note": "helper clears empty frame; far-right street lamp faintly warm (minor)",
+   "qc": [
+    {
+     "at": "2026-12-01T04:33:31",
+     "verdict": "pass",
+     "note": "helper clears empty frame; far-right street lamp faintly warm (minor)"
+    }
+   ]
   },
   "P062-2": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P062-3": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P063-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P061-P070",
+     "at": "2026-12-01T04:33:07",
+     "quality": "high",
+     "size": "1472x1024",
+     "prompt_sha": "8e234eaf38c9",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0482
+    }
+   ],
+   "note": "Ahana crouched, Tez, frame empty",
+   "qc": [
+    {
+     "at": "2026-12-01T04:33:31",
+     "verdict": "pass",
+     "note": "Ahana crouched, Tez, frame empty"
+    }
+   ]
   },
   "P063-2": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P063-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P061-P070",
+     "at": "2026-12-01T04:33:07",
+     "quality": "high",
+     "size": "1136x816",
+     "prompt_sha": "44150a838fec",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0513
+    }
+   ],
+   "note": "Ahana, Navya, Vihaan, Tara calm; frame empty",
+   "qc": [
+    {
+     "at": "2026-12-01T04:33:31",
+     "verdict": "pass",
+     "note": "Ahana, Navya, Vihaan, Tara calm; frame empty"
+    }
+   ]
   },
   "P063-4": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P063-5": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "V-AHANA-P066": {
    "status": "queued",
    "attempts": [],
    "note": "",
    "prev_status": "todo"
+  },
+  "P063-5": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "V-AHANA-P066": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P061-P070",
+     "at": "2026-12-01T04:33:07",
+     "quality": "high",
+     "size": "832x832",
+     "prompt_sha": "43d3a0d7e07e",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0443
+    }
+   ],
+   "note": "crouched beside Tez, no sketchbook, lamp right hand",
+   "qc": [
+    {
+     "at": "2026-12-01T04:33:31",
+     "verdict": "pass",
+     "note": "crouched beside Tez, no sketchbook, lamp right hand"
+    }
+   ]
   }
  },
  "fix_queue": []
