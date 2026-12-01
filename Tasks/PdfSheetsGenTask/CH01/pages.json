@@ -12816,7 +12816,7 @@
      "art": {
       "kind": "new",
       "item": "P061-1",
-      "size": "1792x720"
+      "size": "2048x832"
      },
      "background": {
       "record": "S05-B01",
@@ -12998,7 +12998,45 @@
    "notes": "Scene CH01 07E 'The supports are secured' (heading non-printing). Follows P060 (card sleeved; backpack open on the bench, lamp set down, Tara's staff against the wall): here Ahana has closed the backpack and retrieved the lamp (RIGHT hand), Tara has her staff again. Dispatch by the checked record (P059): 348→4, 355→5, 414→9, 525→25; seals intact at handover. SUPPLIES lights only in P061-3, after the supports are secure (P061-2): never show a light responding to the card move. MIRROR and CUBE dark; main arches dark. Leads to P062 (cross the lane to the square mirror). Lantern Street fixed lamps OFF (wall sconces incl. the alcove's left wall lamp, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: P061-1 caption, P061-2 caption, P061-3 (no text). New images: 2 (P061-1 handover with cast; P061-2 lamps-off version of the M01-D02 plate, no main cast); P061-3 free (P028-4 + CSS glow).",
    "questions": [
     "Minor, non-maths: after the cards are corrected the 525 clip has no card (the original 25 WORKERS card travels in the sleeve, manuscript); planned as an EMPTY 525 clip, no replacement card. Confirm."
-   ]
+   ],
+   "art": {
+    "idea": "A handover relay: the corrected supplies leave the rack by the checked record, then the fair quietly comes to life. One ultra-wide cinematic strip of hands passing a sealed carton, and below it a quiet pair: the street's secure arches and the board where a third light is about to glow.",
+    "structure": "P061-1 [24,24,816,330] over P061-2 [24,362,540,258] and P061-3 [572,362,268,258]; gutters 8 pt, square corners, 1 pt brass hairline on every panel. Ground: indigo wall #13224a to ink #0a1126 (lighter than P060's near-black). Border motif: a brass rack rail 4 pt (#b3722f with a highlight line) runs along the gutter between the rows from x 24 to x 552 and ends in a small brass bench-upright cap; a cream marble bench-edge strip 5 pt under the bottom row stops at x 552. Reading order: P061-1 caption, P061-2 caption, P061-3 (no text).",
+    "scene": {
+     "plate": "S05-B01 (P061-1); M01-D02 (P061-2); S07-D02 via P028-4 reuse (P061-3)",
+     "grade": "night; fixed lamps OFF (prompts do it); P061-1 warm gold only from Ahana's lamp on the cartons and hands, indigo elsewhere; the bottom row cooler (moon blue); P061-3 stays dark except the three white lights.",
+     "mirror": false,
+     "blank": [
+      "no readable text beyond the cards/cartons the prompt specifies"
+     ],
+     "crop": "as the panels; P061-3 = P028-4 focus [0.5,0.48] z 1.1"
+    },
+    "panes": {
+     "P061-1": ".tbox caption 330x36 pt upper-left over the cleared wall (reserve x 0-46%, y 0-22% of the panel); every head >= 12 pt below",
+     "P061-2": ".tbox caption 330x54 pt top-centre over the arch sky",
+     "P061-3": "no text"
+    },
+    "hero": "P061-1: the carved wooden crew hand a sealed 525 HOOKS carton across the bench in one wide frame, with Tara and Ahana watching and the three checked cards (4/5/9 WORKERS) above their cartons.",
+    "illustrate": "The checked record shown as the picture itself: the cards above 348, 355 and 414 are the matched pairs and the 525 clip is empty because its carton is in the crew's hands. P061-3: the five-light board with LIFT, RHYTHM and SUPPLIES lit white (CSS glow), MIRROR and CUBE dark.",
+    "cast": "Ahana, Tara, Tez (sheets), the Wooden Carrying Helper and a wooden crew member (helpers sheet); Vihaan and Navya out of frame. Entry: the crew member enters from the far right in profile along the handover route; Tara and Ahana stand at left as an audience, Tez sits at Ahana's shoe. P061-2: one small crew figure far away, back turned.",
+    "colour": "Indigo wall and moon-blue second row against one gold pool on the carton and hands; the white of the three board lights as the cool reward at the end.",
+    "delights": [
+     "P061-3's white lights bloom a few pt past the panel edge (CSS glow into the gutter) while MIRROR and CUBE stay dark",
+     "The empty 525 clip pad catches a single lamp glint",
+     "The brass rack rail in the gutter ends in the same bench-upright cap seen in P061-1"
+    ],
+    "border": "see structure",
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P060 (near-black five-panel evidence page, tight triptych): indigo wall, one ultra-wide strip over a 2-panel row; vs P062 (blue alcove, moon flecks).",
+    "needs_new_art": true,
+    "new_art": [
+     "P061-1 (2048x832, 181 ppi at 816 pt: the 2048 px limit; see master note)",
+     "P061-2 (1536x736)"
+    ],
+    "continuity": "Follows P060: backpack closed, lamp RIGHT hand, Tara staff RIGHT hand, seals intact. SUPPLIES lights only in P061-3 after the supports are secure (P061-2). Lantern Street fixed lamps OFF (wall sconces incl. the alcove's left wall lamp, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's portable brass lamp. LIGHTING for the S06 alcove pages (P062, P063) is PENDING the user: each prompt carries one 'LIGHTING:' line the master can swap.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 61</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P062",
@@ -13110,7 +13148,7 @@
      "art": {
       "kind": "new",
       "item": "P062-2",
-      "size": "1024x1216"
+      "size": "896x1056"
      },
      "background": {
       "record": "S06-B01",
@@ -13169,7 +13207,7 @@
      "art": {
       "kind": "new",
       "item": "P062-3",
-      "size": "1536x976"
+      "size": "1232x784"
      },
      "background": {
       "record": "S06-B01",
@@ -13229,7 +13267,7 @@
      "art": {
       "kind": "new",
       "item": "P062-4",
-      "size": "1536x976"
+      "size": "1232x784"
      },
      "background": {
       "record": "S06-D01",
@@ -13278,11 +13316,51 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Opens Sequence 08 and Scene CH01 08A (headings non-printing). Follows P061 (SUPPLIES on, supports secure, arches dark); the group has crossed the lane from the rack to the far-left mirror alcove (S06). Ahana carries the lamp (RIGHT hand), evidence sleeve in her backpack; Tara's staff in her RIGHT hand, pointing with her LEFT (manuscript). The plate's frame and mounting are used exactly as painted (wall alcove, shallow frame; never the older floor-mounted 3-by-27 array); no completed 9 x 9 arrangement anywhere on this page; the V stays hidden. Caption 1 says 'As the work lamps brighten': shown by Ahana's portable brass work lamp turned up (see questions). Lantern Street fixed lamps OFF (wall sconces incl. the alcove's left wall lamp, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: 1 caption, 2 balloon, 3 balloon, 4 caption. New images: 4 (P062-1 establishing; P062-2 Tara pointing: a zoom of P062-1 would be under 200 ppi at this panel size; P062-3 new gesture; P062-4 helper clearing the frame). Leads to P063 (Tez and the loose tile, same S06-D01 setup).",
+   "notes": "Opens Sequence 08 and Scene CH01 08A (headings non-printing). Follows P061 (SUPPLIES on, supports secure, arches dark); the group has crossed the lane from the rack to the far-left mirror alcove (S06). Ahana carries the lamp (RIGHT hand), evidence sleeve in her backpack; Tara's staff in her RIGHT hand, pointing with her LEFT (manuscript). The plate's frame and mounting are used exactly as painted (wall alcove, shallow frame; never the older floor-mounted 3-by-27 array); no completed 9 x 9 arrangement anywhere on this page; the V stays hidden. Caption 1 says 'As the work lamps brighten': shown by Ahana's portable brass work lamp turned up (see questions). Lantern Street fixed lamps OFF (wall sconces EXCEPT the alcove's left wall lamp, which is ON from P062 per the user 2026-12-01; bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: 1 caption, 2 balloon, 3 balloon, 4 caption. New images: 4 (P062-1 establishing; P062-2 Tara pointing: a zoom of P062-1 would be under 200 ppi at this panel size; P062-3 new gesture; P062-4 helper clearing the frame). Leads to P063 (Tez and the loose tile, same S06-D01 setup).",
    "questions": [
     "Lighting: the printed caption says 'As the work lamps brighten'. Master precedent (2026-11-28) keeps all Lantern Street fixed lamps OFF. Planned: fixed lamps stay OFF and the brightening is Ahana's portable work lamp. Alternative if the master prefers: from P062 on, light only the alcove's left wall lamp (the manuscript's 'warm lamp on the left'), with arches, hanging lanterns and distant canopy lights still dark.",
     "Minor, non-maths: P062-4 caption says 'packs eighty tiles in the padded crate', while the scene notes call it the 'opaque crate' and the 'padded tray'. Text printed verbatim; art follows the notes (80 in the opaque crate, 1 on the padded tray). 80 + 1 = 81 checks."
-   ]
+   ],
+   "art": {
+    "idea": "Broken moonlight: the alcove throws scattered pale patches because its tiles are piled crookedly; Tara reads them like a map. The page is a moonlit square mirror seen from the lane, its border a scatter of pale flecks that thin out towards the corners.",
+    "structure": "Top row P062-1 [24,24,528,330] and P062-2 [560,24,280,330]; bottom row P062-3 [24,362,404,258] and P062-4 [436,362,404,258]. Gutters 8 pt, square corners, 1 pt brass hairline. Ground: alcove blue #17326b to midnight #0c1933, a 0.8 pt shallow brass frame line 14 pt from the trim (corners mitred, stops at x 552 at the bottom). Reading order: 1 caption, 2 balloon, 3 balloon, 4 caption.",
+    "scene": {
+     "plate": "S06-B01 (P062-1,-2,-3); S06-D01 (P062-4)",
+     "grade": "cool moon-blue night; alcove left wall lamp ON, all other fixed lamps dark (user 2026-12-01); Ahana's lamp and the alcove left wall lamp the warm lights, P062-1 lamp raised; the pale moon patches are the page's second light",
+     "mirror": false,
+     "blank": [],
+     "crop": "as the panels"
+    },
+    "panes": {
+     "P062-1": ".tbox caption 480x72 pt in the top band over wall/banner/ivy (reserve 92% x 24%)",
+     "P062-2": "white balloon 150x36 over the upper blue wall beside Tara's head, tail short to her mouth",
+     "P062-3": "white balloon 360x54 in the top band near Tara's head",
+     "P062-4": ".tbox caption 360x54 in the top band"
+    },
+    "hero": "P062-1: the wide establishing of the crooked tiles throwing scattered moon patches over the paving and the cast, Ahana's lamp raised in the foreground.",
+    "illustrate": "The patches of light ARE the maths-free story picture: scattered, irregular, never a regular grid; in P062-4 the frame is empty, 80 tiles are stacked in the crate and one rests on the tray (nothing countable on the page, no 9 x 9).",
+    "cast": "P062-1 Tara, Ahana, Navya, Vihaan: the group arrives from the lane at right, Tara first. P062-2 Tara alone, tall portrait. P062-3 Tara wide with the fan gesture. P062-4 the Wooden Carrying Helper alone at the frame. Tez out of frame.",
+    "colour": "Blue alcove and silver-blue moon flecks (cool) against Ahana's small gold lamp pool; the helper's blue vest echoes the wall.",
+    "delights": [
+     "A few pale moon-flecks drift out of P062-1 across the gutter into P062-2's border (CSS, irregular, never regular rows)",
+     "A fleck rests on Tara's sleeve in P062-2 and lets go in P062-3",
+     "The helper's brass joint catches one glint as it steadies the frame in P062-4"
+    ],
+    "border": "see structure; flecks only as 3-9 pt soft pale circles, irregular spacing, density falling to the corners",
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P061 (indigo rack strip) and P063 (low warm close-ups): wide establishing, silver-blue flecks, tall portrait of Tara.",
+    "needs_new_art": true,
+    "new_art": [
+     "P062-1 (1536x960)",
+     "P062-2 (896x1056, ref P062-1)",
+     "P062-3 (1232x784, ref P062-1)",
+     "P062-4 (1232x784)"
+    ],
+    "continuity": "Follows P061 (SUPPLIES on, arches dark). Frame as in the plate, never a floor array; no 9 x 9; V hidden. Lantern Street fixed lamps OFF (wall sconces EXCEPT the alcove's left wall lamp, which is ON from P062 per the user 2026-12-01; bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's portable brass lamp. LIGHTING for the S06 alcove pages (P062, P063) is PENDING the user: each prompt carries one 'LIGHTING:' line the master can swap.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 62</span></div>; --pm-bg: #0c1933. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair.",
+    "lighting": "User 2026-12-01: from P062 the mirror alcove's left wall lamp is ON; every other fixed Lantern Street lamp stays dark; Ahana's work lamp also warm."
+   }
   },
   {
    "page": "P063",
@@ -13458,7 +13536,7 @@
      "art": {
       "kind": "new",
       "item": "P063-3",
-      "size": "1424x1024"
+      "size": "1136x816"
      },
      "background": {
       "record": "S06-D01",
@@ -13546,7 +13624,7 @@
      "art": {
       "kind": "new",
       "item": "P063-4",
-      "size": "1024x1248"
+      "size": "736x896"
      },
      "background": {
       "record": "S06-D01",
@@ -13605,7 +13683,7 @@
      "art": {
       "kind": "new",
       "item": "P063-5",
-      "size": "1024x1152"
+      "size": "784x880"
      },
      "background": {
       "record": "S06-D01",
@@ -13676,7 +13754,49 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scenes CH01 08B 'Tez looks away' and 08C 'All eighty one in a square' (headings non-printing). Follows P062 (frame cleared: 80 tiles in the crate, 1 on the tray). Not a joke; no restored moon. Inventory 81, no broken glass. LIFT, RHYTHM and SUPPLIES white, MIRROR and CUBE dark (board not in frame). No 9 x 9 grid or side count anywhere before teaching; T1.4's 5 x 5 square is not this mirror. Lamp: on stable paving beside Ahana from P063-1 on. Leads directly into T1.4 (P064). Lantern Street fixed lamps OFF (wall sconces incl. the alcove's left wall lamp, bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: 1 captions (inventory first, then Tez), 2 caption, 3 balloon, 4 balloon, 5 balloon. New images: 5 (each panel is a different action; the small bottom panels need full-resolution art, a zoom would fall below 200 ppi)."
+   "notes": "Scenes CH01 08B 'Tez looks away' and 08C 'All eighty one in a square' (headings non-printing). Follows P062 (frame cleared: 80 tiles in the crate, 1 on the tray). Not a joke; no restored moon. Inventory 81, no broken glass. LIFT, RHYTHM and SUPPLIES white, MIRROR and CUBE dark (board not in frame). No 9 x 9 grid or side count anywhere before teaching; T1.4's 5 x 5 square is not this mirror. Lamp: on stable paving beside Ahana from P063-1 on. Leads directly into T1.4 (P064). Lantern Street fixed lamps OFF (wall sconces EXCEPT the alcove's left wall lamp, which is ON from P062 per the user 2026-12-01; bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off and change nothing else). Warm light only from Ahana's portable brass lamp; cool full-moon light from the canopy gaps. Main arches dark. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (wooden fair helpers, never robots or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. Reading order: 1 captions (inventory first, then Tez), 2 caption, 3 balloon, 4 balloon, 5 balloon. New images: 5 (each panel is a different action; the small bottom panels need full-resolution art, a zoom would fall below 200 ppi).",
+   "art": {
+    "idea": "The quiet beat: Tez sees his pale shoulder in a loose tile and turns away, Ahana stays with him, then Navya turns the moment into a problem: equal sides, all eighty-one tiles. The page starts low and warm at cub eye height and opens up to the empty frame.",
+    "structure": "Top row P063-1 [24,24,476,330] and P063-2 [508,24,332,330]; bottom row P063-3 [24,362,360,258], P063-4 [392,362,212,258], P063-5 [612,362,228,258]. Gutters 8 pt. Ground: warm dark ink-navy #12172c to #0c101f with a quilted padded-tray border (0.4 pt diamond lines, tray velvet #1b2a55, at the page edge only, no countable grid) and brass corner studs; bottom border stops at x 552. Reading order: 1 captions (inventory then Tez), 2 caption, 3 balloon, 4 balloon, 5 balloon.",
+    "scene": {
+     "plate": "S06-D01 for all five panels",
+     "grade": "night, lower and warmer than P062: Ahana's lamp pool gold on the paving at left, moon blue on the wall; Tez's pale shoulder the only pale note; alcove left wall lamp ON, all other fixed lamps dark (user 2026-12-01)",
+     "mirror": false,
+     "blank": [],
+     "crop": "as the panels"
+    },
+    "panes": {
+     "P063-1": "two stacked .tbox captions (106 + 76 chars at 440 pt) in the top 37% wall reserve",
+     "P063-2": ".tbox caption 300x72 in the top wall",
+     "P063-3": "white balloon 200x54 over the wall above the frame, near Navya's head",
+     "P063-4": "white balloon 170x54 top, tail to Navya",
+     "P063-5": "white balloon 190x54 top, Ahana's side, tail to Ahana"
+    },
+    "hero": "P063-1: Tez low and large in the foreground, turning his pale shoulder from a tile on the tray.",
+    "illustrate": "No maths drawn: the empty frame and the crate stand for 81 and the square; no numbers, no lengths, no grid in any panel.",
+    "cast": "Tez (hero, P063-1/-2/-5), Ahana kneeling at his side, Navya at the frame (all five panels), Vihaan and Tara only in P063-3. Entry: low camera at cub eye height, Tez first; the group is revealed by P063-3.",
+    "colour": "Warm lamp gold low on the paving against cool blue wall; pale grey of Tez's stripes and the tile's reflection as the single odd note.",
+    "delights": [
+     "The loose tile on the tray holds only a faint pale shape, never a face (P063-1) and is dark and flat in P063-2",
+     "Ahana's lamp pool flows across the gutters under panels 1-2 (CSS gold glow along the bottom edge)",
+     "In P063-3 Navya's hands lie along two sides of the frame like a measuring gesture, with nothing drawn"
+    ],
+    "border": "see structure",
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P062 (wide moonlit establishing, silver flecks): low warm close-ups and a 2 + 3 grid with a quilted tray border; vs P064 (cream teaching page).",
+    "needs_new_art": true,
+    "new_art": [
+     "P063-1 (1472x1024)",
+     "P063-2 (1024x1024, ref P063-1)",
+     "P063-3 (1136x816)",
+     "P063-4 (736x896, ref P063-3)",
+     "P063-5 (784x880, ref P063-3)"
+    ],
+    "continuity": "Follows P062 (frame cleared; 80 tiles in the crate, 1 on the tray). No broken glass. Lamp stays on the paving from P063-1 on. Leads into T1.4 (P064). Lantern Street fixed lamps OFF (wall sconces EXCEPT the alcove's left wall lamp, which is ON from P062 per the user 2026-12-01; bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's portable brass lamp. LIGHTING for the S06 alcove pages (P062, P063) is PENDING the user: each prompt carries one 'LIGHTING:' line the master can swap.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 63</span></div>; --pm-bg: #0c101f. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair.",
+    "lighting": "User 2026-12-01: from P062 the mirror alcove's left wall lamp is ON; every other fixed Lantern Street lamp stays dark; Ahana's work lamp also warm."
+   }
   },
   {
    "page": "P064",
@@ -13739,7 +13859,42 @@
    "equations": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Opens Teaching block T1.4 ('Squares and square roots' locator and the production scope line are non-printing). Teaching-only page, the narrator to the reader; no balloons. No companion: the manuscript has no companion quote on P064 (LESSONS 2026-11-26); the space goes to the calculator drawing. The old entry's silent Navya (C-NAVYA-LEAN-01) is dropped. Story context: follows P063 at the Square Mirror Recess (Ahana's question); the border may borrow S06-D01 materials (brass frame rails, blue wall, crescent medallion), but no tiles, no 9 x 9 grid and no countable decoration near the figure. No scenic background behind text, tables or figures: flat #F7F1E3. V09 type (Source Sans 3 / Source Serif 4, 14/18 body, 16-19 subheads); text panes .tbox. Page mark 'CH 01 · NUMBERS · PG 64' at the fixed .pagemark place, no border through it. Next page P065 continues T1.4 ('Finding the side from the square'). New images: none (both figures are exact SVG)."
+   "notes": "Opens Teaching block T1.4 ('Squares and square roots' locator and the production scope line are non-printing). Teaching-only page, the narrator to the reader; no balloons. No companion: the manuscript has no companion quote on P064 (LESSONS 2026-11-26); the space goes to the calculator drawing. The old entry's silent Navya (C-NAVYA-LEAN-01) is dropped. Story context: follows P063 at the Square Mirror Recess (Ahana's question); the border may borrow S06-D01 materials (brass frame rails, blue wall, crescent medallion), but no tiles, no 9 x 9 grid and no countable decoration near the figure. No scenic background behind text, tables or figures: flat #F7F1E3. V09 type (Source Sans 3 / Source Serif 4, 14/18 body, 16-19 subheads); text panes .tbox. Page mark 'CH 01 · NUMBERS · PG 64' at the fixed .pagemark place, no border through it. Next page P065 continues T1.4 ('Finding the side from the square'). New images: none (both figures are exact SVG).",
+   "art": {
+    "idea": "The mirror alcove's brass frame becomes the page: a calm cream teaching field held in a shallow brass frame, with the 5 x 5 tile square as a lit slab and the calculator as the instrument. Squaring = a square made of tiles.",
+    "structure": "Ground flat #F7F1E3. A shallow brass frame (1.1 pt brass line with a 0.5 pt inner line, mitred corners, 16 pt from the trim; bottom edge stops at x 552) with a 22 pt blue alcove-wall band along the top (#234d95, gold pinstripe) above the field; the title '1.4 Squares and Square Roots' sits on the cream below the band in V09 type (Source Sans 3 Semibold), no display font. Left column x 24-520: heading, opening paragraph + question, '5 × 5 = 25' display line, squaring paragraph with the three display lines, 5 × 2 note, perfect squares, area, then the calculator paragraph. Right column x 540-840: tile-square figure F-T (top, about 230 x 250 pt) beside the opening paragraph, then the calculator C0 (about 130 x 200 pt) beside the 'On a calculator' paragraph at the lower right. A crescent-moon medallion (gold, from the pilaster) sits in the frame's top-left corner as the entry accent.",
+    "scene": {
+     "plate": "S06-D01",
+     "grade": "border materials only (no scenery behind text)",
+     "mirror": false,
+     "blank": [
+      "no tiles, no reflections, no countable grid in any plate crop"
+     ],
+     "crop": "brass frame strip and blue wall strip for the band"
+    },
+    "panes": {
+     "heading+prose": ".tbox on the field",
+     "display lines": "5 × 5 = 25, 5² = 5 × 5 = 25, 7² = 7 × 7 = 49 as data-math display lines inside .tbox",
+     "figures": "F-T on a pale cream-marble slab (#efe9dc, 0.8 pt brass edge); calculator on the field"
+    },
+    "hero": "The 5 x 5 tile square (exact SVG, 25 square cells, royal-blue tiles with gold grout, one tile shown lifted/outlined and labelled 1 cm²; sides '5 cm', area '25 cm²') placed after the opening paragraph.",
+    "illustrate": "F-T per the plan (25 cells, '5 cm' on two adjacent sides, '25 cm²', one tile '1 cm²'); calculator showing 7 then x² highlighted in order, display 7² / 49 (terracotta x², keys numbered). Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink.",
+    "cast": "none (no companion quote on P064).",
+    "colour": "Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink. Cream field with a blue alcove band (cool) and brass (warm).",
+    "delights": [
+     "One tile in F-T carries a single faint moon glint, the others stay matte",
+     "The frame's mitred corner holds a tiny gold moon-and-star inlay",
+     "The calculator's x² key glows terracotta with a numbered press dot 2 after the 7"
+    ],
+    "border": "brass picture-frame rails + blue wall band + moon medallion",
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P063 (dark story) and P065 (cream field with a navy side band and calculator on it): framed rails all round, figures on the right, light marble slab.",
+    "needs_new_art": false,
+    "new_art": [],
+    "leak_check": "F-T sits after the opening paragraph and its '5 × 5 = 25' line; no other result in a figure.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 64</span></div>; --pm-bg: #F7F1E3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P065",
@@ -13849,7 +14004,43 @@
    "equations": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Continues T1.4 from P064; P066 continues with Example 14, Now you try, Ahana's companion Q07 and the negative-root note. Teaching-only page; no companion quote on P065, so no companion (LESSONS 2026-11-26): spare space goes to the area-to-side figure and the calculator. Category: concept (the subsection prose is the largest element) with a worked-example ledger below; must differ from P064 on at least three of grid, ground colour, border motif, hero position, companion entry. No scenic background behind text; flat #F7F1E3; V09 type; .tbox panes; page mark 'CH 01 · NUMBERS · PG 65'. Every question precedes its working. New images: none (all exact SVG)."
+   "notes": "Continues T1.4 from P064; P066 continues with Example 14, Now you try, Ahana's companion Q07 and the negative-root note. Teaching-only page; no companion quote on P065, so no companion (LESSONS 2026-11-26): spare space goes to the area-to-side figure and the calculator. Category: concept (the subsection prose is the largest element) with a worked-example ledger below; must differ from P064 on at least three of grid, ground colour, border motif, hero position, companion entry. No scenic background behind text; flat #F7F1E3; V09 type; .tbox panes; page mark 'CH 01 · NUMBERS · PG 65'. Every question precedes its working. New images: none (all exact SVG).",
+   "art": {
+    "idea": "Square root as the reverse: from the lit slab back to its side. The page is a cream field with a deep blue alcove-wall band down the left edge, a brass rail running along it, and the calculator mounted on the wall like a brass instrument.",
+    "structure": "Ground flat #F7F1E3. Left band x 24-176 (full height to y 612): alcove blue wall #234d95 to #0c1933 with a gold pinstripe and a crescent-moon medallion at the top; a vertical brass rail 3 pt along its right edge. Inside the band: the area-to-side figure F-A (top, about 130 x 150 pt) and the √ calculator C-R (about 130 x 200 pt) lower, glowing like instruments. Right x 192-840: prose for 'Finding the side from the square', the four 'root = ... because ...' display lines, the area/side line and the sign detail; then Example 13 (question .tbox, 'Let's work it through' ledger) and Now you try (question .tbox, separate Check your method .tbox below it).",
+    "scene": {
+     "plate": "S06-D01",
+     "grade": "border materials only",
+     "mirror": false,
+     "blank": [
+      "no tiles in any crop"
+     ],
+     "crop": "blue wall + brass rail strip"
+    },
+    "panes": {
+     "prose": ".tbox on the field",
+     "Example 13": "question .tbox then worked ledger .tbox",
+     "Now you try": "question .tbox then Check your method .tbox (lighter, separate)",
+     "figures": "on the wall band, no text over them"
+    },
+    "hero": "The calculator on the blue wall band (√ key teal glow, 1 2 1 entered, display √121 / 11) beside the area-to-side figure.",
+    "illustrate": "F-A: the same 5 x 5 square as P064 (25 cells), area '25 cm²' and one side bracketed '5 cm'; any '√25 = 5 cm' only after the 'For a square of area 25 cm²…' line in reading order; C-R per plan with '11 × 11 = 121' as a small check line. Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink.",
+    "cast": "none (no companion quote).",
+    "colour": "Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink. Navy side band (cool) with brass rail and instrument glow (warm teal on the √ key) against the cream.",
+    "delights": [
+     "The brass rail on the wall band catches a cool moon glint at its top",
+     "The calculator's LCD underlines the √ bar over 121 only",
+     "F-A's bracket is drawn as a brass caliper with tiny end-stops"
+    ],
+    "border": "navy wall band with brass rail + moon medallion on the left; a thin brass hairline top and right",
+    "folio": "Page mark per pagemark field.",
+    "varies": "vs P064 (full frame, figures right, marble slab) and P066 (alcove wall top/right, lamp left): vertical left band, calculator hero on the band.",
+    "needs_new_art": false,
+    "new_art": [],
+    "leak_check": "Question for Example 13 and Now you try precede their working; Check your method lines after the question; figures after the paragraph that states their numbers.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 65</span></div>; --pm-bg: #F7F1E3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (page content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes (captions, lead-ins, questions, worked steps, answers, notes, labels-in-boxes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair."
+   }
   },
   {
    "page": "P066",
@@ -13905,7 +14096,8 @@
      "art": {
       "kind": "new",
       "item": "V-AHANA-P066",
-      "as": "vignette (spot_art), scenery fading into the paper; balloon = asides[0]"
+      "as": "vignette (spot_art), scenery fading into the paper; balloon = asides[0]",
+      "size": "832x832"
      },
      "background": {
       "record": "S06-D01",
@@ -14075,7 +14267,7 @@
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
      ],
-     "size": "1024x1024",
+     "size": "832x832",
      "quality": "high",
      "why_new": "manuscript stages a specific two-character companion moment (Ahana crouched beside Tez, no sketchbook); no library vignette shows Tez or Ahana without her sketchbook"
     }
@@ -14083,7 +14275,7 @@
    "notes": "Mid T1.4 at the Square Mirror Recess (story state between P063 and P071: frame EMPTY, 81 tiles in the crate, one tile flat on the tray, no 9 x 9 plan yet: the sketchbook first appears on P071). Reading order: Example 14 question → Let’s work it through (prose + 2 lines) → calculator C1 → Now you try question → Check your method → Ahana Q07 balloon → negative-number question → Check your thinking → F1 → C2. Equation lines print as the manuscript gives them ('(a) √289 = 17; check: 17 × 17 = 289'); tag each half separately with data-math (√289 = 17 and 17 × 17 = 289). Radicals drawn with the bar over the radicand only. '(−2) × (−2) = 4, not −4' : tag only (−2) × (−2) = 4. The text names the square-root key and a calculator: C1 and C2 draw them (LESSONS 2026-11-26). No companion other than Ahana; she is not silent filler: her quote is Q07. Text reserves: Example 14 prose 175 chars at 230 pt = 6 lines = 126 pt; negative-number Check text about 370 chars at 300 pt = 9 lines = 180 pt (+ F1 70 pt, C2 60 pt beside it). New image: V-AHANA-P066 only.",
    "art": {
     "idea": "The mirror alcove as a measuring instrument: the page is framed like the recess (blue wall, warm lamp at the left, paving seam at the foot), and the hero is the calculator's √ key: the tool the example names, then the same tool 'refusing' √(−4).",
-    "structure": "Border: 18 pt royal-blue alcove wall band (#234d95, gold pinstripe) on top and right; at the left a 22 pt band with the alcove's warm work lamp cut from S06-D01 (zoom crop) spilling a soft radial glow onto the top-left of the paper; the bottom is a 20 pt pale paving band with the paving seam drawn as a 0.8 pt line, stopping at x 552. Field cream #F7F1E3 with a hairline brass rule between the four zones.",
+    "structure": "Border: 18 pt royal-blue alcove wall band (#234d95, gold pinstripe) on top and right; at the left a 22 pt band: the alcove's blue pilaster with its crescent-moon medallion (zoom crop of S06-D01; the alcove wall lamp may be included lit: it is ON from P062, user 2026-12-01) with its soft warm glow on the top-left of the paper; the bottom is a 20 pt pale paving band with the paving seam drawn as a 0.8 pt line, stopping at x 552. Field cream #F7F1E3 with a hairline brass rule between the four zones.",
     "scene": {
      "plate": "S06-D01",
      "grade": "border crops only",
@@ -14104,21 +14296,22 @@
     "hero": "Calculator C1 (exact SVG, √ key glowing teal) beside the worked steps; F1 number line as the second figure.",
     "illustrate": "√ bars exactly over 289, 625, 256, 441, −4 only; check products in terracotta; results 17, 25, 16, 21 in teal.",
     "cast": "Ahana + Tez vignette V-AHANA-P066 (new), bottom-left, about 250 x 250 pt at ≥ 200 ppi; entrance: crouched at the paving band, the scenery fading irregularly into the paper. Characters by NAME from their sheets; Tez from the size chart.",
-    "colour": "Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink. Warm lamp glow top-left, cool blue wall top/right.",
+    "colour": "Maths colour code for the whole T1.4 run P064-P070: teal (tracked value) = roots and the √ key; terracotta (second role) = squares, the raised 2 and the x² key; operators in ink. Cool moon glow top-left, blue wall top/right; Ahana's small brass lamp in the vignette is the only warm note.",
     "delights": [
-     "The left lamp's glow lands on the Example 14 heading",
+     "The moon glow from the pilaster lands on the Example 14 heading",
      "The calculator's LCD carries a faint moon reflection (no number)",
      "In F1 the dashed arc towards −4 fades out like a reflection that cannot form"
     ],
     "varies": "vs P076 (worked-example: canopy posts, brass rails + tags, Vihaan standing): no tags, a 2 x 2 zone grid, alcove wall + lamp border, the companion crouched in the lower-left rather than standing on the right; vs P064 (brass picture frame).",
     "needs_new_art": true,
     "new_art": [
-     "V-AHANA-P066 (1024x1024 vignette)"
+     "V-AHANA-P066 (832x832 vignette, no sketchbook, fades into #F7F1E3; balloon over its top 22%)"
     ],
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 66</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament or figure under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "Example 14 and Now you try questions sit above their answers; C1 shows 17 only after the worked lines; C2 ('Math ERROR') and F1 sit after the negative-number question's Check heading.",
-    "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font ≥ 10 pt."
+    "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font ≥ 10 pt.",
+    "continuity": "Story state between P063 and P071: frame EMPTY, 81 tiles in the crate, one tile flat on the tray, no sketchbook before P071. Lantern Street fixed lamps OFF (wall sconces EXCEPT the alcove's left wall lamp, which is ON from P062 per the user 2026-12-01; bench and street task lamps, arch and hanging lanterns, distant canopy lights; plates paint them lit, so prompts switch them off). Warm light only from Ahana's portable brass lamp. LIGHTING for the S06 alcove pages (P062, P063) is PENDING the user: each prompt carries one 'LIGHTING:' line the master can swap."
    },
    "questions": [
     "None: Example 14, Now you try and the negative-number block recomputed and correct (17² = 289, 25² = 625, 16² = 256, 21² = 441, (−2) × (−2) = 4)."

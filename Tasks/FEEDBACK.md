@@ -54,3 +54,4 @@ First open a pr to master branch and then write strong instructions to use this 
 (Status: pack README rewritten as mandatory rules; CLAUDE.md files, agents, skills, PANEL-GUIDE, chapter.json cast and setup_chapter.py point to the pack; imggen.py refuses Charactors/ refs; LESSONS 2026-12-01.)
 
 - 2026-12-01 · "From now on you can directly work on master branch" · "Start prapreing the next 10 pages" (CH01 P061–P070, scenes first).
+- 2026-12-01 · P062 lighting question → user chose "Alcove wall lamp on (Recommended)": only the alcove left wall lamp lit from P062; other fixed lamps dark.
