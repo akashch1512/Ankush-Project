@@ -1,0 +1,28 @@
+## PROMPT
+Use case: ChandRush CH01 companion vignette V-NAVYA-P079, Companion inset Q09.
+Asset: one wide strip companion illustration of exactly 1344x512 px, no lettering of any kind, shown at about 468 pt wide on a light page, so it must be sharp and detailed at full resolution (companion wide strip V-NAVYA-P079, companion inset Q09 for the teaching page (placed 468 x 176 pt on a light page)).
+Input images:
+- Image 1: approved raw background plate S07-B01. Keep its architecture, materials, colours and every object exactly as painted; only the lighting state in the LIGHTING line changes. Where the frame is wider or taller, extend the same walls naturally.
+- Image 2: size chart 'children + Tara'. Use ONLY for relative heights and as the look of any child or Tez without their own sheet below. Ignore its layout, background and any text.
+- Image 3: character sheet of Navya. Use ONLY for identity: face, hair, warm-brown skin tone, body proportions, outfit and colours. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Character rules (binding): every character exactly as on its sheet (or, where no sheet is attached, exactly as in the attached size chart): same face, hair, outfit, colours and the warm-brown skin tone (NOT fair skin). Heights exactly as the size chart: Ahana, Vihaan and Navya are each about 0.75 of Tara's height, their crowns level with Tara's shoulder; Tez the tiger cub is only about 0.22 of Tara's height, his head below her knee; the Wooden Carrying Helper (big broad carved wooden figure, blue vest, purple-navy sash, bald carved head, painted face, brass joints; never a robot) is about 0.89 of Tara's height; everyone on the same ground plane at similar depth unless stated. Hands have exactly five fingers. Tara carries her staff in her RIGHT hand unless stated. Ahana carries her portable brass work lamp in her RIGHT hand when she holds it.
+Camera: close strip at the blue control wall of the cube bay: Navya at the right half, a small patch of paving at her feet, blue planked wall behind; the board out of frame or only its lowest (CUBE) light, dark, at the very edge; no towers, no solved block; the left 55% calm blue wall for the balloon; soft edges fading into the paper.
+Scale rule (critical): keep these areas as plain calm empty surface (wall, canopy, sky or floor, nothing inside): bubble area (left of Navya over calm blue wall, tail to her mouth from the open side (41 chars at 230 pt = 2 lines = 54 pt)) about 52% wide x 42% high. Every head and face sits clearly outside them with a visible margin (at least 4% of the frame height). the figure sits in the right half; scenery edges dissolve smoothly into flat pale cream paper (#F7F1E3) at the left, top and bottom in an irregular soft fade.
+Characters and action:
+1. Navya (sheet): right half of the strip, waist-up or three-quarter; looks from a written answer on a small card in her left hand to its unit, her pencil (right hand) hovering beside it without writing; looks at the card; expression relaxed but attentive; holding small card (blank pencil marks only, letter-free), pencil.
+Props and states (exact): CUBE dark (if the board shows at all); no solved story block, no lantern glow; lamps dark; moonlit.
+Physical inscriptions: none. Nothing is written anywhere (the plate's engraved board plates, if in view, stay exactly as painted).
+Reserved empty area for lettering: bubble: left of Navya over calm blue wall, tail to her mouth from the open side (41 chars at 230 pt = 2 lines = 54 pt).
+LIGHTING (cube bay, dark until the fifth light): night, full moon, cool moonlight rim on roofs and edges. The ONLY light sources are the readiness-board indicators (LIFT, RHYTHM, SUPPLIES and MIRROR white; CUBE dark; where the board is out of frame none shows), Ahana's portable brass work lamp where she is in frame, and moonlight. The 64 lantern blocks are UNLIT dim glass and brass that only catch moonlight (the plate paints them glowing: paint them OFF). The brass wall lamp above the down-pull handle is OFF (dark unlit glass). EVERY other fixed Lantern Street lamp stays OFF: canopy-post lamps, hanging and arch lanterns, stall lanterns, distant canopy and tower lights (the plate paints them lit: paint them OFF, change nothing else). The silver moonline stays unlit. The mirror alcove is not in view.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, with crisp contact shadows, lit by the light sources stated in the LIGHTING line only.
+CHARACTERS COME ONLY FROM THE ATTACHED SHEETS AND SIZE CHARTS: match each face, hairstyle, outfit, colours, skin tone and proportions exactly; heights exactly as on the size chart (children about 0.75 of Tara's height; Tez the tiger cub only about 0.22 of Tara's height, his head below her knee; the Wooden Carrying Helper about 0.89 of Tara's height and broad). A character without an attached sheet does not appear.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or lettering of any kind (apart from the plate's own engraved markings, kept exactly as painted, none added); extra characters; extra, moved or invented background objects; a robot or metal helper; extra arms, hands, fingers or paws.
+
+## CHECKS
+- Reserved empty areas really empty; no head or reflected face inside them
+- Navya correct vs sheet and chart height
+- LIGHTING line obeyed (cube bay dark)
+- CUBE dark (if the board shows at all)
+- no solved story block, no lantern glow
+- lamps dark; moonlit
+- No lettering anywhere; hands have five fingers

@@ -14994,7 +14994,7 @@
      "art": {
       "kind": "new",
       "item": "P071-1",
-      "size": "880x1024"
+      "size": "1424x1664"
      },
      "background": {
       "record": "S06-D01",
@@ -15094,7 +15094,7 @@
      "art": {
       "kind": "new",
       "item": "P071-2",
-      "size": "1056x1024"
+      "size": "848x816"
      },
      "background": {
       "record": "S06-D02",
@@ -15178,7 +15178,7 @@
      "art": {
       "kind": "new",
       "item": "P071-3",
-      "size": "1040x1024"
+      "size": "848x832"
      },
      "background": {
       "record": "S06-D02",
@@ -15285,13 +15285,14 @@
     "varies": "vs P061 (action-story, wide strip + small inserts) and P060 (five-panel strip): one tall left panel and a stacked result column; warm-to-cool split.",
     "needs_new_art": true,
     "new_art": [
-     "P071-1 (880x1024)",
-     "P071-2 (1056x1024)",
-     "P071-3 (1040x1024)"
+     "P071-1 (1424x1664)",
+     "P071-2 (848x816)",
+     "P071-3 (848x832)"
     ],
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 71</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
     "text_boxes": "All captions are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head.",
-    "continuity": "Follows P063-P066 state (frame empty, 80 in the crate, 1 on the tray) and the end of T1.4 (P070). After P071 the mirror is complete (81 tiles, one moon) for P072. LIGHTING (user 2026-12-01): the mirror alcove's LEFT wall lamp is ON (from P062); every other fixed Lantern Street lamp stays DARK: arch and hanging lanterns, stall lanterns, bench/street task lamps, distant canopy lights (plates S06-D02/S06-D03 paint them lit, also in the mirror's reflection: switch them off, reflections dark too, change nothing else). Ahana's portable brass work lamp warm on the paving. Cool full-moon light from the canopy gap. Main arches dark."
+    "continuity": "Follows P063-P066 state (frame empty, 80 in the crate, 1 on the tray) and the end of T1.4 (P070). After P071 the mirror is complete (81 tiles, one moon) for P072. LIGHTING (user 2026-12-01): the mirror alcove's LEFT wall lamp is ON (from P062); every other fixed Lantern Street lamp stays DARK: arch and hanging lanterns, stall lanterns, bench/street task lamps, distant canopy lights (plates S06-D02/S06-D03 paint them lit, also in the mirror's reflection: switch them off, reflections dark too, change nothing else). Ahana's portable brass work lamp warm on the paving. Cool full-moon light from the canopy gap. Main arches dark.",
+    "brief": "done"
    },
    "questions": [
     "None: 9 × 9 = 81 and √81 = 9 correct; S06-D02's painted grid counted as 9 × 9 (keep it, do not redraw)."
@@ -15322,7 +15323,7 @@
      "art": {
       "kind": "new",
       "item": "P072-1",
-      "size": "2048x816"
+      "size": "2048x800"
      },
      "background": {
       "record": "S06-D03",
@@ -15419,7 +15420,7 @@
      "art": {
       "kind": "new",
       "item": "P072-2",
-      "size": "1568x816"
+      "size": "1424x736"
      },
      "background": {
       "record": "S06-D03",
@@ -15573,12 +15574,13 @@
     "varies": "vs P063 (dialogue-story, 2 + 3 grid, quilted tray border) and P062: one wide top panel over a 2-panel row, rim-line border, low reflection camera.",
     "needs_new_art": true,
     "new_art": [
-     "P072-1 (2048x816)",
-     "P072-2 (1568x816, ref P072-1)"
+     "P072-1 (2048x800)",
+     "P072-2 (1424x736, ref P072-1)"
     ],
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 72</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
     "text_boxes": "All captions are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head.",
-    "continuity": "Mirror complete from P071-3. After P072 the group crosses the lane to the cube plinth (P073). LIGHTING (user 2026-12-01): the mirror alcove's LEFT wall lamp is ON (from P062); every other fixed Lantern Street lamp stays DARK: arch and hanging lanterns, stall lanterns, bench/street task lamps, distant canopy lights (plates S06-D02/S06-D03 paint them lit, also in the mirror's reflection: switch them off, reflections dark too, change nothing else). Ahana's portable brass work lamp warm on the paving. Cool full-moon light from the canopy gap. Main arches dark."
+    "continuity": "Mirror complete from P071-3. After P072 the group crosses the lane to the cube plinth (P073). LIGHTING (user 2026-12-01): the mirror alcove's LEFT wall lamp is ON (from P062); every other fixed Lantern Street lamp stays DARK: arch and hanging lanterns, stall lanterns, bench/street task lamps, distant canopy lights (plates S06-D02/S06-D03 paint them lit, also in the mirror's reflection: switch them off, reflections dark too, change nothing else). Ahana's portable brass work lamp warm on the paving. Cool full-moon light from the canopy gap. Main arches dark.",
+    "brief": "done"
    },
    "questions": [
     "None (no maths on this page)."
@@ -15610,7 +15612,7 @@
      "art": {
       "kind": "new",
       "item": "P073-1",
-      "size": "1536x848"
+      "size": "1504x848"
      },
      "background": {
       "record": "S07-B01",
@@ -15700,7 +15702,7 @@
      "art": {
       "kind": "new",
       "item": "P073-2",
-      "size": "912x1024"
+      "size": "752x848"
      },
      "background": {
       "record": "S07-B01",
@@ -15760,7 +15762,7 @@
      "art": {
       "kind": "new",
       "item": "P073-3",
-      "size": "1072x1024"
+      "size": "848x800"
      },
      "background": {
       "record": "S07-B01",
@@ -15820,7 +15822,7 @@
      "art": {
       "kind": "new",
       "item": "P073-4",
-      "size": "1536x864"
+      "size": "1424x800"
      },
      "background": {
       "record": "S07-B01",
@@ -15941,14 +15943,15 @@
     "varies": "vs P072 (wide top + two below, mirror silver) and P063 (2 + 3 grid): 2 x 2 with swapped widths, indigo ground, open-frame border.",
     "needs_new_art": true,
     "new_art": [
-     "P073-1 (1536x848)",
-     "P073-2 (912x1024, ref P073-1)",
-     "P073-3 (1072x1024, ref P073-2)",
-     "P073-4 (1536x864)"
+     "P073-1 (1504x848)",
+     "P073-2 (752x848, ref P073-1)",
+     "P073-3 (848x800, ref P073-1)",
+     "P073-4 (1424x800)"
     ],
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 73</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
     "text_boxes": "All captions are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Speech balloons stay white (sans), short tail stopping 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head.",
-    "continuity": "MIRROR white from P072; CUBE dark until the lantern is rebuilt (after T1.5). LIGHTING: every fixed lamp at the cube bay DARK: the wall lamp above the handle OFF (as in the approved insert P028-4), canopy-post and distant stall lanterns OFF (S07-B01 paints them lit: switch off, change nothing else). The 64 lantern blocks UNLIT (dim glass and brass catching moonlight; the plate paints them glowing; see questions). Board as painted in S07-B01: LIFT, RHYTHM, SUPPLIES, MIRROR white, CUBE dark. Moonline unlit, brass floor cover closed and flat. The only warm light is Ahana's portable brass lamp. Main arches dark."
+    "continuity": "MIRROR white from P072; CUBE dark until the lantern is rebuilt (after T1.5). LIGHTING: every fixed lamp at the cube bay DARK: the wall lamp above the handle OFF (as in the approved insert P028-4), canopy-post and distant stall lanterns OFF (S07-B01 paints them lit: switch off, change nothing else). The 64 lantern blocks UNLIT (dim glass and brass catching moonlight; the plate paints them glowing; see questions). Board as painted in S07-B01: LIFT, RHYTHM, SUPPLIES, MIRROR white, CUBE dark. Moonline unlit, brass floor cover closed and flat. The only warm light is Ahana's portable brass lamp. Main arches dark.",
+    "brief": "done"
    },
    "questions": [
     "Maths: none (64 = 4 × 4 × 4 is not printed here; consistent with T1.5).",
@@ -16075,7 +16078,8 @@
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "No questions on this page; C1 shows 125 only after the sentence that states it.",
     "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font >= 10 pt; equations never wrap (an equation line of n chars needs about n x 6.6 pt).",
-    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers."
+    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers.",
+    "brief": "done"
    },
    "questions": [
     "None: 2 × 2 × 2 = 8, 5³ = 25 × 5 = 125, the cubes of 1-10 (1, 8, 27, 64, 125, 216, 343, 512, 729, 1000), 0³ = 0 and 8 cm³ all recomputed and correct."
@@ -16265,7 +16269,8 @@
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "Example 15 and Now you try questions sit above their answers; Now you try answers in a separable Check block; C2 shows 4 only beside the text that states it.",
     "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font >= 10 pt; equations never wrap (an equation line of n chars needs about n x 6.6 pt).",
-    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers."
+    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers.",
+    "brief": "done"
    },
    "questions": [
     "None: 3 × 3 × 3 = 27, ∛8 = 2, ∛64 = 4, 125 + 8 = 133, 343 − 27 = 316 (49 × 7 = 343), 8 + 512 = 520, 729 − 343 = 386 all recomputed and correct."
@@ -16325,7 +16330,7 @@
       "kind": "new",
       "item": "V-VIHAAN-P076",
       "as": "vignette (spot_art) at the right of the inset, F5 layer plan at its left; balloon = asides[0]",
-      "size": "832x1024"
+      "size": "624x800"
      },
      "background": {
       "record": "S07-B01",
@@ -16459,7 +16464,7 @@
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
      ],
-     "size": "832x1024",
+     "size": "624x800",
      "quality": "high",
      "why_new": "manuscript stages a specific companion pose (pointing at a layer plan at the cube bay); the only Vihaan library cut-outs (C-VIHAAN-LEAN-01/02) are soft PDF recoveries, lean rather than point, and are below 200 ppi at the 200 x 250 pt this inset needs"
     }
@@ -16495,13 +16500,14 @@
     "varies": "vs P066 (worked-example: 2 x 2 zones, alcove wall + lamp, crouched companion) and P039: full-width ledger band on top, posts + paving border, standing companion bottom-right.",
     "needs_new_art": true,
     "new_art": [
-     "V-VIHAAN-P076 (832x1024 vignette, fades into #F7F1E3; balloon over its top 24%)"
+     "V-VIHAAN-P076 (624x800)"
     ],
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 76</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "Example 16 and Now you try questions sit above their answers; result tags only in the worked rows; F5 has no numbers; F6 shows no result.",
     "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font >= 10 pt; equations never wrap (an equation line of n chars needs about n x 6.6 pt).",
-    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers."
+    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers.",
+    "brief": "done"
    },
    "questions": [
     "None: ∛8 + 2³ = 10, ∛125 − 5³ = −120, ∛64 × 5 − 3³ = −7, ∛64 × 5 = 20, ∛216 × 3 − 5³ = −107, 5 × ∛343 = 35 all recomputed and correct."
@@ -16754,7 +16760,8 @@
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "Each card's question sits above its separable Check; F7 carries no numbers (4 and 64 would leak Q1(c)/Q2(c)).",
     "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font >= 10 pt; equations never wrap (an equation line of n chars needs about n x 6.6 pt).",
-    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers."
+    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers.",
+    "brief": "done"
    },
    "questions": [
     "None: all sixteen answers recomputed and correct (512, 1728, 64, 125; 7, 3, 4, 9; 67, 4, 30, 132; 341, 4, 248, −2)."
@@ -16884,7 +16891,8 @@
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "F8 and the question carry blanks only; filled expressions and values only in P078-2 after 'Check your method'.",
     "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font >= 10 pt; equations never wrap (an equation line of n chars needs about n x 6.6 pt).",
-    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers."
+    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers.",
+    "brief": "done"
    },
    "questions": [
     "None: √64 = 8, 64² = 4096, ∛64 = 4, 64³ = 4096 × 64 = 262144 recomputed and correct; units (cm, cm², cm, cm³) correct."
@@ -16944,7 +16952,7 @@
       "kind": "new",
       "item": "V-NAVYA-P079",
       "as": "wide companion strip (spot_art); balloon = asides[0] at the left over the calm wall",
-      "size": "1536x576"
+      "size": "1344x512"
      },
      "background": {
       "record": "S07-B01",
@@ -17065,7 +17073,7 @@
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
      ],
-     "size": "1536x576",
+     "size": "1344x512",
      "quality": "high",
      "why_new": "manuscript stages a specific companion moment (pencil hovering over a written answer at the control wall); the existing V-NAVYA-P053 is a different pose and location"
     }
@@ -17100,13 +17108,15 @@
     "varies": "vs P077 (practice-set: 2 x 2 cards, paving + moonline) and P068: tall question column + answer column + companion strip, handle-rail border.",
     "needs_new_art": true,
     "new_art": [
-     "V-NAVYA-P079 (1536x576 wide strip, fades into #F7F1E3; balloon over its left 55%)"
+     "V-NAVYA-P079 (1344x512)"
     ],
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 79</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "Question column carries no results (C3's result line empty); F10 and all values only in the Check column.",
     "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font >= 10 pt; equations never wrap (an equation line of n chars needs about n x 6.6 pt).",
-    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers."
+    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers.",
+    "brief": "done",
+    "math_note": "Builders: statement (c)(iii) '(3 + 5)³ < 3³ + 5³' is deliberately FALSE (512 < 152 is false): tag it data-math-expect=\"false\"; (c)(i) and (c)(ii) are true. Never mark it correct."
    },
    "questions": [
     "None in the maths: 27/9, 125/35, 512/152, 1000/280 recomputed; (c)(i) and (ii) true, (iii) false as stated.",
@@ -17226,7 +17236,9 @@
     "text_boxes": "All text boxes (lead-ins, questions, worked steps, answers, notes) use .tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6). Questions before answers; each answer .tbox after its question .tbox. V09 type only (Source Sans 3 / Source Serif 4); no display fonts; text on flat #F7F1E3.",
     "leak_check": "The question side shows only the unbracketed line; F11, F12, the bracketed lines and the 56 plaque sit after 'Check your method'.",
     "reserve_rule": "Teaching page: plan text first at 14/18 (lines = ceil(chars x 6.6 / width), height = lines x 18 + 18), then figures; no text over figures; label font >= 10 pt; equations never wrap (an equation line of n chars needs about n x 6.6 pt).",
-    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers."
+    "continuity": "Story state during T1.5 (P074-P081): at the cube bay the 64 lantern blocks stand in uneven towers, top frame raised on its guides, LIFT/RHYTHM/SUPPLIES/MIRROR white and CUBE dark, handle raised, floor cover closed. Teaching figures never show the story's 4 × 4 × 4 lantern (manuscript: do not turn a teaching model into the lantern); border crops come from S07-B01 only (never S07-D01/D02/D03/D04: they show solved or later states) and never include the board labels or the towers.",
+    "brief": "done",
+    "math_note": "Builders: the question line '6³ − 16 ÷ 2² + 6 = 56' is deliberately FALSE (it equals 218 without brackets): tag it data-math-expect=\"false\" (or leave untagged); the solution lines '(6³ − 16) ÷ 2² + 6 = (216 − 16) ÷ 4 + 6' and '= 200 ÷ 4 + 6 = 50 + 6 = 56' are true. No bracket hint on the question side."
    },
    "questions": [
     "None in the solution: (216 − 16) ÷ 4 + 6 = 200 ÷ 4 + 6 = 56; 56 − 6 = 50; 50 × 4 = 200 all correct.",
@@ -17323,12 +17335,37 @@
    "spot_art": [],
    "notes": "Last page of T1.5 (source locator 'End of teaching block T1.5 • Story resumes below' is non-printing). Print '[Equation]' lines as given: 'Large cube edge: ∛64 = 4 cm' (tag ∛64 = 4), 'Removed cube edge: ∛8 = 2 cm' (tag ∛8 = 2), '4 − 2 = 2 cm' (tag 4 − 2 = 2); in the closing paragraph tag 64 − 8 = 56 only. Cube-root sign drawn with the small 3 in the radical's notch and the bar over the radicand only. SmallCaptions print as the figure captions. Production notes V15/V16 never print. Leak check: V15 carries only '?'; V16 (with 2 cm) sits after the Check heading in the answer column. Text reserves: question 116 chars at 370 pt = 3 lines = 72 pt; Check text about 398 chars at 380 pt = about 12 lines = 234 pt; each figure about 300 x 250 pt. No companion quote on this page (Q09 was on P079): the figures are the illustration. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "The missing corner: the reader sees a solid cube with a bite taken out and must decide which subtraction answers the question (lengths, not volumes).",
-    "hero": "V15/V16 pair: the same exact cube twice, '?' on the left, the answer dimensions on the right, mirroring each other across the gutter.",
-    "illustrate": "Teal = the tracked edge (? then 2 cm); terracotta = the removed 2 cm; ink = the full 4 cm.",
+    "idea": "The missing corner: one solid cube with a bite taken out of its top-front corner, shown twice across the gutter. The question side asks '?', the answer side measures it. The page border closes the open frame that P073 left open: the end of T1.5.",
+    "structure": "Two columns as planned: P081-1 [24,24,400,594] question .tbox then V15; P081-2 [432,24,408,594] Check .tbox then V16 (gutter 8 pt). Field cream #F7F1E3. Border: a thin brass top-frame line (1 pt) with a small square notch cut from its TOP-RIGHT corner (the bite, echoing the figure) running down the two outer sides as guide rods with brass collars; the frame line CLOSES over the gutter with one small brass fastener square at top centre; bottom rail is a cream-marble hairline band stopping at x 552.",
+    "scene": {
+     "plate": "S07-B01 (colour sampling only; no crop shown)",
+     "grade": "none, paper field",
+     "mirror": false,
+     "blank": [
+      "no plate crop is printed"
+     ],
+     "crop": "none"
+    },
+    "panes": {
+     "P081-1": "heading + question .tbox, then V15 on the paper",
+     "P081-2": "Check your method .tbox, then V16 (answer zone only)"
+    },
+    "hero": "V15 / V16: the SAME exact oblique cube twice, mirrored across the gutter: left with only a teal '?' dimension on the front top edge's left part, right with 4 cm (full width, below), 2 cm over the recess and the same segment relabelled 2 cm in teal.",
+    "illustrate": "V15 and V16 per the plan spec: same viewpoint, cube faces in cream/brass tints, recess floor/back/left faces slightly darker, edges ink 0.8 pt, labels >= 10 pt. Teal = the tracked edge (? then 2 cm), terracotta = the removed 2 cm (recess outline and its 2 cm dimension), ink = the full 4 cm. No volume numbers on either figure (64, 8, 56 appear only in text). V16 only after the Check heading. SmallCaptions print under each figure.",
+    "cast": "None (no manuscript quote on this page; the figures are the illustration).",
+    "colour": "Cream paper with brass and ink; teal tracked edge against terracotta removed corner; cool brass rails, no scene colour.",
+    "delights": [
+     "the border frame's top-right corner has the same square bite as the cube, and the fastener at top centre is the first closed frame in the book",
+     "V15's '?' segment and V16's '2 cm' segment are drawn at identical position, so the eye jumps across the gutter",
+     "a hairline brass glint on the recess floor edge, V16 only"
+    ],
+    "varies": "vs P078 (diagram-led, two wide bands) and P089 (cuboid pair, plinth-stone border): two tall columns mirrored across the gutter, closing-frame border.",
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence. Leak check: V15 carries only '?'; '2 cm' and '4 cm' appear only in V16 after the Check heading. Print 64 − 8 = 56 only in the closing paragraph.",
     "needs_new_art": false,
     "new_art": [],
-    "brief": "pending art-director"
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 81</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: ∛64 = 4, ∛8 = 2, 4 − 2 = 2 and 64 − 8 = 56 recomputed and correct; the 2 cm corner fits inside the 4 cm edge, so the remaining part is 2 cm."
@@ -17359,7 +17396,7 @@
      "art": {
       "kind": "new",
       "item": "P082-1",
-      "size": "1376x1024"
+      "size": "1136x848"
      },
      "background": {
       "record": "S07-B01",
@@ -17465,7 +17502,7 @@
      "art": {
       "kind": "new",
       "item": "P082-2",
-      "size": "1376x1024"
+      "size": "1136x848"
      },
      "background": {
       "record": "S07-B01",
@@ -17558,7 +17595,7 @@
      "art": {
       "kind": "new",
       "item": "P082-3",
-      "size": "1664x864"
+      "size": "1568x800"
      },
      "background": {
       "record": "S07-B01",
@@ -17658,16 +17695,44 @@
    "spot_art": [],
    "notes": "Scene CH01 09B 'Four layers of sixteen' (heading non-printing). Follows the T1.5 pages (P074-P081) and continues Scene 09A of P073: towers uneven, frame raised on guides, Ahana holding the lamp in her RIGHT hand (she lights the base from the side), Tara's staff in her RIGHT hand. Indicators: four white, CUBE dark throughout this page. Maths in words only (no equations print): 4 x 4 = 16 per layer, 4 x 16 = 64, cube root of 64 = 4 (math-checker: verify the words and the SVG cell counts: L1 = 16 cells, L2 = 4 layers of 16). Layer plans represent the same 64 blocks, not spare stock. Reading order: 1 balloon (Vihaan), 2 balloon (Navya), 3 captions (edge sentence first, then 'The helper builds the layers.'), 4 diagram card. New images: 3 (P082-1, P082-2 different gestures at the same camera; P082-3 the construction moment); L1/L2 exact SVG. Leads into P083 (frame closes). LIGHTING (user 2026-12-01 + LESSONS 2026-11-26): Lantern Street is NOT yet lit. At the cube station every fixed lamp is OFF: the brass wall sconce above the five-light board and handle, the lamp on the canopy post, hanging/arch lanterns and the distant canopy and tower lights (the S07 plates paint them lit, so the prompt switches them off and changes nothing else). The mirror alcove's left wall lamp (ON from P062) is across the lane behind the camera in every S07 view, so it is not seen. Warm key light = Ahana's portable brass work lamp only; cool full-moon light from the canopy gaps. Main arches dark, silver moonline unlit. The five readiness indicators are state lights, not street lamps: they show exactly the state given per panel. The lantern cubes' own glow is PENDING the master (see questions). Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame or turned away. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (the manuscript's 'helper' = the Wooden Carrying Helper from the helpers sheet: wooden, never a robot or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "From a picture to a solid: the flat 4 x 4 plan floats beside the messy towers, then becomes four layers in the helper's hands.",
-    "hero": "P082-3: the half-built cube under the raised frame, wooden hands placing a block on layer four, Ahana's lamp raking across the layers.",
-    "illustrate": "L1 and L2 exact SVG; no counts painted in the art.",
+    "idea": "From a picture to a solid: the flat 4 x 4 plan floats beside the untidy towers (Vihaan, Navya), then four layers rise in the helper's hands under Ahana's lamp. Wordless maths: the caption says it, the L1/L2 diagrams show it.",
+    "structure": "P082-1 [24,24,404,300] + P082-2 [436,24,404,300] top row (same camera); P082-3 [24,332,560,288] wide + P082-4 [592,332,248,288] L2 card; gutters 8 pt. Ground deep indigo #141a3a. Border: cream-marble plinth band along the bottom with 3 irregular layer seam hairlines (not equal, not countable) stopping at x 552; brass guide rod (1 pt, moon glint) down each outer side; no frame line across the top.",
+    "scene": {
+     "plate": "S07-B01 (P082-1/-2/-3)",
+     "grade": "moonlit night; Ahana's lamp is the only warm key; blocks unlit; wall lamp above the handle OFF",
+     "mirror": false,
+     "blank": [
+      "no solved 4 x 4 x 4 block in P082-1/-2",
+      "no numbers"
+     ],
+     "crop": "as the panels (new art sized for 200 ppi)"
+    },
+    "panes": {
+     "P082-1": "white balloon (Vihaan) upper-right, L1 card upper-left",
+     "P082-2": "white balloon (Navya) upper-right, same L1 card",
+     "P082-3": "two stacked .tbox captions top (edge sentence first)",
+     "P082-4": "L2 exact SVG card on cream"
+    },
+    "hero": "P082-3: the half-built cube under the raised frame, wooden hands setting a block on layer four, Ahana's lamp raking across the layers.",
+    "illustrate": "L1: exact 4 x 4 plan, 16 equal cells on a brass-edged glass plate, '4' labels on two sides only (teal), overlay on art. L2: four layers drawn as an exploded stack of identical 4 x 4 plates (16 cells each), layers numbered 1-4 in ink at the left edge; same 64 blocks, no spare stock. Counts verified by the math-checker (L1 = 16 cells, L2 = 4 x 16). No equation text prints on this page.",
+    "cast": "P082-1/-2: Vihaan points, Navya beside him (P082-2 she raises four fingers and turns), Ahana low at the left with the lamp, Tara upright at the right in -1 only. P082-3: the Wooden Carrying Helper builds (new entrance: the helper's first big moment), Ahana and Tara watching. Tez and children out of frame in -3.",
+    "colour": "Indigo and blue wall with cream marble; one warm lamp key; cool white board points; blocks dark glass, no glow until P083.",
+    "delights": [
+     "the helper's wooden knuckle and brass joints each catch a moon glint as it sets the block",
+     "Ahana's lamp throws one long raking shadow across layer four's empty slot",
+     "L2's layer plates carry a faint brass edge on the bottom plate only, as if the plinth itself"
+    ],
+    "varies": "vs P073 (open-frame border, 2 x 2 swapped widths) and P083 (lamp bezel border): 2 + 2 with a wide builder panel and a diagram card, marble seam border.",
     "needs_new_art": true,
     "new_art": [
-     "P082-1 (1376x1024)",
-     "P082-2 (1376x1024, ref P082-1)",
-     "P082-3 (1664x864)"
+     "P082-1 (1136x848)",
+     "P082-2 (1136x848, ref P082-1)",
+     "P082-3 (1568x800)"
     ],
-    "brief": "pending art-director"
+    "continuity": "Follows P073 (towers uneven, frame raised) and the T1.5 pages. Indicators: LIFT, RHYTHM, SUPPLIES, MIRROR white; CUBE dark. Cube bay stays DARK: blocks unlit, wall lamp above the handle OFF, all fixed lamps OFF (S07 plates paint them lit: prompted off). Ahana lights the base from the side with the work lamp in her RIGHT hand; Tara's staff in her RIGHT hand. Cube glow only from P083-2. Reading order: balloon 1, balloon 2, captions, L2.",
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 82</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "Maths none: 4 x 4 = 16, 4 x 16 = 64, ∛64 = 4 correct.",
@@ -17701,7 +17766,7 @@
      "art": {
       "kind": "new",
       "item": "P083-1",
-      "size": "1600x1024"
+      "size": "1456x928"
      },
      "background": {
       "record": "S07-D01",
@@ -17788,7 +17853,7 @@
      "art": {
       "kind": "new",
       "item": "P083-2",
-      "size": "896x1024"
+      "size": "800x928"
      },
      "background": {
       "record": "S07-D01",
@@ -17841,7 +17906,7 @@
      "art": {
       "kind": "new",
       "item": "P083-3",
-      "size": "1280x816"
+      "size": "1136x720"
      },
      "background": {
       "record": "S07-D01",
@@ -17933,7 +17998,7 @@
      "art": {
       "kind": "new",
       "item": "P083-4",
-      "size": "1280x816"
+      "size": "1136x720"
      },
      "background": {
       "record": "S07-D01",
@@ -18007,17 +18072,45 @@
    "spot_art": [],
    "notes": "Scenes CH01 09C 'The frame closes' and 10A 'Five checks ready' (headings, Sequence 10 heading and the location description are non-printing). Follows P082 (fourth layer being laid). Ahana's lamp goes down on the paving from P083-1 on; Tara's staff rests against the blue wall from P083-1 on (P086's Tara vignette keeps it there). Indicators: P083-1 four white + CUBE dark; P083-2 onward all five white. 'Do not show the whole street lit just because the fifth indicator is on': arches dark, moonline unlit, every street lamp off. The 'checked working record' carries no readable maths. Reading order: 1 caption, 2 caption, 3 balloon, 4 balloon. The whole R01 block (P084-P091+) follows. New images: 4 (each panel is a different moment; P083-2 needs a full-resolution insert). LIGHTING (user 2026-12-01 + LESSONS 2026-11-26): Lantern Street is NOT yet lit. At the cube station every fixed lamp is OFF: the brass wall sconce above the five-light board and handle, the lamp on the canopy post, hanging/arch lanterns and the distant canopy and tower lights (the S07 plates paint them lit, so the prompt switches them off and changes nothing else). The mirror alcove's left wall lamp (ON from P062) is across the lane behind the camera in every S07 view, so it is not seen. Warm key light = Ahana's portable brass work lamp only; cool full-moon light from the canopy gaps. Main arches dark, silver moonline unlit. The five readiness indicators are state lights, not street lamps: they show exactly the state given per panel. The lantern cubes' own glow is PENDING the master (see questions). Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame or turned away. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (the manuscript's 'helper' = the Wooden Carrying Helper from the helpers sheet: wooden, never a robot or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head); balloons near the speaker's head, short tail stopping 2-6 pt short of the mouth from the open side. Captions/text boxes use .tbox (design/base.css). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "The click of completion: hands on the frame, then the fifth light, then the calm pause before the final pull.",
-    "hero": "P083-2: the white CUBE light beside the fastened block, the only new light on the page.",
-    "illustrate": "No maths drawn; the five white lights are the page's count.",
+    "idea": "The click of completion: hands on the frame, then the fifth light turns white and ONLY the cube glows, then the calm pause before the pull. The colour story is cool white against warm lamp gold.",
+    "structure": "Top: P083-1 [24,24,520,330] + P083-2 [552,24,288,330]; bottom: P083-3 [24,362,404,258] + P083-4 [436,362,404,258]; gutters 8 pt. Ground midnight navy #0e1530. Border: a row of five small round brass-bezel lamps in the gutter between the rows (x 24-300, y 354-362 zone kept tight): first four glass white, the fifth dark; in the bottom-row gutter column at x 428-436 the border repeats NO lamps. The fifth bezel glows white via CSS (matching P072's board glow) only when it sits beside P083-2. Bottom rule stops at x 552.",
+    "scene": {
+     "plate": "S07-D01 (P083-1, -2, -3, -4); S07-D02 for the board close-up detail of P083-2",
+     "grade": "moonlit night; Ahana's lamp warm low; from P083-2 the cube blocks glow warm and the five indicators glow white; wall lamp OFF; every other lamp dark",
+     "mirror": false,
+     "blank": [
+      "no street lit",
+      "no readable record writing"
+     ],
+     "crop": "as the panels"
+    },
+    "panes": {
+     "P083-1": ".tbox caption top",
+     "P083-2": ".tbox caption bottom over the paving",
+     "P083-3": "white balloon near Navya",
+     "P083-4": "white balloon top near Navya"
+    },
+    "hero": "P083-2: the fastened cube glowing warm beside the five white lights, the only new light on the page.",
+    "illustrate": "No maths drawn; the five white lights are the page's count (four then five).",
+    "cast": "Ahana, Navya, Vihaan and Tara fasten the frame in P083-1 (all four at the cube, Tara fastening, staff on the wall); none in P083-2 (the object is the character); Navya presents the checked record to Vihaan and Ahana in -3/-4 (Tara beside the control in -3, just outside the frame in -4). Entrance: Navya comes forward holding the record, a reversal of P082's builder helper scene.",
+    "colour": "Cool white board lights and moon blue against the warm gold of the cube and Ahana's lamp; arches and street stay dark navy.",
+    "delights": [
+     "the fifth border bezel is dark beside P083-1 and white beside P083-2",
+     "the cube's glow reflects softly on the polished paving beneath it, nowhere else",
+     "the raised handle's brass edge catches the cube's warm light but nobody touches it"
+    ],
+    "varies": "vs P082 (marble seam border, helper build) and P072 (silver mirror): 2 + 2 with a lamp-bezel border and the page's single glow.",
     "needs_new_art": true,
     "new_art": [
-     "P083-1 (1600x1024)",
-     "P083-2 (896x1024, ref P083-1)",
-     "P083-3 (1280x816)",
-     "P083-4 (1280x816, ref P083-3)"
+     "P083-1 (1456x928)",
+     "P083-2 (800x928)",
+     "P083-3 (1136x720)",
+     "P083-4 (1136x720, ref P083-3)"
     ],
-    "brief": "pending art-director"
+    "continuity": "Follows P082 (fourth layer laid). Ahana's lamp goes down on the paving from P083-1; Tara's staff rests against the blue wall from P083-1 on. P083-1: four white, CUBE dark, blocks unlit (cube complete, frame being fastened). P083-2/-3/-4: all five white and ONLY the cube blocks glow warm; wall lamp above the handle OFF; arches, canopy lamps and the rest of the street dark (user rule: do not show the whole street lit). Leads to R01 on P084. The checked working record shows no readable writing.",
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 83</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "Maths none on this page.",
@@ -18148,12 +18241,39 @@
    "spot_art": [],
    "notes": "Opens Teaching block R01 (production scope note and 'Exact teaching text begins' label are non-printing). Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Print the equation line '6 + 4 = 10;   8 − 5 = 3' as one line; tag 6 + 4 = 10 and 8 − 5 = 3 separately. In the two sentence lines tag (−3) × (−2) = 6, (−12) ÷ (−3) = 4, (−16) × (−4) = 64 and 64 ÷ (−4) = −16. Text reserves: intro 111 chars at 780 pt = 1 line = 36 pt; left column about 226 chars at 370 pt = 7 lines = 144 pt (+ F1 about 370 x 150 pt); right column about 397 chars at 370 pt = 14 lines = 270 pt (+ F2 110 x 110 pt, F3 200 x 60 pt). No companion quote on this page: F1-F3 are the illustration. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "The repaired street's moonline as a number line: every move on it is a small jump of light (drawn unlit silver, the track is not yet glowing).",
-    "hero": "F1 double number line.",
-    "illustrate": "teal = moves right / same-sign positive results; terracotta = moves left / negative results.",
+    "idea": "The repaired street's moonline as a number line: every move is a small jump of silver light. Left column moves along the line, right column the sign rules, closed by a check loop.",
+    "structure": "R01 opener: title band + intro .tbox across the top of P084-1/-2 (title 'Chapter 01 Key Ideas' as a film-style heading in Big Shoulders is NOT allowed on B1: use the manual's Source Sans 3 Semibold subhead scale with a brass dash). Left P084-1 [24,24,404,594], right P084-2 [436,24,404,594]. Field cream #F7F1E3. Border: a 12 pt royal-blue wall band (#234d95, gold pinstripe 0.5 pt) down the left edge and along the top; the UNLIT silver moonline channel (a 5 pt pale-silver groove with brass joint covers every ~90 pt, no ticks) as the bottom rail, ending at x 552 with the brass floor-cover plate as end cap.",
+    "scene": {
+     "plate": "S07-D01/D02 materials sampled only",
+     "grade": "none, paper field",
+     "mirror": false,
+     "blank": [
+      "no board labels, no lit lamps, no cube grid in any sampled strip"
+     ],
+     "crop": "strips of blue planks and moonline channel"
+    },
+    "panes": {
+     "title/intro": ".tbox",
+     "rules": "left column prose with equations on flat paper",
+     "F1": "exact SVG on paper",
+     "F2/F3": "small exact SVGs beside their lines"
+    },
+    "hero": "F1: two aligned silver number lines (-2 to 10, ticks every 1, labels >= 10 pt) with arcs 6 -> 10 '+4' (teal, right), 8 -> 3 '-5' (terracotta, left); second row 2 -> -1 '+(-3)' and 2 -> 5 '-(-3)' with arrowheads.",
+    "illustrate": "F2: 2 x 2 sign grid with headers + and -, cells + - - + (same signs teal +, different signs terracotta -). F3: the check loop, '64 ÷ (−4) = −16' with a curved arrow back from '(−16) × (−4) = 64', both exactly as printed, arrow without words. Teal = right moves and positive results; terracotta = left moves and negative results.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream and royal blue with silver moonline; teal against terracotta only where a direction or sign matters.",
+    "delights": [
+     "F1's two rows share one silver track, drawn like the plinth's moonline channel",
+     "the moonline border groove ends at the brass floor-cover plate at x 552",
+     "a faint star-and-moon medallion (from the plate's banner) sits at the top-left corner of the blue band"
+    ],
+    "varies": "vs P081 (closing frame, two columns) and P085 (board housing band): blue-wall L-border with silver moonline rail; R01 opener structure.",
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence.",
     "needs_new_art": false,
     "new_art": [],
-    "brief": "pending art-director"
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 84</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: all twelve equations recomputed and correct."
@@ -18319,12 +18439,38 @@
    "spot_art": [],
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. The numbered list prints with its manuscript numbers '1.'-'4.'. The ledger lines print exactly as the manuscript (leading '=' lines); the builder tags the chain as consecutive equalities and also tags 7 + 8 = 15, 2² = 4, 8 ÷ 4 = 2, 9 × 2 = 18 in the prose. Text reserves: P085-1 about 492 chars at 360 pt (beside Q1 160 pt) = 14 lines = 270 pt; P085-2 about 290 chars at 500 pt, ledger 6 lines + 2 prose lines = about 12 lines = 234 pt; P085-3 about 281 chars at 240 pt = 12 lines = 234 pt + F4/F5 about 110 pt each. No companion quote: Q1, F4 and F5 are the illustration. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "A queue at the control board: the operations wait their turn at four brass stations, and the long chain walks past them.",
-    "hero": "Q1 queue + the marked ledger.",
-    "illustrate": "Station colours carried into the ledger margin marks; teal roots, terracotta powers in P085-3.",
+    "idea": "A queue at the control board: the four operation rules wait at four brass stations, and the long chain walks past each one. Squares and cubes sit quietly in the right column.",
+    "structure": "P085-1 [24,24,540,300] list + Q1; P085-2 [24,332,540,286] ledger; P085-3 [572,24,268,594] right column. Field cream. Border: the five-light board's brass housing as a vertical band down the right edge (x 836-840 trimmed, 14 pt wide, five round lamp bezels drawn UNLIT dark glass, no plates or labels), indigo canopy fringe along the top edge (a 10 pt indigo band with a thin gold edge, scallops NOT used: straight valance); no bottom rail beyond x 552.",
+    "scene": {
+     "plate": "S07-D01/D02 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no labels on the housing"
+     ],
+     "crop": "housing strip and fringe sample"
+    },
+    "panes": {
+     "rules": ".tbox list",
+     "ledger": "six-line ledger on paper with equals signs aligned and a margin mark per step",
+     "P085-3": "two subheads with sentence + equations + small figure"
+    },
+    "hero": "Q1 (four brass stations, numbered 1-4, symbols only '( )', 'x²  √', '×  ÷', '+  −'; stations 3 and 4 each hold two symbols on ONE station) with the six-line ledger walking down past it.",
+    "illustrate": "Ledger margin marks reuse the Q1 station symbol for the rule used on each line. F4: 4 x 4 square of 16 equal cells with '4' on two adjacent sides (teal; the raised 2 of 4² in terracotta if echoed). F5: plain oblique cube outline, no cells, '8' on its three visible edges meeting at one corner. Never the story mirror or lantern.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream with brass and indigo; teal for roots, terracotta for powers; the unlit board bezels dark.",
+    "delights": [
+     "Q1's two shared stations are drawn as one brass plate holding two symbols",
+     "the housing's five bezels are all dark glass with one faint reflection each",
+     "the ledger's last line ends on a small brass full stop plate"
+    ],
+    "varies": "vs P084 (blue band + silver rail) and P086 (canopy fringe top): board-housing band at right, queue figure.",
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence. The housing lamps are drawn dark here (a drawn border, not the story board state).",
     "needs_new_art": false,
     "new_art": [],
-    "brief": "pending art-director"
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 85</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: 12 ÷ 3 × 2 = 8, 10 − 7 + 2 = 5, the chain gives 2 (3 + 2 + 15 − 18), 4² = 16, √144 = 12, 8³ = 512, ∛729 = 9 all recomputed and correct."
@@ -18384,7 +18530,7 @@
       "kind": "new",
       "item": "V-TARA-P086",
       "as": "vignette (spot_art), scenery fading into the paper; balloon = asides[0]",
-      "size": "832x912"
+      "size": "736x816"
      },
      "background": {
       "record": "S07-D01",
@@ -18488,21 +18634,47 @@
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
      ],
-     "size": "832x912",
+     "size": "736x816",
      "quality": "high",
      "why_new": "manuscript stages a specific moment (staff resting against the wall, completed cube and five lights); the only library Tara (C-TARA-STAND-01) holds the staff upright and has no setting"
     }
    ],
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Q10 is Tara's companion quote (src/P107.txt list); print verbatim beside her; the companion inset follows the Divisibility tests subsection. Equation lines 'Multiples of 6: …' and 'Multiples of 8: …' print as lists, not tagged as equations; tag LCM(6, 8) = 24 and HCF(6, 8) = 2 inside the prose. Text reserves: P086-1 about 564 chars at 460 pt = 12 lines = 234 pt; P086-2 about 482 chars at 520 pt = 8 lines = 162 pt + subhead. New image: V-TARA-P086 only. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame or turned away. Heights vs Tara: children 0.75, Tez 0.22, Wooden Carrying Helper 0.89 (the manuscript's 'helper' = the Wooden Carrying Helper from the helpers sheet: wooden, never a robot or metal). Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "Shared rhythms and shared pieces: two rows of multiples meet at 24 like two lamps flashing together; the factor sets share 1 and 2.",
-    "hero": "F6 multiples strip.",
-    "illustrate": "teal = LCM (24); terracotta = HCF (2).",
+    "idea": "Shared rhythms and shared pieces: two rows of multiples flash together at 24 like two lamps; the factor sets share 1 and 2. Tara closes the page beside the glowing cube with her one line.",
+    "structure": "P086-1 [24,24,816,300]; P086-2 [24,332,548,286]; P086-3 [580,332,260,286] Tara vignette. Field cream. Border: an indigo canopy fringe with a gold edge along the top (straight valance, thin); a blue-wall pilaster (14 pt, gold pinstripe, a small brass moon medallion mid-height) down the left; bottom rail cream-marble hairline stopping at x 552.",
+    "scene": {
+     "plate": "S07-D01 (vignette V-TARA-P086)",
+     "grade": "vignette moonlit, cube glowing warm, street dark",
+     "mirror": false,
+     "blank": [
+      "no cube grid detail needed beyond the plate"
+     ],
+     "crop": "vignette fades into paper"
+    },
+    "panes": {
+     "P086-1": "subhead, prose, multiples lists on paper with F6/F7 at the right",
+     "P086-2": "Divisibility tests .tbox",
+     "P086-3": "vignette on paper, white balloon over its top"
+    },
+    "hero": "F6: two aligned strips on one 0-48 scale, multiples of 6 and of 8; 24 and 48 ringed teal where both rows meet, 24 marked as first. Only numbers printed in the text.",
+    "illustrate": "F7: two overlapping sets 'Factors of 6' (3, 6 on its own side) and 'Factors of 8' (4, 8 on its own side); overlap 1, 2 with 2 ringed terracotta (HCF). Labels only the text's words. The multiples lists print as lists, LCM(6, 8) = 24 and HCF(6, 8) = 2 tagged in prose.",
+    "cast": "Tara (new vignette V-TARA-P086): stands beside the glowing cube and the five white lights, one open hand towards the reader, staff against the wall. Entrance: standing at the finished cube, not crouched or pointing like Vihaan/Navya on P076/P079.",
+    "colour": "Cream and indigo with the single warm glow of the cube in the vignette; teal LCM against terracotta HCF.",
+    "delights": [
+     "F6's 24 column glows like two lamps flashing together (teal ring plus soft halo)",
+     "the vignette's cube light falls across Tara's staff against the wall",
+     "the fringe's gold edge repeats the board plate gold"
+    ],
+    "varies": "vs P085 (board housing band) and P084: canopy fringe top, pilaster left, standing companion.",
     "needs_new_art": true,
     "new_art": [
-     "V-TARA-P086 (832x912 vignette)"
+     "V-TARA-P086 (736x816, vignette)"
     ],
-    "brief": "pending art-director"
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence. V-TARA-P086 lighting: five white indicators, ONLY the cube glows warm, street dark, wall lamp off. Q10 quote 'A mistake can show you something your first attempt could not.' prints verbatim after the Divisibility tests, balloon over the vignette's top wall. Fallback only at cap: library C-TARA-STAND-01 small.",
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 86</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: multiples of 6 and 8 listed correctly to 48; LCM(6, 8) = 24, factors of 6 and 8 correct, HCF(6, 8) = 2; divisibility rules stated correctly."
@@ -18656,12 +18828,38 @@
    "spot_art": [],
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Questions above the fold, all answers below it (answers separable). The (f) ledger prints exactly as the manuscript's five lines (first line without '=', then four '=' lines) with equals signs aligned; tag −49 ÷ 7 = −7 in the prose. Each (a)-(e) answer line prints with its letter. Text reserves: intro 228 chars at 540 pt = 3 lines = 72 pt; Q1 card 54 chars at 280 pt = 2 lines = 54 pt; Q2 card about 112 chars at 480 pt = 4 lines = 90 pt; Q1 answers 5 lines = 108 pt; Q2 answers 12 lines + prose about 300 chars = about 18 lines = 342 pt at 500 pt (tight: allow the (f) ledger a second column inside the Q2 strip). No companion quote: J1 is the illustration. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "Choose the job before the sum: five tags like the five readiness lights.",
-    "hero": "Q2 (f) ledger: brackets kept until −(−28) turns to +28 (the two minus signs coloured).",
-    "illustrate": "terracotta for the double negative, teal for the result.",
+    "idea": "Choose the job before the sum: five brass job tags like five readiness lights open the revision, and the (f) ledger shows two minus signs turning into a plus.",
+    "structure": "P087-1 [24,24,816,120] title + intro + J1; P087-2 [24,152,816,150] Q1 card (left 300) + Q2 card (right 500); P087-3 [24,318,816,300] answers below a fold rule: Q1 Check | Q2 Check with the (f) ledger. Field cream. Border: brass board-housing corners (top-left and bottom-left caps, 22 pt) and the handle pivot bracket as a small ornament at the right edge mid-height (SVG), blue-wall band 8 pt along the top; the fold rule is a brass line with two tiny screws; bottom rail stops at x 552.",
+    "scene": {
+     "plate": "S07-D02 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no labels, no lit lamps"
+     ],
+     "crop": "brass housing and pivot bracket sample"
+    },
+    "panes": {
+     "title/intro": ".tbox + J1",
+     "Q1/Q2": "two question cards (light) above the fold",
+     "answers": "fold-tone Check .tbox pair below the fold"
+    },
+    "hero": "Q2 (f) ledger: five lines with equals signs aligned, brackets kept until −(−28) turns to +28; the two minus signs terracotta, the result 140 teal.",
+    "illustrate": "J1: five small brass tags in a column (unlit lamps), phrases exactly: 'a change in position', 'a shared multiple', 'a shared factor', 'a divisibility check', 'a power or root'. Tag −49 ÷ 7 = −7 in prose; (a)-(e) answer lines carry their letters.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream with brass and blue wall; terracotta double negative, teal result.",
+    "delights": [
+     "the five job tags carry unlit bezels like the five readiness lights",
+     "the fold rule has two tiny brass screws, one turned a different way",
+     "the pivot bracket ornament is raised, unpulled"
+    ],
+    "varies": "vs P077/P079 (practice sets with paving and handle rail borders): corner caps, fold line and job tags.",
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence. Questions above the fold, all answers below; answers separable.",
     "needs_new_art": false,
     "new_art": [],
-    "brief": "pending art-director"
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 87</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: Q1 = 4, −11, 19, −3; Q2 = −14, −10, −120, −4, −37, 140 recomputed and correct."
@@ -18775,12 +18973,38 @@
    "spot_art": [],
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. The equation line '120 ÷ 3 = 40;   120 ÷ 5 = 24;   120 ÷ 8 = 15' prints as one line; tag the three separately, and tag 120 ÷ 60 = 2 in the prose ('10 a.m. + 2 hours = 12 p.m.' is a time statement, not tagged). Leak check: question zone shows only 3, 5, 8 min and 10 a.m.; 120 and 12 p.m. appear only after 'Check your method'. Text reserves: question 146 chars at 300 pt = 4 lines = 90 pt; Check about 350 chars at 780 pt = 4 lines = 90 pt (or at 420 pt = 7 lines = 144 pt). Fire alarms are teaching context, not story: no characters, no story equipment. No companion quote. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "Three rhythms ticking until they line up: the timeline is the page.",
-    "hero": "A2 timeline with the one bright column at 120.",
-    "illustrate": "teal = shared times; three ink tick rows; terracotta only for the 10 a.m./12 p.m. clock hands.",
+    "idea": "Three rhythms ticking until they line up: the alarm timeline is the page, one bright column at 120 minutes where all three meet.",
+    "structure": "P088-1 [24,24,520,190] question + A1; P088-2 [552,24,288,190] 10 a.m. clock C7a; P088-3 [24,222,816,396] Check .tbox top, A2 timeline below, C7b at its right end. Field cream. Border: an indigo canopy-post line (10 pt, brass collar bands) down the left edge, a thin indigo canopy fringe line across the top; bottom rail stops at x 552.",
+    "scene": {
+     "plate": "S07-D01 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no lit lamps"
+     ],
+     "crop": "post and fringe sample"
+    },
+    "panes": {
+     "question": ".tbox with A1",
+     "clock": "C7a on paper",
+     "check": ".tbox then A2"
+    },
+    "hero": "A2 timeline: scale 0-120 (about 760 pt), labels every 15; three tick rows every 3 (40 ticks), 5 (24 ticks), 8 (15 ticks) at exact positions; faint teal columns at 15, 30, 45, 60, 75, 90, 105; one strong teal column at 120.",
+    "illustrate": "A1: three brass alarm bells labelled '3 min', '5 min', '8 min' (question only). C7a: analogue clock showing 10:00, label '10 a.m.'. C7b: clock at 12:00 labelled '12 p.m.' in the answer zone only; hands terracotta, rim brass. 120 and 12 p.m. appear only after Check your method. Tick rows in ink.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream with indigo post and brass; teal shared times, terracotta only the clock hands.",
+    "delights": [
+     "the A2 column at 120 has a soft teal halo like a lamp turning on",
+     "the three bells have unlit tiny lamps on top",
+     "the clock rims share the board's brass bezel finish"
+    ],
+    "varies": "vs P087 (corner caps) and P089 (plinth border): canopy post left, wide timeline.",
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence. Tag the three division equations separately, 120 ÷ 60 = 2 in prose.",
     "needs_new_art": false,
     "new_art": [],
-    "brief": "pending art-director"
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 88</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: LCM(3, 5, 8) = 120; 120 ÷ 3 = 40, 120 ÷ 5 = 24, 120 ÷ 8 = 15; none of 15, 30, 45, 60, 75, 90, 105 is divisible by 8; 120 min = 2 h; 10 a.m. + 2 h = 12 p.m."
@@ -18882,12 +19106,38 @@
    "spot_art": [],
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. The four equation lines print with their words ('Along the 30 cm length: 30 ÷ 6 = 5', …, 'Total: 5 × 2 × 3 = 30 cubes'); tag the arithmetic only. The final line 'One layer holds 5 × 2 = 10 cubes, and there are 3 layers. That gives 30 cubes, not 5 + 2 + 3.' sits after V18 (it follows the V18 production note in the src as untagged reader text). Production notes V17/V18 never print. Teaching model, not the story lantern: no lantern glow, no 4 x 4 x 4 echo. Leak check: V17 shows only 30, 18, 12 cm; V18 (6 cm, 3 layers, 10 cubes) only in the Check column. Text reserves: question about 171 chars at 350 pt = 5 lines = 108 pt; Check about 521 chars at 400 pt = about 19 lines = 360 pt + V18 about 220 pt (tight: V18 and the layer plan may share a row, layer plan about 120 x 60 pt). No companion quote. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "Cutting the cream plinth stone: one block, then the clean 6 cm lattice inside it.",
-    "hero": "V17/V18 pair, same viewpoint.",
-    "illustrate": "teal = the 6 cm cube edge (HCF); layer plan in a second tint.",
+    "idea": "Cutting the cream plinth stone: one block, then the clean 6 cm lattice inside it. The same cuboid appears before and after across the gutter.",
+    "structure": "P089-1 [24,24,380,594] question + V17; P089-2 [412,24,428,594] Check + V18 + layer plan. Field cream. Border: the cream plinth stone as a 14 pt band along the bottom with a brass base trim line (1 pt, moon glint), stopping at x 552; thin brass guide rod at the left edge; no cube grid in the border.",
+    "scene": {
+     "plate": "S07-D01 stone and trim materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no cube blocks sampled"
+     ],
+     "crop": "plinth stone and trim sample"
+    },
+    "panes": {
+     "question": ".tbox",
+     "check": "fold-tone .tbox",
+     "figures": "exact SVG on paper"
+    },
+    "hero": "V17 / V18 pair, same oblique viewpoint: V17 plain cuboid with 30 cm (front length), 18 cm (height), 12 cm (sloping depth), 'Not to scale'; V18 partitioned into 5 columns x 3 rows x depth 2.",
+    "illustrate": "V18: unit edge '6 cm' on one small cube, '3 layers' beside the height; separate flat 5 x 2 layer plan of exactly 10 cells labelled '10 cubes in one layer'. Teal = the 6 cm edge (HCF), layer plan in a second tint. V17 shows no cube side or grid.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream stone and brass; teal 6 cm edge and the layer plan in a soft second tint.",
+    "delights": [
+     "the border's plinth stone shows two real seam lines in an irregular pattern, not countable",
+     "V18's cut lines are brass hairlines",
+     "the layer plan sits on a thin brass tray line"
+    ],
+    "varies": "vs P088 (canopy post) and P081 (cube pair with closing frame): stone-and-trim border.",
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence. Production notes V17/V18 never print. Tag the arithmetic only.",
     "needs_new_art": false,
     "new_art": [],
-    "brief": "pending art-director"
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 89</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: HCF(30, 18, 12) = 6 (common factors 1, 2, 3, 6); 30 ÷ 6 = 5, 12 ÷ 6 = 2, 18 ÷ 6 = 3; 5 × 2 × 3 = 30; one layer 5 × 2 = 10, 3 layers.",
@@ -19009,12 +19259,37 @@
    "spot_art": [],
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Question first; all working after 'Check your method'. P090 answers only the digit sums and the 7-test; the full yes/no table for all eleven divisors (production note T06) is on P091, so this page ends with '9 is not divisible by 7, so 12345678 fails that test.' and a quiet graphic page-turn cue (no words). Tag 5 + 0 + 4 = 9, 50 − 2 × 4 = 42, the 1-8 digit sum and the six chain lines. Text reserves: question about 102 chars at 780 pt = 2 lines = 54 pt; (a) about 95 chars at 270 pt = 5 lines = 108 pt; (b) prose + 6 lines + final line at 470 pt = about 10 lines = 198 pt plus S1. No companion quote: D1 and S1 are the illustration. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "art": {
-    "idea": "The 7-test as a staircase: chop, double, subtract, step down until the number is small enough to judge.",
-    "hero": "S1 staircase.",
-    "illustrate": "terracotta = the chopped and doubled digit; teal = 42 (passes) / ink 9 (fails).",
+    "idea": "The 7-test as a staircase: chop, double, subtract, step down until the number is small enough to judge. Ends on a quiet page-turn cue.",
+    "structure": "P090-1 [24,24,816,130] question + two brass digit plates (504, 12345678); P090-2 [24,162,300,456] (a); P090-3 [332,162,508,456] (b) + staircase. Field cream. Border: the handle's brass pivot bracket as an SVG corner ornament top-right, blue-wall plank band (10 pt) at the left edge with gold pinstripe, bottom rail stopping at x 552; a small quiet page-turn cue at bottom-right: a moon-crescent brass plate with a down-right chevron at x 790-830, y 590-616, clear of the x 560-820, y 624-648 mark zone, no words.",
+    "scene": {
+     "plate": "S07-D02 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no labels, no lamp"
+     ],
+     "crop": "bracket and plank sample"
+    },
+    "panes": {
+     "question": ".tbox + digit plates",
+     "check": "fold-tone .tbox with D1 and S1"
+    },
+    "hero": "S1: the six printed 7-test lines as a descending staircase, each step one digit shorter, right to left; the chopped last digit (8, 1, 3, 9, 5, 1) terracotta and doubled; final step lands on 9 with a small cross mark (symbol only).",
+    "illustrate": "D1: digit tiles 5, 0, 4 joined by '+' into a teal tile 9; (b) tiles 1-8 into 36; the (a) 7-test chop '50 | 4' with 4 doubled to 8, subtracted, 42 in a teal tile. Teal = 42 passes; ink 9 = fails. Only numbers from the text; the equation lines stay HTML data-math. Question zone shows only the numbers 504 and 12345678.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream with blue wall and brass; terracotta chopped digit, teal pass, ink fail.",
+    "delights": [
+     "each stair step is a brass plate with a hairline shadow",
+     "the page-turn cue crescent is half lit",
+     "the pivot bracket's pin catches a moon glint"
+    ],
+    "varies": "vs P088/P089 (post, stone borders) and P076 (post + paving): bracket corner, plank band, staircase.",
+    "continuity": "Story state behind R01 (P083 on): cube complete and fastened, all five indicators white, handle raised, floor cover closed, moonline UNLIT, every street lamp dark, main arches dark, Tara's staff against the blue wall. Border crops (blue wall planks, brass board housing, handle pivot bracket, indigo canopy fringe, cream plinth stone) are painted-material samples only: no lit lamp, no board labels, no countable cube grid near the evidence. Page ends with '9 is not divisible by 7, so 12345678 fails that test.'; the full 11-row table is on P091.",
     "needs_new_art": false,
     "new_art": [],
-    "brief": "pending art-director"
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 90</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
    },
    "questions": [
     "None: digit sums 9 and 36 correct; 50 − 8 = 42 = 6 × 7 (504 = 7 × 72); chain 1234551, 123453, 12339, 1215, 111, 9 all correct; 12345678 = 7 × 1763668 + 2, so not divisible by 7."
