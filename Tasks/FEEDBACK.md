@@ -57,3 +57,4 @@ First open a pr to master branch and then write strong instructions to use this 
 - 2026-12-01 · P062 lighting question → user chose "Alcove wall lamp on (Recommended)": only the alcove left wall lamp lit from P062; other fixed lamps dark.
 - 2026-12-02 · P061–P070 scenes approved: "create the full pages".
 - 2026-12-02 · "ok, start with next 20 Pages" (CH01 P071–P090, scenes first).
+- 2026-12-02 · Cube bay lighting question → user chose "Dark until fifth light (Recommended)": blocks unlit, bay lamp off; on P083 only the cube glows.
