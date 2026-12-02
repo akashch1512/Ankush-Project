@@ -1,6 +1,6 @@
 ## PROMPT
 Use case: ChandRush CH01 companion vignette V-TARA-P086, Companion inset Q10.
-Asset: one portrait companion illustration of exactly 736x816 px, no lettering of any kind, shown at about 260 pt wide on a light page, so it must be sharp and detailed at full resolution (companion vignette V-TARA-P086, companion inset Q10 for the teaching page (placed about 260 x 286 pt on a light page)).
+Asset: one portrait companion illustration of exactly 816x912 px, no lettering of any kind, shown at about 260 pt wide on a light page, so it must be sharp and detailed at full resolution (companion vignette V-TARA-P086, companion inset Q10 for the teaching page (placed about 260 x 286 pt on a light page)).
 Input images:
 - Image 1: approved raw background plate S07-D01. Keep its architecture, materials, colours and every object exactly as painted; only the lighting state in the LIGHTING line changes. Where the frame is wider or taller, extend the same walls naturally.
 - Image 2: size chart 'children + Tara'. Use ONLY for relative heights and as the look of any child or Tez without their own sheet below. Ignore its layout, background and any text.

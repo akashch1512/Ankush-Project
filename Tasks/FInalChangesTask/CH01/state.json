@@ -3107,113 +3107,423 @@
    ]
   },
   "P071-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1424x1664",
+     "prompt_sha": "2b937dc8ea71",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0665
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P071-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "848x816",
+     "prompt_sha": "62a49bd4a131",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.056
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P071-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "848x832",
+     "prompt_sha": "e909916b3734",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0564
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P072-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "2048x800",
+     "prompt_sha": "1ba152d3d6ad",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0464
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P072-2": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P073-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1504x848",
+     "prompt_sha": "5e1f72f9b052",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.05
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P073-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P073-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P073-4": {
    "status": "queued",
    "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "",
    "prev_status": "todo"
+  },
+  "P073-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P073-4": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1424x800",
+     "prompt_sha": "b1def20e70e2",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.049
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "V-VIHAAN-P076": {
    "status": "queued",
    "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "batch CH01-P071-P090-b failed: {\"message\": \"Invalid size '624x800'. Requested resolution is below the current minimum pixel budget.\", \"type\": \"image_generation_user_error\", \"param\": \"size\", \"code\": \"invalid_value\"}",
    "prev_status": "todo"
   },
   "V-NAVYA-P079": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1344x512",
+     "prompt_sha": "6f49c5277bb6",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0239
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "V-TARA-P086": {
    "status": "queued",
    "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "batch CH01-P071-P090-b failed: {\"message\": \"Invalid size '736x816'. Requested resolution is below the current minimum pixel budget.\", \"type\": \"image_generation_user_error\", \"param\": \"size\", \"code\": \"invalid_value\"}",
    "prev_status": "todo"
   },
   "P082-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1136x848",
+     "prompt_sha": "4825b3900df9",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0534
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P082-2": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P082-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1568x800",
+     "prompt_sha": "7e28c68dd65b",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0452
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P083-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1456x928",
+     "prompt_sha": "9f37f8a63b77",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0526
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P083-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "800x928",
+     "prompt_sha": "30eb4c2453e6",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D01.png",
+      "BagroundGenTask/out/plates/S07-D02.png"
+     ],
+     "instruction": null,
+     "usd": 0.029
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P083-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-b",
+     "at": "2026-12-02T18:48:06",
+     "quality": "high",
+     "size": "1136x720",
+     "prompt_sha": "2f5256c8b9da",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0488
+    }
+   ],
+   "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering",
+   "qc": [
+    {
+     "at": "2026-12-02T18:49:01",
+     "verdict": "pass",
+     "note": "wave1 QC: cast vs sheets, cube bay dark (P083-2/3 cube glows), no added lettering"
+    }
+   ]
   },
   "P083-4": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": []
