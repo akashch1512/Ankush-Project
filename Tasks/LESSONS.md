@@ -31,6 +31,7 @@ Master: after feedback (raw words to FEEDBACK.md) add a dated rule under the sec
 ## panel-artist · Panel art (stage 2)
 - 2026-11-22 · Bubbles/captions are HTML (rule 4): reserve calm empty areas for them.
 - ~~Author correction in the CH01 manuscript: all human characters have fair skin.~~ Superseded 2026-11-28: skin tone follows the character sheets (warm brown).
+- 2026-12-02 · master · **Minimum image size**: the image API now rejects small sizes ("below the current minimum pixel budget"): 624x800 and 736x816 failed; 1344x512 (688k px) and 848x816 passed. Keep every request at ≥ 680,000 px (scale up keeping the aspect, multiples of 16).
 
 ## master, panel-artist, art-director, page-builder · Continuity and characters (stage 0–3)
 - 2026-12-01 · **THE CHARACTER PACK IS MANDATORY.** Every character image, brief and QC uses ONLY `CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/` and obeys `CharacterPack-2026-11-28/README.md`: pick by manuscript NAME; attach a sheet for EVERY visible character (not only the focus one; unattached characters turn away or leave the frame); Image 1 plate, Image 2 size chart, then sheets (≤ 6 images); never describe looks in words; never use `Charactors/` (superseded; `imggen.py` refuses it), old cut-outs or earlier panels as a face source; QC every face against its sheet at a readable size. User: "I have already shared you the character pack … write strong instructions to use this character pack."
