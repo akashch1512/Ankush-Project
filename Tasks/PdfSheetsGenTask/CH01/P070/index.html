@@ -7,17 +7,113 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.ledger { background:#F7F1E3; color:#1d2433; font-family:"Source Sans 3",sans-serif; font-size:14pt; line-height:18pt; }
+  .ledger .blk { position:absolute; }
+  .ledger p { margin:0 0 6pt; font:400 14pt/18pt "Source Serif 4",Georgia,serif; color:#1d2433; }
+  .ledger .tbox p:last-child { margin-bottom:0; }
+  .ledger .sh { font-family:"Source Sans 3",sans-serif; font-weight:600; color:#122A45; font-size:17pt; line-height:21pt; margin:0 0 5pt; display:flex; align-items:center; white-space:nowrap; }
+  .ledger .sh::after { content:""; display:block; width:26pt; height:0; border-top:.9pt solid #b3722f; margin-left:9pt; }
+  .ledger .sh.big { font-size:21pt; line-height:26pt; }
+  .ledger .sh.nr::after { display:none; }
+  .ledger .sh.on-dark { color:#f3e6c4; }
+  .ledger .mt { color:#1F6F6B; font-weight:700; }
+  .ledger .mr { color:#B5603A; font-weight:700; }
+  .ledger b { font-weight:500; white-space:nowrap; }
+  .ledger b.w { white-space:normal; }
+  .ledger i.rb { font-style:normal; display:inline-block; line-height:.92em; border-top:1.4pt solid #1F6F6B; padding:0 .6pt 0 1.2pt; margin-left:-1.2pt; }
+  .ledger .eq { font-size:17pt; line-height:24pt; margin:0 0 2pt; }
+  .ledger .eq.big { font-size:20pt; line-height:28pt; }
+  .ledger .lead { margin:0 0 3pt; }
+  .ledger .tbox.fold { --tb-bg:#EFE6D2; border-top:1.2pt dashed #b3722f; }
+  .ledger .tbox.q { --tb-bg:#FBF7EE; }
+  .ledger .divider { position:absolute; background:#b3722f; opacity:.6; }
+  .ledger .aside-b { position:absolute; background:#FFFDF6; border:.8pt solid #1d2433; border-radius:50%/46%; padding:9pt 16pt 10pt;
+    font-family:"Source Serif 4",serif; font-weight:400; font-size:14pt; line-height:18pt; color:#1d2433; text-align:center; box-sizing:border-box; }
+  .ledger .aside-b svg.tl { position:absolute; overflow:visible; }
+  .ledger .fig { position:absolute; }
+  .ledger .fig svg { display:block; overflow:visible; }
+
+ .ledger .eq { font-size:19pt; line-height:28pt; }
+ .ledger .figcap { margin:0; text-align:center; font:italic 400 14pt/18pt "Source Serif 4",serif; }
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P070">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+<defs>
+ <linearGradient id="nv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17294d"/><stop offset="1" stop-color="#0a1428"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".3" stop-color="#d9a55a"/><stop offset=".65" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+ <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+</defs>
+<rect width="864" height="648" fill="url(#nv)"/>
+<rect x="0.8" y="0.8" width="862.4" height="646.4" fill="none" stroke="#c9a24a" stroke-opacity=".55" stroke-width=".7"/>
+<rect x="18" y="18" width="828" height="606" fill="#F7F1E3"/>
+<!-- polished brass rim (stops at x 552 along the foot, resumes right of the label) -->
+<path d="M552 627 H21 V21 H843 V627 H826" fill="none" stroke="url(#rim)" stroke-width="6" stroke-linejoin="miter"/>
+<path d="M552 624.6 H23.4 V23.4 H840.6 V624.6 H826" fill="none" stroke="#fff3cf" stroke-opacity=".7" stroke-width=".7"/>
+<path d="M552 629.4 H18.6 V18.6 H845.4 V629.4 H826" fill="none" stroke="#3a210a" stroke-opacity=".6" stroke-width=".7"/>
+<rect x="548" y="624" width="5" height="6" fill="#6e4318"/><rect x="824" y="624" width="5" height="6" fill="#6e4318"/>
+<!-- moon glint on the rim, top right -->
+<path d="M818 21 L820 14 L822 21 L829 23 L822 25 L820 32 L818 25 L811 23 Z" fill="#fff6dc"/><circle cx="820" cy="23" r="9" fill="#fff6dc" fill-opacity=".25"/>
+<!-- moon-and-star medallion, top-left -->
+<circle cx="19" cy="19" r="14" fill="#0c1933" stroke="#c9a24a" stroke-width="1"/>
+<circle cx="19" cy="19" r="9.4" fill="url(#moonG)"/><circle cx="23" cy="16.6" r="7.8" fill="#10224a"/>
+<path d="M24 25.5 L25 28.4 L28 29.4 L25 30.4 L24 33.4 L23 30.4 L20 29.4 L23 28.4 Z" fill="#e8c06a"/>
+<!-- hairline between the two bands, and between figure and text in the top band -->
+<g stroke="#b3722f" stroke-width=".6" stroke-opacity=".8"><path d="M34 358 H830"/><path d="M572 38 V348"/></g>
+</svg>
+<div class="blk" style="left:36pt; top:34pt; width:520pt"><div class="sh nr" style="font-size:19pt; margin:0">6 Check Susan’s claim</div></div>
+<div class="tbox q" style="left:36pt; top:64pt; width:528pt"><p>Susan claims that <b class="w" data-math="√32 + √25 = √(32 + 25) = √57" data-math-expect="false"><span class="mt">√</span><i class="rb">32</i> + <span class="mt">√</span><i class="rb">25</i> = <span class="mt">√</span><i class="rb">(32 + 25)</i> = <span class="mt">√</span><i class="rb">57</i></b>. Is she correct? Explain.</p></div>
+<div class="tbox fold" style="left:36pt; top:118pt; width:528pt"><div class="sh nr">Check your thinking</div>
+<p>No. In <span class="mt">√</span><i class="rb">32</i> + <span class="mt">√</span><i class="rb">25</i>, we need two separate roots and then their sum. Let’s compare that with Susan’s <span class="mt">√</span><i class="rb">57</i>:</p>
+<p>Use a calculator to compare the two results. <span class="mt">√</span><i class="rb">32</i> is about 5.66; the symbol ≈ means “is approximately equal to”. So:</p>
+<p class="eq" style="margin:0 0 0"><b data-math="√32 + √25 ≈ 10.66"><span class="mt">√</span><i class="rb">32</i> + <span class="mt">√</span><i class="rb">25</i> ≈ 5.66 + 5 = <span class="mt">10.66</span><span data-math="√32 ≈ 5.66"></span><span data-math="5.66 + 5 = 10.66"></span></b></p>
+<p class="eq" style="margin:0 0 4pt"><b data-math="√(32 + 25) = √57 ≈ 7.55" class="" ><span class="mt">√</span><i class="rb">(32 + 25)</i> = <span class="mt">√</span><i class="rb">57</i> ≈ <span class="mt">7.55</span></b></p>
+<p style="margin:0">About 10.66 is quite different from about 7.55. Susan’s first equals sign is the mistake: adding two roots is not the same as adding first and taking one root.</p></div>
+<div class="fig" style="left:582pt; top:40pt; width:248pt; height:172pt"><svg viewBox="0 0 254 176" width="100%" height="100%" aria-hidden="true"><defs><linearGradient id="gap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B5603A" stop-opacity=".0"/><stop offset="1" stop-color="#B5603A" stop-opacity=".7"/></linearGradient></defs><text x="12.0" y="26" font-size="12.5" font-family="Source Sans 3, sans-serif" font-weight="600" fill="#122A45">√32 + √25</text><rect x="12.0" y="32" width="103.012" height="24" fill="#1F6F6B"/><rect x="115.012" y="32" width="91.0" height="24" fill="#124744"/><path d="M115.012 32 V56" stroke="#F7F1E3" stroke-width="1.2"/><text x="211.012" y="49" font-size="12.5" font-family="Source Sans 3, sans-serif" font-weight="600" fill="#122A45">≈ 10.66</text><text x="12.0" y="94" font-size="12.5" font-family="Source Sans 3, sans-serif" font-weight="600" fill="#122A45">√(32 + 25)</text><rect x="12.0" y="100" width="137.41" height="24" fill="#B5603A"/><text x="154.41" y="117" font-size="12.5" font-family="Source Sans 3, sans-serif" font-weight="600" fill="#122A45">≈ 7.55</text><path d="M149.41 60 V96 M206.012 60 V96" stroke="#B5603A" stroke-width="1" stroke-dasharray="3 2.5"/><path d="M149.41 78 L160.41 72 L169.41 83 L180.41 74 L206.012 78" fill="none" stroke="#B5603A" stroke-width="1.3" stroke-dasharray="4 2.5"/><path d="M10.0 138 H232.39999999999998" stroke="#122A45" stroke-width="1.2"/><path d="M12.0 138 v9" stroke="#122A45" stroke-width="1"/><text x="12.0" y="162" font-size="12" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="600" fill="#122A45">0</text><path d="M30.2 138 v5" stroke="#122A45" stroke-width="1"/><path d="M48.4 138 v5" stroke="#122A45" stroke-width="1"/><path d="M66.6 138 v5" stroke="#122A45" stroke-width="1"/><path d="M84.8 138 v5" stroke="#122A45" stroke-width="1"/><path d="M103.0 138 v9" stroke="#122A45" stroke-width="1"/><text x="103.0" y="162" font-size="12" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="600" fill="#122A45">5</text><path d="M121.19999999999999 138 v5" stroke="#122A45" stroke-width="1"/><path d="M139.39999999999998 138 v5" stroke="#122A45" stroke-width="1"/><path d="M157.6 138 v5" stroke="#122A45" stroke-width="1"/><path d="M175.79999999999998 138 v5" stroke="#122A45" stroke-width="1"/><path d="M194.0 138 v9" stroke="#122A45" stroke-width="1"/><text x="194.0" y="162" font-size="12" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="600" fill="#122A45">10</text><path d="M212.2 138 v5" stroke="#122A45" stroke-width="1"/><path d="M230.39999999999998 138 v5" stroke="#122A45" stroke-width="1"/></svg></div>
+<div class="fig" style="left:624pt; top:222pt; width:160pt; height:61pt"><svg viewBox="0 0 120 46.0" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<linearGradient id="c6ab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f62b4"/><stop offset=".45" stop-color="#234d95"/><stop offset="1" stop-color="#0c1933"/></linearGradient>
+<linearGradient id="c6al" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc9ac"/><stop offset="1" stop-color="#ebe6cf"/></linearGradient>
+<linearGradient id="c6ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe0fa" stop-opacity=".42"/><stop offset="1" stop-color="#cfe0fa" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="0" width="120" height="46.0" rx="7" fill="url(#c6ab)"/>
+<rect x="1.6" y="1.6" width="116.8" height="42.8" rx="5.8" fill="none" stroke="#d9a55a" stroke-width=".7"/>
+<rect x="6" y="6" width="108" height="34.0" rx="3" fill="url(#c6al)" stroke="#07101f" stroke-width="1"/>
+<path d="M6 6 H52 L30 40.0 H6 Z" fill="url(#c6ag)"/>
+<text x="110" y="19" font-size="8.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" fill="#18202e" text-anchor="end">√(32)</text>
+<text x="110" y="35.0" font-size="12.5" font-weight="700" font-family="DejaVu Sans Mono, Liberation Mono, monospace" fill="#18202e" text-anchor="end">5.656854249</text></svg></div>
+<div class="fig" style="left:624pt; top:290pt; width:160pt; height:61pt"><svg viewBox="0 0 120 46.0" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<linearGradient id="c6bb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f62b4"/><stop offset=".45" stop-color="#234d95"/><stop offset="1" stop-color="#0c1933"/></linearGradient>
+<linearGradient id="c6bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc9ac"/><stop offset="1" stop-color="#ebe6cf"/></linearGradient>
+<linearGradient id="c6bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe0fa" stop-opacity=".42"/><stop offset="1" stop-color="#cfe0fa" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="0" width="120" height="46.0" rx="7" fill="url(#c6bb)"/>
+<rect x="1.6" y="1.6" width="116.8" height="42.8" rx="5.8" fill="none" stroke="#d9a55a" stroke-width=".7"/>
+<rect x="6" y="6" width="108" height="34.0" rx="3" fill="url(#c6bl)" stroke="#07101f" stroke-width="1"/>
+<path d="M6 6 H52 L30 40.0 H6 Z" fill="url(#c6bg)"/>
+<text x="110" y="19" font-size="8.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" fill="#18202e" text-anchor="end">√(57)</text>
+<text x="110" y="35.0" font-size="12.5" font-weight="700" font-family="DejaVu Sans Mono, Liberation Mono, monospace" fill="#18202e" text-anchor="end">7.549834435</text></svg></div>
+<div class="blk" style="left:36pt; top:366pt; width:340pt"><div class="sh nr" style="font-size:19pt; margin:0">7 Find the missing length</div></div>
+<div class="tbox q" style="left:36pt; top:396pt; width:340pt"><p>In this triangle, c = <span class="mt">√</span><i class="rb">(5<span class="mr">²</span> + 12<span class="mr">²</span>)</i>. Find c in its simplest form.</p></div>
+<div class="fig" style="left:46pt; top:442pt; width:330pt; height:150pt"><svg viewBox="0 0 330 150" width="100%" height="100%" aria-hidden="true"><defs>
+<linearGradient id="mb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f0e2"/><stop offset="1" stop-color="#e2d8c0"/></linearGradient>
+<linearGradient id="bi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset="1" stop-color="#b3722f"/></linearGradient></defs>
+<path d="M56 130 V40 L272 130 Z" fill="url(#mb)" stroke="#b3722f" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M57.2 128.8 V41.8 L268 128.8 Z" fill="none" stroke="#fff6dc" stroke-opacity=".7" stroke-width=".6"/>
+<rect x="56" y="118" width="12" height="12" fill="url(#bi)" stroke="#6e4318" stroke-width=".7"/>
+<g font-family="Source Serif 4, serif" font-size="17" fill="#122A45">
+<text x="40" y="90" text-anchor="end" font-weight="600">5</text>
+<text x="164" y="143" text-anchor="middle" font-weight="600">12</text>
+<text x="176" y="76" font-style="italic" font-weight="600">c</text></g></svg></div>
+<div class="blk" style="left:36pt; top:597pt; width:340pt"><p class="figcap" style="margin:0">The triangle for Question 7</p></div>
+<div class="tbox fold" style="left:400pt; top:366pt; width:432pt"><div class="sh nr">Check your method</div>
+<p>The bar of √ covers the whole sum 5<span class="mr">²</span> + 12<span class="mr">²</span>. Work out that sum before taking its root:</p>
+<p class="eq" style="font-size:18pt; line-height:28pt; margin:0 0 4pt"><b data-math="c = √(5² + 12²) = √(25 + 144) = √169 = 13" data-math-vars="c=13" class="w">c = <span class="mt">√</span><i class="rb">(5<span class="mr">²</span> + 12<span class="mr">²</span>)</i> = <span class="mt">√</span><i class="rb">(25 + 144)</i> = <span class="mt">√</span><i class="rb">169</i> = <span class="mt">13</span></b></p>
+<p style="margin:0">So <b data-math="c = 13" data-math-vars="c=13">c = <span class="mt">13</span></b>. Check: <b data-math="13² = 169" class="" >13<span class="mr">²</span> = 169</b> and <b data-math="5² + 12² = 169" class="" >5<span class="mr">²</span> + 12<span class="mr">²</span> = 169</b>. The sloping side is longer than both 5 and 12, as the triangle suggests.</p></div>
+<div class="fig" style="left:690pt; top:548pt; width:70pt; height:70pt"><svg viewBox="0 0 70 70" width="100%" height="100%" aria-hidden="true"><defs><linearGradient id="sb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".5" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+<radialGradient id="sm" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient></defs>
+<circle cx="35" cy="35" r="33" fill="url(#sb)" stroke="#4a2a0c" stroke-width=".8"/><circle cx="35" cy="35" r="27" fill="#12275a" stroke="#f3d58f" stroke-width=".8"/>
+<circle cx="35" cy="33" r="15" fill="url(#sm)"/><circle cx="41" cy="29" r="13" fill="#12275a"/>
+<path d="M44 44 L45.6 49 L50.6 50.6 L45.6 52.2 L44 57.2 L42.4 52.2 L37.4 50.6 L42.4 49 Z" fill="#e8c06a"/></svg></div>
+<div class="pagemark" style="--pm-bg:#0a1428; --pm-ink:#f3d58f; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 70</span></div>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
