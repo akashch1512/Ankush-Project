@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P065</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger .tbox p { margin: 0 0 6pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .tbox p:last-child { margin-bottom: 0; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 4pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 19pt; line-height: 23pt; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger .eq { font-family: "Source Sans 3", sans-serif; font-size: 21pt; line-height: 27pt; font-weight: 600; color: #1d2433; white-space: nowrap; margin: 0; }
+  .ledger .eq.m { font-size: 19pt; line-height: 24pt; }
+  .ledger .eq .op { font-weight: 400; }
+  .ledger .cap { font-family: "Source Serif 4", serif; font-size: 14pt; line-height: 18pt; color: #1d2433; text-align: center; margin: 0; }
+
+  .col { position: absolute; left: 186pt; top: 24pt; width: 654pt; display: flex; flex-direction: column; gap: 20pt; }
+  .col .tbox { position: static; }
+  .ledger .bc { font-family: "Source Serif 4", serif; font-weight: 400; font-size: 14pt; color: #1d2433; }
+  .ledger .lbl { font-family: "Source Serif 4", serif; font-weight: 400; font-size: 14pt; }
+  .rg { display: grid; grid-template-columns: auto auto; column-gap: 40pt; row-gap: 1pt; margin: 3pt 0 7pt; justify-content: start; }
+  .row3 { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+  .row3 .tbox { position: static; }
+</style>
+</head>
+<body>
+<div class="page ledger" id="page" data-chapter="CH01" data-page="P065">
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+<defs>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1933"/><stop offset=".5" stop-color="#1b3d7c"/><stop offset="1" stop-color="#234d95"/></linearGradient>
+  <linearGradient id="wallV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c1933"/><stop offset=".6" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+  <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+  <radialGradient id="glowT" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e0734a" stop-opacity=".75"/><stop offset="1" stop-color="#e0734a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowR" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3fb8ad" stop-opacity=".75"/><stop offset="1" stop-color="#3fb8ad" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".7"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+  <linearGradient id="calcBody" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26406e"/><stop offset=".5" stop-color="#16294d"/><stop offset="1" stop-color="#0c1933"/></linearGradient>
+  <linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6efdc"/><stop offset="1" stop-color="#c3d6c4"/></linearGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+</defs>
+  <rect x="12" y="12" width="162" height="624" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+  <rect x="16" y="16" width="152" height="616" fill="url(#wallV)"/>
+  <g stroke="#0a1730" stroke-width=".5" stroke-opacity=".8"><path d="M16 76H168 M16 136H168 M16 196H168 M16 256H168 M16 316H168 M16 376H168 M16 436H168 M16 496H168 M16 556H168 M16 616H168"/></g>
+  <path d="M22 16 V632 M162 16 V632" stroke="#c9a24a" stroke-width=".6" stroke-opacity=".85"/>
+  <!-- brass rail along the band's right edge -->
+  <rect x="168" y="16" width="3" height="616" fill="url(#brass)"/>
+  <path d="M171.4 16 V632" stroke="#5a3510" stroke-width=".4"/>
+  <rect x="165" y="60" width="9" height="6" rx="1.5" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <rect x="165" y="330" width="9" height="6" rx="1.5" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <rect x="165" y="590" width="9" height="6" rx="1.5" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <!-- entry accent: gold crescent medallion -->
+  <circle cx="92" cy="40" r="17" fill="#0c1933" stroke="#c9a24a" stroke-width="1.1"/>
+  <circle cx="92" cy="40" r="14.2" fill="none" stroke="#c9a24a" stroke-width=".5"/>
+  <path d="M96.2 29 A11.4 11.4 0 1 0 96.2 51 A8.8 8.8 0 1 1 96.2 29Z" fill="url(#moonG)"/>
+  <path d="M100.4 33 l1 3 3 1 -3 1 -1 3 -1 -3 -3 -1 3 -1Z" fill="#fbe7b4"/>
+  <!-- the alcove's left wall lamp, ON -->
+  <circle cx="92" cy="560" r="46" fill="url(#glowG)"/>
+  <path d="M92 520 V536" stroke="#b3722f" stroke-width="1.4"/>
+  <path d="M70 548 C70 540 80 536 92 536 C104 536 114 540 114 548 C114 556 108 566 92 566 C76 566 70 556 70 548Z" fill="#7a4a18" stroke="#e0b25e" stroke-width=".8"/>
+  <path d="M78 549 C78 543 84 541 92 541 C100 541 106 543 106 549 C106 556 100 561 92 561 C84 561 78 556 78 549Z" fill="#ffe7a8"/>
+  <ellipse cx="92" cy="548" rx="9" ry="6" fill="#fff6d0"/>
+  <path d="M84 566 H100 L97 574 H87Z" fill="url(#brass)" stroke="#6e4318" stroke-width=".5"/>
+</svg>
+<svg class="blk" style="left:16pt; top:66pt; width:152pt; height:200pt" viewBox="0 0 152 200" aria-hidden="true" font-family="Source Sans 3, sans-serif">
+  <rect x="20" y="34" width="110" height="110" rx="6" fill="url(#glowG)" opacity=".45"/>
+  <rect x="28.5" y="42.5" width="93" height="93" rx="1.5" fill="#c9a24a"/>
+<rect x="30.60" y="44.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M30.60 61.40 V44.60 H47.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M47.40 44.60 V61.40 H30.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="48.60" y="44.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M48.60 61.40 V44.60 H65.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M65.40 44.60 V61.40 H48.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="66.60" y="44.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M66.60 61.40 V44.60 H83.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M83.40 44.60 V61.40 H66.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="84.60" y="44.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M84.60 61.40 V44.60 H101.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M101.40 44.60 V61.40 H84.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="102.60" y="44.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M102.60 61.40 V44.60 H119.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M119.40 44.60 V61.40 H102.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="30.60" y="62.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M30.60 79.40 V62.60 H47.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M47.40 62.60 V79.40 H30.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="48.60" y="62.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M48.60 79.40 V62.60 H65.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M65.40 62.60 V79.40 H48.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="66.60" y="62.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M66.60 79.40 V62.60 H83.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M83.40 62.60 V79.40 H66.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="84.60" y="62.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M84.60 79.40 V62.60 H101.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M101.40 62.60 V79.40 H84.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="102.60" y="62.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M102.60 79.40 V62.60 H119.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M119.40 62.60 V79.40 H102.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="30.60" y="80.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M30.60 97.40 V80.60 H47.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M47.40 80.60 V97.40 H30.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="48.60" y="80.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M48.60 97.40 V80.60 H65.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M65.40 80.60 V97.40 H48.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="66.60" y="80.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M66.60 97.40 V80.60 H83.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M83.40 80.60 V97.40 H66.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="84.60" y="80.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M84.60 97.40 V80.60 H101.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M101.40 80.60 V97.40 H84.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="102.60" y="80.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M102.60 97.40 V80.60 H119.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M119.40 80.60 V97.40 H102.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="30.60" y="98.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M30.60 115.40 V98.60 H47.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M47.40 98.60 V115.40 H30.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="48.60" y="98.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M48.60 115.40 V98.60 H65.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M65.40 98.60 V115.40 H48.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="66.60" y="98.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M66.60 115.40 V98.60 H83.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M83.40 98.60 V115.40 H66.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="84.60" y="98.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M84.60 115.40 V98.60 H101.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M101.40 98.60 V115.40 H84.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="102.60" y="98.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M102.60 115.40 V98.60 H119.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M119.40 98.60 V115.40 H102.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="30.60" y="116.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M30.60 133.40 V116.60 H47.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M47.40 116.60 V133.40 H30.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="48.60" y="116.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M48.60 133.40 V116.60 H65.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M65.40 116.60 V133.40 H48.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="66.60" y="116.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M66.60 133.40 V116.60 H83.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M83.40 116.60 V133.40 H66.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="84.60" y="116.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M84.60 133.40 V116.60 H101.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M101.40 116.60 V133.40 H84.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<rect x="102.60" y="116.60" width="16.80" height="16.80" fill="#3a73cf"/>
+<path d="M102.60 133.40 V116.60 H119.40" fill="none" stroke="#7fa6e6" stroke-opacity=".55" stroke-width=".7"/>
+<path d="M119.40 116.60 V133.40 H102.60" fill="none" stroke="#0c1933" stroke-opacity=".45" stroke-width=".7"/>
+<circle cx="89.0" cy="67.4" r="6.1" fill="#fff3cf" fill-opacity=".30"/>
+<path d="M91.2 64.0 A4 4 0 1 0 91.2 70.8 A3 3 0 1 1 91.2 64.0Z" fill="#fff3cf" fill-opacity=".85"/>
+  <g stroke="#f7c684" stroke-width=".9" fill="none"><path d="M129 44 H135 M129 134 H135 M132 44 V134"/></g>
+  <text transform="translate(147 89) rotate(-90)" text-anchor="middle" font-weight="700" font-size="13" fill="#f7e3b4">5 cm</text>
+  <text x="75" y="160" text-anchor="middle" font-weight="700" font-size="17" fill="#f7c684">25 cm²</text>
+</svg>
+<svg class="blk" style="left:28pt; top:296pt; width:128pt; height:213pt" viewBox="0 0 150 250" aria-hidden="true">
+<rect x="2" y="4" width="146" height="244" rx="13" fill="#050b18" fill-opacity=".35"/>
+<rect x="1" y="1" width="148" height="244" rx="13" fill="url(#calcBody)" stroke="#b3722f" stroke-width="2"/>
+<rect x="4.5" y="4.5" width="141" height="237" rx="10" fill="none" stroke="#f3d58f" stroke-opacity=".35" stroke-width=".8"/>
+<rect x="12" y="13" width="126" height="58" rx="5" fill="#0a1226" stroke="#b3722f" stroke-width="1"/>
+<rect x="14" y="15" width="122" height="54" rx="3.5" fill="url(#lcd)"/>
+<text x="20" y="36" font-family="Source Sans 3, sans-serif" font-weight="600" font-size="16" fill="#1d2b2a">√</text><text x="33" y="36" font-family="Source Sans 3, sans-serif" font-weight="600" font-size="16" fill="#1d2b2a">121</text><path d="M31 21.5 H59" stroke="#1d2b2a" stroke-width="1.1"/>
+<text x="130" y="62" text-anchor="end" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="27" fill="#16222a">11</text>
+<path d="M16 17 H100 L92 27 H16Z" fill="#ffffff" fill-opacity=".14"/>
+<rect x="12" y="83.6" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="12" y="82.0" width="27" height="22" rx="4" fill="#2f4a7a" stroke="#0c1933" stroke-width="0.7"/>
+<path d="M15 84.2 H36" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="25.5" y="97.32" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#f2ead6">x²</text>
+<circle cx="58.5" cy="93.0" r="25.65" fill="url(#glowR)"/>
+<rect x="45" y="83.6" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="45" y="82.0" width="27" height="22" rx="4" fill="#1F6F6B" stroke="#9fe0d8" stroke-width="1.6"/>
+<path d="M48 84.2 H69" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="58.5" y="97.32" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#f2ead6">√</text>
+<circle cx="70" cy="85.0" r="5.6" fill="#f7c684" stroke="#6e4318" stroke-width=".6"/><text x="70" y="88.0" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="8.5" fill="#3a1f08">1</text>
+<rect x="78" y="83.6" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="78" y="82.0" width="27" height="22" rx="4" fill="#2f4a7a" stroke="#0c1933" stroke-width="0.7"/>
+<path d="M81 84.2 H102" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="91.5" y="97.32" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#f2ead6">(</text>
+<rect x="111" y="83.6" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="111" y="82.0" width="27" height="22" rx="4" fill="#2f4a7a" stroke="#0c1933" stroke-width="0.7"/>
+<path d="M114 84.2 H135" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="124.5" y="97.32" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#f2ead6">)</text>
+<rect x="12" y="112.0" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="12" y="110.4" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M15 112.60000000000001 H36" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="25.5" y="125.72" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">7</text>
+<rect x="45" y="112.0" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="45" y="110.4" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M48 112.60000000000001 H69" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="58.5" y="125.72" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">8</text>
+<rect x="78" y="112.0" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="78" y="110.4" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M81 112.60000000000001 H102" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="91.5" y="125.72" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">9</text>
+<rect x="111" y="112.0" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="111" y="110.4" width="27" height="22" rx="4" fill="#b3722f" stroke="#6e4318" stroke-width="0.7"/>
+<path d="M114 112.60000000000001 H135" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="124.5" y="125.72" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#fbf1d8">÷</text>
+<rect x="12" y="140.4" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="12" y="138.8" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M15 141.0 H36" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="25.5" y="154.12" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">4</text>
+<rect x="45" y="140.4" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="45" y="138.8" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M48 141.0 H69" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="58.5" y="154.12" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">5</text>
+<rect x="78" y="140.4" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="78" y="138.8" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M81 141.0 H102" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="91.5" y="154.12" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">6</text>
+<rect x="111" y="140.4" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="111" y="138.8" width="27" height="22" rx="4" fill="#b3722f" stroke="#6e4318" stroke-width="0.7"/>
+<path d="M114 141.0 H135" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="124.5" y="154.12" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#fbf1d8">×</text>
+<circle cx="25.5" cy="178.2" r="25.65" fill="url(#glowG)"/>
+<rect x="12" y="168.79999999999998" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="12" y="167.2" width="27" height="22" rx="4" fill="#ece5d3" stroke="#c98f45" stroke-width="1.6"/>
+<path d="M15 169.39999999999998 H36" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="25.5" y="182.51999999999998" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">1</text>
+<circle cx="37" cy="170.2" r="5.6" fill="#f7c684" stroke="#6e4318" stroke-width=".6"/><text x="37" y="173.2" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="8.5" fill="#3a1f08">2</text>
+<circle cx="15" cy="186.2" r="5.6" fill="#f7c684" stroke="#6e4318" stroke-width=".6"/><text x="15" y="189.2" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="8.5" fill="#3a1f08">4</text>
+<circle cx="58.5" cy="178.2" r="25.65" fill="url(#glowG)"/>
+<rect x="45" y="168.79999999999998" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="45" y="167.2" width="27" height="22" rx="4" fill="#ece5d3" stroke="#c98f45" stroke-width="1.6"/>
+<path d="M48 169.39999999999998 H69" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="58.5" y="182.51999999999998" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">2</text>
+<circle cx="70" cy="170.2" r="5.6" fill="#f7c684" stroke="#6e4318" stroke-width=".6"/><text x="70" y="173.2" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="8.5" fill="#3a1f08">3</text>
+<rect x="78" y="168.79999999999998" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="78" y="167.2" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M81 169.39999999999998 H102" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="91.5" y="182.51999999999998" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">3</text>
+<rect x="111" y="168.79999999999998" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="111" y="167.2" width="27" height="22" rx="4" fill="#b3722f" stroke="#6e4318" stroke-width="0.7"/>
+<path d="M114 169.39999999999998 H135" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="124.5" y="182.51999999999998" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#fbf1d8">−</text>
+<rect x="12" y="197.2" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="12" y="195.6" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M15 197.79999999999998 H36" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="25.5" y="210.92" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">0</text>
+<rect x="45" y="197.2" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="45" y="195.6" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M48 197.79999999999998 H69" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="58.5" y="210.92" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">.</text>
+<rect x="78" y="197.2" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="78" y="195.6" width="27" height="22" rx="4" fill="#ece5d3" stroke="#a89c80" stroke-width="0.7"/>
+<path d="M81 197.79999999999998 H102" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="91.5" y="210.92" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#1d2433">=</text>
+<rect x="111" y="197.2" width="27" height="22" rx="4" fill="#050b18" fill-opacity=".55"/>
+<rect x="111" y="195.6" width="27" height="22" rx="4" fill="#b3722f" stroke="#6e4318" stroke-width="0.7"/>
+<path d="M114 197.79999999999998 H135" stroke="#ffffff" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/>
+<text x="124.5" y="210.92" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="12" fill="#fbf1d8">+</text>
+</svg>
+
+<div class="col">
+  <div class="tbox">
+    <div class="sh big">Finding the side from the square</div>
+    <p>Now reverse the question. If a square has 25 little tiles in all, how many go along one side? We want a number that multiplies by itself to give 25. Since <b style="font-weight:inherit" data-math="5 × 5 = 25">5 × 5 = 25</b>, the side has 5 tiles.</p>
+    <p>That reverse operation is a square root. The symbol <span class="mt">√</span> means “square root”.</p>
+    <div class="rg">
+      <div class="eq m"><b style="font-weight:inherit" data-math="√25 = 5"><span class="mt">√</span>25 <span class="op">=</span> 5</b> <span class="bc">because</span> <b style="font-weight:inherit" data-math="5² = 25">5<span class="mr">²</span> <span class="op">=</span> 25</b></div><div class="eq m"><b style="font-weight:inherit" data-math="√4 = 2"><span class="mt">√</span>4 <span class="op">=</span> 2</b> <span class="bc">because</span> <b style="font-weight:inherit" data-math="2² = 4">2<span class="mr">²</span> <span class="op">=</span> 4</b></div><div class="eq m"><b style="font-weight:inherit" data-math="√100 = 10"><span class="mt">√</span>100 <span class="op">=</span> 10</b> <span class="bc">because</span> <b style="font-weight:inherit" data-math="10² = 100">10<span class="mr">²</span> <span class="op">=</span> 100</b></div><div class="eq m"><b style="font-weight:inherit" data-math="√169 = 13"><span class="mt">√</span>169 <span class="op">=</span> 13</b> <span class="bc">because</span> <b style="font-weight:inherit" data-math="13² = 169">13<span class="mr">²</span> <span class="op">=</span> 169</b></div>
+    </div>
+    <p>For a square of area 25 cm<span class="mr">²</span>, the side length is <b style="font-weight:inherit" data-math="√25 = 5"><span class="mt">√</span>25 = 5</b> cm. Notice how the answer returns to a length in centimetres.</p>
+    <p>There is one sign detail to watch. Both 2 × 2 and (−2) × (−2) equal 4, but <span class="mt">√</span>4 asks for the positive answer, 2. The <span class="mt">√</span> symbol gives the root that is positive or zero; it does not give −2 here.</p>
+    <p>On a calculator: find the <span class="mt">√</span> key and enter the number under the root. For <span class="mt">√</span>121, the display should give 11. Check it by squaring: <b style="font-weight:inherit" data-math="11 × 11 = 121">11 × 11 = 121</b>.</p>
+  </div>
+  <div class="tbox">
+    <div class="sh">Example 13</div>
+    <p>Evaluate (a) 5<span class="mr">²</span> + 7<span class="mr">²</span> and (b) 9<span class="mr">²</span> − 35.</p>
+    <div style="display:grid; grid-template-columns:230pt 1fr; column-gap:18pt; align-items:start">
+      <div><div class="sh" style="margin-top:2pt">Let’s work it through</div><p>Calculate each square before adding or subtracting.</p></div>
+      <div style="padding-top:2pt">
+        <div class="eq m"><span class="lbl">(a)</span> <b style="font-weight:inherit" data-math="5² + 7² = 5 × 5 + 7 × 7 = 25 + 49 = 74">5<span class="mr">²</span> <span class="op">+</span> 7<span class="mr">²</span> <span class="op">=</span> 5 <span class="op">×</span> 5 <span class="op">+</span> 7 <span class="op">×</span> 7 <span class="op">=</span> 25 <span class="op">+</span> 49 <span class="op">=</span> 74</b></div>
+        <div class="eq m"><span class="lbl">(b)</span> <b style="font-weight:inherit" data-math="9² − 35 = 9 × 9 − 35 = 81 − 35 = 46">9<span class="mr">²</span> <span class="op">−</span> 35 <span class="op">=</span> 9 <span class="op">×</span> 9 <span class="op">−</span> 35 <span class="op">=</span> 81 <span class="op">−</span> 35 <span class="op">=</span> 46</b></div>
+      </div>
+    </div>
+    <p style="margin-top:4pt">In (a), 5<span class="mr">²</span> + 7<span class="mr">²</span> means two separate squares. Adding 5 + 7 first would change the calculation.</p>
+  </div>
+  <div class="row3">
+    <div class="tbox">
+      <div class="sh">Now you try</div>
+      <p>Evaluate (a) 4<span class="mr">²</span> + 6<span class="mr">²</span> and (b) 8<span class="mr">²</span> − 55.</p>
+    </div>
+    <div class="tbox" style="--tb-bg:#efe6d2">
+      <div class="sh">Check your method</div>
+      <div class="eq m"><span class="lbl">(a)</span> <b style="font-weight:inherit" data-math="4² + 6² = 16 + 36 = 52">4<span class="mr">²</span> <span class="op">+</span> 6<span class="mr">²</span> <span class="op">=</span> 16 <span class="op">+</span> 36 <span class="op">=</span> 52</b></div>
+      <div class="eq m"><span class="lbl">(b)</span> <b style="font-weight:inherit" data-math="8² − 55 = 64 − 55 = 9">8<span class="mr">²</span> <span class="op">−</span> 55 <span class="op">=</span> 64 <span class="op">−</span> 55 <span class="op">=</span> 9</b></div>
+    </div>
+  </div>
+</div>
+
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 65</span></div>
+</div>
+<script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>

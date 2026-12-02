@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P063</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  .page.act { overflow:hidden; background:linear-gradient(180deg,#12172c 0%,#0c101f 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #b3722f; box-sizing:border-box; background:#0a1126; box-shadow:0 2pt 8pt rgba(0,0,0,.6); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { inset:0; width:100%; height:100%; object-fit:cover; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; }
+  .act .fleck { position:absolute; border-radius:50%; background:radial-gradient(circle,rgba(220,235,255,.95) 0,rgba(190,215,255,.55) 40%,rgba(190,215,255,0) 72%); pointer-events:none; }
+  .act .bubble { z-index:5; }
+
+</style>
+</head>
+<body>
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P063">
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true"><defs>
+  <pattern id="quilt" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 H8 M0 0 V8" stroke="#5f7fc4" stroke-width=".4" stroke-opacity=".5" fill="none"/></pattern>
+  <linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".5" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient></defs>
+  <!-- padded tray rim: velvet with diamond quilting, at the page edge only -->
+  <path d="M0 0 H864 V648 H826 V634 H850 V14 H14 V634 H552 V648 H0Z" fill="#1b2a55"/>
+  <path d="M0 0 H864 V648 H826 V634 H850 V14 H14 V634 H552 V648 H0Z" fill="url(#quilt)"/>
+  <path d="M14 14 H850 V634 H826 M552 634 H14 V14" fill="none" stroke="#b3722f" stroke-width=".7"/>
+  <g fill="url(#br)" stroke="#6e4318" stroke-width=".4"><circle cx="7" cy="7" r="3.2"/><circle cx="857" cy="7" r="3.2"/><circle cx="7" cy="641" r="3.2"/><circle cx="857" cy="641" r="3.2"/><circle cx="432" cy="7" r="2.4"/><circle cx="7" cy="324" r="2.4"/><circle cx="857" cy="324" r="2.4"/><circle cx="276" cy="641" r="2.4"/></g>
+</svg>
+<div class="pn" style="left:24pt;top:24pt;width:476pt;height:330pt"><img class="cv" src="assets/img/P063-1.jpg" alt=""><div class="tbox" style="left:96pt;top:2pt;width:372pt">There are 81 matching square tiles altogether, counted before they were packed for travel. None is broken.</div><div class="tbox" style="left:166pt;top:53pt;width:300pt">Tez catches his reflection in a loose tile. He turns his pale shoulder away.</div></div>
+<div class="pn" style="left:508pt;top:24pt;width:332pt;height:330pt"><img class="cv" src="assets/img/P063-2.jpg" alt=""><div class="tbox" style="left:88pt;top:3pt;width:236pt">Ahana sees Tez turn away. She lays the tile flat and stays beside him while Navya studies the frame.</div></div>
+<div class="pn" style="left:24pt;top:362pt;width:360pt;height:258pt"><img class="cv" src="assets/img/P063-3.jpg" alt=""><div class="bubble tail-b" style="left:88pt;top:18pt;width:190pt;--tx:55pt">We need the same number of tiles along both sides.</div></div>
+<div class="pn" style="left:392pt;top:362pt;width:212pt;height:258pt"><img class="cv" src="assets/img/P063-4.jpg" alt=""><div class="bubble tail-b" style="left:6pt;top:3pt;width:200pt;--tx:100pt">And we must use all <span style="white-space:nowrap">eighty-one.</span></div></div>
+<div class="pn" style="left:612pt;top:362pt;width:228pt;height:258pt"><img class="cv" src="assets/img/P063-5.jpg" alt=""><div class="bubble tail-b" style="left:60pt;top:10pt;width:160pt;--tx:14pt">How can we find the number along one side from the total?</div></div>
+<div style="position:absolute;left:60pt;top:347pt;width:340pt;height:22pt;background:radial-gradient(ellipse at 50% 50%,rgba(247,198,132,.6) 0,rgba(247,198,132,.2) 40%,rgba(247,198,132,0) 72%);mix-blend-mode:screen;z-index:3;pointer-events:none"></div>
+<div class="pagemark" style="--pm-bg:#1b2a55"><span class="pm-label">CH 01 · NUMBERS · PG 63</span></div>
+</div>
+<script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>

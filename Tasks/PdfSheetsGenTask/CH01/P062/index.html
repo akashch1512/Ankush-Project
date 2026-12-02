@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P062</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  .page.act { overflow:hidden; background:linear-gradient(180deg,#17326b 0%,#0c1933 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #b3722f; box-sizing:border-box; background:#0a1126; box-shadow:0 2pt 8pt rgba(0,0,0,.6); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { inset:0; width:100%; height:100%; object-fit:cover; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; }
+  .act .fleck { position:absolute; border-radius:50%; background:radial-gradient(circle,rgba(220,235,255,.95) 0,rgba(190,215,255,.55) 40%,rgba(190,215,255,0) 72%); pointer-events:none; }
+  .act .bubble { z-index:5; }
+
+</style>
+</head>
+<body>
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P062">
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true">
+  <path d="M552 634 H14 V14 H850 V634 H826" fill="none" stroke="#b3722f" stroke-width=".8" stroke-linejoin="miter"/>
+  <path d="M552 631.6 H16.4 V16.4 H847.6 V631.6 H826" fill="none" stroke="#f3d58f" stroke-width=".3" opacity=".6"/>
+  <circle cx="14" cy="14" r="2.2" fill="#d7a256"/><circle cx="850" cy="14" r="2.2" fill="#d7a256"/><circle cx="14" cy="634" r="2.2" fill="#d7a256"/><circle cx="850" cy="634" r="2.2" fill="#d7a256"/>
+</svg>
+<div class="pn" style="left:24pt;top:24pt;width:528pt;height:330pt"><img class="cv" src="assets/img/P062-1.jpg" alt=""><div class="tbox" style="left:6pt;top:5pt;width:516pt">As the work lamps brighten, broken patches of moonlight appear on the opposite wall. They come from a shallow square mirror frame near the floor. Its tiles have been piled crookedly instead of fitted flat.</div></div>
+<div class="pn" style="left:560pt;top:24pt;width:280pt;height:330pt"><img class="cv" src="assets/img/P062-2.jpg" alt=""><div class="bubble tail-b" style="left:108pt;top:8pt;white-space:nowrap;--tx:80pt">Look at these tiles.</div></div>
+<div class="pn" style="left:24pt;top:362pt;width:404pt;height:258pt"><img class="cv" src="assets/img/P062-3.jpg" alt=""><div class="bubble tail-l" style="left:140pt;top:4pt;width:256pt;--ty:62pt">That mirror sends moonlight into the far arches. At the moment, every tile points somewhere different.</div></div>
+<div class="pn" style="left:436pt;top:362pt;width:404pt;height:258pt"><img class="cv" src="assets/img/P062-4.jpg" alt=""><div class="tbox" style="left:100pt;top:5pt;width:296pt">The helper secures the frame and packs eighty tiles in the padded crate. One rests on the tray.</div></div>
+<i class="fleck" style="left:540pt;top:40pt;width:7pt;height:7pt"></i><i class="fleck" style="left:553pt;top:62pt;width:4pt;height:4pt"></i><i class="fleck" style="left:547pt;top:98pt;width:9pt;height:9pt"></i><i class="fleck" style="left:558pt;top:128pt;width:5pt;height:5pt"></i><i class="fleck" style="left:536pt;top:150pt;width:4pt;height:4pt"></i><i class="fleck" style="left:562pt;top:210pt;width:6pt;height:6pt"></i><i class="fleck" style="left:549pt;top:236pt;width:3.5pt;height:3.5pt"></i><i class="fleck" style="left:556pt;top:290pt;width:5pt;height:5pt"></i><i class="fleck" style="left:566pt;top:30pt;width:4pt;height:4pt"></i><i class="fleck" style="left:544pt;top:330pt;width:3.5pt;height:3.5pt"></i><i class="fleck" style="left:570pt;top:176pt;width:3pt;height:3pt"></i>
+<div class="pagemark" style="--pm-bg:#0c1933"><span class="pm-label">CH 01 · NUMBERS · PG 62</span></div>
+</div>
+<script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>

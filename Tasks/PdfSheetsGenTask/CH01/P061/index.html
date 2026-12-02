@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P061</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  .page.act { overflow:hidden; background:linear-gradient(180deg,#13224a 0%,#0a1126 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #b3722f; box-sizing:border-box; background:#0a1126; box-shadow:0 2pt 8pt rgba(0,0,0,.6); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { inset:0; width:100%; height:100%; object-fit:cover; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; }
+</style>
+</head>
+<body>
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P061">
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true"><defs>
+  <linearGradient id="rl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dca0"/><stop offset=".4" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+  <linearGradient id="mb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4eee0"/><stop offset="1" stop-color="#cfc6b0"/></linearGradient></defs>
+  <!-- brass rack rail in the gutter between the rows, ending in a bench-upright cap -->
+  <rect x="24" y="356" width="528" height="4" rx="2" fill="url(#rl)"/>
+  <path d="M30 357 H546" stroke="#fff0c4" stroke-width=".5" opacity=".6"/>
+  <rect x="546" y="351" width="12" height="14" rx="2" fill="#d6a64e" stroke="#6e4318" stroke-width=".6"/><rect x="549" y="354" width="6" height="8" rx="1" fill="#6e4318"/><circle cx="552" cy="358" r="1.4" fill="#fff0c4"/>
+  <!-- cream marble bench edge under the bottom row -->
+  <rect x="24" y="621" width="528" height="5" rx="1" fill="url(#mb)" stroke="#b3722f" stroke-width=".5"/>
+  <path d="M120 621 V626 M260 621 V626 M400 621 V626" stroke="#b3722f" stroke-width=".4" opacity=".6"/>
+</svg>
+
+<div class="pn" style="left:24pt;top:24pt;width:816pt;height:330pt"><img class="cv" src="assets/img/P061-1.jpg" alt=""><div class="tbox" style="left:6pt;top:6pt;width:212pt">The crews take the corrected supplies away.</div></div>
+
+<div class="pn" style="left:24pt;top:362pt;width:540pt;height:258pt"><img class="cv" src="assets/img/P061-2.jpg" alt=""><div class="tbox" style="left:6pt;top:6pt;width:250pt">Soon the lantern supports are secure, and SUPPLIES comes on.</div></div>
+
+<div class="pn" style="left:572pt;top:362pt;width:268pt;height:258pt"><img src="assets/img/P028-4.jpg" alt="" style="left:-72pt;top:-36pt;width:402pt;height:402pt">
+  <!-- RHYTHM and SUPPLIES come on, matching LIFT's white -->
+  <div style="position:absolute;left:76pt;top:67pt;width:60pt;height:60pt;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.95) 0,rgba(214,232,255,.6) 22%,rgba(160,200,255,.2) 45%,rgba(160,200,255,0) 70%);mix-blend-mode:screen"></div>
+  <div style="position:absolute;left:76pt;top:96.5pt;width:60pt;height:60pt;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.95) 0,rgba(214,232,255,.6) 22%,rgba(160,200,255,.2) 45%,rgba(160,200,255,0) 70%);mix-blend-mode:screen"></div>
+  <div style="position:absolute;left:99pt;top:90pt;width:15pt;height:15pt;border-radius:50%;background:#fff;box-shadow:0 0 7pt 2.5pt rgba(230,240,255,.85);mix-blend-mode:screen"></div>
+  <div style="position:absolute;left:99pt;top:119.5pt;width:15pt;height:15pt;border-radius:50%;background:#fff;box-shadow:0 0 7pt 2.5pt rgba(230,240,255,.85);mix-blend-mode:screen"></div>
+</div>
+
+<div class="pagemark" style="--pm-bg:#0a1126"><span class="pm-label">CH 01 · NUMBERS · PG 61</span></div>
+</div>
+<script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>
