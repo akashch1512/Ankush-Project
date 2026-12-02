@@ -55,3 +55,4 @@ First open a pr to master branch and then write strong instructions to use this 
 
 - 2026-12-01 · "From now on you can directly work on master branch" · "Start prapreing the next 10 pages" (CH01 P061–P070, scenes first).
 - 2026-12-01 · P062 lighting question → user chose "Alcove wall lamp on (Recommended)": only the alcove left wall lamp lit from P062; other fixed lamps dark.
+- 2026-12-02 · P061–P070 scenes approved: "create the full pages".
