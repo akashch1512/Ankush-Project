@@ -3109,25 +3109,25 @@
   "P071-1": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P071-2": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P071-3": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P072-1": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P072-2": {
@@ -3138,7 +3138,7 @@
   "P073-1": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P073-2": {
@@ -3154,31 +3154,31 @@
   "P073-4": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "V-VIHAAN-P076": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "V-NAVYA-P079": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "V-TARA-P086": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P082-1": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P082-2": {
@@ -3189,25 +3189,25 @@
   "P082-3": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P083-1": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P083-2": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P083-3": {
    "status": "queued",
    "attempts": [],
-   "note": "",
+   "note": "batch CH01-P071-P090 failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "prev_status": "todo"
   },
   "P083-4": {
