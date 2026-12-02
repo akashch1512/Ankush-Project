@@ -6,8 +6,8 @@
  "errors": null,
  "input_file_id": "file-7kHVCkLzB1YnT6tufj6ygQ",
  "completion_window": "24h",
- "status": "in_progress",
- "output_file_id": null,
+ "status": "cancelled",
+ "output_file_id": "file-8zJBazrz1rXBDz4P7XayPk",
  "error_file_id": null,
  "created_at": 1796240458,
  "in_progress_at": 1796240460,
@@ -16,17 +16,17 @@
  "completed_at": null,
  "failed_at": null,
  "expired_at": null,
- "cancelling_at": null,
- "cancelled_at": null,
+ "cancelling_at": 1796245932,
+ "cancelled_at": 1796245967,
  "request_counts": {
   "total": 1,
-  "completed": 0,
+  "completed": 1,
   "failed": 0
  },
  "usage": {
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "total_tokens": 0,
+  "input_tokens": 5617,
+  "output_tokens": 1402,
+  "total_tokens": 7019,
   "input_tokens_details": {
    "cached_tokens": 0
   },

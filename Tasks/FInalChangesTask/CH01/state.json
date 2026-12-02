@@ -3298,10 +3298,34 @@
    ]
   },
   "P073-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH01-P071-P090-w2 failed: {\"message\": \"Invalid size '752x848'. Requested resolution is below the current minimum pixel budget.\", \"type\": \"image_generation_user_error\", \"param\": \"size\", \"code\": \"invalid_value\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P071-P090-w3",
+     "at": "2026-12-02T21:13:16",
+     "quality": "high",
+     "size": "800x896",
+     "prompt_sha": "9ac2225d6616",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "item:P073-1"
+     ],
+     "instruction": null,
+     "usd": 0.0415
+    }
+   ],
+   "note": "minor: staff in LEFT hand; trio shown in frame (brief: off-panel); towers, lighting, reserve correct",
+   "qc": [
+    {
+     "at": "2026-12-02T21:13:30",
+     "verdict": "pass",
+     "note": "minor: staff in LEFT hand; trio shown in frame (brief: off-panel); towers, lighting, reserve correct"
+    }
+   ]
   },
   "P073-3": {
    "status": "approved",
