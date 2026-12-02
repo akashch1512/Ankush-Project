@@ -1,0 +1,23 @@
+{
+ "name": "CH01-P071-P090-w3",
+ "created": "2026-12-02T19:40:57",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P073-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "800x896",
+   "prompt_sha": "9ac2225d6616",
+   "refs": [
+    "BagroundGenTask/out/plates/S07-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "item:P073-1"
+   ],
+   "instruction": null,
+   "custom_id": "P073-2~gen~1"
+  }
+ ],
+ "bytes": 1626360
+}
