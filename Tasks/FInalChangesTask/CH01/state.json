@@ -4573,10 +4573,40 @@
    ]
   },
   "P105-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P105-2-w2",
+     "at": "2026-12-03T07:01:03",
+     "quality": "high",
+     "size": "1072x1664",
+     "prompt_sha": "08a8793b2e37",
+     "refs": [
+      "BagroundGenTask/out/plates/M02-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "item:P105-1"
+     ],
+     "instruction": null,
+     "usd": 0.0475
+    }
+   ],
+   "note": "master QC: matches P105-1 continuity; Ira on sheet, Kabir back view, wooden gate helper by service door, moon ornament bright; lane lamps on per manuscript",
+   "qc": [
+    {
+     "at": "2026-12-03T07:01:08",
+     "verdict": "pass",
+     "note": "Ira lost-profile with invitation LEFT hand, Kabir back view no face, helper small, doors shut, ornament whole and brighter, upper-left sky clear, no lettering"
+    },
+    {
+     "at": "2026-12-03T07:01:16",
+     "verdict": "pass",
+     "note": "master QC: matches P105-1 continuity; Ira on sheet, Kabir back view, wooden gate helper by service door, moon ornament bright; lane lamps on per manuscript"
+    }
+   ]
   },
   "P106-1": {
    "status": "approved",
