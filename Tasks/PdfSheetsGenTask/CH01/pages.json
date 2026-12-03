@@ -19443,7 +19443,42 @@
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, its 64 blocks glowing warm (the only lit thing in the bay besides the readiness board and Ahana's work lamp), all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark, the brass lamp above the handle OFF; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. This page is only the T06 table; the manuscript has no prose here, so print nothing else but the table (E1 and V1 are drawn, label-only). Tag 504 ÷ 8 = 63 and 678 = 8 × 84 + 6 inside their cells. Table reserve: header 36 pt + 11 rows x 40 pt = 476 pt in 594; widest cell 'No: 78 is not 00, 25, 50 or 75.' about 31 chars = 205 pt at 14 pt, so columns about 70 + 2 x 240 pt. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Production notes, panel ids and field labels never print. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. Page-mark zone x 560-820, y 624-648 clear. No companion quote: spare space goes to maths illustration (LESSONS 2026-11-26). No new images.",
    "questions": [
     "None: 504 = 7 × 72 = 8 × 63, digit sum 9 (divisible by 2, 3, 4, 6, 7, 8, 9; not 5, 10, 25, 100); 12345678: digit sum 36, ends 78 (78 = 4 × 19 + 2), 678 = 8 × 84 + 6, 12345678 = 7 × 1763668 + 2 (divisible by 2, 3, 6, 9 only). Every Yes/No and reason correct."
-   ]
+   ],
+   "art": {
+    "idea": "The verdict board: the eleven-row yes/no table is a brass-plated test board for two numbers, with a jeweller's lens sliding over the endings each test reads.",
+    "structure": "P091-1 [24,24,560,594] T06 table (header 504 | 12345678; 11 rows in manuscript order, Yes/No and reasons verbatim; Yes in teal and No in terracotta ONLY with the word). P091-2 [592,24,248,594]: E1 endings lens on top (about 250 pt), V1 pass strips below. Field cream #F7F1E3. Border: blue-wall plank band (10 pt, gold pinstripe) down the left edge, brass board-housing rail along the top with two small white indicator discs as corner studs only (top-left, top-right, never a row of five), bottom rail stops at x 552.",
+    "scene": {
+     "plate": "S07-D02 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no LIFT/RHYTHM labels",
+      "no lit lamp"
+     ],
+     "crop": "plank and brass-housing samples"
+    },
+    "panes": {
+     "table": ".tbox table, no question (answers to P090)",
+     "E1": "inline SVG on cream",
+     "V1": "inline SVG on cream, symbols only"
+    },
+    "hero": "V1: two columns of eleven small brass tags (504 left, 12345678 right) in divisor order; Yes tags filled teal with a tick, No tags outline with a cross, so the eye reads 504's long teal run against 12345678's four teal tags (2, 3, 6, 9) at once.",
+    "illustrate": "E1: both numbers as brass digit plates 504 and 12345678 with brackets under the endings each test reads (4 | 8 for 2, 5, 10; 04 | 78 for 4, 25, 100; 504 | 678 for 8), a round brass lens over the 04 with its zero kept. Labels only divisors and ending digits. V1 repeats the table, adds no numbers or words.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream, brass and blue wall; teal = yes, terracotta = no (always with the word in the table).",
+    "delights": [
+     "the E1 lens rim catches one moon glint exactly on the kept zero of 04",
+     "the table's header row is a brass plate with two tiny rivets, no countable pattern",
+     "the pass strips line up column by column so 2, 3, 6, 9 form one teal ladder across both numbers"
+    ],
+    "varies": "vs P089 (plinth stone border) and P090 (pivot bracket, staircase): plank band, board-housing rail, two-column strip hero.",
+    "continuity": "Story state (P083 on): cube complete and fastened, blocks warm only as a painted-material hint, all five indicators white, handle raised, floor cover closed, moonline UNLIT, main arches dark, every street lamp dark. Border crops are painted-material samples only: no lit lamp, no board labels, no countable cube grid or row of five near the evidence.",
+    "needs_new_art": false,
+    "new_art": [],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 91</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P092",
@@ -19557,7 +19592,40 @@
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, its 64 blocks glowing warm (the only lit thing in the bay besides the readiness board and Ahana's work lamp), all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark, the brass lamp above the handle OFF; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Q6 continues on P093 (multiples of 200 by digit sums, then 7): P092 ends with 'Their shared multiples are 200, 400, 600, ….' and a wordless page-turn cue; never show 1800 or 12600 here. The question's divisor tags stay ungrouped and in manuscript order (the grouping is the Check's C1). Tag the five 100 ÷ … divisions, 9 = 3 × 3 inline, and the two equation lines. Text reserves: question 87 chars at 780 pt = 1 line + heading = 72 pt; P092-2 prose about 330 chars at 410 pt = 6 lines + lead = 150 pt, C1 about 260 pt; P092-3 prose about 310 chars at 340 pt = 7 lines + 2 equation lines = 180 pt, B2 about 150 pt. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Production notes, panel ids and field labels never print. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. Page-mark zone x 560-820, y 624-648 clear. No companion quote: spare space goes to maths illustration (LESSONS 2026-11-26). No new images.",
    "questions": [
     "None: 100 ÷ 2 = 50, 100 ÷ 4 = 25, 100 ÷ 5 = 20, 100 ÷ 10 = 10, 100 ÷ 25 = 4; 9 = 3 × 3; 100 = 96 + 4; 200 = 8 × 25; LCM(100, 8) = 200 correct."
-   ]
+   ],
+   "art": {
+    "idea": "Eleven jobs shrink to four: the divisor tags dock under the big 100 tag like cargo under one crane, then two bars race to see whether 100 or 200 divides by 8.",
+    "structure": "P092-1 [24,24,816,118] question band (the eleven divisors, the question text). P092-2 [24,150,440,468] Check text plus the C1 cover map beside the 100 ÷ lines. P092-3 [472,150,368,468] the 9 = 3 × 3 step, the 100 and 200 lines and B2. Field cream. Border: a straight gold-edged indigo band (8 pt, no scallops, no tassels, no bunting) along the top edge cut from the canopy fringe, brass canopy post caps as two small SVG finials at the top corners; left and right edges bare; bottom rail stops at x 552.",
+    "scene": {
+     "plate": "S07-D01 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no lit lanterns"
+     ],
+     "crop": "canopy fringe and post cap samples"
+    },
+    "panes": {
+     "question": ".tbox with the eleven divisors as brass tags",
+     "check": ".tbox text with inline equations"
+    },
+    "hero": "C1: the cover map, eleven tags re-sorted: 2, 4, 5, 10, 25 hang under the large 100 tag with links 50, 25, 20, 10, 4; 3 under 9 (link 3 × 3); 6 between 9 and an even mark; the four open tags 100, 8, 9, 7 lifted into a teal-outlined row at the foot.",
+    "illustrate": "B2: two bars on one scale. 100 = twelve equal 8-segments plus a short terracotta 4 left over; 200 = twenty-five equal 8-segments, no remainder, teal end tick. Labels only 100, 200, 8 × 12, + 4, 8 × 25. No 1800 or 12600 anywhere.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream with indigo band and brass; teal for the four open jobs and the exact 200 end, terracotta for the leftover 4.",
+    "delights": [
+     "the four open tags carry a faint teal halo like four lamps switched on",
+     "the 100 tag's links are fine brass wire, each ending in a small knot",
+     "B2's 200 bar ends in a clean teal tick while the 100 bar's last piece is visibly short"
+    ],
+    "varies": "vs P090 (pivot bracket + planks) and P093 (handle + cover): a top-only indigo band with two brass finials; cover-map hero.",
+    "continuity": "Story state (P083 on): cube complete and fastened, blocks warm only as a painted-material hint, all five indicators white, handle raised, floor cover closed, moonline UNLIT, main arches dark, every street lamp dark. Border crops are painted-material samples only: no lit lamp, no board labels, no countable cube grid or row of five near the evidence.",
+    "needs_new_art": false,
+    "new_art": [],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 92</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P093",
@@ -19764,7 +19832,44 @@
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, its 64 blocks glowing warm (the only lit thing in the bay besides the readiness board and Ahana's work lamp), all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark, the brass lamp above the handle OFF; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Q11 is Navya's companion quote (src/P107.txt list); print verbatim beside her, after the completed Q6. Keep the teaching figures (T07, R1) separate from the story equipment: no cube or lantern in them. Leak check: none (question on P092; this is its working). Tag the seven remainder equations, the three 12600 divisions inline, and nothing in T07 except as digit sums. Text reserves: P093-1 lead 89 chars + close 117 chars at 780 pt = 1 line each = 72 pt + T07 2 rows x 30 pt + gaps = 170 pt; P093-2 lead 117 chars at 510 pt = 2 lines, 4 equation lines (longest 44 chars = 290 pt), 119 + 185 chars = 2 + 3 lines: about 12 lines = 234 pt + R1 beside the equations; P093-3 vignette 268 x 400 pt (1152 px / 5.56 in = 207 ppi). Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character; children about 0.75 of Tara's height. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Production notes, panel ids and field labels never print. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. Page-mark zone x 560-820, y 624-648 clear. New image: V-NAVYA-P093 only.",
    "questions": [
     "None: digit sums 2, 4, 6, 8, 1, 3, 5, 7, 9 correct, 1800 = 9 × 200 is the first multiple of 200 with digit sum 9; 7 × 257 = 1799, 7 × 514 = 3598, 7 × 771 = 5397, 7 × 1028 = 7196, 7 × 1285 = 8995, 7 × 1542 = 10794, 7 × 1800 = 12600; 8 × 1575 = 9 × 1400 = 100 × 126 = 12600; LCM(8, 9, 7, 25) = 12600 confirms the answer."
-   ]
+   ],
+   "art": {
+    "idea": "Fit 9, then fit 7: a digit-sum strip finds 1800, then a remainder ladder climbs one rung per multiple until the exact 0 at 12600. Navya, reviewing the record at the cube bay, closes the page with her one line.",
+    "structure": "P093-1 [24,24,816,186] fit-9 text and T07 digit-sum strip (nine candidates 200-1800 with their digit sums, 1800 and 9 ringed teal). P093-2 [24,218,540,400] fit-7 text, equations in paired lines and R1 ladder beside them. P093-3 [572,218,268,400] V-NAVYA-P093 vignette on the cream, rising from the page bottom edge with scenery fading irregularly into paper, white balloon over its calm top. Field cream. Border: a brass handle-bracket shape as small SVG corner ornament bottom-left, closed brass floor-cover plate sampled as a thin strip along the left edge with two tiny screws; bottom rail stops at x 552.",
+    "scene": {
+     "plate": "S07-D02 (vignette P093-3 only; border = materials sampled)",
+     "grade": "warm cube glow on Navya's cheek and record, cool moon rim; bay brass lamp above the handle OFF though the plate paints it lit",
+     "mirror": false,
+     "blank": [
+      "no board labels readable",
+      "no record writing"
+     ],
+     "crop": "as the panel"
+    },
+    "panes": {
+     "T07": "inline SVG strip on cream",
+     "text": ".tbox",
+     "aside": "white balloon (Navya) over the vignette top, tail short to her mouth, never across her face or hair"
+    },
+    "hero": "R1: the remainder ladder, seven rungs 1800 to 12600, terracotta remainder chips 1, 2, 3, 4, 5, 6 climbing and a teal 0 with an exact tick on the top rung.",
+    "illustrate": "T07: candidates 200, 400, 600, 800, 1000, 1200, 1400, 1600, 1800 with digit sums 2, 4, 6, 8, 1, 3, 5, 7, 9 (all nine, none skipped). R1 beside the paired equation lines, numbers only from the text.",
+    "cast": "Navya (new vignette V-NAVYA-P093, new Navya art): foreground waist-up to three-quarter at the physical-right cube bay, holding the cream record (blank, letter-free) in both hands and looking up thoughtfully from it. Behind her only the cube's corner, out of focus and cropped so no block grid can be counted, and the white five-light board edge. She enters from the page's lower edge, a calm reviewer, not a pointer.",
+    "colour": "Cream page with warm cube light in the vignette against cool white board points; terracotta remainders, teal 1800 and the exact 0.",
+    "delights": [
+     "the ladder's top rung glows teal like the cube taking its place",
+     "Navya's record catches the cube's warm light on its lower edge only",
+     "the border's floor-cover plate has one screw turned a different way, a tiny sign of a repair to come"
+    ],
+    "varies": "vs P092 (fringe band) and P090 (bracket + planks): floor-cover strip, ladder hero and a Navya vignette; P094 differs by cream stone.",
+    "continuity": "Story state (P083 on): cube complete and fastened, blocks warm only as a painted-material hint, all five indicators white, handle raised, floor cover closed, moonline UNLIT, main arches dark, every street lamp dark. Border crops are painted-material samples only: no lit lamp, no board labels, no countable cube grid or row of five near the evidence. Navya's balloon is the manuscript's Q11 companion quote, verbatim.",
+    "needs_new_art": true,
+    "new_art": [
+     "P093-3 (768x1152)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 93</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P094",
@@ -19922,7 +20027,40 @@
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, its 64 blocks glowing warm (the only lit thing in the bay besides the readiness board and Ahana's work lamp), all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark, the brass lamp above the handle OFF; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Two revision questions on one page: Q7 (question then its Check strip), Q8 question, then Q8 Check; never put Q8's Check beside its question in a way that reads before it (left column first, then right). The Q8 question figure Q-R must not show any root value or sign. Text reserves: Q7 question 2 lines + 4 chains (longest about 52 chars = 343 pt at 350 pt usable) = about 200 pt in 250; Q8 question 3 lines = 72 pt + heading; Q8 Check about 935 chars at 400 pt = about 16 lines + 8 paragraph gaps = about 380 pt + heading + N1 about 110 pt in 594 (tight: N1 may shrink to 80 pt). Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Production notes, panel ids and field labels never print. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. Page-mark zone x 560-820, y 624-648 clear. No companion quote: spare space goes to maths illustration (LESSONS 2026-11-26). No new images.",
    "questions": [
     "Doubt (not changed, report to the user): Q7 prints '√81 + 23', '42 × ∛125' and '72 × ∛1000' as plain numbers in the V06 .docx (plain text runs beside OMML roots/powers). As written every result is correct (9 + 23 = 32, 55 ÷ 11 = 5, 210 − 27 = 183, 720 − 10 = 710), but in a roots-and-powers exercise they look like lost superscripts (2³, 4², 7² would give 17, 53, 480). Q8 all correct: √64 = 8, ∛64 = 4, 27² = 729, 9³ = 729, 8² = 64 < 65, 70 < 81 = 9², 4³ = 64 < 65, 70 < 125 = 5³."
-   ]
+   ],
+   "art": {
+    "idea": "Trap the roots between neighbours: a brass rail number line from 0 to 10 shows ∛70 caught between 4 and 5 and √70 between 8 and 9, after four evaluate jobs.",
+    "structure": "P094-1 [24,24,380,250] Q7 question (a)-(d) on the left, its check below on the tall P094-3 side. P094-2 [24,282,380,336] Q8 question with Q-R radicand cards. P094-3 [412,24,428,594] all check text (Q7 lines, Q8 lines) with N1 under part (c). Field cream. Border: cream plinth-stone band along the bottom (one irregular seam, not countable) with the brass base trim hairline above it, ending at x 552; a short closed brass floor-cover plate with the moonline's dull silver groove entering from the left edge (UNLIT, no glow); no top frame.",
+    "scene": {
+     "plate": "S07-D03 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no lit lamp, no plate-painted glow"
+     ],
+     "crop": "plinth stone, base trim and groove samples"
+    },
+    "panes": {
+     "question": ".tbox + Q-R cards",
+     "check": ".tbox with inline equations and N1"
+    },
+    "hero": "N1: a brass-rail number line 0 to 10 in the check column: terracotta bracket from 4 to 5 labelled ∛70, teal bracket from 8 to 9 labelled √70, small marks 64 and 81 above 8 and 9, 64 and 125 above 4 and 5.",
+    "illustrate": "Q-R (question side): four pairs of brass cards, √64 | ∛64, √729 | ∛729, √70 | ∛70, ∛65 | √65, an empty square between each pair, no values or signs. Roots keep bars exactly over the radicand; 23, 42, 72 print as plain numbers as in the manuscript.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream with stone and brass; terracotta for cube roots and teal for square roots, tracked through N1.",
+    "delights": [
+     "the number line's rail has a dull silver inlay like the unlit moonline",
+     "the empty squares between the Q-R cards are little brass sockets waiting for a sign",
+     "the stone border's seam bends once, irregularly"
+    ],
+    "varies": "vs P087 (handle bracket) and P079: plinth stone and groove, three columns 380/428.",
+    "continuity": "Story state (P083 on): cube complete and fastened, blocks warm only as a painted-material hint, all five indicators white, handle raised, floor cover closed, moonline UNLIT, main arches dark, every street lamp dark. Border crops are painted-material samples only: no lit lamp, no board labels, no countable cube grid or row of five near the evidence.",
+    "needs_new_art": false,
+    "new_art": [],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 94</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P095",
@@ -20055,7 +20193,41 @@
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Q9 question first; working after 'Check your method'. Each answer line prints with its letter as in the manuscript; tag the arithmetic (13 + 2 × 5² = … = 63; (2³ − 12) × 4 = … = −16; 6 − (10 − 4²) = … = 12; and 6 − (−6) = 6 + 6 = 12 inside the note). Powers print as superscripts (5², 2³, 4²). Self check: table cells print verbatim (en dashes in 1(a–d) etc.); production note T08 never prints; the maxima must stay 10, 3, 3, 11 and 27 (verified: Q1 4 + Q2 6 = 10; Q3 1 + Q4 2 = 3; Q5 2 + Q6 1 = 3; Q7 4 + Q8 4 + Q9 3 = 11; total 27). Text reserves: question 72 chars at 280 pt = 2 lines = 54 pt; Check about 5 lines at 480 pt = 108 pt + 2-line note 54 pt; Self check intro 268 chars at 780 pt = 3 lines = 72 pt; table 6 rows x 30 pt = 180 pt. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "questions": [
     "None: (a) 5² = 25, 2 × 25 = 50, 13 + 50 = 63; (b) 2³ = 8, 8 − 12 = −4, (−4) × 4 = −16; (c) 4² = 16, 10 − 16 = −6, 6 − (−6) = 12. Self-check maxima match the revision parts (10 + 3 + 3 + 11 = 27)."
-   ]
+   ],
+   "art": {
+    "idea": "Work in the right order: three answer lines get quiet order marks (power, then bracket, then × or −), then a four-category score board sums to 27.",
+    "structure": "P095-1 [24,24,816,290] Q9 question and the three answer lines (a), (b), (c) each with L9 marks and a short brass underline; the (c) explanation under them. P095-2 [24,322,816,296] Self check text and T08 as a brass-framed score board. Field cream. Border: ONE vertical brass canopy post down the left edge (8 pt wide, moon glint, cap at top) with its indigo fringe band reduced to a small gold-edged tab at the top-left only; right and bottom open; bottom rail stops at x 552.",
+    "scene": {
+     "plate": "S07-D01 materials sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no lit lantern on the post"
+     ],
+     "crop": "post shaft and cap sample"
+    },
+    "panes": {
+     "question": ".tbox",
+     "check": ".tbox with L9 marks",
+     "self-check": ".tbox with T08"
+    },
+    "hero": "the three answer lines with L9 order marks: a terracotta underline on the power first, a teal bracket on the bracket step, the final answers 63, −16, 12 set in brass-ringed plates.",
+    "illustrate": "L9: marks only, no new numbers or words. T08: four categories with maxima 10, 3, 3, 11 and total row (27 as given), learner cells blank ('___ / n'), clear grid.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream, a post of blue-black and brass; terracotta power marks, teal brackets and answers.",
+    "delights": [
+     "in (c) the two minus signs meeting are drawn as two small brass pins that become a plus",
+     "the score board's header row is a thin brass plate with a hairline shadow",
+     "the post cap catches a moon glint once"
+    ],
+    "varies": "vs P092 (top fringe band + two finials) and P090: a single left post only, wide two-row layout.",
+    "continuity": "Story state (P083 on): cube complete and fastened, blocks warm only as a painted-material hint, all five indicators white, handle raised, floor cover closed, moonline UNLIT, main arches dark, every street lamp dark. Border crops are painted-material samples only: no lit lamp, no board labels, no countable cube grid or row of five near the evidence.",
+    "needs_new_art": false,
+    "new_art": [],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 95</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P096",
@@ -20163,7 +20335,40 @@
    "notes": "Story state behind R01 (Scene CH01 10A, P083 onward): 4 x 4 x 4 cube complete and fastened, all five indicators white (LIFT, RHYTHM, SUPPLIES, MIRROR, CUBE), handle raised, brass floor cover closed, moonline unlit, main arches dark; Tara's staff rests against the blue wall. Border crops may use the blue wall planks, the brass five-light board housing, the handle's pivot bracket, the indigo canopy fringe and the cream plinth stone; no lit street lamps in any crop and no countable cube grid near the evidence. Questions above the fold, responses below it (manuscript: 'Try them before reading the responses'). The question side never shows 3, 30, 9 cm, 5 cm or 25/49. The friend's two FALSE claims print as quoted claims, never tagged data-math as true equations and never styled as working: '−4 − (−7) = −11' (question A) and '3² + 4² = 7²' (question D); give them a 'claim' style (e.g. a speech-card or struck-through only in the answer strip, not on the question side). Tag the true working: −4 − (−7) = −4 + 7 = 3; 3 + (−7) = −4; √81 = 9; 9 × 9 = 81; ∛125 = 5; 5 × 5 × 5 = 125; 3² + 4² = 9 + 16 = 25; 7² = 49. Units cm², cm³ and cm print exactly. Production note (claim and test in assigned order) never prints. This is the last R01 page ('End of teaching block R01 • Story resumes below' is non-printing); P097 resumes the story. Text reserves: intro 136 chars at 780 pt = 2 lines = 54 pt; cards at 170 pt text width: A 112 chars = 5 lines, B 135 = 6 lines (126 pt), C 105 = 5 lines, D 85 = 4 lines; responses at 380 pt: A 133 = 3 lines, B 210 = 4 lines, C 133 = 3 lines, D 147 = 3 lines; closing 247 chars at 780 pt = 3 lines = 72 pt. No new images. Teaching page: B1 look (cream #F7F1E3 field, border from the cube-station plate materials), V09 type 14/18, .tbox for every text box, questions before answers, every equation tagged data-math. Text reserves at 14/18: lines = ceil(chars x 6.6 / width), height = lines x 18 + 18. No companion without a manuscript quote: spare space goes to maths illustration. Page-mark zone x 560-820, y 624-648 clear.",
    "questions": [
     "None: −4 − (−7) = −4 + 7 = 3 and 3 + (−7) = −4; LCM(6, 10) = 30; √81 = 9, ∛125 = 5; 3² + 4² = 25 ≠ 49 = 7². The friend's statements −4 − (−7) = −11 and 3² + 4² = 7² are false BY DESIGN (claims to correct)."
-   ]
+   ],
+   "art": {
+    "idea": "Say why, not only what: the final check's four reasons sit on a moonline strip, with a jump on a number line, two flash rows meeting at 30 and a plain square and cube.",
+    "structure": "P096-1 [24,24,816,262] A to D questions in two columns with SC96 (plain square 'area 81 cm²' and plain cube 'volume 125 cm³', no side lengths, grid or 9 or 5). P096-2 [24,300,816,318] the four responses A to D with N96 beside A and F96 beside B (answer strip only). Field cream. Border: the dull silver moonline groove runs along the bottom edge from the left and turns up at the floor-cover plate (brass, two screws) at the left edge, stopping before x 552; nothing at top.",
+    "scene": {
+     "plate": "S07-D03 groove and cover plate sampled only",
+     "grade": "none",
+     "mirror": false,
+     "blank": [
+      "no gap, no dust, no lit line"
+     ],
+     "crop": "groove and plate sample"
+    },
+    "panes": {
+     "question": ".tbox",
+     "check": ".tbox with N96, F96 inline"
+    },
+    "hero": "F96: two flash tick rows on one 0-30 s line, row 1 at 6, 12, 18, 24, 30 and row 2 at 10, 20, 30, the shared 30 ringed teal with a soft halo.",
+    "illustrate": "N96: number line −5 to 4 with one +7 jump from −4 to 3. SC96 question side only: a plain square and a plain cube, no lengths. Answer strip adds 9 cm and 5 cm. Numbers only from the text.",
+    "cast": "None (no manuscript quote).",
+    "colour": "Cream with dull silver and brass; teal results, terracotta for the friends' wrong claims.",
+    "delights": [
+     "the groove's silver is dull and unlit, a quiet hint of the next page",
+     "the +7 jump is a brass arc with a small pin at each end",
+     "the 30 s halo is the only glow on the page"
+    ],
+    "varies": "vs P087 (board housing) and P094 (plinth stone): silver groove and plate; two rows of 4 and 5 text blocks.",
+    "continuity": "Story state (P083 on): cube complete and fastened, blocks warm only as a painted-material hint, all five indicators white, handle raised, floor cover closed, moonline UNLIT, main arches dark, every street lamp dark. Border crops are painted-material samples only: no lit lamp, no board labels, no countable cube grid or row of five near the evidence. Do NOT show the gap under the cover.",
+    "needs_new_art": false,
+    "new_art": [],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 96</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P097",
@@ -20495,7 +20700,47 @@
    "questions": [
     "Maths none on this page.",
     "Tez and the helper are out of frame on all four panels (4-sheet cap with Ahana, Tara, Vihaan, Navya named in every beat). OK, or swap Tez in for Tara on P097-2?"
-   ]
+   ],
+   "art": {
+    "idea": "The pull that fails: the cube and five white lights glow warm, Ahana pulls the big handle and the arches stay dark.",
+    "structure": "2 + 2: P097-1 [24,24,404,290], P097-2 [436,24,404,290]; P097-3 [24,322,300,296] zoom, P097-4 [332,322,508,296]; gutters 8 pt. Ground midnight navy #0e1530. Border: a brass pull-rod hairline (1 pt, moon glint) in the horizontal gutter from x 24 to 428; bottom rule stops at x 552. Captions .tbox on the paving; balloon in -4.",
+    "scene": {
+     "plate": "S07-D01 (-1, -2, -4)",
+     "grade": "cube warm gold and five indicators white, arches dark navy, moonline unlit, brass lamp above handle OFF (plate paints it lit), Ahana's lamp low",
+     "mirror": false,
+     "blank": [
+      "board labels small",
+      "no street lit"
+     ],
+     "crop": "as panels; -3 is a free zoom of -2"
+    },
+    "panes": {
+     "P097-1": ".tbox caption lower-left over paving",
+     "P097-2": "two stacked .tbox captions, pull then result",
+     "P097-3": ".tbox caption, single line",
+     "P097-4": "white balloon (Vihaan) above his head"
+    },
+    "hero": "P097-2: Ahana's hand on the lowered brass handle with the still-dark arches of the street beyond.",
+    "illustrate": "No maths drawn; the five white lights are the page's quiet count.",
+    "cast": "Ahana walks into the handle's pool of light from screen-left (first, leading); Tara beside the cube lifting one slow hand to clear everyone, calm; Vihaan and Navya step back right. Wooden helper, Tez out of frame.",
+    "colour": "Warm cube gold and white board lights against a dark navy street, the colder the further right.",
+    "delights": [
+     "the five white indicators mirror in the handle's brass as five faint points",
+     "P097-3 is hush: the dark arches double in the wet paving and nothing else moves",
+     "the handle's lowered lever throws a long thin shadow across the plank wall"
+    ],
+    "varies": "vs P096 (cream teaching page) and P083 (lamp bezel border): rod-hairline border, wide bottom-right balloon panel.",
+    "continuity": "Follows P096. P083-P096 state: handle raised before the pull, DOWN after P097-2; cube warm, five white, arches dark, moonline unlit. Next P098 keeps handle down.",
+    "needs_new_art": true,
+    "new_art": [
+     "P097-1 (1136x816)",
+     "P097-2 (1456x1040)",
+     "P097-4 (1456x848)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 97</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P098",
@@ -20841,7 +21086,47 @@
    "questions": [
     "Maths none on this page (caption values zero and twelve match the earlier verified lift and timing results).",
     "P098-2 as a zoom loses Navya's palm-down gesture; upgrade to new art if wanted (+1 image)."
-   ]
+   ],
+   "art": {
+    "idea": "Keep the checked answers: Navya holds the record while the dark street waits, then Tara kneels at the silver moonline and Ahana's lamp finds a crooked brass cover.",
+    "structure": "P098-1 [24,24,520,290] wide, P098-2 [552,24,288,290] zoom; P098-3 [24,322,404,296], P098-4 [436,322,404,296]; gutters 8 pt. Ground midnight navy. Border: a silver hairline in the vertical gutter x 428-436 that fades from cream (top) to cold silver (bottom), stopping at the panel edge; bottom rule stops x 552.",
+    "scene": {
+     "plate": "S07-D01 (-1, -2), S07-D03 (-3, -4)",
+     "grade": "cube warm, arches dark, moonline dull unlit silver; Ahana's lamp low on paving until -4; plate's brass lamps off",
+     "mirror": false,
+     "blank": [
+      "record has no readable writing",
+      "no lit lamps"
+     ],
+     "crop": "as panels"
+    },
+    "panes": {
+     "P098-1": ".tbox caption top, white balloon (Navya) beside her head",
+     "P098-2": "white balloon (Navya) over empty wall",
+     "P098-3": ".tbox caption + white balloon (Tara)",
+     "P098-4": ".tbox caption"
+    },
+    "hero": "P098-3: Tara kneeling low beside the silver moonline groove in the foreground paving, running to the plinth.",
+    "illustrate": "No maths drawn; the record shows no readable writing or numbers.",
+    "cast": "Navya presents the record held across her chest, palm down (a still, steady stance); Tara stands in -1 and kneels from -3 (a calm, slow lowering); Ahana brings the lamp along the track in -4 with Tez trotting behind her heels; Vihaan stands back.",
+    "colour": "Warm paper and cube glow at the top, cold silver moonline and one lamp-gold pool on the brass cover below.",
+    "delights": [
+     "the moonline is a dull silver rail, lit only by the cube's warm spill",
+     "Ahana's lamp pool crosses the crooked cover's edge, showing the lifted corner",
+     "Tez's shadow runs ahead along the groove"
+    ],
+    "varies": "vs P097 (2 + 2 bottom wide) and P099 (tall pair): 3 + 1 with a tall right zoom, gutter silver hairline.",
+    "continuity": "Follows P097 (handle down, arches dark). Cover stays closed here. P098-4: cover crooked over the moonline near the cube base.",
+    "needs_new_art": true,
+    "new_art": [
+     "P098-1 (1456x816)",
+     "P098-3 (1136x832)",
+     "P098-4 (1136x832)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 98</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P099",
@@ -21001,7 +21286,43 @@
    "questions": [
     "Maths none on this page.",
     "Lighting stated per panel; nothing new lights on P099."
-   ]
+   ],
+   "art": {
+    "idea": "Why the pull failed: under the cover the connection is pulled apart and black dust fills the screw holes, as Tara stares in silence.",
+    "structure": "P099-1 [24,24,500,596] tall evidence image with three stacked captions, P099-2 [532,24,308,596] tall reaction; gutter 8 pt. Ground near-black navy #0a1020. Border: no frame, only a faint silver hairline that breaks at mid-gutter (the page's gap) x 524-532, y 300-320; bottom rule stops x 552.",
+    "scene": {
+     "plate": "S07-D04 (-1), S07-D03 (-2)",
+     "grade": "moonlit night, the only warm light Ahana's lamp as one tight gold pool on the opened joint; cube glow far and weak; no arches",
+     "mirror": false,
+     "blank": [
+      "no readable plate lettering on brass tag"
+     ],
+     "crop": "-1 recentred near-overhead on the joint; -2 tall close-up from lane side"
+    },
+    "panes": {
+     "P099-1": "three .tbox captions top-left, printing once in order, kept off the joint",
+     "P099-2": ".tbox caption lower half, off her face"
+    },
+    "hero": "P099-1: the opened joint, two pulled-apart ends, black dust in the screw holes.",
+    "illustrate": "No maths drawn.",
+    "cast": "Navya's hands lifting the cover and Ahana's lamp hand are the only people in -1 (a hands-only entrance, no faces); Tara kneeling large in -2, face lit half gold, silent and composed, Ahana's lamp arm entering from the edge.",
+    "colour": "One gold lamp pool in deep navy; silver rail glint.",
+    "delights": [
+     "the black dust has a faint gloss where the lamp catches it",
+     "the lamp's reflection runs as a short gold stripe along the silver rail",
+     "Tara's staff tip shows at the frame's edge in -2"
+    ],
+    "varies": "vs P098 (3 + 1) and P100 (four panels): a tall near-full-height pair with no frame.",
+    "continuity": "Follows P098-4. Handle DOWN, cover lifted only now. Leads to P100-1 where Tara takes the lamp.",
+    "needs_new_art": true,
+    "new_art": [
+     "P099-1 (1008x1200)",
+     "P099-2 (624x1200)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 99</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P100",
@@ -21324,7 +21645,46 @@
    "questions": [
     "Maths none on this page.",
     "src/P100.txt carried context (from 10B) says 'Handle still raised' and the work lamp stands where Ahana left it; the panel notes say handle down until 10H B and Tara holds the lamp. Planned per the panel notes."
-   ]
+   ],
+   "art": {
+    "idea": "Mending the track: lamp-lit hands rejoin the connection, the cover closes flush, and the second pull sends a silver-white line along the moonline.",
+    "structure": "2 + 2: P100-1 [24,24,520,300], P100-2 [552,24,288,300]; P100-3 [24,332,300,288], P100-4 [332,332,508,288]; gutters 8 pt. Ground navy #0e1530. Border: a silver-white hairline begins at the left of P100-4's panel and crosses the vertical gutter toward P100-3's edge (x 324-332, y 600), the page's first cool light; elsewhere gutters plain; bottom rule stops x 552. Only -1 and -4 carry captions.",
+    "scene": {
+     "plate": "S07-D04 (-1, -2), S07-D02 (-3), S07-D03 (-4)",
+     "grade": "warm lamp gold on hands and brass in -1 to -3; in -4 a cool silver-white moonline running to the cube, arches NOT yet shown lit",
+     "mirror": false,
+     "blank": [
+      "board labels small",
+      "no street lit"
+     ],
+     "crop": "as panels"
+    },
+    "panes": {
+     "P100-1": ".tbox caption lower-right over paving",
+     "P100-4": ".tbox caption top over dark paving"
+    },
+    "hero": "P100-4: the first silver-white line of moonlight running along the right-edge track towards the cube as Ahana pulls the handle.",
+    "illustrate": "No maths drawn.",
+    "cast": "Tara holds the lamp low and lights the gap (a reversal from P099's Ahana), Navya reseats the connection with careful fingers; Ahana raises the handle in -3 with Tara small beside; Ahana, Navya, Vihaan and Tara stand clear in -4. Silent beats in -2 and -3.",
+    "colour": "Warm lamp gold on hands and brass, then one cool silver-white line.",
+    "delights": [
+     "the cover sits flush and its screws shine, a tiny completed detail in -2",
+     "the board's five lights stay white and reflect in the handle in -3",
+     "the moonline's glow in -4 reaches the page gutter first"
+    ],
+    "varies": "vs P099 (tall pair) and P101 (wide pair): four-panel rhythm with a light line across the gutter.",
+    "continuity": "Follows P099. Handle DOWN in -1/-2, RAISED in -3, pulled DOWN in -4. Tara holds Ahana's lamp from -1 through P101. Arches still dark at the page's end.",
+    "needs_new_art": true,
+    "new_art": [
+     "P100-1 (1456x832)",
+     "P100-2 (832x864)",
+     "P100-3 (1024x976)",
+     "P100-4 (1456x832)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 100</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P101",
@@ -21533,7 +21893,43 @@
    "questions": [
     "Maths none on this page (4 x 4 x 4 and 9 x 9 are production state notes, not printed).",
     "Lighting for P101 (and P102-): the manuscript says 'Golden arch light fills Lantern Street' and 'Warm work lamps remain'; it does not say the wall sconces, stall/hanging lanterns or canopy lights come on. Planned: only the arches turn gold (plus the moonline); other fixed lamps stay dark. Master/user to confirm, since the M01-D03 plate paints them lit."
-   ]
+   ],
+   "art": {
+    "idea": "The street works: the tall arches glow gold over Lantern Street, the silver moonline leads the eye, and Tez pushes through the legs to celebrate.",
+    "structure": "Two stacked panels: P101-1 [24,24,816,364] reverse wide, P101-2 [24,396,816,224] shoe-height crop; gutter 8 pt. Ground indigo #12183a. Border: a hairline gold rail along the top edge that rises once into a single low arch centred over the page (echo of the lit arches, 1 pt), a thin silver line along the bottom edge from x 24 to 552 that lines up with the moonline. Captions as .tbox on the open paving, lower-right of -1 (300 pt wide, one line) and the balloon above Tez in -2.",
+    "scene": {
+     "plate": "M01-D03 (-1, -2)",
+     "grade": "story: main arches gold, moonline continuous and glowing, cube blocks glowing, mirror-alcove LEFT wall lamp on, Ahana's work lamp warm; ALL other fixed lamps OFF (sconces, stall and hanging lanterns, bench task lamps, distant canopies) even where the plate paints them lit; cool full-moon light on roofs",
+     "mirror": false,
+     "blank": [
+      "board labels small"
+     ],
+     "crop": "as panels"
+    },
+    "panes": {
+     "P101-1": ".tbox caption lower-right over open paving",
+     "P101-2": ".tbox caption + white balloon (Tez) above him"
+    },
+    "hero": "P101-1: the long reverse view with the tall arches glowing gold over the street and the unbroken silver moonline running along the paving as the leading line, four small figures at lower-left.",
+    "illustrate": "No maths drawn.",
+    "cast": "Tara (calm, lamp low in her hand), Ahana, Navya, Vihaan seen small from three-quarter back at the lower-left, all looking up together, a first all-four upward gaze after a long dark run. In -2 Tez pushes up at shoe height between the children's legs, only knees and shoes of the children visible (no faces), a different entrance from the grown-up wide.",
+    "colour": "First warm gold page after the moonlit run: gold arches against indigo, silver moonline as the leading line.",
+    "delights": [
+     "gold arch light pours down in long reflections on the wet paving, the moonline a silver thread through them",
+     "the moonline runs unbroken across the flush brass joint cover, nothing to show it ever failed",
+     "the cube blocks glow warm at the cube end while every sconce and stall lantern stays dark"
+    ],
+    "varies": "vs P100 (four panels, dark) and P102 (blue wall): the street's biggest wide, pale gold.",
+    "continuity": "Follows P100-4. Handle DOWN. Tez's stripes not restored. Next P102 turns to a blue stall wall.",
+    "needs_new_art": true,
+    "new_art": [
+     "P101-1 (1536x688)",
+     "P101-2 (1536x512)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 101</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P102",
@@ -21784,7 +22180,44 @@
    "notes": "Scene CH01 10J 'The street works' (non-printing heading). Follows P101 (reverse restored wide; Tez 'We fixed a street!' low at the cube end, Tara holding the lamp). Vihaan's bird shadow happens ONLY in P102-1 (hands lowered in -2/-3); optical order lamp -> hands -> wall; the bird shadow does not imply the welcome ring. No public attraction opens. Same blue wall for all three panels. Evidence sleeve still in Ahana's backpack (it comes out on P103). Lamp custody: Tara holds Ahana's lamp (since P100) through this page. State: arches golden, moonline continuous, five indicators white, handle down, cube 4 x 4 x 4 and mirror 9 x 9 complete (mostly out of frame here). Reading order: 1 caption; 2 caption -> Tara's balloon; 3 caption (Ahana's thought, no memory image). LIGHTING: Same full-moon night after the joint repair (manuscript from P101): the TALL ARCHES glow GOLD and their warm light fills the lane; the silver moonline glows continuously along the paving's physical right edge; the 64 cube blocks glow warm (since P083); the mirror alcove's LEFT wall lamp is ON (since P062); Ahana's portable brass work lamp is warm. Cool full-moon light on roofs, canopy edges and the mirror. The manuscript lights only the arches: every other fixed lamp (wall sconces, hanging stall and canopy lanterns, bench task lamps) stays DARK; plates M01-D03 / S06-D02 / S06-D04 paint some of them lit: switch those off (and their reflections), keep the gold arch glow, change nothing else. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame or turned away. Heights vs Tara: children 0.75, Tez 0.22. Tez keeps the FADED pale-grey shoulder stripes (the two nearest the neck on each flank, from 01B/08B): this repair does not restore them. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. Tara's staff rests against the cube wall across the lane (never in her hands on these pages). The helper stays near the cube plinth with its cart, out of frame. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head; reflected faces in the mirror count too). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. No speaker names printed. New images: 2 (the bird-shadow moment; Tara's recognition with a changed pose). P102-3 is a free full-height zoom of P102-2.",
    "questions": [
     "None (no maths on this page)."
-   ]
+   ],
+   "art": {
+    "idea": "A shadow bird, then thanks: Vihaan gives a hand-shadow enormous wings on a plain blue stall wall in gold arch light, and Tara tells them their counting brought the street back.",
+    "structure": "P102-1 [24,24,816,300] wide on the blue wall, P102-2 [24,332,540,288], P102-3 [572,332,268,288] zoom of -2 on Ahana; gutters 8 pt. Ground deep indigo. Border: a plain brass wall-bracket hairline in the top-right corner of -1 only (no lamp on it), bottom rule stops x 552. Caption .tbox lower-left of -1 over paving, long Tara balloon top-right over empty wall in -2 (about 300 x 90 pt, off every head).",
+    "scene": {
+     "plate": "M01-D03 (turned to the plain blue planked stall wall on the mirror side)",
+     "grade": "gold arch glow on the blue wall; restored-street lamp rule (only arches, moonline, cube, mirror-alcove left lamp, Ahana's lamp); every other lamp off",
+     "mirror": false,
+     "blank": [
+      "no bird painted on the wall"
+     ],
+     "crop": "closer than the plate, as panels"
+    },
+    "panes": {
+     "P102-1": ".tbox caption lower-left over paving",
+     "P102-2": "long white balloon (Tara) top-right over empty wall",
+     "P102-3": ".tbox caption"
+    },
+    "hero": "P102-1: Vihaan's winged hand-shadow, far bigger than his hands, thrown across the blue planks by Tara's lamp.",
+    "illustrate": "No maths drawn.",
+    "cast": "Vihaan in profile, both hands raised before Tara's lamp (the shadow-bird is the entrance); Ahana laughing beside him; Navya smiling, no longer scanning for faults; Tara standing a little back with the lamp, calm and composed, looking up at the arches in -2. Tez out of frame.",
+    "colour": "Warm gold on a blue wall, one huge dark shadow; calm close.",
+    "delights": [
+     "the bird's wingtips brush the top plank while its hands barely reach the lamp, so the shadow is comically and coolly large",
+     "the lamp throws a soft second edge on the shadow, a penumbra the eye can read as depth",
+     "the blue wall's gold pinstripes break across the wings"
+    ],
+    "varies": "vs P101 (reverse wide, cool plaza): close wall with a shadow, then a quiet close.",
+    "continuity": "Follows P101. Bird shadow ONLY in -1; hands lowered in -2/-3.",
+    "needs_new_art": true,
+    "new_art": [
+     "P102-1 (2048x752)",
+     "P102-2 (1536x816)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 102</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P103",
@@ -22062,7 +22495,46 @@
    "notes": "Sequence 11 'The signature and the next street', Scenes CH01 11A 'A mark in the mirror rim' and 11B 'Tara recognises the signature' (headings non-printing). The page moves from P102's blue stall wall to the Square Mirror Recess (P061-P072 set-up: brass frame just above the paving in the physical-left wall alcove, blue rear wall, LEFT wall lamp, padded tray left and opaque crate right outside the lane, paving seam; approved art P071-2/-3, P072-1/-2). The V is shown ONLY now (it was concealed in dust on P061-P072); the gold arch light reveals the existing mark: no fresh scratching, no culprit silhouette. Evidence: the ONE original sleeve from P060 (dusty 25 WORKERS card, blank back showing), not a new clue card. Lamp: Tara still holds it in P103-1 (out of frame), on the paving from P103-2. Tara names Veer for the first time: show no face, childhood, workshop or motive. Reading order: 1 two captions; 2 caption; 3 caption -> 'Veer.'. LIGHTING: Same full-moon night after the joint repair (manuscript from P101): the TALL ARCHES glow GOLD and their warm light fills the lane; the silver moonline glows continuously along the paving's physical right edge; the 64 cube blocks glow warm (since P083); the mirror alcove's LEFT wall lamp is ON (since P062); Ahana's portable brass work lamp is warm. Cool full-moon light on roofs, canopy edges and the mirror. The manuscript lights only the arches: every other fixed lamp (wall sconces, hanging stall and canopy lanterns, bench task lamps) stays DARK; plates M01-D03 / S06-D02 / S06-D04 paint some of them lit: switch those off (and their reflections), keep the gold arch glow, change nothing else. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame or turned away. Heights vs Tara: children 0.75, Tez 0.22. Tez keeps the FADED pale-grey shoulder stripes (the two nearest the neck on each flank, from 01B/08B): this repair does not restore them. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. Tara's staff rests against the cube wall across the lane (never in her hands on these pages). The helper stays near the cube plinth with its cart, out of frame. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head; reflected faces in the mirror count too). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. No speaker names printed. New images: 3 (the V reveal close; the sleeve coming out with Tara arriving; Tara naming Veer: three distinct story moments, and P103-3 is also the source for P104-1's zoom).",
    "questions": [
     "None (no maths on this page)."
-   ]
+   ],
+   "art": {
+    "idea": "The signature in the rim: gold arch light picks out a scratched V on the mirror's inner brass rim, Ahana brings out the sleeve and Tara says 'Veer.'",
+    "structure": "Two over one: P103-1 [24,24,400,290] and P103-2 [432,24,408,290] on top, P103-3 [24,322,816,298] below; gutters 8 pt. Ground blue-black. Border: a one-point brass rim hairline along the bottom of the top row (lower-right corner of the alcove frame), bottom rule x 552. Captions .tbox in the empty upper corners of -1 and -2, balloon 'Veer.' above Tara in -3.",
+    "scene": {
+     "plate": "S06-D04 (-1), S06-D02 (-2, -3)",
+     "grade": "restored-street rule: gold arch glow; the alcove's LEFT wall lamp ON; all other lamps off (plate paints stall lanterns lit); moon in the mirror window cool",
+     "mirror": false,
+     "blank": [
+      "V kept EXACTLY where painted, tiny"
+     ],
+     "crop": "as panels"
+    },
+    "panes": {
+     "P103-1": "two .tbox captions upper-left",
+     "P103-2": ".tbox caption",
+     "P103-3": "white balloon (Tara) above the frame"
+    },
+    "hero": "P103-1: the V scratched in the mirror's lower-right inner brass rim (exactly as plate S06-D04 paints it, kept small), Ahana's lit face close beside it.",
+    "illustrate": "No maths drawn; the 9 x 9 grid is not counted.",
+    "cast": "Ahana bends in close, three-quarter back (first), then in -2 holds out the evidence sleeve and calls; Tara steps in from the lane at screen-right (calm), Navya and Tez beside; in -3 Tara looks from the sleeve to the rim with the children behind her.",
+    "colour": "Brass warm against the cold moon in the mirror window.",
+    "delights": [
+     "the V is one thin bright line in the lamp, the only mark on the rim",
+     "the cool full moon sits in the mirror window above all the gold",
+     "a pad of fingertip dust sits on Ahana's glove-less thumb",
+     "the left alcove wall lamp is the single lit fixture in the shot"
+    ],
+    "varies": "vs P102 (blue wall bird shadow): brass close-up and a wide hush.",
+    "continuity": "Follows P102. V revealed only now. Sleeve out.",
+    "needs_new_art": true,
+    "new_art": [
+     "P103-1 (1120x816)",
+     "P103-2 (1152x816)",
+     "P103-3 (2048x752)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 103</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P104",
@@ -22460,7 +22932,47 @@
    "notes": "Scene CH01 11B 'Tara recognises the signature' continued (non-printing heading). Follows P103 (V revealed, sleeve out, 'Veer.'); leads to P105 (Old Blue Gate exterior cutaway, M02-D01). Same medium camera as P103-3 for P104-1/-2/-4 (zooms reuse P103-3 and P104-2); P104-3 is a tighter portrait on the same axis for Tara's changed pose; P104-5 turns out to the restored street (M01-D03, mirror at screen-right). Tara's lines are inference, not confirmed knowledge of Veer's whereabouts or motive: no Veer face, flashback, workshop or figure. Evidence: one sleeve, in Ahana's hands throughout (Tara takes it on P107). Lamp on the paving; staff at the cube wall. Reading order: 1 'You know him?'; 2 Tara; 3 Tara; 4 Ahana; 5 caption -> Tara. LIGHTING: Same full-moon night after the joint repair (manuscript from P101): the TALL ARCHES glow GOLD and their warm light fills the lane; the silver moonline glows continuously along the paving's physical right edge; the 64 cube blocks glow warm (since P083); the mirror alcove's LEFT wall lamp is ON (since P062); Ahana's portable brass work lamp is warm. Cool full-moon light on roofs, canopy edges and the mirror. The manuscript lights only the arches: every other fixed lamp (wall sconces, hanging stall and canopy lanterns, bench task lamps) stays DARK; plates M01-D03 / S06-D02 / S06-D04 paint some of them lit: switch those off (and their reflections), keep the gold arch glow, change nothing else. Characters by manuscript NAME from CharacterPack-2026-11-28 sheets only (never described in words); Image 1 the raw plate, Image 2 the size chart, then one sheet per visible character (max 6 images); a character without an attached sheet is out of frame or turned away. Heights vs Tara: children 0.75, Tez 0.22. Tez keeps the FADED pale-grey shoulder stripes (the two nearest the neck on each flank, from 01B/08B): this repair does not restore them. Tara calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright. Tara's staff rests against the cube wall across the lane (never in her hands on these pages). The helper stays near the cube plinth with its cart, out of frame. No text box, balloon or tail over any face or hair (>= 12 pt gap to the nearest head; reflected faces in the mirror count too). Panels inside x 24-840, y 24-620; page-mark zone x 560-820, y 624-648 clear. No speaker names printed. New images: 3 (Tara pointing at the V; her grave close at the fresh scratch; her look along the restored street). P104-1 and P104-4 are free full-height zooms of P103-3 and P104-2.",
    "questions": [
     "None (no maths on this page)."
-   ]
+   ],
+   "art": {
+    "idea": "Tara reads the signature: a conversation that tightens to her face, then opens to the restored street.",
+    "structure": "Top: P104-1 [24,24,200,270] zoom, P104-2 [232,24,608,270]; bottom: P104-3 [24,302,250,318], P104-4 [282,302,200,318] zoom, P104-5 [490,302,350,318]; gutters 8 pt. Border: a fine gold hairline crossing the lower gutter between -4 and -5 that brightens rightwards; bottom rule x 552. White balloons placed above heads in each panel.",
+    "scene": {
+     "plate": "S06-D02 (-2, -3), M01-D03 (-5)",
+     "grade": "gold arch glow; alcove left lamp ON only; all other lamps off",
+     "mirror": false,
+     "blank": [
+      "V small"
+     ],
+     "crop": "-5 closer, right two-thirds"
+    },
+    "panes": {
+     "P104-1": "white balloon (Navya)",
+     "P104-2": "white balloon (Tara)",
+     "P104-3": "white balloon (Tara)",
+     "P104-4": "white balloon (Ahana)",
+     "P104-5": ".tbox caption + white balloon (Tara)"
+    },
+    "hero": "P104-3: Tara's calm, composed head-and-shoulders portrait above the rim, the V's brass glint at the frame edge.",
+    "illustrate": "No maths drawn.",
+    "cast": "Navya leans in with raised eyebrows (zoom), Ahana holds the sleeve in both hands looking up at Tara (zoom), Tara the still centre who tightens to a portrait and then turns her head to the street; Vihaan at the edge.",
+    "colour": "Gold to warm hush.",
+    "delights": [
+     "the V in the rim glints in the same place in every panel",
+     "the gold arch glow only reaches the cold paving in -5",
+     "Ahana's thumbs rest on the sleeve edge, steady"
+    ],
+    "varies": "vs P103 and P105: five panels, close.",
+    "continuity": "Follows P103.",
+    "needs_new_art": true,
+    "new_art": [
+     "P104-2 (2048x912)",
+     "P104-3 (832x1056)",
+     "P104-5 (1104x1008)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 104</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P105",
@@ -22647,7 +23159,43 @@
     "Maths: none on this page.",
     "Kabir has no sheet in CharacterPack-2026-11-28 (nor in the supporting-cast chart): planned as back / three-quarter-back view only. If the author has a Kabir sheet, add it and he can face the camera.",
     "Old PANEL-GUIDE.md line 36 says sheetless characters are described from the manuscript (Kabir's rust hoodie); README rule 2 says never describe looks in words. Planned: back view, clothing left to the master's call."
-   ]
+   ],
+   "art": {
+    "idea": "A little hope outside: Ira's invitation glows again at the shut Old Blue Gate, and she and Kabir look up at the brightening moon ornament.",
+    "structure": "Two tall panels: P105-1 [24,24,424,596], P105-2 [456,24,384,596]; gutter 8 pt. Ground blue-black #0a1224. Border: none beyond a short silver hairline rising from the bottom edge in the gutter (y 380-620), echoing the invitation's glow; bottom rule x 552. .tbox captions at the lower-left of -1 and lower-right of -2 over paving.",
+    "scene": {
+     "plate": "M02-D01",
+     "grade": "cooler and quieter: warm lane lamps stay on as manuscript asks; silver invitation light on the door ribs; moon ornament brightens from -1 to -2",
+     "mirror": false,
+     "blank": [
+      "no signage"
+     ],
+     "crop": "closer than the plate"
+    },
+    "panes": {
+     "P105-1": ".tbox caption lower",
+     "P105-2": ".tbox caption lower"
+    },
+    "hero": "P105-1: Ira's invitation glowing silver in her left hand against the blue gate doors under the moon ornament.",
+    "illustrate": "No maths drawn.",
+    "cast": "Ira midground left of centre holding the invitation (left hand), Kabir beside her turned away or in silhouette only (no sheet, never described), the wooden gate helper at the door with its head turned up, Girl in Green small in the background; in -2 camera drops behind and to the side of Ira so the two look up at the ornament.",
+    "colour": "Silver invitation and cold moon against the lane's warm lamps, which stay on.",
+    "delights": [
+     "the silver invitation light throws a pale rectangle across the door's brass ribs, no lettering on it",
+     "the full-moon ornament is a degree brighter in -2 than in -1",
+     "the helper's wooden head tilts up with the moon"
+    ],
+    "varies": "vs P104 and P106: exterior cutaway.",
+    "continuity": "Cutaway; nobody admitted.",
+    "needs_new_art": true,
+    "new_art": [
+     "P105-1 (1184x1664)",
+     "P105-2 (1072x1664)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 105</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P106",
@@ -22853,7 +23401,41 @@
    "questions": [
     "Maths: none on this page.",
     "Cap trade-off: Tez is in frame (the scene names his head swivel), Navya is just off frame in both panels. Swap to Navya-in/Vihaan-out if preferred."
-   ]
+   ],
+   "art": {
+    "idea": "The question interrupted: Ahana asks 'Who is Veer?' and a crash comes from beyond the far shutters.",
+    "structure": "Two wide panels: P106-1 [24,24,816,352], P106-2 [24,384,816,236]; gutter 8 pt. Ground indigo. Border: a thin silver moonline hairline running along the gutter to the right, stopping at x 552; no top frame. Caption 'In Lantern Street…' .tbox top-left and balloon 'Who is Veer?' above Ahana; crash caption lower-left in -2 over paving.",
+    "scene": {
+     "plate": "M01-D04",
+     "grade": "restored-street rule: arches gold, moonline, cube blocks, alcove lamp, Ahana's lamp; all other lamps off",
+     "mirror": false,
+     "blank": [],
+     "crop": "as panels"
+    },
+    "panes": {
+     "P106-1": ".tbox caption + white balloon (Ahana)",
+     "P106-2": ".tbox caption"
+    },
+    "hero": "P106-2: the closed shutters at the far bend, one panel jolted, a thin dust line under them as the crash lands.",
+    "illustrate": "No maths drawn.",
+    "cast": "Ahana (lamp in her right hand, sleeve in her left) turns to Tara; Tara upright with her staff, calm; Tez at their feet swivelling his head toward the shutters; Vihaan beside. Seen from behind walking toward the shutters, all four looking forward, a change from the wall-to-wall faces of P102-P104.",
+    "colour": "Warm gold against cold shutters.",
+    "delights": [
+     "a pale dust line puffs under the shutter's foot after the crash",
+     "Tez's ears prick toward the sound in -2",
+     "the moonline runs straight to the shutters and meets them like a pointer"
+    ],
+    "varies": "vs P105: street wide.",
+    "continuity": "Follows P105. Shutters shut.",
+    "needs_new_art": true,
+    "new_art": [
+     "P106-1 (2048x896)",
+     "P106-2 (2048x688)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 106</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   },
   {
    "page": "P107",
@@ -23296,7 +23878,46 @@
     "Maths: none on this page.",
     "Food Street lighting: the manuscript says task lamps reveal the interior and to keep 'a powered working area' distinct from 'a fair opened by the Bell'. Plate M03-D01 paints every hanging lantern down the lane and the far fair lit: planned as counter task lamps on, distant Parade Ground/tent lights dark. Confirm, or keep the plate's lanterns as painted.",
     "Food crew = the WOODEN KITCHEN HELPERS sheet ('Pear-shaped wooden kitchen helper face.png': Wooden Food Helper + Assistants 1 and 2), matched by name."
-   ]
+   ],
+   "art": {
+    "idea": "Chapter 1 finale: the shutters rise on Food Street, Tez worries about dinner and Tara takes the sleeve and says 'Come.'",
+    "structure": "Top: P107-1 [24,24,540,330], P107-2 [572,24,268,330]; bottom: P107-3 [24,362,300,258], P107-4 [332,362,180,258], P107-5 [520,362,320,258]; gutters 8 pt. Ground deep teal-navy. Border: a single saffron-to-teal gold hairline top-right ending at x 552; bottom rule x 552. Captions .tbox on the paving, balloons above heads; 'Come.' fits the narrow -4.",
+    "scene": {
+     "plate": "M03-D01",
+     "grade": "only the counter task lamps on; distant Parade Ground and fair dark; Lantern gold behind; saffron and teal awnings as painted, no stripes added",
+     "mirror": false,
+     "blank": [],
+     "crop": "as panels"
+    },
+    "panes": {
+     "P107-1": ".tbox caption",
+     "P107-2": ".tbox + balloon (Tez)",
+     "P107-4": "balloon (Tara)",
+     "P107-5": "balloon (Tara)"
+    },
+    "hero": "P107-1: the shutters risen to reveal Food Street: fallen bowls, the cart blocking the entrance and the oversized dosa hanging over a plate too small for it.",
+    "illustrate": "No maths drawn.",
+    "cast": "Tara, Ahana, Vihaan, Navya from the back and side on the Lantern Street side of the threshold, Tez low at his eye height with ears down, the wooden food helper and assistants small in the lane behind the cart; Tara the quiet centre who takes the sleeve and gestures one slow hand to stop everyone touching the controls.",
+    "colour": "Lantern gold behind the children moving to Food Street saffron and teal; only counter task lamps lit, the distant fair dark.",
+    "delights": [
+     "a fallen bowl still turns slowly on the wet paving",
+     "the dosa's edge droops past the plate like a cloth",
+     "the cart's wheel hub catches the counter lamp"
+    ],
+    "varies": "vs P106: finale.",
+    "continuity": "Follows P106. Calm Tara.",
+    "needs_new_art": true,
+    "new_art": [
+     "P107-1 (1504x928)",
+     "P107-2 (752x928)",
+     "P107-3 (848x720)",
+     "P107-4 (512x720)",
+     "P107-5 (896x720)"
+    ],
+    "brief": "done",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 107</span></div>; --pm-bg: the page ground (a plaque). No border, rail, rule, ornament, figure or art edge under/over/through x 560-820, y 624-648; every bottom rail stops at x <= 552 (content ends by y 618). Check the 2x crop.",
+    "text_boxes": "All text boxes are .tbox (design/base.css: cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); speech balloons stay white sans with a short tail 2-6 pt short of the mouth from the open side, never across a face or hair; >= 12 pt from every text box to the nearest head. No printed speaker names."
+   }
   }
  ]
 }
