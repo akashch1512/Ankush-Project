@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH01 P105</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  /* P105: story page on indigo, gold-and-silver rails, art edge to edge */
+  .page.story { background: radial-gradient(ellipse 80% 70% at 50% 45%, #1b2452 0%, #12183a 70%, #0b1028 100%); }
+  .abs { position: absolute; }
+  .pn { position: absolute; overflow: hidden; z-index: 1; background: #0b1028; box-shadow: 0 2pt 7pt rgba(2,4,14,.7); }
+  .pn img { position: absolute; display: block; }
+  .pn.cv img { left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+  .pn::after { content: ""; position: absolute; inset: 0; border: .8pt solid #b3722f; box-shadow: inset 0 0 0 1.4pt rgba(8,12,32,.55), inset 0 0 14pt rgba(4,8,22,.35); pointer-events: none; }
+  .tbox { z-index: 12; white-space: nowrap; }
+  .tbox.wrap { white-space: normal; text-wrap: balance; }
+  .bub { position: absolute; z-index: 12; box-sizing: border-box; background: #fff; color: #161a24; border: .8pt solid #2a2f3a; border-radius: 15pt;
+         padding: 0 12pt; display: flex; align-items: center; justify-content: center; text-align: center;
+         font: 600 14pt/18pt "Source Sans 3", sans-serif; box-shadow: 0 1pt 3pt rgba(0,0,0,.35); }
+  .tails { position: absolute; left: 0; top: 0; width: 864pt; height: 648pt; z-index: 13; pointer-events: none; overflow: visible; }
+  .rails { position: absolute; left: 0; top: 0; width: 864pt; height: 648pt; z-index: 0; }
+  .top { z-index: 14; }
+</style>
+</head>
+<body>
+<div class="page story" id="page" data-chapter="CH01" data-page="P105">
+<svg class="rails" viewBox="0 0 864 648" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".5" stop-color="#c98f45"/><stop offset="1" stop-color="#7a4a18"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d6a64e" stop-opacity=".25"/><stop offset="1" stop-color="#fff0c4" stop-opacity="1"/></linearGradient>
+    <linearGradient id="sv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb3cc" stop-opacity=".35"/><stop offset="1" stop-color="#eaf2ff" stop-opacity="1"/></linearGradient>
+  </defs>
+  <path d="M552 636 H44 Q12 636 12 604 V44 Q12 12 44 12 H820 Q852 12 852 44 V604" fill="none" stroke="#b3722f" stroke-width="1"/>
+  <path d="M552 631 H44 Q17 631 17 604 V44 Q17 17 44 17 H820 Q847 17 847 44 V604" fill="none" stroke="#e7bf6a" stroke-width=".35" stroke-opacity=".6"/>
+  <g id="cap"><path d="M5 5 H30 V9 H14 Q9 9 9 14 V30 H5 Z" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><circle cx="9.5" cy="9.5" r="1.8" fill="#fff0c4" stroke="#5a3510" stroke-width=".3"/></g>
+  <use href="#cap" transform="translate(864 0) scale(-1 1)"/><use href="#cap" transform="translate(0 648) scale(1 -1)"/>
+  <circle cx="852" cy="636" r="3" fill="#c98f45"/>
+<path d="M444 380 V620" stroke="url(#sv)" stroke-width="1.2" transform="rotate(0)"/>
+</svg>
+<div class="pn cv" style="left:24pt;top:24pt;width:424pt;height:596pt"><img src="assets/img/P105-1.jpg" alt=""></div>
+<div class="pn cv" style="left:456pt;top:24pt;width:384pt;height:596pt"><img src="assets/img/P105-2.jpg" alt=""></div>
+<div class="tbox wrap" style="left:44pt;top:556pt;width:347pt;">Outside the Gate, Ira’s invitation begins to glow again.</div>
+<div class="tbox wrap" style="left:472pt;top:40pt;width:330pt;">She shows Kabir, and the two look up at the brightening moon ornament. Something inside the fair has changed.</div>
+<div class="pagemark" style="--pm-bg:#0e1431; --pm-ink:#e0b65e"><span class="pm-label">CH 01 · NUMBERS · PG 105</span></div>
+</div>
+<script>
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>
