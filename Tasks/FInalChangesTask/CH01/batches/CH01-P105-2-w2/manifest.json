@@ -1,0 +1,24 @@
+{
+ "name": "CH01-P105-2-w2",
+ "created": "2026-12-03T06:53:57",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P105-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1072x1664",
+   "prompt_sha": "08a8793b2e37",
+   "refs": [
+    "BagroundGenTask/out/plates/M02-D01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+    "item:P105-1"
+   ],
+   "instruction": null,
+   "custom_id": "P105-2~gen~1"
+  }
+ ],
+ "bytes": 2171197
+}

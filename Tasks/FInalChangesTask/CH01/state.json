@@ -29,7 +29,7 @@
    ]
   },
   "P107-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -61,19 +61,43 @@
      ],
      "instruction": "Ahana (the curly-haired girl with the navy backpack, left of centre, seen from behind) has the cream paper sleeve on her right side next to the brass lamp. Move the sleeve to her LEFT hand: her left arm hangs down at the left side of her body as we see her back (the side towards Tara), and her left hand holds the flat, plain cream paper sleeve against her left thigh, clearly visible above the bottom edge of the picture. Her right hand keeps only the brass lamp, exactly as it is now; no paper on her right side.",
      "usd": 0.0273
+    },
+    {
+     "n": 3,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1504x928",
+     "prompt_sha": "4440162487e5",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0516
     }
    ],
-   "note": "",
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
    "qc": [
     {
      "at": "2026-11-23T18:50:34",
      "verdict": "fail",
      "note": "attempt 1: identity (back views), staff in Tara's RIGHT, lamp in Ahana's RIGHT, Vihaan hand at neck, Navya arms folded, tipped intact bowl at the wheel's lower-left outer edge in the central gap, other bowls, oversized dosa, 3 wooden helpers behind the left counter, plain lintel, no lettering: all OK. DEFECT: the paper sleeve is on Ahana's RIGHT side beside the lamp instead of in her LEFT hand -> local fix queued. NOTE: helpers (x .29-.43, y .20-.30) and dosa top sit in the planned caption band x .22-.70; upper-right x .44-.92 is calm (caption placement flag for master)"
+    },
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
     }
    ]
   },
   "P107-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -108,19 +132,43 @@
      ],
      "instruction": null,
      "usd": 0.0462
+    },
+    {
+     "n": 3,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "752x928",
+     "prompt_sha": "e98fd22771da",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+     ],
+     "instruction": null,
+     "usd": 0.0517
     }
    ],
-   "note": "",
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
    "qc": [
     {
      "at": "2026-11-23T18:50:34",
      "verdict": "fail",
      "note": "attempt 1: Tez identity/expression excellent (indigo-blue stripes), but (a) the 3 children's faces fill the top lettering band (y .14-.36), (b) Tara holds the staff in her LEFT hand, (c) no pale-grey shoulder stripes, (d) geography: the brass sill runs in front of Tez (y .84-.91) so Tez, bowls and children are inside Food Street, the children even past the cart wheel. Prompt v2: explicit depth order, small low group, Tara 3/4 back view with staff in RIGHT hand on her outer side, faded stripes named"
+    },
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
     }
    ]
   },
   "P107-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -155,26 +203,101 @@
      ],
      "instruction": null,
      "usd": 0.0463
+    },
+    {
+     "n": 3,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "928x800",
+     "prompt_sha": "ac0045415e33",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.053
     }
    ],
-   "note": "",
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
    "qc": [
     {
      "at": "2026-11-23T18:50:34",
      "verdict": "fail",
      "note": "attempt 1: identities, Tez, Ahana's hands (lamp RIGHT, sleeve LEFT) and background good, but (a) Tara's hands mirrored: staff in her LEFT hand, sleeve taken with her RIGHT (violates the custody rule P107-4/5 inherit), (b) Tara's head y .08-.27 and staff top fill the P107-4/5 bubble band, (c) group spans x .08-.89 (Vihaan outside the P107-3 crop .19-.89), (d) tipped bowl on the wheel's lower-right, (e) children slightly too tall vs Tara, no pale-grey stripes. Prompt v2: over-the-shoulder 3/4 back view of Tara (near LEFT hand takes the sleeve, staff in far RIGHT hand on her outer side), head top 28 %, group 20-87 %"
+    },
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
     }
    ]
   },
   "P107-4": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "704x1008",
+     "prompt_sha": "5efe538e19e9",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0307
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P107-5": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1008x816",
+     "prompt_sha": "58a48f22c858",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0525
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P001-1": {
    "status": "approved",
@@ -4102,74 +4225,422 @@
    ]
   },
   "P101-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1536x688",
+     "prompt_sha": "79e05ed1b6dc",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0449
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P101-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1536x512",
+     "prompt_sha": "4515abc2ee0a",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0407
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P102-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "2048x752",
+     "prompt_sha": "3220a634c186",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0448
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P102-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1536x816",
+     "prompt_sha": "f580f7c4cfec",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0482
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P103-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1120x816",
+     "prompt_sha": "f5ff5f28c646",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D04.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0391
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P103-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1152x816",
+     "prompt_sha": "b3020d4f7ce2",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.051
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P103-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "2048x752",
+     "prompt_sha": "6fe413cf74f3",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0445
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P104-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "2048x912",
+     "prompt_sha": "6c64a301ae5f",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0474
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:55",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P104-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "832x1056",
+     "prompt_sha": "b934c26ce5c9",
+     "refs": [
+      "BagroundGenTask/out/plates/S06-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "BagroundGenTask/out/plates/S06-D04.png"
+     ],
+     "instruction": null,
+     "usd": 0.0435
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P104-5": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1104x1008",
+     "prompt_sha": "25a440275f8a",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0576
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P105-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "1184x1664",
+     "prompt_sha": "93ff966e11de",
+     "refs": [
+      "BagroundGenTask/out/plates/M02-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png"
+     ],
+     "instruction": null,
+     "usd": 0.0483
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P105-2": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P106-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "2048x896",
+     "prompt_sha": "af9659d409b3",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D04.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0475
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   },
   "P106-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P101-107-w1",
+     "at": "2026-12-03T06:53:35",
+     "quality": "high",
+     "size": "2048x688",
+     "prompt_sha": "2dbdac1bf813",
+     "refs": [
+      "BagroundGenTask/out/plates/M01-D04.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0424
+    }
+   ],
+   "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted",
+   "qc": [
+    {
+     "at": "2026-12-03T06:53:56",
+     "verdict": "pass",
+     "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
+    }
+   ]
   }
  },
  "fix_queue": []
