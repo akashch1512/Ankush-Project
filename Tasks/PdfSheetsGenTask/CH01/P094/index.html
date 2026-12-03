@@ -7,27 +7,67 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.ledger { background:#F7F1E3; color:#1d2433; font-family:"Source Sans 3",sans-serif; font-size:14pt; line-height:18pt; overflow:hidden; }
+  .ledger .blk { position:absolute; }
+  .ledger p { margin:0 0 6pt; font-size:14pt; line-height:18pt; color:#1d2433; }
+  .ledger p:last-child { margin-bottom:0; }
+  .ledger .sh { font-family:"Source Sans 3",sans-serif; font-weight:600; color:#122A45; font-size:17pt; line-height:21pt; margin:0 0 6pt; display:flex; align-items:center; }
+  .ledger .sh::after { content:""; display:block; width:30pt; height:0; border-top:.9pt solid #b3722f; margin-left:9pt; flex:none; }
+  .ledger .sh.big { font-size:19pt; line-height:23pt; }
+  .ledger .mt { color:#1F6F6B; font-weight:700; } .ledger .mr { color:#B5603A; font-weight:700; }
+  .ledger b { font-weight:inherit; }
+  .ledger .rad { border-top:1.1pt solid currentColor; padding:0 1pt 0 1.5pt; margin-left:.5pt; }
+  .ledger .it { display:inline-block; white-space:nowrap; margin-right:12pt; }
+  .ledger .eqs { font-size:15pt; line-height:20pt; font-weight:600; white-space:nowrap; margin:0 0 4pt; }
+  .ledger .lab { font-weight:600; color:#122A45; margin-right:6pt; }
+  .ledger .y { color:#1F6F6B; font-weight:700; } .ledger .n { color:#B5603A; font-weight:700; }
+  .ledger .flow { position:static; }
+  .ledger .col { position:absolute; display:flex; flex-direction:column; gap:8pt; }
+  .ledger svg text { font-family:"Source Sans 3",sans-serif; }
+  .tbox.pl { padding:0; overflow:hidden; }
+  .cardq { display:inline-block; white-space:nowrap; background:#EBDDBB; border:1pt solid #b3722f; border-radius:3pt; padding:2pt 9pt 3pt; margin:0 10pt 8pt 0; box-shadow:0 1pt 0 #8a5a22; }
+  .claim { color:#B5603A; font-weight:600; border-bottom:1.2pt dotted #B5603A; }
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P094">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<svg class="blk" style="left:0;top:0;width:864pt;height:648pt" viewBox="0 0 864 648" aria-hidden="true"><defs>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+<linearGradient id="brassH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".4" stop-color="#d9a55a"/><stop offset="1" stop-color="#8a5a22"/></linearGradient>
+<linearGradient id="brassV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4a18"/><stop offset=".35" stop-color="#e3b567"/><stop offset=".6" stop-color="#f3d58f"/><stop offset="1" stop-color="#8a5a22"/></linearGradient>
+<linearGradient id="plankV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+<linearGradient id="indigo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1140"/><stop offset="1" stop-color="#3b2a86"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6dcc3"/><stop offset="1" stop-color="#c9bc9a"/></linearGradient>
+<radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+</defs><path d="M0 640L40 639L52 641L120 638L200 641L280 639L380 641L552 640V648H0Z" fill="url(#stone)"/><path d="M0 628H552" stroke="#c98f45" stroke-width="1.2"/><path d="M0 626.6H552" stroke="#f3d58f" stroke-width=".5" stroke-opacity=".8"/><rect x="0" y="628" width="552" height="20" fill="url(#stone)"/><path d="M0 629.5H552" stroke="#8a7a56" stroke-opacity=".4" stroke-width=".5"/><path d="M120 628L126 636L121 641L128 648" fill="none" stroke="#8a7a56" stroke-width=".8"/><path d="M330 628L324 634L331 640L326 648" fill="none" stroke="#8a7a56" stroke-width=".7"/><rect x="0" y="606" width="52" height="42" fill="url(#brassH)" stroke="#5a3510" stroke-width=".6"/><circle cx="8" cy="613" r="2" fill="#7a4a18"/><circle cx="44" cy="641" r="2" fill="#7a4a18"/><circle cx="44" cy="613" r="2" fill="#7a4a18"/><circle cx="8" cy="641" r="2" fill="#7a4a18"/><path d="M0 627H52" stroke="#9aa0a8" stroke-width="2.4"/><path d="M0 625.6H52" stroke="#3d4350" stroke-width=".6"/><path d="M0 628.6H52" stroke="#3d4350" stroke-width=".6"/></svg><div class="tbox" style="left:24pt;top:24pt;width:380pt">
+<div class="sh">7 Evaluate</div>
+<p><b class="it">(a) √<b class="rad">81</b> + 23</b> <b class="it">(b) 55 ÷ √<b class="rad">121</b></b></p>
+<p style="margin:0"><b class="it">(c) 42 × ∛<b class="rad">125</b> − 3³</b> <b class="it">(d) 72 × ∛<b class="rad">1000</b> − √<b class="rad">100</b></b></p></div><div class="tbox" style="left:24pt;top:122pt;width:380pt">
+<div class="sh">Check your method</div>
+<p class="eqs" style="font-size:14pt;white-space:normal;font-weight:600">(a) <i style="font-style:normal" data-math="√81 + 23 = 9 + 23 = 32">√<b class="rad">81</b> + 23 = 9 + 23 = 32</i></p>
+<p class="eqs" style="font-size:14pt;white-space:normal;font-weight:600">(b) <i style="font-style:normal" data-math="55 ÷ √121 = 55 ÷ 11 = 5">55 ÷ √<b class="rad">121</b> = 55 ÷ 11 = 5</i></p>
+<p class="eqs" style="font-size:14pt;white-space:normal;font-weight:600">(c) <i style="font-style:normal" data-math="42 × ∛125 − 3³ = 42 × 5 − 27 = 210 − 27 = 183">42 × ∛<b class="rad">125</b> − 3³ = 42 × 5 − 27 = 210 − 27 = 183</i></p>
+<p class="eqs" style="font-size:14pt;white-space:normal;font-weight:600">(d) <i style="font-style:normal" data-math="72 × ∛1000 − √100 = 72 × 10 − 10 = 720 − 10 = 710">72 × ∛<b class="rad">1000</b> − √<b class="rad">100</b> = 72 × 10 − 10 = 720 − 10 = 710</i></p>
+</div><div class="tbox" style="left:24pt;top:290pt;width:380pt">
+<div class="sh">8 Compare the roots</div>
+<p>Fill each blank with &lt; or &gt;. What do you notice?</p>
+<p style="margin:0"><b class="cardq">(a) √<b class="rad">64</b> □ ∛<b class="rad">64</b></b> <b class="cardq">(b) √<b class="rad">729</b> □ ∛<b class="rad">729</b></b><br><b class="cardq">(c) √<b class="rad">70</b> □ ∛<b class="rad">70</b></b> <b class="cardq">(d) ∛<b class="rad">65</b> □ √<b class="rad">65</b></b></p></div><div class="tbox" style="left:412pt;top:24pt;width:428pt">
+<div class="sh">Check your method</div>
+<p>(a) <i style="font-style:normal" data-math="√64 = 8">√64 = 8</i> and <i style="font-style:normal" data-math="∛64 = 4">∛64 = 4</i>. Since <i style="font-style:normal" data-math="8 &gt; 4">8 &gt; 4</i>, <i style="font-style:normal" data-math="√64 &gt; ∛64">√64 &gt; ∛64</i>.</p>
+<p>(b) <i style="font-style:normal" data-math="√729 = 27">√729 = 27</i> because <i style="font-style:normal" data-math="27² = 729">27² = 729</i>; <i style="font-style:normal" data-math="∛729 = 9">∛729 = 9</i> because <i style="font-style:normal" data-math="9³ = 729">9³ = 729</i>. Since <i style="font-style:normal" data-math="27 &gt; 9">27 &gt; 9</i>, <i style="font-style:normal" data-math="√729 &gt; ∛729">√729 &gt; ∛729</i>.</p>
+<p>(c) 70 is not a perfect square or cube. Let’s trap each root between numbers we know.</p>
+<p>For √<b class="rad">70</b>, <i style="font-style:normal" data-math="8 × 8 = 64">8 × 8 = 64</i> is too small and <i style="font-style:normal" data-math="9 × 9 = 81">9 × 9 = 81</i> is too large. So √<b class="rad">70</b> lies between 8 and 9.</p>
+<p>For ∛<b class="rad">70</b>, <i style="font-style:normal" data-math="4³ = 64">4³ = 64</i> is too small and <i style="font-style:normal" data-math="5³ = 125">5³ = 125</i> is too large. So ∛<b class="rad">70</b> lies between 4 and 5.</p>
+<p>Anything between 8 and 9 is greater than anything between 4 and 5. Therefore <i style="font-style:normal" data-math="√70 &gt; ∛70">√70 &gt; ∛70</i>.</p></div><div class="tbox" style="left:412pt;top:430pt;width:428pt;padding-top:8pt">
+<p>(d) Use the same nearby powers for 65: <i style="font-style:normal" data-math="4³ = 64 &lt; 65 &lt; 125 = 5³">4³ = 64 &lt; 65 &lt; 125 = 5³</i>, while <i style="font-style:normal" data-math="8² = 64 &lt; 65 &lt; 81 = 9²">8² = 64 &lt; 65 &lt; 81 = 9²</i>. So ∛<b class="rad">65</b> is between 4 and 5, and √<b class="rad">65</b> is between 8 and 9. The cube root comes first here, so <i style="font-style:normal" data-math="∛65 &lt; √65">∛65 &lt; √65</i>.</p>
+<p>In all four examples, the square root is greater than the cube root. This comparison holds for numbers greater than 1. It is not a rule for every number: at 1 the two roots are equal, for example.</p></div><svg class="blk" style="left:412pt;top:300pt;width:428pt;height:120pt" viewBox="0 0 428 120" aria-hidden="true"><rect x="0.5" y="0.5" width="427" height="119" rx="3" fill="#FBF7EE" stroke="#b3722f" stroke-width=".8"/><rect x="14" y="56" width="392.0" height="8" rx="4" fill="url(#brassH)" stroke="#5a3510" stroke-width=".5"/><path d="M18 60H402.0" stroke="#aeb4bd" stroke-width="1.3"/><path d="M20.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="20.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">0</text><path d="M58.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="58.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">1</text><path d="M96.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="96.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">2</text><path d="M134.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="134.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">3</text><path d="M172.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="172.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">4</text><path d="M210.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="210.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">5</text><path d="M248.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="248.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">6</text><path d="M286.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="286.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">7</text><path d="M324.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="324.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">8</text><path d="M362.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="362.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">9</text><path d="M400.0 54V66" stroke="#5a3510" stroke-width="1.2"/><text x="400.0" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#122A45">10</text><rect x="157.0" y="28" width="30" height="18" rx="4" fill="#fff" stroke="#B5603A" stroke-width="1"/><text x="172.0" y="41" text-anchor="middle" font-size="12" font-weight="700" fill="#B5603A">64</text><path d="M172.0 46V54" stroke="#B5603A" stroke-width=".8"/><rect x="195.0" y="28" width="30" height="18" rx="4" fill="#fff" stroke="#B5603A" stroke-width="1"/><text x="210.0" y="41" text-anchor="middle" font-size="12" font-weight="700" fill="#B5603A">125</text><path d="M210.0 46V54" stroke="#B5603A" stroke-width=".8"/><rect x="309.0" y="28" width="30" height="18" rx="4" fill="#fff" stroke="#1F6F6B" stroke-width="1"/><text x="324.0" y="41" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6F6B">64</text><path d="M324.0 46V54" stroke="#1F6F6B" stroke-width=".8"/><rect x="347.0" y="28" width="30" height="18" rx="4" fill="#fff" stroke="#1F6F6B" stroke-width="1"/><text x="362.0" y="41" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6F6B">81</text><path d="M362.0 46V54" stroke="#1F6F6B" stroke-width=".8"/><path d="M172.0 86V92H210.0V86" fill="none" stroke="#B5603A" stroke-width="2.2" stroke-linejoin="round"/><text x="191.0" y="112" text-anchor="middle" font-size="16" font-weight="700" fill="#B5603A">∛70</text><path d="M324.0 86V92H362.0V86" fill="none" stroke="#1F6F6B" stroke-width="2.2" stroke-linejoin="round"/><text x="343.0" y="112" text-anchor="middle" font-size="16" font-weight="700" fill="#1F6F6B">√70</text></svg><svg class="blk" style="left:24pt;top:438pt;width:380pt;height:190pt" viewBox="0 0 380 190" aria-hidden="true"><path d="M0 95H150M230 95H380" stroke="#aeb4bd" stroke-width="3" stroke-linecap="round"/><path d="M0 92.6H150M230 92.6H380M0 97.4H150M230 97.4H380" stroke="#6b7280" stroke-width=".5"/><circle cx="190" cy="95" r="44" fill="none" stroke="#c9a24a" stroke-width=".8"/><circle cx="190" cy="95" r="36" fill="url(#moonG)" stroke="#a8702c" stroke-width=".8"/><circle cx="177" cy="82" r="10" fill="#fff3cf" fill-opacity=".5"/><path d="M190 128L192 135L199 137L192 139L190 146L188 139L181 137L188 135Z" fill="#e8c06a"/><path d="M60 70L62 76L68 78L62 80L60 86L58 80L52 78L58 76Z" fill="#e8c06a" fill-opacity=".8"/><path d="M320 70L322 76L328 78L322 80L320 86L318 80L312 78L318 76Z" fill="#e8c06a" fill-opacity=".8"/></svg>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 94</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
-    function fit() {
-      p.style.zoom = 1;
-      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
-      p.style.zoom = s;
-    }
+    function fit() { p.style.zoom = 1; var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight); p.style.zoom = s; }
     if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
   })();
 </script>

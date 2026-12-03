@@ -7,27 +7,75 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.ledger { background:#F7F1E3; color:#1d2433; font-family:"Source Sans 3",sans-serif; font-size:14pt; line-height:18pt; overflow:hidden; }
+  .ledger .blk { position:absolute; }
+  .ledger p { margin:0 0 6pt; font-size:14pt; line-height:18pt; color:#1d2433; }
+  .ledger p:last-child { margin-bottom:0; }
+  .ledger .sh { font-family:"Source Sans 3",sans-serif; font-weight:600; color:#122A45; font-size:17pt; line-height:21pt; margin:0 0 6pt; display:flex; align-items:center; }
+  .ledger .sh::after { content:""; display:block; width:30pt; height:0; border-top:.9pt solid #b3722f; margin-left:9pt; flex:none; }
+  .ledger .sh.big { font-size:19pt; line-height:23pt; }
+  .ledger .mt { color:#1F6F6B; font-weight:700; } .ledger .mr { color:#B5603A; font-weight:700; }
+  .ledger b { font-weight:inherit; }
+  .ledger .rad { border-top:1.1pt solid currentColor; padding:0 1pt 0 1.5pt; margin-left:.5pt; }
+  .ledger .it { display:inline-block; white-space:nowrap; margin-right:12pt; }
+  .ledger .eqs { font-size:15pt; line-height:20pt; font-weight:600; white-space:nowrap; margin:0 0 4pt; }
+  .ledger .lab { font-weight:600; color:#122A45; margin-right:6pt; }
+  .ledger .y { color:#1F6F6B; font-weight:700; } .ledger .n { color:#B5603A; font-weight:700; }
+  .ledger .flow { position:static; }
+  .ledger .col { position:absolute; display:flex; flex-direction:column; gap:8pt; }
+  .ledger svg text { font-family:"Source Sans 3",sans-serif; }
+  .tbox.pl { padding:0; overflow:hidden; }
+  .cardq { display:inline-block; white-space:nowrap; background:#EBDDBB; border:1pt solid #b3722f; border-radius:3pt; padding:2pt 9pt 3pt; margin:0 10pt 8pt 0; box-shadow:0 1pt 0 #8a5a22; }
+  .claim { color:#B5603A; font-weight:600; border-bottom:1.2pt dotted #B5603A; }
+
+ .ln { display:grid; grid-template-columns:40pt auto; align-items:center; margin:0 0 12pt; }
+ .ln .l { font-weight:600; color:#122A45; font-size:16pt; }
+ .ln .eqs { margin:0; font-size:24pt; line-height:34pt; }
+ .pw { border-bottom:2.2pt solid #B5603A; padding-bottom:1pt; }
+ .bk { border-bottom:2.2pt solid #1F6F6B; padding-bottom:1pt; }
+ .ans { display:inline-block; border:1.6pt solid #b3722f; outline:.6pt solid #f3d58f; outline-offset:1.5pt; border-radius:9pt; padding:0 8pt; background:#FFFDF6; color:#1F6F6B; }
+ .sc { border-collapse:collapse; width:100%; height:100%; table-layout:fixed; font-size:14pt; line-height:18pt; }
+ .sc th { white-space:nowrap; background:linear-gradient(#f3d58f,#c98f45 60%,#a8702c); color:#122A45; font-family:"Source Sans 3",sans-serif; font-weight:700; padding:6pt 9pt; text-align:left; border-bottom:1.2pt solid #6e4318; }
+ .sc td { padding:9pt 9pt; border-bottom:.5pt solid #d8c7a0; border-left:.5pt solid #d8c7a0; vertical-align:middle; }
+ .sc td:first-child, .sc th:first-child { border-left:0; }
+ .sc tr:nth-child(even) td { background:#FBF7EE; }
+ .sc tr.tot td { background:#EFE6D2; font-weight:700; border-top:1.2pt solid #b3722f; font-family:"Source Sans 3",sans-serif; }
+ .sc td.s { white-space:nowrap; text-align:center; }
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P095">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<svg class="blk" style="left:0;top:0;width:864pt;height:648pt" viewBox="0 0 864 648" aria-hidden="true"><defs>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+<linearGradient id="brassH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".4" stop-color="#d9a55a"/><stop offset="1" stop-color="#8a5a22"/></linearGradient>
+<linearGradient id="brassV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4a18"/><stop offset=".35" stop-color="#e3b567"/><stop offset=".6" stop-color="#f3d58f"/><stop offset="1" stop-color="#8a5a22"/></linearGradient>
+<linearGradient id="plankV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+<linearGradient id="indigo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1140"/><stop offset="1" stop-color="#3b2a86"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6dcc3"/><stop offset="1" stop-color="#c9bc9a"/></linearGradient>
+<radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+</defs><rect x="5" y="6" width="9" height="642" fill="url(#brassV)" stroke="#5a3510" stroke-width=".5"/><path d="M7 10V648" stroke="#fff0c4" stroke-opacity=".7" stroke-width=".8"/><path d="M5 100H14" stroke="#5a3510" stroke-opacity=".5" stroke-width=".5"/><path d="M5 190H14" stroke="#5a3510" stroke-opacity=".5" stroke-width=".5"/><path d="M5 280H14" stroke="#5a3510" stroke-opacity=".5" stroke-width=".5"/><path d="M5 370H14" stroke="#5a3510" stroke-opacity=".5" stroke-width=".5"/><path d="M5 460H14" stroke="#5a3510" stroke-opacity=".5" stroke-width=".5"/><path d="M5 550H14" stroke="#5a3510" stroke-opacity=".5" stroke-width=".5"/><path d="M5 640H14" stroke="#5a3510" stroke-opacity=".5" stroke-width=".5"/><rect x="2" y="0" width="15" height="9" rx="2" fill="url(#brassH)" stroke="#5a3510" stroke-width=".6"/><circle cx="9.5" cy="9" r="5.5" fill="url(#moonG)" stroke="#6e4318" stroke-width=".6"/><circle cx="7.6" cy="7" r="1.8" fill="#fffdf0"/><path d="M14 0H52V18L44 24H14Z" fill="url(#indigo)" stroke="#c9a24a" stroke-width="1"/><path d="M17 3H49V16L42 21H17" fill="none" stroke="#c9a24a" stroke-width=".4"/><path d="M0 640H552" stroke="#c9a24a" stroke-width=".0"/></svg><div class="tbox" style="left:24pt;top:24pt;width:816pt;height:290pt;padding:8pt 14pt">
+<div class="sh big">9 Work without a calculator</div>
+<p>Calculate (a) 13 + 2 × 5², (b) (2³ − 12) × 4 and (c) 6 − (10 − 4²).</p>
+<div class="sh" style="margin-top:4pt">Check your method</div>
+<div class="ln"><span class="l">(a)</span><p class="eqs"><i style="font-style:normal" data-math="13 + 2 × 5² = 13 + 2 × 25 = 13 + 50 = 63">13 + 2 × <b class="pw">5²</b> = 13 + <b class="bk">2 × 25</b> = 13 + 50 = <b class="ans">63</b></i></p></div><div class="ln"><span class="l">(b)</span><p class="eqs"><i style="font-style:normal" data-math="(2³ − 12) × 4 = (8 − 12) × 4 = (−4) × 4 = −16"><b class="bk">(<b class="pw">2³</b> − 12)</b> × 4 = (8 − 12) × 4 = (−4) × 4 = <b class="ans">−16</b></i></p></div><div class="ln"><span class="l">(c)</span><p class="eqs"><i style="font-style:normal" data-math="6 − (10 − 4²) = 6 − (10 − 16) = 6 − (−6) = 12">6 − <b class="bk">(10 − <b class="pw">4²</b>)</b> = 6 − (10 − 16) = 6 − (−6) = <b class="ans">12</b></i></p></div>
+<p>In (c), working inside the brackets still means doing 4² before 10 − 16. The last step subtracts a negative, so <i style="font-style:normal" data-math="6 − (−6) = 6 + 6 = 12">6 − (−6) = 6 + 6 = 12</i>.</p>
+</div><div class="tbox" style="left:24pt;top:322pt;width:300pt;height:296pt;padding:8pt 14pt">
+<div class="sh big">Self check</div>
+<p>Use your Revision answers to fill this checklist. Count each listed part once. For Question 5, count each complete set of divisibility decisions as one part. A score points you towards what to revisit; it is not a label for how good you are at maths.</p></div>
+<div class="tbox pl" style="left:336pt;top:322pt;width:504pt;height:296pt"><table class="sc"><colgroup><col style="width:44%"><col style="width:35%"><col style="width:21%"></colgroup>
+<tr><th>What to check</th><th>Revision questions</th><th>Your score</th></tr>
+<tr><td>Operations on positive and negative integers</td><td>1(a–d), 2(a–f)</td><td class="s">___ / 10</td></tr>
+<tr><td>HCF and LCM</td><td>3, 4(a–b)</td><td class="s">___ / 3</td></tr>
+<tr><td>Divisibility tests</td><td>5(a–b), 6</td><td class="s">___ / 3</td></tr>
+<tr><td>Squares, square roots, cubes and cube roots</td><td>7(a–d), 8(a–d), 9(a–c)</td><td class="s">___ / 11</td></tr>
+<tr class="tot"><td>Total</td><td></td><td class="s">___ / 27</td></tr></table></div><svg class="blk" style="left:24pt;top:500pt;width:300pt;height:118pt" viewBox="0 0 300 118" aria-hidden="true"><circle cx="150" cy="60" r="46" fill="none" stroke="#c9a24a" stroke-width=".8"/><circle cx="150" cy="60" r="37" fill="url(#moonG)" stroke="#a8702c" stroke-width=".8"/><circle cx="137" cy="47" r="10" fill="#fff3cf" fill-opacity=".5"/><path d="M14 60H100M200 60H286" stroke="#b3722f" stroke-width=".8"/><path d="M150 97L152 104L159 106L152 108L150 115L148 108L141 106L148 104Z" fill="#e8c06a"/></svg>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 95</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
-    function fit() {
-      p.style.zoom = 1;
-      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
-      p.style.zoom = s;
-    }
+    function fit() { p.style.zoom = 1; var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight); p.style.zoom = s; }
     if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
   })();
 </script>
