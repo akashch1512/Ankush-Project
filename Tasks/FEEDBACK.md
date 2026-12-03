@@ -59,3 +59,4 @@ First open a pr to master branch and then write strong instructions to use this 
 - 2026-12-02 · "ok, start with next 20 Pages" (CH01 P071–P090, scenes first).
 - 2026-12-02 · Cube bay lighting question → user chose "Dark until fifth light (Recommended)": blocks unlit, bay lamp off; on P083 only the cube glows.
 - 2026-12-03 · "Create full pages" (CH01 P071–P090, after the scene sheet)
+- 2026-12-03 · "Start with the 17 pages now, parallelly with sub agents" (CH01 P091–P107, scenes first; runs alongside the P071–P090 build)
