@@ -1,0 +1,30 @@
+Use case: ChandRush CH01 comic panel P105-1, visual beat CH01 11C A The invitation glows.
+Asset: one 1184:1664 graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved background plate M02-D01 (the Old Blue Gate exterior). Keep its architecture, materials, objects and positions exactly; only the lighting state below changes. It carries no labels.
+- Image 2: size chart (size reference characters + tara.png). Paint every character at its relative height to Tara exactly as this chart shows: children about 0.75 of Tara, Tez about 0.22 of Tara (his head below her knee), Wooden Carrying Helper about 0.89 of Tara. Use it for heights only.
+- Image 3: character sheet of Ira. Copy her exactly: face, hair, outfit, colours. Ignore layout and labels.
+- Image 4: the wooden helpers reference sheet. The Wooden Gate Helper is drawn from it exactly (a wooden figure, never a robot or metal). Ignore layout and labels.
+- Image 5: size chart (size reference wooden helpers + tara.png). Paint every character at its relative height to Tara exactly as this chart shows: children about 0.75 of Tara, Tez about 0.22 of Tara (his head below her knee), Wooden Carrying Helper about 0.89 of Tara. Use it for heights only.
+View: closer than the plate, at child eye height, a little left of the plate's axis: Ira and Kabir midground in front of the shut LEFT door leaf with its small service door behind them; left planter at the left edge, the right bench at the right edge; the round full-moon ornament cut by the top edge (only its lower rim and glow) so the full ornament is saved for P105-2 (manuscript: 'Crop the ornament'); lower 12% paving clear for the caption
+Kabir has NO sheet: show him only as a three-quarter BACK view silhouette, face never visible, nothing about his looks; he carries a slim closed notebook at his side. Ira holds her glowing silver crescent invitation in her LEFT hand at chest height, no lettering on it. The Wooden Gate Helper (Image 4 sheet; blue vest and dark sash is the Carrying Helper, not this one: use the Gate helper on the sheet) stands by the small service door. The Girl in Green is small in the right background by the bench with two or three friends who are turned away, taken from the supporting-cast size chart (Image 2). Doors SHUT. The round moon ornament is CUT by the top edge: only its lower rim and glow show.
+Characters and action (draw ONLY these characters; every named character comes from their attached sheet, never from words):
+1. Ira: midground, left of centre, in front of the left door leaf; raises her silver crescent invitation at chest height in her LEFT hand and shows it to Kabir; gaze: the invitation; expression: hopeful wonder; holding: silver crescent invitation (left hand), glowing.
+2. Kabir: beside Ira, screen-right of her, three-quarter BACK view (face turned away from camera: no sheet in the pack); bends slightly towards the invitation to look at it; gaze: the invitation; expression: (face not shown); holding: slim notebook, closed, at his side.
+3. Wooden Gate Helper: by the small service door in the left door leaf, a step behind Ira; stands waiting, hands at rest; gaze: the waiting children; expression: calm; holding: -.
+4. Girl in Green: small, right background by the bench with two or three friends; waits with her friends; gaze: her friends; expression: patient; holding: -.
+Props and states at this moment (exact):
+- main Gate doors SHUT
+- small service door in the left leaf SHUT
+- Ira's silver crescent invitation glowing again
+- full-moon ornament beginning to brighten (only its lower glow shows at the top edge)
+- Kabir's slim notebook closed: he is not counting anyone
+- left planter and right bench in place; separate equipment exit far left beyond the pier unchanged
+- no Moon Bell on the arch
+Lighting state (exact): the Old Blue Gate lane lamps stay ON, warm, as painted in Image 1; the round full-moon ornament glows cool silver; the invitation glows silver and throws a pale silver rectangle of light on the nearby door ribs. Cooler, quieter palette than Lantern Street.
+Physical inscriptions: none (no letters, numbers or symbols painted, except the plate's own tiny marks and the V on the rim where named).
+Reserved empty areas for lettering (keep calm, low-detail background; no face, hair, hand or key prop inside):
+- caption area: bottom band over the paving, below every head (56 chars at 347 pt = 2 lines = 54 pt); roughly 82% wide x 10% high of the frame
+Composition: every head and face below the reserved areas, fully visible and not cut by the frame (except where cropped by design above); nearest faces clear; hands with five fingers; no extra limbs.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or text; extra characters; any character without an attached sheet showing a face; robots or metal helpers; striped awnings; lit lamps other than those named.

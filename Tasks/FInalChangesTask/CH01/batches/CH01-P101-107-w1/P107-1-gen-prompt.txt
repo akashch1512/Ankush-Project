@@ -1,0 +1,32 @@
+Use case: ChandRush CH01 comic panel P107-1, visual beat CH01 11E A Food Street is revealed.
+Asset: one 1504:928 graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved background plate M03-D01 (the Food Street threshold). Keep its architecture, materials, objects and positions exactly; only the lighting state below changes. It carries no labels.
+- Image 2: size chart (size reference children + tara.png). Paint every character at its relative height to Tara exactly as this chart shows: children about 0.75 of Tara, Tez about 0.22 of Tara (his head below her knee), Wooden Carrying Helper about 0.89 of Tara. Use it for heights only.
+- Image 3: character sheet of Tara. Copy Tara exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 4: character sheet of Ahana. Copy Ahana exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 5: character sheet of Vihaan. Copy Vihaan exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 6: character sheet of Navya. Copy Navya exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+View: pulled back a few steps from the plate's camera onto the Lantern Street paving, same direction and height: the group in the near foreground (three-quarter backs), the raised shutters rolled up inside the top of the doorway framing the whole obstructed threshold beyond: crooked cart, tipped bowl at its nearest wheel, other fallen bowls, the oversized dosa on the left counter, jugs and juice urn right, packing bench and sixteen-cup trolley near the entrance, round two-tray table in the central lane; upper band over the raised shutter/awnings clear for the long caption, all heads below it
+Pulled back onto the Lantern Street paving, same direction and height as Image 1; the four characters in the near foreground seen as three-quarter backs; the Food Street shutters are fully RAISED (rolled up inside the top of the doorway). The obstruction is exactly as Image 1: crooked cart, one tipped intact bowl with its rim touching the lower-left outer edge of the nearest wheel, other fallen bowls, the oversized dosa on the left counter, packing bench, round two-tray table in the central lane. Nothing cleared, nothing repaired. Tez is hidden behind Ahana's legs or out of frame. No humans inside Food Street; the Food Street crew is out of view at this distance.
+Characters and action (draw ONLY these characters; every named character comes from their attached sheet, never from words):
+1. Tara: near foreground, screen-left, three-quarter back view, tallest; stands still beside the children, assessing the threshold; gaze: into Food Street; expression: calm, composed; holding: staff upright (right hand). Tara is calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed level brows, no grin, no open mouth, no raised eyebrows, no head tilt, small slow gestures, upright.
+2. Ahana: near foreground, left of centre, three-quarter back; looks in; lamp held a little forward, its warm light on the paving; gaze: the fallen bowls and the cart; expression: dismayed; holding: brass work lamp (right hand), paper evidence sleeve (left hand); backpack on, sketchbook packed.
+3. Vihaan: near foreground, right of centre, three-quarter back; looks in; gaze: the oversized dosa; expression: aghast; holding: -.
+4. Navya: near foreground, screen-right third, three-quarter back with profile; looks in, studying the obstruction; gaze: the cart blocking the entrance; expression: analytical; holding: -.
+Props and states at this moment (exact):
+- Food Street shutters fully RAISED (rolled up inside the top of the doorway)
+- one crooked cart blocks the entrance (as in the plate)
+- one intact bowl on its side, rim touching the lower-left outer edge of the nearest wheel; other fallen bowls nearby (as in the plate)
+- one cooked dosa hanging over a plate far too small for it at the left counter (as in the plate)
+- main hot surface behind the left counter
+- sixteen-cup trolley at the packing end, round two-tray table in the central lane
+- nothing cleared, nothing repaired
+- the Wooden Carrying Helper with its now-empty supply cart behind the group (behind the camera)
+Lighting state (exact): ONLY the counter task lamps are on (warm, small pools); the distant Parade Ground and fair are DARK; every other lamp (sconces, hanging and canopy lanterns) is OFF; a faint warm gold spill from the restored Lantern Street arches behind the camera lights the children's backs; Ahana's brass work lamp is warm. Keep the saffron and teal canopies exactly as painted in Image 1, with no striped awnings added. Cool full-moon light on roofs.
+Physical inscriptions: none (no letters, numbers or symbols painted, except the plate's own tiny marks and the V on the rim where named).
+Reserved empty areas for lettering (keep calm, low-detail background; no face, hair, hand or key prop inside):
+- caption area: upper band over the raised shutter and awnings, every head below it (160 chars at 345 pt = 4 lines = 90 pt); roughly 64% wide x 28% high of the frame
+Composition: every head and face below the reserved areas, fully visible and not cut by the frame (except where cropped by design above); nearest faces clear; hands with five fingers; no extra limbs.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or text; extra characters; any character without an attached sheet showing a face; robots or metal helpers; striped awnings; lit lamps other than those named.

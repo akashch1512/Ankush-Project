@@ -1,0 +1,21 @@
+Use case: ChandRush CH01 comic panel P107-4, visual beat CH01 11F B Tara asks them to come.
+Asset: one 704:1008 graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved background plate M03-D01 (the Food Street threshold). Keep its architecture, materials, objects and positions exactly; only the lighting state below changes. It carries no labels.
+- Image 2: size chart (size reference children + tara.png). Paint every character at its relative height to Tara exactly as this chart shows: children about 0.75 of Tara, Tez about 0.22 of Tara (his head below her knee), Wooden Carrying Helper about 0.89 of Tara. Use it for heights only.
+- Image 3: character sheet of Tara. Copy Tara exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+View: same camera as P107-3, closer on Tara (waist up), the cart and the left counter soft beyond her; space above/beside her head on the lane side for the one-word balloon
+Same background direction as the previous medium, closer on Tara (waist up) at the right of the threshold, cart and left counter soft beyond her. She holds the sleeve securely in her LEFT hand and the staff in her RIGHT; she turns her head slightly towards the lane (small slow turn, no tilt). Only Tara is shown; no children, no Tez.
+Characters and action (draw ONLY these characters; every named character comes from their attached sheet, never from words):
+1. Tara: centre; keeps the sleeve secure in her LEFT hand, staff in her RIGHT; turns her head slightly towards the lane as she speaks (a small slow turn, no tilt); gaze: along the lane into Food Street; expression: calm, composed; holding: sleeve (left), staff (right). Tara is calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed level brows, no grin, no open mouth, no raised eyebrows, no head tilt, small slow gestures, upright.
+Props and states at this moment (exact):
+- sleeve with Tara
+- children remain on the near side of the obstructing cart
+- cart, bowls, dosa unchanged
+Lighting state (exact): ONLY the counter task lamps are on (warm, small pools); the distant Parade Ground and fair are DARK; every other lamp (sconces, hanging and canopy lanterns) is OFF; a faint warm gold spill from the restored Lantern Street arches behind the camera lights the children's backs; Ahana's brass work lamp is warm. Keep the saffron and teal canopies exactly as painted in Image 1, with no striped awnings added. Cool full-moon light on roofs.
+Physical inscriptions: none (no letters, numbers or symbols painted, except the plate's own tiny marks and the V on the rim where named).
+Reserved empty areas for lettering (keep calm, low-detail background; no face, hair, hand or key prop inside):
+- bubble area: beside Tara's head on the lane side (5 chars at 81 pt = 1 line = 36 pt); roughly 45% wide x 15% high of the frame
+Composition: every head and face below the reserved areas, fully visible and not cut by the frame (except where cropped by design above); nearest faces clear; hands with five fingers; no extra limbs.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or text; extra characters; any character without an attached sheet showing a face; robots or metal helpers; striped awnings; lit lamps other than those named.

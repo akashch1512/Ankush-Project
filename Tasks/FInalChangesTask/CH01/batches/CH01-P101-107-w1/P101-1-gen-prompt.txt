@@ -1,0 +1,30 @@
+Use case: ChandRush CH01 comic panel P101-1, visual beat CH01 10J A The restored street.
+Asset: one 1536:688 graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved background plate M01-D03 (restored Lantern Street). Keep its architecture, materials, objects and positions exactly; only the lighting state below changes. It carries no labels.
+- Image 2: size chart (size reference children + tara.png). Paint every character at its relative height to Tara exactly as this chart shows: children about 0.75 of Tara, Tez about 0.22 of Tara (his head below her knee), Wooden Carrying Helper about 0.89 of Tara. Use it for heights only.
+- Image 3: character sheet of Tara. Copy Tara exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 4: character sheet of Ahana. Copy Ahana exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 5: character sheet of Navya. Copy Navya exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 6: character sheet of Vihaan. Copy Vihaan exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+View: the plate's reverse wide from just beyond the mirror-and-cube pair towards Entry Court (bench and cube station screen-left, mirror side screen-right, moonline along the screen-left paving edge), widened to the panel and lowered a little; the group small in the lower-left foreground near the cube end; lower-right open paving clear for the caption
+Wide reverse view widened to the panel; the group is SMALL in the lower-left foreground (heads about 12-14% of frame height), all four standing together in a row, looking UP at the glowing arches. Tez is NOT visible. Lower-right open paving stays calm and empty (caption). Keep the cube, bench, mirror and moonline architecture exactly as in Image 1, do not swap sides.
+Characters and action (draw ONLY these characters; every named character comes from their attached sheet, never from words):
+1. Tara: lower-left foreground near the cube end, three-quarter back view; stands holding the work lamp, looking up at the lit arches; gaze: the arches; expression: calm relief, composed; holding: brass work lamp. Tara is calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed level brows, no grin, no open mouth, no raised eyebrows, no head tilt, small slow gestures, upright.
+2. Ahana: beside Tara, three-quarter back; looks up, delighted; gaze: the arches; expression: joyful; holding: -.
+3. Navya: beside Ahana; relaxes and looks up (not searching for faults); gaze: the arches; expression: relieved; holding: -.
+4. Vihaan: beside Navya; looks up at the arches; gaze: the arches; expression: amazed; holding: -.
+Props and states at this moment (exact):
+- main arches glowing gold
+- moonline continuous and glowing, across its flush joint cover
+- mirror complete 9 x 9; cube complete 4 x 4 x 4 under its fastened frame
+- five readiness lights white; handle DOWN
+- timing bird bowed at the end stop; kit boxes, hook cartons and evidence card absent (plate)
+- architecture NOT swapped in the reverse
+Lighting state (exact, restored street): the tall main arches glow warm gold and fill the lane with golden light; the silver moonline along the paving edge glows continuously; the cube blocks glow warm; the mirror alcove's LEFT wall lamp is ON; Ahana's brass work lamp is warm. EVERY OTHER fixed lamp is switched OFF and dark: wall sconces, stall and canopy lanterns, hanging lanterns, bench task lamps, even where Image 1 paints them lit (repaint them unlit, glass dark, no glow, no light cones). Keep the canopies and awnings exactly as painted in Image 1, with no striped awnings added. Cool full-moon light on roofs and canopy edges.
+Physical inscriptions: none (no letters, numbers or symbols painted, except the plate's own tiny marks and the V on the rim where named).
+Reserved empty areas for lettering (keep calm, low-detail background; no face, hair, hand or key prop inside):
+- caption area: lower-right over the open paving (43 chars at 300 pt = 1 line = 36 pt); roughly 40% wide x 12% high of the frame
+Composition: every head and face below the reserved areas, fully visible and not cut by the frame (except where cropped by design above); nearest faces clear; hands with five fingers; no extra limbs.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or text; extra characters; any character without an attached sheet showing a face; robots or metal helpers; striped awnings; lit lamps other than those named.

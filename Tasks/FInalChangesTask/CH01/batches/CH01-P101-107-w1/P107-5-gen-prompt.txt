@@ -1,0 +1,26 @@
+Use case: ChandRush CH01 comic panel P107-5, visual beat CH01 11F C Tara sets the immediate boundary.
+Asset: one 1008:816 graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved background plate M03-D01 (the Food Street threshold). Keep its architecture, materials, objects and positions exactly; only the lighting state below changes. It carries no labels.
+- Image 2: size chart (size reference children + tara.png). Paint every character at its relative height to Tara exactly as this chart shows: children about 0.75 of Tara, Tez about 0.22 of Tara (his head below her knee), Wooden Carrying Helper about 0.89 of Tara. Use it for heights only.
+- Image 3: character sheet of Tara. Copy Tara exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 4: character sheet of Ahana. Copy Ahana exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 5: character sheet of Navya. Copy Navya exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 6: character sheet of Vihaan. Copy Vihaan exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+View: same camera position and foot positions as P107-3, framed a touch wider to the screen-left and cut at the children's waists: Tara (right) faces the three children (left); the cart and left serving controls beyond; top-right band above Tara's shoulder clear for the 3-line balloon, short tail to her mouth
+Same camera position and foot positions as the earlier medium, framed a touch wider to the left and cut at the children's waists: Tara at the right faces the three children at the left (Ahana, Navya, Vihaan from the front/three-quarter, cut at the waist). Tara draws the sleeve against her body with her LEFT forearm, staff planted in her RIGHT hand, she does NOT point. Cart, bowls and dosa unchanged; nobody touches the serving controls.
+Characters and action (draw ONLY these characters; every named character comes from their attached sheet, never from words):
+1. Tara: screen-right, as P107-3; turns her gaze from the route to the three children, chin slightly lowered; left forearm draws the sleeve safely against her body; staff hand planted; does NOT point; gaze: the three children; expression: calm, serious, steady; brows level (not raised); composed; holding: sleeve against her body (left), staff (right). Tara is calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed level brows, no grin, no open mouth, no raised eyebrows, no head tilt, small slow gestures, upright.
+2. Ahana: as P107-3; listens; gaze: Tara; expression: attentive; holding: work lamp (right hand).
+3. Navya: as P107-3; listens; gaze: Tara; expression: serious; holding: -.
+4. Vihaan: screen-left edge, beside Navya; listens; gaze: Tara; expression: intent; holding: -.
+Props and states at this moment (exact):
+- nobody touches the serving controls; cart not moved; bowls fallen; dosa uncorrected (Chapter 02 begins with clearing the cart)
+- sleeve with Tara
+Lighting state (exact): ONLY the counter task lamps are on (warm, small pools); the distant Parade Ground and fair are DARK; every other lamp (sconces, hanging and canopy lanterns) is OFF; a faint warm gold spill from the restored Lantern Street arches behind the camera lights the children's backs; Ahana's brass work lamp is warm. Keep the saffron and teal canopies exactly as painted in Image 1, with no striped awnings added. Cool full-moon light on roofs.
+Physical inscriptions: none (no letters, numbers or symbols painted, except the plate's own tiny marks and the V on the rim where named).
+Reserved empty areas for lettering (keep calm, low-detail background; no face, hair, hand or key prop inside):
+- bubble area: top band above Tara's shoulder, clear of every head (76 chars at 240 pt = 3 lines = 72 pt); roughly 75% wide x 28% high of the frame
+Composition: every head and face below the reserved areas, fully visible and not cut by the frame (except where cropped by design above); nearest faces clear; hands with five fingers; no extra limbs.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or text; extra characters; any character without an attached sheet showing a face; robots or metal helpers; striped awnings; lit lamps other than those named.

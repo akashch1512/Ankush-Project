@@ -1,0 +1,23 @@
+Use case: ChandRush CH01 comic panel P103-1, visual beat CH01 11A A.
+Asset: one 1120:816 graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved background plate S06-D04 (the Square Mirror Recess rim close view). Keep its architecture, materials, objects and positions exactly; only the lighting state below changes. It carries no labels.
+- Image 2: size chart (size reference children + tara.png). Paint every character at its relative height to Tara exactly as this chart shows: children about 0.75 of Tara, Tez about 0.22 of Tara (his head below her knee), Wooden Carrying Helper about 0.89 of Tara. Use it for heights only.
+- Image 3: character sheet of Ahana. Copy Ahana exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+- Image 4: character sheet of Tez. Copy Tez exactly from this sheet: face, hair, skin tone, outfit, colours and proportions. Ignore the sheet's layout, turnaround poses, background and labels.
+View: the plate's close oblique view of the lower-right inner brass rim (the plate's V kept EXACTLY where it is painted, readable, dust in its grooves), pulled back a little so Ahana can bend in from the right: the blue alcove wall at the right edge, a corner of the completed tile grid upper-left, the paving seam below; the left wall lamp's warm glow from the upper-left (lamp itself only if the framing allows); the top band (tiles, y 0.03-0.30) empty for the captions and reflecting only the golden arches and sky (no reflected face there); every head below y 0.36
+Close oblique view of the lower-right inner brass rim of the mirror with the plate's scratched V kept exactly where Image 1 paints it, small, dust in its grooves. Ahana bends in WITHOUT touching the rim; Tez low beside her with his nose towards the rim. No fresh scratching, no tool, no culprit. No reflection of any face in the caption band.
+Characters and action (draw ONLY these characters; every named character comes from their attached sheet, never from words):
+1. Ahana: right half, bending low towards the rim from the aisle side (head in three-quarter/profile at the right, below y 0.36); bends closer WITHOUT wiping or touching the rim; her eyes follow the newly readable V; gaze: the V; expression: intent, surprised but quiet; holding: nothing in her hands; backpack on her back.
+2. Tez: lower right, low beside Ahana; stays beside her, nose towards the rim; gaze: the rim; expression: alert; holding: -.
+Props and states at this moment (exact):
+- one small scratched V on the dusty lower-right inner brass rim (the plate's mark); no fresh scratching, no tool, no culprit silhouette
+- mirror still the complete 9 x 9 grid, every tile intact and flat
+- no mark on the glass
+Lighting state (exact, restored street): golden arch light reaches the alcove from the lane; the mirror alcove's LEFT wall lamp is ON; Ahana's brass work lamp is warm where visible; the silver moonline glows continuously. EVERY OTHER fixed lamp is OFF and dark (stall lanterns, canopy lights, sconces, bench lamps), even where Image 1 paints them lit. Cool full-moon light in the mirror window. Keep all architecture, awnings and objects exactly as painted in Image 1.
+Physical inscriptions: none (no letters, numbers or symbols painted, except the plate's own tiny marks and the V on the rim where named).
+Reserved empty areas for lettering (keep calm, low-detail background; no face, hair, hand or key prop inside):
+- caption area: top band over the tiles, two stacked boxes at 360 pt (57 + 51 chars = 1 + 1 lines = 36 + 36 + 6 gap = 78 pt); roughly 92% wide x 28% high of the frame
+Composition: every head and face below the reserved areas, fully visible and not cut by the frame (except where cropped by design above); nearest faces clear; hands with five fingers; no extra limbs.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or text; extra characters; any character without an attached sheet showing a face; robots or metal helpers; striped awnings; lit lamps other than those named.
