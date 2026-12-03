@@ -9,3 +9,4 @@ __pycache__/
 **/refcache/
 **/batches/*/requests.jsonl
 **/batches/*/output.jsonl
+.covtest.html
