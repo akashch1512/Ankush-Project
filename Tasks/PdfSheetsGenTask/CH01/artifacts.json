@@ -595,22 +595,148 @@
   "pdf": "Output/CH01/CH01-P070.pdf",
   "math": "PASS 2026-12-02 (math-checker)"
  },
+ "P071": {
+  "url": "https://claude.ai/artifact/WYH73vQ89UnkHJLndn1UeN",
+  "file_path": "PdfSheetsGenTask/CH01/P071/artifact.html",
+  "pdf": "Output/CH01/CH01-P071.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P072": {
+  "url": "https://claude.ai/artifact/5EVGKCLUCW23vc2aN8TPHi",
+  "file_path": "PdfSheetsGenTask/CH01/P072/artifact.html",
+  "pdf": "Output/CH01/CH01-P072.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P073": {
+  "url": "https://claude.ai/artifact/W8oibN7s7QQm5ZY8FhJi4N",
+  "file_path": "PdfSheetsGenTask/CH01/P073/artifact.html",
+  "pdf": "Output/CH01/CH01-P073.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P074": {
+  "url": "https://claude.ai/artifact/Wpn8grBCKMVovhJhMPWc2z",
+  "file_path": "PdfSheetsGenTask/CH01/P074/artifact.html",
+  "pdf": "Output/CH01/CH01-P074.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P075": {
+  "url": "https://claude.ai/artifact/Hw9Hkw92G6XVcGfjDU2QPz",
+  "file_path": "PdfSheetsGenTask/CH01/P075/artifact.html",
+  "pdf": "Output/CH01/CH01-P075.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
  "P076": {
   "url": "https://claude.ai/artifact/D6Gc1394iNUYPwpiWzEoG8",
   "file_path": "PdfSheetsGenTask/CH01/P076/artifact.html",
-  "math": "PASS 2026-11-25 (B1, manuscript V06)",
+  "math": "math-checker PASS 2026-12-03",
   "pdf": "Output/CH01/CH01-P076.pdf",
   "design": "category reference: worked-example (B1 Ledger Plate)",
   "version": "1795697979-140f",
-  "note": "2026-11-26 v2: fixed page mark bottom-right"
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
  },
  "P077": {
   "url": "https://claude.ai/artifact/33JNo9FmXf7yTEW7VqUocN",
   "file_path": "PdfSheetsGenTask/CH01/P077/artifact.html",
-  "math": "PASS 2026-11-25 (B1, manuscript V06)",
+  "math": "math-checker PASS 2026-12-03",
   "pdf": "Output/CH01/CH01-P077.pdf",
   "design": "category reference: practice-set (B1 Ledger Plate)",
   "version": "1795697981-6b71",
-  "note": "2026-11-26 v2: fixed page mark bottom-right"
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P078": {
+  "url": "https://claude.ai/artifact/CgiquAEUMJR4PWvnCCHziE",
+  "file_path": "PdfSheetsGenTask/CH01/P078/artifact.html",
+  "pdf": "Output/CH01/CH01-P078.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P079": {
+  "url": "https://claude.ai/artifact/9bgb8g2pcdzucMGrUtatP2",
+  "file_path": "PdfSheetsGenTask/CH01/P079/artifact.html",
+  "pdf": "Output/CH01/CH01-P079.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P080": {
+  "url": "https://claude.ai/artifact/37LkJENRDsN6tKDSdHfdby",
+  "file_path": "PdfSheetsGenTask/CH01/P080/artifact.html",
+  "pdf": "Output/CH01/CH01-P080.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P081": {
+  "url": "https://claude.ai/artifact/9X4UvzS9vd7T1P6xk1nL2G",
+  "file_path": "PdfSheetsGenTask/CH01/P081/artifact.html",
+  "pdf": "Output/CH01/CH01-P081.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P082": {
+  "url": "https://claude.ai/artifact/7zZHpK2vZaAqm91mS8baXy",
+  "file_path": "PdfSheetsGenTask/CH01/P082/artifact.html",
+  "pdf": "Output/CH01/CH01-P082.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P083": {
+  "url": "https://claude.ai/artifact/1HTXFcvTQ8147qcvfTsrUh",
+  "file_path": "PdfSheetsGenTask/CH01/P083/artifact.html",
+  "pdf": "Output/CH01/CH01-P083.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P084": {
+  "url": "https://claude.ai/artifact/YYM3JFB689Rxa4ELdSAJ9h",
+  "file_path": "PdfSheetsGenTask/CH01/P084/artifact.html",
+  "pdf": "Output/CH01/CH01-P084.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P085": {
+  "url": "https://claude.ai/artifact/BRmgGWN2w32euLamcnd3XE",
+  "file_path": "PdfSheetsGenTask/CH01/P085/artifact.html",
+  "pdf": "Output/CH01/CH01-P085.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P086": {
+  "url": "https://claude.ai/artifact/PdswgswnH26pb6DuWrorqu",
+  "file_path": "PdfSheetsGenTask/CH01/P086/artifact.html",
+  "pdf": "Output/CH01/CH01-P086.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P087": {
+  "url": "https://claude.ai/artifact/8XCjbQUmaTn38s6UtqBLYD",
+  "file_path": "PdfSheetsGenTask/CH01/P087/artifact.html",
+  "pdf": "Output/CH01/CH01-P087.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P088": {
+  "url": "https://claude.ai/artifact/AV9tTe6VxN9PxRy6KREPEW",
+  "file_path": "PdfSheetsGenTask/CH01/P088/artifact.html",
+  "pdf": "Output/CH01/CH01-P088.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P089": {
+  "url": "https://claude.ai/artifact/1gnoBuuzBSgbsrWVPKo79i",
+  "file_path": "PdfSheetsGenTask/CH01/P089/artifact.html",
+  "pdf": "Output/CH01/CH01-P089.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P090": {
+  "url": "https://claude.ai/artifact/U4smXZobvvLnYkhGgsQqKb",
+  "file_path": "PdfSheetsGenTask/CH01/P090/artifact.html",
+  "pdf": "Output/CH01/CH01-P090.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
  }
 }
