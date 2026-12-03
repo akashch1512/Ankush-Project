@@ -29,34 +29,152 @@
    ]
   },
   "P107-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "redrawn 2026-12-03 from CharacterPack (old art from superseded sheets, 2 prior calls not counted)",
-   "prev_status": "todo"
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P107-w1",
+     "at": "2026-11-23T18:39:25",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "9549a105a163",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "Charactors/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0469
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:CH01-P107-r2",
+     "at": "2026-11-23T18:55:35",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "cbb74f7f5f4f",
+     "refs": [
+      "item:P107-1"
+     ],
+     "instruction": "Ahana (the curly-haired girl with the navy backpack, left of centre, seen from behind) has the cream paper sleeve on her right side next to the brass lamp. Move the sleeve to her LEFT hand: her left arm hangs down at the left side of her body as we see her back (the side towards Tara), and her left hand holds the flat, plain cream paper sleeve against her left thigh, clearly visible above the bottom edge of the picture. Her right hand keeps only the brass lamp, exactly as it is now; no paper on her right side.",
+     "usd": 0.0273
+    }
+   ],
+   "note": "",
+   "qc": [
+    {
+     "at": "2026-11-23T18:50:34",
+     "verdict": "fail",
+     "note": "attempt 1: identity (back views), staff in Tara's RIGHT, lamp in Ahana's RIGHT, Vihaan hand at neck, Navya arms folded, tipped intact bowl at the wheel's lower-left outer edge in the central gap, other bowls, oversized dosa, 3 wooden helpers behind the left counter, plain lintel, no lettering: all OK. DEFECT: the paper sleeve is on Ahana's RIGHT side beside the lamp instead of in her LEFT hand -> local fix queued. NOTE: helpers (x .29-.43, y .20-.30) and dosa top sit in the planned caption band x .22-.70; upper-right x .44-.92 is calm (caption placement flag for master)"
+    }
+   ]
   },
   "P107-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "redrawn 2026-12-03 from CharacterPack (old art from superseded sheets, 2 prior calls not counted)",
-   "prev_status": "todo"
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P107-w1",
+     "at": "2026-11-23T18:39:25",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "f9ab97bac3f7",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "Charactors/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0458
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-P107-r2",
+     "at": "2026-11-23T18:55:35",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "d402d057fd22",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "Charactors/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0462
+    }
+   ],
+   "note": "",
+   "qc": [
+    {
+     "at": "2026-11-23T18:50:34",
+     "verdict": "fail",
+     "note": "attempt 1: Tez identity/expression excellent (indigo-blue stripes), but (a) the 3 children's faces fill the top lettering band (y .14-.36), (b) Tara holds the staff in her LEFT hand, (c) no pale-grey shoulder stripes, (d) geography: the brass sill runs in front of Tez (y .84-.91) so Tez, bowls and children are inside Food Street, the children even past the cart wheel. Prompt v2: explicit depth order, small low group, Tara 3/4 back view with staff in RIGHT hand on her outer side, faded stripes named"
+    }
+   ]
   },
   "P107-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "redrawn 2026-12-03 from CharacterPack (old art from superseded sheets, 2 prior calls not counted)",
-   "prev_status": "todo"
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P107-w1",
+     "at": "2026-11-23T18:39:25",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "cbca5e2a09ea",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "Charactors/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.046
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-P107-r2",
+     "at": "2026-11-23T18:55:35",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "d9e575d067ab",
+     "refs": [
+      "BagroundGenTask/out/plates/M03-D01.png",
+      "Charactors/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "Charactors/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0463
+    }
+   ],
+   "note": "",
+   "qc": [
+    {
+     "at": "2026-11-23T18:50:34",
+     "verdict": "fail",
+     "note": "attempt 1: identities, Tez, Ahana's hands (lamp RIGHT, sleeve LEFT) and background good, but (a) Tara's hands mirrored: staff in her LEFT hand, sleeve taken with her RIGHT (violates the custody rule P107-4/5 inherit), (b) Tara's head y .08-.27 and staff top fill the P107-4/5 bubble band, (c) group spans x .08-.89 (Vihaan outside the P107-3 crop .19-.89), (d) tipped bowl on the wheel's lower-right, (e) children slightly too tall vs Tara, no pale-grey stripes. Prompt v2: over-the-shoulder 3/4 back view of Tara (near LEFT hand takes the sleeve, staff in far RIGHT hand on her outer side), head top 28 %, group 20-87 %"
+    }
+   ]
   },
   "P107-4": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "redrawn 2026-12-03 from CharacterPack (old art from superseded sheets, 0 prior calls not counted)",
-   "prev_status": "todo"
+   "note": ""
   },
   "P107-5": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "redrawn 2026-12-03 from CharacterPack (old art from superseded sheets, 0 prior calls not counted)",
-   "prev_status": "todo"
+   "note": ""
   },
   "P001-1": {
    "status": "approved",
@@ -3579,148 +3697,464 @@
    ]
   },
   "P097-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1136x816",
+     "prompt_sha": "3697e6d4cd3c",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0516
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:52",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P097-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1456x1040",
+     "prompt_sha": "245215058cc2",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0551
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:52",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P097-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1456x848",
+     "prompt_sha": "56471eec6453",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0496
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:52",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P098-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1456x816",
+     "prompt_sha": "2da6f87096c1",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.049
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:52",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P098-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1136x832",
+     "prompt_sha": "4e544dbdff02",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.052
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P098-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1136x832",
+     "prompt_sha": "ff7b4168da77",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0519
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P099-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1008x1200",
+     "prompt_sha": "cd7d0ef45bee",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D04.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0445
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P099-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "624x1200",
+     "prompt_sha": "8bc50b0e1fb2",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0337
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P100-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1456x832",
+     "prompt_sha": "2a1958aa460e",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D04.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0491
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P100-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "832x864",
+     "prompt_sha": "8f8d6bf1a39f",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D04.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0433
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P100-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1024x976",
+     "prompt_sha": "5df2bb9aa23d",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.046
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P100-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "1456x832",
+     "prompt_sha": "84fa6171ae1d",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D03.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0491
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:53",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "V-NAVYA-P093": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P093-P100-w1",
+     "at": "2026-12-03T02:20:25",
+     "quality": "high",
+     "size": "768x1152",
+     "prompt_sha": "99e0599d85f6",
+     "refs": [
+      "BagroundGenTask/out/plates/S07-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0311
+    }
+   ],
+   "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-03T02:20:52",
+     "verdict": "pass",
+     "note": "contact-sheet QC vs CHECKS; faces checked on P097-2 and P100-4 crops; cast, handle/cover/moonline/lamp state, reserves ok"
+    }
+   ]
   },
   "P101-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P101-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P102-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P102-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P103-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P103-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P103-3": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P104-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P104-3": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P104-5": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P105-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P105-2": {
    "status": "todo",
@@ -3728,16 +4162,14 @@
    "note": ""
   },
   "P106-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P106-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   }
  },
  "fix_queue": []
