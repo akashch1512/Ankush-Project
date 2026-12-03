@@ -738,5 +738,54 @@
   "pdf": "Output/CH01/CH01-P090.pdf",
   "math": "math-checker PASS 2026-12-03",
   "note": "2026-12-03: built from approved P071-P090 scenes; art-director review fixes applied"
+ },
+ "P091": {
+  "url": "https://claude.ai/artifact/TCDtsxsTLiq8v1ShfaocpW",
+  "file_path": "PdfSheetsGenTask/CH01/P091/artifact.html",
+  "pdf": "Output/CH01/CH01-P091.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: P091-P107 run; art-director review pass"
+ },
+ "P093": {
+  "url": "https://claude.ai/artifact/EuKtFZGTH8zPY7NtVfndii",
+  "file_path": "PdfSheetsGenTask/CH01/P093/artifact.html",
+  "pdf": "Output/CH01/CH01-P093.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: P091-P107 run; art-director review pass"
+ },
+ "P096": {
+  "url": "https://claude.ai/artifact/Eid1Y2LrgbW9xXtu3pzzbR",
+  "file_path": "PdfSheetsGenTask/CH01/P096/artifact.html",
+  "pdf": "Output/CH01/CH01-P096.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: P091-P107 run; art-director review pass"
+ },
+ "P097": {
+  "url": "https://claude.ai/artifact/7DtRxHdB65eBzcVUcDSsA8",
+  "file_path": "PdfSheetsGenTask/CH01/P097/artifact.html",
+  "pdf": "Output/CH01/CH01-P097.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: P091-P107 run; art-director review pass"
+ },
+ "P098": {
+  "url": "https://claude.ai/artifact/XaUzfUcvTRNMRMaVEvzzuu",
+  "file_path": "PdfSheetsGenTask/CH01/P098/artifact.html",
+  "pdf": "Output/CH01/CH01-P098.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: P091-P107 run; art-director review pass"
+ },
+ "P099": {
+  "url": "https://claude.ai/artifact/NeSvTN1F2cspgPrfZ4P3Q7",
+  "file_path": "PdfSheetsGenTask/CH01/P099/artifact.html",
+  "pdf": "Output/CH01/CH01-P099.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: P091-P107 run; art-director review pass"
+ },
+ "P100": {
+  "url": "https://claude.ai/artifact/Uyo7KY6TBP2aGm2JxwDGRZ",
+  "file_path": "PdfSheetsGenTask/CH01/P100/artifact.html",
+  "pdf": "Output/CH01/CH01-P100.pdf",
+  "math": "math-checker PASS 2026-12-03",
+  "note": "2026-12-03: P091-P107 run; art-director review pass"
  }
 }
