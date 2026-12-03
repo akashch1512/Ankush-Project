@@ -7,17 +7,232 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  /* B1 "Ledger Plate": calm cream field, lacquer-and-brass border from S04-B01 */
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif;
+                 font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 6pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45;
+                font-size: 17pt; line-height: 21pt; margin: 0 0 6pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 19pt; line-height: 23pt; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger .eq { font-size: 21pt; line-height: 27pt; font-weight: 600; color: #1d2433; white-space: nowrap; margin: 0; }
+  .ledger .eq .op { font-weight: 400; }
+
+  .qcard { background: #FBF7EE; border: .8pt solid #b3722f; padding: 9pt 14pt 7pt; }
+  .qcard p { margin: 0; }
+  .ablock { background: #EFE6D2; border-top: .8pt solid #b3722f; padding: 9pt 13pt 6pt; }
+
+  /* factor lines: lhs | = a | = b | = c, the = signs aligned in columns */
+  .fgrid { display: grid; grid-template-columns: auto auto auto auto; justify-content: start; column-gap: 7pt; margin: 2pt 0 4pt; }
+  .fgrid > div { display: contents; }
+  .fgrid span.c { font-size: 21pt; line-height: 28pt; font-weight: 600; white-space: nowrap; }
+  .fgrid span.c.l { text-align: right; }
+  /* sharing lines: label | expression */
+  .sgrid { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 12pt; row-gap: 2pt; align-items: baseline; margin: 0 0 8pt; }
+  .sgrid > div { display: contents; }
+  .sgrid .lbl { font-size: 14pt; color: #1d2433; }
+  /* bag lines: expression | words */
+  .bgrid { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10pt; align-items: baseline; }
+  .bgrid > div { display: contents; }
+  .bgrid .eq { font-size: 20pt; line-height: 25pt; }
+  .bgrid .lbl { font-size: 14pt; }
+
+  .divider { position: absolute; width: 0; border-left: .5pt solid #b3722f; opacity: .7; }
+
+  .aside-b { position: absolute; background: #FFFDF6; border: .8pt solid #1d2433; border-radius: 50% / 46%;
+             padding: 9pt 16pt 10pt; font-family: "Source Serif 4", serif; font-weight: 400; font-size: 14pt; line-height: 18pt;
+             color: #1d2433; text-align: center; }
+  .aside-b svg.tl { position: absolute; overflow: visible; }
+
+  .tez { position: absolute; }
+  .tez img { display: block; width: 100%; }
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P093">
+<!-- ========== border: royal lacquer band, gold pinstripe, brass corner caps (S04-B01) ========== -->
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+  <defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <linearGradient id="tab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122A45"/><stop offset=".5" stop-color="#1e4589"/><stop offset="1" stop-color="#234d95"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".55"/><stop offset=".5" stop-color="#f7c684" stop-opacity=".18"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  </defs>
 
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
+  <!-- soft shadow the frame casts onto the paper -->
+  <rect x="16" y="16" width="832" height="616" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
 
+  <!-- lacquer band: navy at the trim, royal at the inner edge -->
+  <polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/>
+  <polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/>
+  <polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/>
+  <polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/>
+  <!-- timber grain -->
+  <g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4">
+    <path d="M0 4.2 H864 M0 7.6 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/>
+    <path d="M0 643.8 H556 M0 640.4 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/>
+    <path d="M4.2 0 V648 M7.6 0 V648" stroke-dasharray="64 11 140 6 50 9"/>
+    <path d="M859.8 0 V648 M856.4 0 V648" stroke-dasharray="110 8 46 13 90 6"/>
+  </g>
+  <!-- plank seams (every 60 pt) -->
+  <g stroke="#0a1730" stroke-width=".5" stroke-opacity=".8">
+    <path d="M60 0V16 M120 0V16 M180 0V16 M240 0V16 M300 0V16 M360 0V16 M504 0V16 M564 0V16 M624 0V16 M684 0V16 M744 0V16 M804 0V16"/>
+    <path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M504 632V648"/>
+    <path d="M0 84H16 M0 144H16 M0 204H16 M0 264H16 M0 324H16 M0 384H16 M0 444H16 M0 504H16 M0 564H16"/>
+    <path d="M848 84H864 M848 144H864 M848 204H864 M848 264H864 M848 324H864 M848 384H864 M848 444H864 M848 504H864 M848 564H864"/>
+  </g>
+  <!-- lacquer sheen at the inner edge, then a fine dark lip onto the paper -->
+  <rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".55" stroke-width=".6"/>
+  <rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/>
+
+  <!-- page-mark plaque: band cut x556-816, cream plaque with brass outline and end caps -->
+  <path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/>
+  <rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <!-- gold pinstripe 4 pt inside the band, broken at medallion, folio and under Tez -->
+  <path fill="none" stroke="#c9a24a" stroke-width=".8"
+        d="M408 12 H12 V636 H546 M852 636 V12 H456"/>
+
+  <!-- ===== top-centre medallion: banner tab with gold moon + star ===== -->
+  <path d="M411 0 H453 V44 L432 56 L411 44 Z" fill="url(#tab)" stroke="#0c1933" stroke-width=".6"/>
+  <path d="M414.5 0 V42 L432 52 L449.5 42 V0" fill="none" stroke="#c9a24a" stroke-width=".6"/>
+  <path d="M422.4 30.6 A12.2 12.2 0 1 1 441.6 30.6" fill="none" stroke="#d9b25f" stroke-width=".7"/>
+  <circle cx="432" cy="21" r="7.4" fill="url(#moonG)"/>
+  <circle cx="429.4" cy="18.4" r="2.2" fill="#fff3cf" fill-opacity=".55"/>
+  <path d="M432 34.6 L433.1 38.9 L437.4 40 L433.1 41.1 L432 45.4 L430.9 41.1 L426.6 40 L430.9 38.9 Z" fill="#e8c06a"/>
+
+  <!-- ===== top-left (entry): big brass kit-box cap + lantern-bracket arm ===== -->
+  <g>
+    <path d="M1.6 1.6 H49 V16 L42 23 H23 V42 L16 49 H1.6 Z" fill="#3d240b" fill-opacity=".28" transform="translate(1.4 1.6)" filter="url(#soft)"/>
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#5a3510" stroke-width=".9" stroke-opacity=".7"/>
+    <path d="M2 2 H46 M2 2 V46" fill="none" stroke="#fff0c4" stroke-width=".8" stroke-opacity=".8"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="9.2" cy="9.1" r=".9" fill="#fff0c4"/>
+  </g>
+  <!-- lantern bracket: curved brace from the cap meeting the brass rail along the top margin -->
+  <g fill="none" stroke="#b3722f" stroke-linecap="round">
+    <path d="M27 56 C27 38 35 28 56 28" stroke-width="1.1"/>
+    <path d="M44 27.6 H292" stroke-width="1.1"/>
+    <path d="M44 29.2 H292" stroke="#f3d58f" stroke-width=".5" stroke-opacity=".7"/>
+    <path d="M292 28.4 C299 28.4 301.6 23.8 298.6 21.4 C296.2 19.6 293.4 21.4 294.6 23.6" stroke-width="1"/>
+  </g>
+  <rect x="58" y="24.6" width="4" height="7.6" rx="1.4" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <circle cx="27" cy="57.4" r="1.9" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <!-- the little hanging lamp, lit -->
+  
+  <path d="M262 28.6 V36" stroke="#8a5a22" stroke-width=".7"/>
+  <path d="M255.2 43.6 C255.6 38.6 258.4 36 262 36 C265.6 36 268.4 38.6 268.8 43.6 Z" fill="url(#brass)" stroke="#6e4318" stroke-width=".5"/>
+  <ellipse cx="262" cy="44.4" rx="4.4" ry="1.6" fill="#3a2a14"/>
+  <circle cx="262" cy="35.6" r="1.2" fill="#b3722f"/>
+
+  <!-- ===== top-right: plain small cap ===== -->
+  <g transform="translate(864 0) scale(-1 1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+  <!-- ===== bottom-left: plain small cap ===== -->
+  <g transform="translate(0 648) scale(1 -1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+
+  <!-- ===== bottom-right (finish): big cap + short return ===== -->
+  <g transform="translate(864 648) scale(-1 -1)">
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brassR)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".6"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="10.8" cy="10.9" r=".9" fill="#fff0c4"/>
+  </g>
+<g><rect x="2.4" y="300" width="11.2" height="104" rx="1.6" fill="#c98f45" stroke="#6e4318" stroke-width=".5"/><path d="M3.6 301 V403" stroke="#fff0c4" stroke-width=".6" stroke-opacity=".8"/>
+<circle cx="8" cy="310" r="2.6" fill="#7a4a18"/><circle cx="8" cy="310" r="1.9" fill="#d7a256"/><path d="M6.6 310 H9.4" stroke="#5a3510" stroke-width=".5"/>
+<circle cx="8" cy="394" r="2.6" fill="#7a4a18"/><circle cx="8" cy="394" r="1.9" fill="#d7a256"/><path d="M7.2 392.8 L8.8 395.2" stroke="#5a3510" stroke-width=".5"/></g>
+<!-- handle bracket, bottom-left -->
+<g fill="none" stroke="#b3722f" stroke-linecap="round"><path d="M34 632 V612 Q34 604 44 604 H78" stroke-width="1.2"/><path d="M44 605.4 H78" stroke="#f3d58f" stroke-width=".4"/></g><circle cx="80" cy="604" r="2.6" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  </svg>
+
+
+
+<div class="tbox" style="left:36pt;top:64pt;width:792pt">Next fit 9. Check those multiples of 200 in order. Their digit sums are shown underneath:</div>
+<svg style="position:absolute;left:36pt;top:104pt;width:792pt;height:84pt" viewBox="0 0 792 84" aria-hidden="false"><defs><linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".5" stop-color="#d9a55a"/><stop offset="1" stop-color="#b3722f"/></linearGradient></defs>
+<rect x="0" y="2" width="792" height="80" rx="3" fill="#EFE6D2" stroke="#b3722f" stroke-width=".8"/>
+<text x="10" y="30" font-family="Source Sans 3" font-weight="600" font-size="12" fill="#122A45">Multiple of 200</text><text x="10" y="68" font-family="Source Sans 3" font-weight="600" font-size="12" fill="#122A45">Digit sum</text>
+<rect x="118" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="123" cy="24" r="1.4" fill="#7a4a18"/><circle cx="179" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="151" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">200</text>
+<path d="M151 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="151" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">2</text>
+<rect x="192" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="197" cy="24" r="1.4" fill="#7a4a18"/><circle cx="253" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="225" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">400</text>
+<path d="M225 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="225" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">4</text>
+<rect x="266" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="271" cy="24" r="1.4" fill="#7a4a18"/><circle cx="327" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="299" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">600</text>
+<path d="M299 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="299" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">6</text>
+<rect x="340" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="345" cy="24" r="1.4" fill="#7a4a18"/><circle cx="401" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="373" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">800</text>
+<path d="M373 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="373" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">8</text>
+<rect x="414" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="419" cy="24" r="1.4" fill="#7a4a18"/><circle cx="475" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="447" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">1000</text>
+<path d="M447 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="447" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">1</text>
+<rect x="488" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="493" cy="24" r="1.4" fill="#7a4a18"/><circle cx="549" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="521" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">1200</text>
+<path d="M521 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="521" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">3</text>
+<rect x="562" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="567" cy="24" r="1.4" fill="#7a4a18"/><circle cx="623" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="595" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">1400</text>
+<path d="M595 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="595" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">5</text>
+<rect x="636" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="641" cy="24" r="1.4" fill="#7a4a18"/><circle cx="697" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="669" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">1600</text>
+<path d="M669 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<text x="669" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1d2433">7</text>
+<rect x="710" y="10" width="66" height="28" rx="3" fill="url(#pl)" stroke="#6e4318" stroke-width=".7"/><circle cx="715" cy="24" r="1.4" fill="#7a4a18"/><circle cx="771" cy="24" r="1.4" fill="#7a4a18"/>
+<text x="743" y="30" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="17" fill="#2a1a08">1800</text>
+<path d="M743 38 V48" stroke="#b3722f" stroke-width=".8"/>
+<circle cx="743" cy="62" r="13" fill="#d8efec" stroke="#1F6F6B" stroke-width="2"/>
+<text x="743" y="68" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="18" fill="#1F6F6B">9</text>
+</svg>
+<div class="tbox" style="left:36pt;top:194pt;width:520pt">The first digit sum divisible by 9 is 9, at 1800. So the shared multiples of 100, 8 and 9 are 1800, 3600, 5400, … .</div>
+<div class="tbox" style="left:36pt;top:248pt;width:500pt">Finally fit 7. Try the shared multiples of 1800 in order. The extra number after each multiplication is the remainder:</div>
+<div class="blk" style="left:44pt;top:306pt;width:392pt"><div class="eq" style="font-size:19pt;line-height:30pt"><i style="font-style:normal" data-math="1800 = 7 × 257 + 1">1800 = 7 × 257 + 1</i>; <i style="font-style:normal;margin-left:14pt" data-math="3600 = 7 × 514 + 2">3600 = 7 × 514 + 2</i></div><div class="eq" style="font-size:19pt;line-height:30pt"><i style="font-style:normal" data-math="5400 = 7 × 771 + 3">5400 = 7 × 771 + 3</i>; <i style="font-style:normal;margin-left:14pt" data-math="7200 = 7 × 1028 + 4">7200 = 7 × 1028 + 4</i></div><div class="eq" style="font-size:19pt;line-height:30pt"><i style="font-style:normal" data-math="9000 = 7 × 1285 + 5">9000 = 7 × 1285 + 5</i>; <i style="font-style:normal;margin-left:14pt" data-math="10800 = 7 × 1542 + 6">10800 = 7 × 1542 + 6</i></div><div class="eq" style="font-size:19pt;line-height:30pt"><i style="font-style:normal" data-math="12600 = 7 × 1800">12600 = 7 × 1800</i></div></div>
+<svg style="position:absolute;left:446pt;top:308pt;width:100pt;height:182pt" viewBox="0 0 100 182" aria-hidden="true"><defs><radialGradient id="tg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3fb5ae" stop-opacity=".7"/><stop offset="1" stop-color="#3fb5ae" stop-opacity="0"/></radialGradient></defs>
+<path d="M40 6 V176 M84 6 V176" stroke="#b3722f" stroke-width="2.2" stroke-linecap="round"/><path d="M39 6 V176 M83 6 V176" stroke="#f3d58f" stroke-width=".6" stroke-opacity=".8"/>
+<path d="M40 170 H84" stroke="#b3722f" stroke-width="1.8" stroke-linecap="round"/>
+<text x="36" y="174" text-anchor="end" font-family="Source Sans 3" font-weight="600" font-size="11" fill="#122A45">1800</text>
+<circle cx="84" cy="170" r="8.5" fill="#B5603A" stroke="#7a3a1c" stroke-width=".5"/><text x="84" y="174.5" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#fff">1</text>
+<path d="M40 144 H84" stroke="#b3722f" stroke-width="1.8" stroke-linecap="round"/>
+<text x="36" y="148" text-anchor="end" font-family="Source Sans 3" font-weight="600" font-size="11" fill="#122A45">3600</text>
+<circle cx="84" cy="144" r="8.5" fill="#B5603A" stroke="#7a3a1c" stroke-width=".5"/><text x="84" y="148.5" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#fff">2</text>
+<path d="M40 118 H84" stroke="#b3722f" stroke-width="1.8" stroke-linecap="round"/>
+<text x="36" y="122" text-anchor="end" font-family="Source Sans 3" font-weight="600" font-size="11" fill="#122A45">5400</text>
+<circle cx="84" cy="118" r="8.5" fill="#B5603A" stroke="#7a3a1c" stroke-width=".5"/><text x="84" y="122.5" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#fff">3</text>
+<path d="M40 92 H84" stroke="#b3722f" stroke-width="1.8" stroke-linecap="round"/>
+<text x="36" y="96" text-anchor="end" font-family="Source Sans 3" font-weight="600" font-size="11" fill="#122A45">7200</text>
+<circle cx="84" cy="92" r="8.5" fill="#B5603A" stroke="#7a3a1c" stroke-width=".5"/><text x="84" y="96.5" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#fff">4</text>
+<path d="M40 66 H84" stroke="#b3722f" stroke-width="1.8" stroke-linecap="round"/>
+<text x="36" y="70" text-anchor="end" font-family="Source Sans 3" font-weight="600" font-size="11" fill="#122A45">9000</text>
+<circle cx="84" cy="66" r="8.5" fill="#B5603A" stroke="#7a3a1c" stroke-width=".5"/><text x="84" y="70.5" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#fff">5</text>
+<path d="M40 40 H84" stroke="#b3722f" stroke-width="1.8" stroke-linecap="round"/>
+<text x="36" y="44" text-anchor="end" font-family="Source Sans 3" font-weight="600" font-size="11" fill="#122A45">10800</text>
+<circle cx="84" cy="40" r="8.5" fill="#B5603A" stroke="#7a3a1c" stroke-width=".5"/><text x="84" y="44.5" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#fff">6</text>
+<path d="M40 14 H84" stroke="#1F6F6B" stroke-width="3" stroke-linecap="round"/>
+<text x="36" y="18" text-anchor="end" font-family="Source Sans 3" font-weight="600" font-size="11" fill="#122A45">12600</text>
+<circle cx="94" cy="14" r="22" fill="url(#tg)" transform="translate(-10 0)"/><circle cx="84" cy="14" r="9" fill="#1F6F6B"/><text x="84" y="18.5" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#fff">0</text><path d="M79.5 0 l3 3 l6 -7" fill="none" stroke="#1F6F6B" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+<div class="tbox" style="left:36pt;top:436pt;width:400pt">12600 is the first with no remainder. We checked every earlier shared multiple, so it is the smallest number that works.</div>
+<div class="tbox" style="left:36pt;top:518pt;width:400pt">It still fits the other three: <i style="font-style:normal" data-math="12600 ÷ 8 = 1575">12600 ÷ 8 = 1575</i>, <i style="font-style:normal" data-math="12600 ÷ 9 = 1400">12600 ÷ 9 = 1400</i> and <i style="font-style:normal" data-math="12600 ÷ 100 = 126">12600 ÷ 100 = 126</i>. The 100-test also covers 2, 4, 5, 10 and 25; the 9-test covers 3; passing 2 and 3 covers 6.</div>
+<div class="blk" style="left:572pt;top:218pt;width:268pt;height:400pt"><img src="assets/img/NAVYA.jpg" alt="" style="display:block;width:268pt;height:400pt;object-fit:cover"></div>
+<div class="aside-b" style="left:578pt;top:248pt;width:252pt">Keep the useful part of your plan. Correct the part that needs it.<svg class="tl" style="left:62pt;bottom:-50pt;width:26pt;height:52pt" viewBox="0 0 26 52" preserveAspectRatio="none" aria-hidden="true"><path d="M2 0 C6 20 14 38 22 52 C20 34 16 14 14 0" fill="#FFFDF6" stroke="#1d2433" stroke-width=".8"/><path d="M2.6 -.2 H13.4" stroke="#FFFDF6" stroke-width="1.6"/></svg></div>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 93</span></div>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
