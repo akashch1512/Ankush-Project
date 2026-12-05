@@ -61,3 +61,5 @@ First open a pr to master branch and then write strong instructions to use this 
 - 2026-12-03 · "Create full pages" (CH01 P071–P090, after the scene sheet)
 - 2026-12-03 · "Start with the 17 pages now, parallelly with sub agents" (CH01 P091–P107, scenes first; runs alongside the P071–P090 build)
 - 2026-12-03 · "And for 17 pages, don't wait for me to confirm, you can directly start for full pages genration of 17 pages" (P091–P107: no scene-sheet stop; build, check and publish straight after the art)
+
+- 2026-12-05 · "Use highly parallel work no problem with how many agents you spawn" (with: "Go ahead use for the next chapters first commit everything" for CH02–CH05 setup and backgrounds)
