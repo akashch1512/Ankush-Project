@@ -84,7 +84,7 @@
    ]
   },
   "S01": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -100,20 +100,38 @@
      ],
      "instruction": null,
      "usd": 0.0336
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:18",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "a3d28465fed6",
+     "refs": [
+      "item:S01"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the board sign that read 40 becomes a blank plain board.",
+     "usd": 0.0263
     }
    ],
-   "note": "board 40, lever/raised bench/3 areas as sheet; fine detail not zoomed",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:19",
      "verdict": "pass",
      "note": "board 40, lever/raised bench/3 areas as sheet; fine detail not zoomed"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S02": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -129,17 +147,35 @@
      ],
      "instruction": null,
      "usd": 0.0337
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:18",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "bdad012f8b63",
+     "refs": [
+      "item:S02"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 40 sign becomes a blank plain sign.",
+     "usd": 0.0263
     }
    ],
-   "note": "bench, chest closed, lamp, 2 ribbons, diagram, board 40",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:19",
      "verdict": "pass",
      "note": "bench, chest closed, lamp, 2 ribbons, diagram, board 40"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S03": {
    "status": "accepted",
@@ -219,7 +255,7 @@
    ]
   },
   "S06": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -235,20 +271,38 @@
      ],
      "instruction": null,
      "usd": 0.0337
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:18",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "1ea8df19c42c",
+     "refs": [
+      "item:S06"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the counter windows that showed 32 become blank dark windows, and the slip that read 64 / 16 becomes a blank plain paper slip.",
+     "usd": 0.0263
     }
    ],
-   "note": "display 32, open cover, chest pile, slip 64/16",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:20",
      "verdict": "pass",
      "note": "display 32, open cover, chest pile, slip 64/16"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S07": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -264,20 +318,38 @@
      ],
      "instruction": null,
      "usd": 0.0335
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:19",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "c644685b0b23",
+     "refs": [
+      "item:S07"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the counter that showed 32 becomes a blank dark window.",
+     "usd": 0.0263
     }
    ],
-   "note": "display 32, coupling apart, chest pile; wedge-scrap not zoomed",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:20",
      "verdict": "pass",
      "note": "display 32, coupling apart, chest pile; wedge-scrap not zoomed"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S08": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -293,20 +365,38 @@
      ],
      "instruction": null,
      "usd": 0.0334
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:19",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "8f8c42b79c10",
+     "refs": [
+      "item:S08"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 40 sign becomes blank, the 48 counter window becomes blank, and the 64 / 16 slip becomes a blank plain slip.",
+     "usd": 0.0263
     }
    ],
-   "note": "display 48, slip 64/16, chest pile",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:20",
      "verdict": "pass",
      "note": "display 48, slip 64/16, chest pile"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S09": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -322,20 +412,38 @@
      ],
      "instruction": null,
      "usd": 0.0335
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:19",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "27776890d72e",
+     "refs": [
+      "item:S09"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 48 counter window becomes blank, and the 40 sign at the right edge becomes a blank sign.",
+     "usd": 0.0263
     }
    ],
-   "note": "zoom: 48 clips, 6 groups of 8 (2x4), counter 48, empty chest",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:20",
      "verdict": "pass",
      "note": "zoom: 48 clips, 6 groups of 8 (2x4), counter 48, empty chest"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S10": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -351,20 +459,38 @@
      ],
      "instruction": null,
      "usd": 0.0335
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:19",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "47f3650ac6b9",
+     "refs": [
+      "item:S10"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 40 sign becomes blank, the 48 counter window becomes blank, and the 24 clips packet labels become blank plain unmarked labels.",
+     "usd": 0.0263
     }
    ],
-   "note": "2 packets labelled 24 clips, counter closed 48, chest empty",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:20",
      "verdict": "pass",
      "note": "2 packets labelled 24 clips, counter closed 48, chest empty"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S12": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -380,17 +506,35 @@
      ],
      "instruction": null,
      "usd": 0.0334
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-nofix",
+     "at": "2026-12-05T16:23:19",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "fab15b61eaff",
+     "refs": [
+      "item:S12"
+     ],
+     "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the board text (Row Guide 2n + 4 clips) is removed leaving a blank board face, the 2n + 4 = 24 card becomes a blank plain card, and the 24 clips label becomes a blank plain label.",
+     "usd": 0.0264
     }
    ],
-   "note": "board, 2n+4=24 sheet, 24 clips arranged, sealed 24 clips packet",
+   "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet",
    "qc": [
     {
      "at": "2026-12-05T16:00:20",
      "verdict": "pass",
      "note": "board, 2n+4=24 sheet, 24 clips arranged, sealed 24 clips packet"
+    },
+    {
+     "at": "2026-12-05T16:23:31",
+     "verdict": "pass",
+     "note": "de-lettered fix: signs, counters, slips, cards, labels blank; no digits/letters seen on contact sheet"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S13": {
    "status": "approved",

@@ -232,3 +232,13 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-05T16:17:22	chandrush-ch05-bg	S09	gen	batch:ch05-w2	1153	2084	1248	0.0299
 2026-12-05T16:17:22	chandrush-ch05-bg	S10	gen	batch:ch05-w2	1241	1768	1248	0.0289
 2026-12-05T16:17:54	chandrush-ch04-bg	S03	fix	batch:ch04-w4	209	1200	1395	0.0262
+2026-12-05T16:20:50	chandrush-ch05-bg	S04	fix	batch:ch05-w2fix	176	884	1248	0.0227
+2026-12-05T16:22:38	chandrush-ch05-bg	MAP01	gen	batch:ch05-w1c	829	0	1248	0.0208
+2026-12-05T16:23:18	chandrush-ch04-bg	S01	fix	batch:ch04-nofix	218	1200	1395	0.0263
+2026-12-05T16:23:18	chandrush-ch04-bg	S02	fix	batch:ch04-nofix	215	1200	1395	0.0263
+2026-12-05T16:23:18	chandrush-ch04-bg	S06	fix	batch:ch04-nofix	234	1200	1395	0.0263
+2026-12-05T16:23:19	chandrush-ch04-bg	S07	fix	batch:ch04-nofix	217	1200	1395	0.0263
+2026-12-05T16:23:19	chandrush-ch04-bg	S08	fix	batch:ch04-nofix	234	1200	1395	0.0263
+2026-12-05T16:23:19	chandrush-ch04-bg	S09	fix	batch:ch04-nofix	227	1200	1395	0.0263
+2026-12-05T16:23:19	chandrush-ch04-bg	S10	fix	batch:ch04-nofix	234	1200	1395	0.0263
+2026-12-05T16:23:19	chandrush-ch04-bg	S12	fix	batch:ch04-nofix	256	1200	1395	0.0264
