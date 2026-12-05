@@ -24,7 +24,8 @@
     "Reference/Chap5/CLOCK TOWER WORKROOM.png",
     "Reference/Chap4/Moon Square’s raised bench and screen.png"
    ],
-   "note": "master: Moon Square + Tower exterior"
+   "note": "master: Moon Square + Tower exterior",
+   "size": "1088x816"
   },
   "M02": {
    "prompt": "prompts/M02.md",
@@ -41,7 +42,8 @@
     "Reference/Chap5/Report court arcade.png",
     "Reference/Chap4/Moon Square’s raised bench and screen.png"
    ],
-   "note": "master: Moon Square + Tower exterior"
+   "note": "master: Moon Square + Tower exterior",
+   "size": "1088x816"
   },
   "S01": {
    "prompt": "prompts/S01.md",

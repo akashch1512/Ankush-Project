@@ -1,0 +1,82 @@
+{
+ "items": {
+  "MAP01": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "M04": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "M01": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "M02": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "M03": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "S01": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S02": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S03": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S04": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S05": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S06": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S07": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S08": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S09": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "S10": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  }
+ },
+ "fix_queue": {}
+}

@@ -1,0 +1,34 @@
+{
+ "name": "ch05-samples",
+ "created": "2026-12-05T09:50:54",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "M01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "5d72165186f9",
+   "refs": [
+    "Reference/Chap5/CLOCK TOWER WORKROOM.png",
+    "Reference/Chap4/Moon Square’s raised bench and screen.png"
+   ],
+   "instruction": null,
+   "custom_id": "M01~gen~1"
+  },
+  {
+   "rid": "M03",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "b1b36521095b",
+   "refs": [
+    "Reference/Chap5/Report court arcade.png",
+    "Reference/Chap4/Moon Square’s raised bench and screen.png"
+   ],
+   "instruction": null,
+   "custom_id": "M03~gen~1"
+  }
+ ],
+ "bytes": 2868443
+}
