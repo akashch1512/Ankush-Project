@@ -6,16 +6,60 @@
    "note": ""
   },
   "M01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-samples",
+     "at": "2026-12-05T10:02:20",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "e88f534bc40a",
+     "refs": [
+      "Reference/Chap4/Tall trolley alcove beside store.png",
+      "BagroundGenTask/ch03/out/plates/M03.png"
+     ],
+     "instruction": null,
+     "usd": 0.0333
+    }
+   ],
+   "note": "no title/labels/lettering, no people, store open, recess empty, 2 flats; wide entrance post at right edge kept from master",
+   "qc": [
+    {
+     "at": "2026-12-05T10:02:28",
+     "verdict": "pass",
+     "note": "no title/labels/lettering, no people, store open, recess empty, 2 flats; wide entrance post at right edge kept from master"
+    }
+   ]
   },
   "M02": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-samples",
+     "at": "2026-12-05T10:02:20",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "3197603f7254",
+     "refs": [
+      "Reference/Chap4/Clock Tower With Luminous Cable.png",
+      "BagroundGenTask/ch03/out/plates/M03.png"
+     ],
+     "instruction": null,
+     "usd": 0.0332
+    }
+   ],
+   "note": "3 boards blank, cable along wall, no labels, single moon, no people",
+   "qc": [
+    {
+     "at": "2026-12-05T10:02:28",
+     "verdict": "pass",
+     "note": "3 boards blank, cable along wall, no labels, single moon, no people"
+    }
+   ]
   },
   "S01": {
    "status": "todo",
