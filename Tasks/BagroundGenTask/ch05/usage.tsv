@@ -12,3 +12,5 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-05T16:17:22	chandrush-ch05-bg	S08	gen	batch:ch05-w2	1138	884	1248	0.0251
 2026-12-05T16:17:22	chandrush-ch05-bg	S09	gen	batch:ch05-w2	1153	2084	1248	0.0299
 2026-12-05T16:17:22	chandrush-ch05-bg	S10	gen	batch:ch05-w2	1241	1768	1248	0.0289
+2026-12-05T16:20:50	chandrush-ch05-bg	S04	fix	batch:ch05-w2fix	176	884	1248	0.0227
+2026-12-05T16:22:38	chandrush-ch05-bg	MAP01	gen	batch:ch05-w1c	829	0	1248	0.0208

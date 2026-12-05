@@ -1,10 +1,29 @@
 {
  "items": {
   "MAP01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w1c",
+     "at": "2026-12-05T16:22:38",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "f0abe93a8cc0",
+     "refs": [],
+     "instruction": null,
+     "usd": 0.0208
+    }
+   ],
+   "note": "sheet-level: schematic, tower left, pavilion ahead, cable route, two insets, no lettering",
+   "qc": [
+    {
+     "at": "2026-12-05T16:22:42",
+     "verdict": "pass",
+     "note": "sheet-level: schematic, tower left, pavilion ahead, cable route, two insets, no lettering"
+    }
+   ]
   },
   "M04": {
    "status": "approved",
@@ -184,7 +203,7 @@
    ]
   },
   "S04": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -199,10 +218,26 @@
      ],
      "instruction": null,
      "usd": 0.0252
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch05-w2fix",
+     "at": "2026-12-05T16:20:50",
+     "quality": "high",
+     "size": "1088x816",
+     "instruction": "vessel: broad lower vessel with narrower neck above transition ring",
+     "usd": 0.0227
     }
    ],
-   "note": "",
-   "prev_status": "fixq"
+   "note": "sheet-level: broad vessel + narrow neck, water in neck above ring, two-segment chart, no text",
+   "qc": [
+    {
+     "at": "2026-12-05T16:25:00",
+     "verdict": "pass",
+     "note": "sheet-level: broad vessel + narrow neck, water in neck above ring, two-segment chart, no text"
+    }
+   ]
   },
   "S05": {
    "status": "approved",
