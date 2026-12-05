@@ -1,0 +1,127 @@
+[x160] [CRAllocContext] A local pose updates only the explicitly changed state; the scene’s other established objects and occupants remain.
+[x81] [CRAllocContext] Vihaan’s hands are empty unless this panel explicitly assigns a card; he points only in the specified explanatory moments.
+[x109] [CRAllocContext] Tara holds her staff in her right hand unless this panel parks it; a wall bracket or cradle supports it for two-hand work.
+[x7] [CRProduction] DO NOT PRINT — Setting and view. Clock Tower workroom, full-moon night. Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light. Facing the desk from the public-stair landing, the three interior deadline windows are above it in fixed left-to-right order 83, 41, 67. The glazed balcony doorway is to the desk’s right. One connected brass sky-width recorder occupies the wall recess beside that doorway: its indoor service face carries the primary output rack and adjacent water-clock calibration face beside the desk, while its measuring head, broad fixed foot and duplicate-card rack occupy the sheltered balcony side within the rail. The head points skyward through a protected opening; do not draw a second recorder. A separate rear staff-stair door is beyond the balcony doorway, reached along the clear room edge; it is not the public stair. The cable box and blue emergency lever occupy the desk’s left end. Close-ups retain the desk edge, doorway jamb or brass recorder housing.
+[x51] [CRAllocContext] Facing the desk from the public-stair landing, the three interior deadline windows are above it in fixed left-to-right order 83, 41, 67.
+[x99] [CRAllocContext] One connected brass sky-width recorder occupies the wall recess beside that doorway: its indoor service face carries the primary output rack and adjacent water-clock calibration face beside the desk, while its measuring head, broad fixed foot and duplicate-card rack occupy the sheltered balcony side within the rail.
+[x97] [CRAllocContext] A separate rear staff-stair door is beyond the balcony doorway, reached along the clear room edge; it is not the public stair.
+[x8] [CRProduction] DO NOT PRINT — Speaker: Vihaan. Balloon tail targets this visible character’s mouth. Read in the listed order; do not print the speaker name.
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE002 | Visual beat CH05-01-04  A watcher at the threshold; Visual beat CH05-01-05  An old invitation; Visual beat CH05-01-06  Tara remembers teaching him
+[x24] [CRProduction] DO NOT PRINT — Speaker: Tara. Balloon tail targets this visible character’s mouth. Read in the listed order; do not print the speaker name.
+[x17] [CRProduction] DO NOT PRINT — Speaker: Ahana. Balloon tail targets this visible character’s mouth. Read in the listed order; do not print the speaker name.
+[x6] [CRAllocMeta] APPLIES TO: CH05-PAGE004 | Visual beat CH05-02-03  At the rail; Visual beat CH05-02-04  Remembering the map; Visual beat CH05-02-05  Too narrow at four
+[x18] [CRAllocContext] Cool moonlight and the portable work lamp light pale flooring, indigo posts and a solid protective rail.
+[x18] [CRAllocContext] The brass recorder’s broad foot is against the building wall, well inside the rail, with a clear kneeling space beside it; its duplicate rack is above that foot.
+[x18] [CRAllocContext] The Moon Path and white Moon Stone are above the Pavilion roofline; they are distinct from the narrow moonline in the fair’s paving.
+[x7] [CRAllocMeta] APPLIES TO: CH05-PAGE005 | Visual beat CH05-02-06  Someone changed them; Visual beat CH05-02-07  Back to the desk
+[x7] [CRProduction] DO NOT PRINT — Speaker: Navya. Balloon tail targets this visible character’s mouth. Read in the listed order; do not print the speaker name.
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE006 | Visual beat CH05-03-01  The smallest number; Visual beat CH05-03-02  A reassuring hand; Visual beat CH05-03-03  A mark at four
+[x6] [CRProduction] DO NOT PRINT — Speaker: Tez. Balloon tail targets this visible character’s mouth. Read in the listed order; do not print the speaker name.
+[x227] [CRAllocContext] Preserve each full question and its question visual before its answer. Maintain the assigned question–answer distinction and keep each question with its necessary givens during production.
+[x220] [CRAllocContext] Quality rule for all visual tasks: Never use styling to hide a missing crop, an unmarked task, a mislabeled point or an invented solution.
+[x6] [CRProduction] DO NOT PRINT — Complete supplied teaching follows. No character or scenic background is required behind lesson text, tables or mathematical figures. Keep the lesson’s own question/answer roles, all labels and its ordered working. The story remains at the current scene’s last beat; no later discovery, display correction, prop movement or visitor movement occurs during these examples.
+[x221] [CRAllocContext] The story remains at the current scene’s last beat; no later discovery, display correction, prop movement or visitor movement occurs during these examples.
+[x17] [CRAllocContext] Every interval, tick, signed label, open circle and arrow direction must remain exact and clearly visible.
+[x164] [CRProduction] DO NOT PRINT — Local visual priority supplement. Use the current ChandRush colour and design style wherever it supports understanding. If that style would reduce clarity, retain the teaching colours, contrast and mathematical design required here. Mathematical accuracy and comprehension take priority.
+[x14] [CRAllocContext] Companion poses are independent teaching asides and do not advance or alter the story’s prop or mechanism state.
+[x10] [CRAllocMeta] APPLIES TO: CH05-PAGE013 | Visual beat CH05-03-04  The boundary stays open; Visual beat CH05-03-05  The next question
+[x50] [CRAllocContext] Draw equal ticks 0 through 8, open circle at 4, highlighted ray to the right beyond 8, axis label Width (m).
+[x21] [CRAllocContext] The plain wooden watcher remains at the rear staff-stair doorway. Pip remains on the workroom’s brass message perch with its clip empty.
+[x10] [CRAllocContext] Every twenty minutes refers to the interval between observations, not the input n of the later function.
+[x25] [CRAllocContext] 5.2 Square pattern / triangle cards / stars / blue dots / houses: Small fair details may frame these figures—tile borders, ticket corners, lantern-panel motifs or painted-fair-house styling—but every countable unit must stay separate, complete and in the exact source arrangement.
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE026 | Visual beat CH05-04-04  The awkward reading; Visual beat CH05-04-05  An answer too quickly; Visual beat CH05-04-06  Keep the evidence
+[x7] [CRAllocContext] Display observations 1, 2, 3, 4, 5 and widths 26 m, 24 m, 23 m, 20 m, 18 m exactly; no correction marks.
+[x11] [CRAllocContext] Vihaan and Navya wait inside beside the five desk cards, visible through the doorway only if the angle allows.
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE029 | Visual beat CH05-05-04  Wind at the posts; Visual beat CH05-05-05  Keep the light here; Visual beat CH05-05-06  His first answer; Visual beat CH05-05-07  Then more quietly
+[x5] [CRAllocContext] Ahana kneels behind Tez with the lamp held low by its right-hand handle, left palm resting on her own knee.
+[x7] [CRAllocMeta] APPLIES TO: CH05-PAGE030 | Visual beat CH05-05-08  One careful reach; Visual beat CH05-05-09  The independent reading; Visual beat CH05-05-10  Returning the card
+[x6] [CRAllocMeta] APPLIES TO: CH05-PAGE031 | Visual beat CH05-05-11  Two versions of observation three; Visual beat CH05-05-12  A checked sequence; Visual beat CH05-05-13  A well-earned complaint
+[x7] [CRAllocMeta] APPLIES TO: CH05-PAGE042 | Visual beat CH05-06-02  Vihaan proposes the rule; Visual beat CH05-06-03  Test every observation
+[x10] [CRAllocMeta] APPLIES TO: CH05-PAGE043 | Visual beat CH05-06-04  Keep checking the real road; Visual beat CH05-06-05  When does it reach the limit
+[x35] [CRAllocContext] 28 − 2n
+n = observation number
+28 − 2 × 1 = 26
+28 − 2 × 2 = 24
+28 − 2 × 3 = 22
+28 − 2 × 4 = 20
+28 − 2 × 5 = 18
+[x63] [CRAllocContext] 5.4 Function and coordinate graphs: Keep axes, equally spaced grid lines, coordinates, open marks and labels legible.
+[x63] [CRAllocContext] ChandRush identity may appear in a narrow outside border or title accent, not as scenery behind plotted data.
+[x5] [CRAllocContext] Ahana takes the desk’s near-centre drawing place; Navya shifts to her right to check the scale; Vihaan stays left with the verified cards before him.
+[x5] [CRAllocContext] Horizontal time starts at the latest 18 m reading; 140 is an interval from that reading, not yet the remaining countdown.
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE068 | Visual beat CH05-07-03  A breath of relief; Visual beat CH05-07-04  From the printed card
+[x31] [CRAllocContext] Draw the exact points (0,18), (20,16), (40,14), (60,12), (80,10), (100,8), (120,6), (140,4); join with one descending straight segment.
+[x7] [CRAllocContext] The trio stands beside the recorder’s indoor water-clock face: Ahana nearest the desk edge, Navya just behind her, Vihaan to the left.
+[x9] [CRAllocContext] Its broad lower chamber reaches the neck at height 2 cm, measured from its base; the constant-width narrow neck has capacity to height 38 cm for the twenty-minute cycle.
+[x42] [CRAllocContext] 5.5 Water-height graphs: Use subtle consistent colours to link a container’s wide/narrow physical stages to the corresponding gentle/steep graph segments.
+[x5] [CRAllocMeta] SOURCE: Try it. Look at the three new container shapes. Sketch each height-time graph before comparing it with the answer.
+[x7] [CRAllocMeta] SOURCE: Question 1. For the six original container shapes (a)–(f), sketch how the water height changes over time. Water flows in at a constant rate.
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE084 | Visual beat CH05-08-02  The calibration beside the vessel; Visual beat CH05-08-03  A suspicious bend; Visual beat CH05-08-04  Where can it spread
+[x5] [CRAllocContext] Show 136 only at the setting moment; later views keep distant numerals unreadable rather than freezing or inventing subsequent exact values.
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE086-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE087 | Visual beat CH05-09-03  Relief without a miracle; Visual beat CH05-09-04  Trust the checks
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE087-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE087-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] SOURCE: Question 12. Water enters three different containers at a constant flow rate. Sketch how the height changes with time in (a), (b) and (c).
+[x40] [CRAllocContext] Facing the desk from the public-stair landing, the three deadline windows retain their positions above it.
+[x8] [CRAllocContext] Vihaan stands at the desk’s left end beside the cable box; Tara stands behind that end with staff right.
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE113-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE114 | Visual beat CH05-10-03  An old lantern launcher; Visual beat CH05-10-04  A drawing from the box
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE114-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE114-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x7] [CRAllocMeta] APPLIES TO: CH05-PAGE115 | Visual beat CH05-10-05  The roof layout; Visual beat CH05-10-06  The black-pencil addition
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE115-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x26] [CRAllocContext] Show a legible top-down plan: near platform at bottom; short bridge to maintenance walkway on rail’s left; rail central, arrow towards Moon Stone above far end; separating grille; operator platform right; freight lift arriving behind operator.
+[x26] [CRAllocContext] Brake and ticket-return drawer are on maintenance side; launch handle and ticket slot opposite on operator side.
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE115-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x22] [CRAllocContext] MOON DECK
+ROOF STAIR
+MAINTENANCE BRIDGE
+MAINTENANCE WALKWAY
+LAUNCH RAIL
+MOON STONE
+OPERATOR PLATFORM
+FREIGHT LIFT
+[x16] [CRAllocContext] Pip remains on the workroom’s brass message perch with its clip empty; the plain wooden watcher remains at the rear staff-stair doorway.
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE116-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x21] [CRAllocContext] SOURCE DESCRIPTION EXCERPT: the thick black-pencil Bell on its single carrier and the line of its intended flight to the Moon Stone
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE116-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE116-PANEL03 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE116-PANEL04 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x6] [CRAllocMeta] APPLIES TO: CH05-PAGE117 | Visual beat CH05-11-05  No road on the next moon; Visual beat CH05-11-06  Tez rises; Visual beat CH05-11-07  Why the roof matters; Visual beat CH05-11-08  Stop feeding it
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE117-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE117-PANEL03 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE117-PANEL04 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x7] [CRAllocContext] The trio stands a pace back beside the desk, looking through the open balcony doorway when the roof is framed from the room.
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE120 | Visual beat CH05-12-05  A temporary stop; Visual beat CH05-12-06  Stored power is still there
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE120-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE120-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x16] [CRAllocContext] The one service ticket remains with Veer off-scene; no ticket is placed in the illustrated slot or returned drawer.
+[x16] [CRAllocContext] The drawing distinguishes the operator ticket slot from the maintenance return drawer, and the freight lift from the Pavilion roof stair.
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE121-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x6] [CRAllocMeta] APPLIES TO: CH05-PAGE121-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x7] [CRAllocMeta] APPLIES TO: CH05-PAGE121-PANEL03 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE122 | Visual beat CH05-13-04  The Pavilion approach; Visual beat CH05-13-05  A written dispatch for Pip; Visual beat CH05-13-06  Pip takes the message
+[x7] [CRAllocMeta] APPLIES TO: CH05-PAGE122-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE122-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x6] [CRAllocContext] The plan indicates the obstructed approach with scenery-panel outlines; do not add an already-cleared aisle.
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE122-PANEL03 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE123 | Visual beat CH05-13-07  The other route; Visual beat CH05-13-08  Lock and watch the lift
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE123-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE123-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x12] [CRAllocMeta] APPLIES TO: CH05-PAGE124 | Visual beat CH05-13-09  A carrier for the Bell; Visual beat CH05-13-10  A more useful search
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE124-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE124-PANEL02 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x7] [CRAllocMeta] APPLIES TO: CH05-PAGE125 | Visual beat CH05-13-11  Fold the drawing; Visual beat CH05-13-12  Ready to go downstairs
+[x5] [CRAllocMeta] APPLIES TO: CH05-PAGE125-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[x34] [CRAllocContext] DO NOT PRINT — Ira and Kabir remain at the Gate on Tara’s Chapter 04 assignment; no report-table appearance in Chapter 05.
+[x5] [CRProduction] DO NOT PRINT — Setting and view. Report Court at the foot of the Clock Tower, under an indigo-roofed arcade. Warm bracket lamps light one pale message table and an open emergency chest at its Tower-side end. Pillars open towards Moon Square and its occupied seating; the closed Grand Pavilion is visible across the square. Facing the table from the square, the public Tower stair is behind-left, and an inner equipment doorway opens behind-right. A small loudspeaker is fixed above the table, silent throughout this chapter. A clear handcart bay is beside the table’s right end, leaving the stair and outer walking lane free. Return Walk leads back towards Entry Court from the Tower side.
+[x29] [CRAllocContext] Pillars open towards Moon Square and its occupied seating; the closed Grand Pavilion is visible across the square.
+[x29] [CRAllocContext] Facing the table from the square, the public Tower stair is behind-left, and an inner equipment doorway opens behind-right.
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE128 | Visual beat CH05-15-04  The guests have no way out; Visual beat CH05-15-05  A way home before the roof; Visual beat CH05-15-06  The spare on the cart
+[x20] [CRAllocContext] The approaching figure is Veer in the stolen oversized clown outfit, for production knowledge only: pointed red-and-gold hat, ivory-painted face with brown imitation grain, round red nose, painted gloves, red jacket with blue sleeves and checked trousers.
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE130 | Visual beat CH05-16-05  Twenty-five cards; Visual beat CH05-16-06  A crash from the closed hall
+[x14] [CRAllocContext] Lay exactly twenty-five cards in five rows of five across the centre/right tabletop, readable as separate sheets; each carries the same warning.
+[x9] [CRAllocMeta] APPLIES TO: CH05-PAGE131 | Visual beat CH05-17-01  We need to compare; Visual beat CH05-17-02  A glove over the message; Visual beat CH05-17-03  That is the Gate helper’s note
+[x14] [CRAllocMeta] APPLIES TO: CH05-PAGE132 | Visual beat CH05-17-04  Into the coat; Visual beat CH05-17-05  Tara guards the spare; Visual beat CH05-17-06  The stiff smile; Visual beat CH05-17-07  Retreat towards the doorway
+[x8] [CRAllocMeta] APPLIES TO: CH05-PAGE133 | Visual beat CH05-18-01  Follow without entering alone; Visual beat CH05-18-02  Ask the Pavilion helper; Visual beat CH05-18-03  The empty place

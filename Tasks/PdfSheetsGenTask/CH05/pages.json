@@ -1,0 +1,11 @@
+{
+  "chapter": "CH05",
+  "book": "ChandRush: The Midnight Mela",
+  "chapter_label": "Chapter 5",
+  "sources": {
+    "manuscript": "Reference/Chap5/CH05-PANELIZED-MANUSCRIPT-V02.docx",
+    "register": null,
+    "plates": "BagroundGenTask/ch05/out/plates/"
+  },
+  "pages": []
+}

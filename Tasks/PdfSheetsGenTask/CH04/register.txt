@@ -1,0 +1,335 @@
+[Title] ChandRush Chapter 04 Location Image Register
+V05  |  Master based image production
+Reuse the Moon Square master. Create two new masters, fifteen derived location or equipment-state images, and one Chapter 04 spatial reference map: eighteen new assets in total. The map is a production diagram, not a physical master location.
+# Master references
+| ID | Reference | Status |
+| CH03 M03 | Moon Square master from Parade Arch | Existing reference to supply |
+| M01 | Grand Pavilion hall with accessible store | New master to create |
+| M02 | Clock Tower exterior and open approach | New master to create |
+| MAP01 | Chapter 04 spatial authority map | New map to create; not a location master |
+| TROLLEY REF | Raised rack and hand-operated trolley brake.png | Existing object reference for S14 and S17 |
+# Spatial layout
+From the Parade Arch, Clock Tower and Report Court are on the physical left, Games Lane is right and the Grand Pavilion is ahead. The planning bench and supply chest stand beside the number board, clear of the outer lane. The original seating lies left of the low stage, six-place rows beside the board and ten-place rows beside the curved screen. Covered Return Walk joins Moon Square at its left boundary. Facing Entry Court, the covered walk has a roof, a solid right boundary wall and an open fair-facing colonnade on the left.
+# Image appearance
+Premium semi-realistic painterly 2.5D graphic-novel illustration matching the supplied Moon Square master: dimensional indigo timber, warm brushed brass, cream stone, pale textured paving, handcrafted detail, saffron and teal accents and controlled celestial ornament. Preserve fixed architecture, materials and lamp positions across views. Warm amber work light balances cool full-moon light; leave story-action spaces clear.
+# Batch reference instructions
+Create the Chapter 04 spatial map using the map brief below. Create and review the Grand Pavilion and Clock Tower masters using the existing Moon Square master and the map; reconcile the map and master geometry before producing the sublocations. Then generate each derived image directly from its named master and the map. Each brief specifies one state. Use the existing costume-trolley reference where specified for S14 and S17; it fixes the trolley, while the named location master fixes its surroundings. No other derived image is required as an input. Keep fixed architecture, materials and equipment recognisable across the views; movable props follow each brief.
+Create one character-free image for each scenic job and one separate schematic map. Use only the listed position, action-contact and route labels. Equipment numbers and inscriptions are physical parts of the scene; keep them separate from callouts. Count the actual depicted objects instead of relying on labels.
+# State continuity
+The Chapter 03 Moon Square image establishes geography; Chapter 04 begins with the raised bench stopped and its power locked OFF. The visitor display stays 40. The flat instruction board and early paper rule come before the finished upright board; conceal the simplified result until the specified scene.
+S05, S11 and S16 are reuse assignments, not separate image jobs. S05 uses the same counter construction as S06 with its cover closed; the chest is open at PAGE033-PANEL02 and the cover opens in PANEL03. S11 uses the planning bench with the board, writing and props adjusted locally; the finished upright board begins at PAGE054-PANEL02. At PAGE081-PANEL02 Ahana has retrieved the lamp, Tara has removed the register and the wedge is secured away. S16 is a tighter view of the Grand Pavilion passage with the loaded trolley added.
+The completed six-place guide in S03 has not yet been clipped at PAGE024-PANEL02–03. For the counter, the wedge is held just outside the housing at PAGE044-PANEL02; at PANEL03 the coupling is disconnected but the handle has not turned. The dry-test handle position shown in S07 belongs to PANEL04. Respect these intermediate changes when the references are used in story panels.
+At PAGE068-PANEL03 the screen rope is held aside; from PAGE069-PANEL01 it is secured back to its post. In the C7 companion at PAGE065-PANEL02 both tiny cushions are on the paving, with Tez on the first. The trolley arrival reference S14 shows both still on the rack. These are local scene changes, not additional image jobs.
+# Image creation index
+| ID | Image | Master |
+| MAP01 | Chapter 04 spatial authority map | Moon Square and established route |
+| M01 | Grand Pavilion hall with the store accessible | Moon Square |
+| M02 | Clock Tower exterior and open approach | Moon Square |
+| S01 | Square stopped with the power locked off | Moon Square |
+| S02 | Planning bench before the row result | Moon Square |
+| S03 | Six place guide clipped before benches open | Moon Square |
+| S04 | Two six place rows completed | Moon Square |
+| S06 | Stock counter open with the wedge installed | Moon Square |
+| S07 | Counter isolated for the single dry test | Moon Square |
+| S08 | Counter reconnected at the checked balance | Moon Square |
+| S09 | Forty eight clips arranged for checking | Moon Square |
+| S10 | Two packets packed before issue | Moon Square |
+| S12 | One packet laid out for ten seating places | Moon Square |
+| S13 | All seating rows ready with the screen route checked | Moon Square |
+| S14 | Cushion trolley parked beside the planning bench | Moon Square + trolley reference |
+| S15 | Return Walk junction at Moon Square | Moon Square |
+| S17 | Store threshold with the unloaded trolley outside | Grand Pavilion + trolley reference |
+| S18 | Number board rear with the added cable connected | Moon Square |
+The exact output filename is provided within each image brief.
+# MAP01  Chapter 04 spatial authority map
+Output filename  CH04_MAP01_Spatial_Authority_Map.png
+Purpose  A clean, legible 2D production diagram, not to scale. Show physical positions, routes, adjacency and levels. This diagram is a reference asset, not another physical location master.
+Orientation  Use a simple top-down plan with the Parade Arch at the bottom and the Grand Pavilion ahead at the top. Physical left and right are defined while standing at the arch looking into Moon Square. Clock Tower and Report Court lie left; Games Lane opens right. Keep the entrance and departures clearly connected.
+Moon Square  Mark the low central stage and three seating areas: the original area to the stage’s left, the second area beside the number board, and the final area beside the curved screen. Place the visitor number board at the right edge of the arch-side inner approach. The guest-register shelf and the stop control stand on their own separate pedestals beside the freestanding board; the low planning bench and supply chest are distinct. Keep the curved screen’s open side facing the square and the clear outer walking lane outside the bench footprints. Draw enough space beside the planning bench for the costume trolley; the trolley is movable, not fixed architecture.
+Covered Return Walk  Show the Moon Square entrance along the left boundary near Report Court, leading back towards Entry Court; the existing Food Street side door connects to the route farther along it. Facing Entry Court, the roofed walk has the continuous boundary wall on the right and the open fair-facing colonnade on the left. Show only its connection and direction; do not redraw Chapter 01’s detailed street layout.
+Pavilion inset  Add a separate simple plan of the hall, linked to the Pavilion frontage. From the entrance, the round stage is at the far end; the small store is beside the stage on the left. A short passable branch reaches its open hall-facing door, with a trolley parking recess outside the door swing. Displaced scenery blocks the farther rear-aisle and roof-stair approach; it does not block the store door in Chapter 04. Mark the store’s high window on the square-facing exterior wall.
+Tower and cable  Mark the Tower on the square’s left with an open, level approach and a clear sightline back to the seating area. The visitor board stands freely on the paving, away from the wall. One added silver cable leaves its rear housing, descends to the paving and reaches the perimeter wall by a narrow flush, covered floor crossing; it then follows the wall towards the Tower. Show this complete connection and keep the walking lane clear. The covered crossing is a production placement for the otherwise unspecified board-to-wall connection, not an extra device. Add a small front-elevation inset showing three fixed exterior windows above the entrance and the balcony above. Their left-to-right readings when facing the Tower are 83, 41 and 67 minutes. Do not draw the unseen workroom or rear staff stair.
+Map key  Use labelled boxes, short non-crossing arrows, a clear legend and generous spacing. Show the outer exit lane and open store route separately from the blocked rear approach. The map fixes spatial relationships; use the image briefs for changing equipment states, counts and appearance. Where exact distance or placement is unspecified, show a practical schematic arrangement without presenting it as a measured fact.
+# M01  Grand Pavilion hall with the store accessible
+Location  M01  |  Grand Pavilion  |  New master
+Filename  CH04_M01_Grand_Pavilion_hall_master.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Moon Square fixes the shared frontage and square-facing window. Establish the hall interior without moving that frontage.
+Image title  GRAND PAVILION
+GRAND PAVILION HALL WITH THE STORE ACCESSIBLE
+Camera and framing  4:3 landscape oblique wide view from just inside the main entrance, facing the far round stage. Include the entrance inspection rail, displaced scenery on the left, the passable branch to the store, its open doorway and the parking recess. Use an ordinary open viewpoint through the hall.
+Location and construction  Preserve the Pavilion frontage established ahead of the Parade Arch in Moon Square. Indigo timber columns stand on cream bases beneath a high framed roof, with brass joints and warm wall lamps. A low round stage occupies the far end. Facing the stage from the entrance, the store is beside its left edge in a projecting side wing. Its hall-facing door opens outward against a solid return wall. A recess beside the doorway accommodates the small costume trolley wholly outside the leaf’s swing. The wing’s high square-facing window opens over the exterior side passage; its interior sill is above ordinary standing reach. A short branch from the central hall reaches the store before the obstructed rear-aisle segment. Beyond that branch, two tall blue scenery flats on hinged wheeled bases obstruct the wider left aisle and onward roof-stair approach. A third flat is parked upright against the side wall, clear of the store door. Brass-framed mirrors occupy the left wall. A fixed inspection rail stands at the entrance side of the obstruction. The rear route continues behind the stage, concealed by the scenery.
+Depicted reference state  The main entrance, narrow trolley approach and store doorway are open. The store door rests fully against its return wall; its side recess is empty. The two displaced flats stay stationary across the rear approach. The third remains parked. Reflections reproduce actual nearby architecture with a continuous mirror surface. The round stage is empty. Warm lamps illuminate the short accessible route; the obstruction does not disappear into shadow. No trolley has entered this master state.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| REPAIR HELPER POSITION | Lower-left leader to floor behind the fixed inspection rail. |
+| CHECKED STORE ROUTE | Right-margin leader along the passable branch ending before the open store threshold. |
+| STORE ENTRY POSITION | Upper-left leader to clear hall floor immediately outside the door swing. |
+# M02  Clock Tower exterior and open approach
+Location  M02  |  Clock Tower  |  New master
+Filename  CH04_M02_Clock_Tower_exterior_master.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Moon Square fixes the Tower footprint and squareward sightline. The exterior deadline order also governs the later interior desk order.
+Image title  CLOCK TOWER
+CLOCK TOWER EXTERIOR AND OPEN APPROACH
+Camera and framing  4:3 landscape from the open square paving, slightly oblique to the Tower’s front. Fit the wall bend and cable in the near foreground, main entrance, three deadline windows and upper balcony. Keep the full approach below the lintel visible and leave the squareward side open for a reverse sightline.
+Location and construction  The Tower occupies Moon Square’s physical-left edge as seen from the Parade Arch. Continue its cream masonry, indigo timber and brass clock framing at the exact footprint established by the square master. A public doorway opens from level paving to the first few treads of an interior stair; the stair turns within solid walls. Three fixed rectangular deadline windows form one horizontal row above this entrance. Higher up, a shallow balcony has a solid indigo guard with a broad brass top rail and a glazed doorway behind it. The glazed door opens inward, leaving usable balcony floor between rail and threshold. The square-side wall curves into the Tower base; one silver cable is attached to the wall with small clips, clear of walking surfaces. The open approach preserves a direct sightline back to the seating helper’s position in Moon Square.
+Depicted reference state  The main entrance and glazed balcony door are open. The three exterior windows read, left to right when facing the Tower from Moon Square: 83 minutes; 41 minutes; 67 minutes. They repeat three interior readings; only these three exterior faces are visible. The cable remains connected and faintly luminous as it enters the Tower wall. The balcony floor and rail are empty. Amber entrance lamps and cool moonlight illuminate one continuous façade; the upper workroom and rear staff stair remain concealed.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| AHANA CABLE POSITION | Lower-side leader to clear paving beside the near wall bend. |
+| TARA APPROACH POSITION | Lower-centre leader to open paving several paces before the entrance, with an upward view of all three windows. |
+| VEER BALCONY POSITION | Upper-side leader to usable balcony floor behind the front rail. |
+| BALCONY RAIL CONTACT | Side leader ending beside the broad top rail, without covering its hand-rest surface. |
+# S01  Square stopped with the power locked off
+Location  S01  |  Moon Square  |  Derived image
+Filename  CH04_S01_Square_locked_OFF.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE
+SQUARE STOPPED WITH THE POWER LOCKED OFF
+Camera and framing  4:3 landscape elevated three-quarter view from the Parade Arch approach. Include all three visitor areas, the low stage step, fixed register shelf, stop and nearest raised bench. The curved screen opening must have a clear sightline to the stop.
+Location and construction  The board is on the approach-right edge, facing the arch. The indigo board has a brass display frame. Its broad stop lever and reachable locking catch are on a separate fixed pedestal beside the board. Another separate stable pedestal carries the guest register. The rear service cover is closed. The folding benches match the Moon Square master: indigo timber seats, brass hinges and paired folding supports. Each section provides two adjacent seating places on one continuous seat. Three sections make six places; five make ten. An opened section stands level on both supports, with its working handle accessible from the side. The original left seating area retains five rows of six places. The second area is beside the board; the final area adjoins the right-rear curved blue waiting screen. All face the low stage. Fixed outer paving stays outside every seat footprint and folding sweep. One nearest unused bench is still about 40 degrees above horizontal on its two original supports across the inner path. Keep a clear standing patch beside the lever and an independent continuous outer lane behind the board. The curved screen shelters the right-rear pocket, whose open side faces the safe interior.
+Depicted reference state  The visitor display reads 40. The stop lever is fully down at its OFF inscription, with its existing catch secured. The raised bench is motionless. The left area has the original thirty ready seating places; the near-board and screen-side groups have clear waiting floor outside the unopened seating areas. The guest register lies open on its separate fixed shelf. The planning bench is clear of the portable lamp at this entry state. All scenery is unoccupied; labels locate the groups without drawing people or adding subgroup signs.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| TARA STOP POSITION | Right-margin leader to fixed floor immediately beside the lever. |
+| BOARD GROUP POSITION | Lower leader to safe floor for the twelve near the board, outside the raised bench sweep. |
+| SCREEN GROUP POSITION | Far-right leader to the protected floor for the twenty inside the screen pocket. |
+| VIHAAN STEP POSITION | Upper leader to the existing low stage step. |
+| OUTER EXIT ROUTE | Left-margin leader along uninterrupted outer paving. |
+# S02  Planning bench before the row result
+Location  S02  |  Moon Square  |  Derived image
+Filename  CH04_S02_Planning_bench_start.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE
+PLANNING BENCH BEFORE THE ROW RESULT
+Camera and framing  4:3 landscape medium-wide from the crew’s near side, slightly elevated to show the worktop, chest and kneeling space. Retain the visitor-board edge and curved screen as anchors; keep seating footprints outside the crop.
+Location and construction  The low cream planning bench stands beside the visitor board, outside the inner bench path. Its indigo trestles have brass corners. The crew works from the near edge facing the curved blue screen. A fixed rear support holds the small instruction board; the guest-register shelf is a separate stable pedestal beside the tall number board. The indigo supply chest stands at the planning bench’s outer end, with a rear-hinged lid and stay. The portable brass lamp occupies the rear corner nearest the number board; a separate rear end corner supports Tara’s staff. Pencils and papers occupy the near half. A dry rear patch separates evidence from clips. All equipment rests fully on its support. The chest’s small removable counter clips to a bracket on its front upper edge; its face turns away from this view. Two loose guide ribbons lie parallel on the worktop. A blank instruction board lies flat beside its rear support. The cream tabletop is long enough to separate writing, clip trays and lamp without stacking them.
+Depicted reference state  The lamp stands upright with its carrying handle folded clear. Two ribbons are unclipped. A paper diagram shows paired front/back seat marks with a clear continuation gap through the middle and two separate end fastenings on each drawn ribbon; it does not specify a complete row size. Spare ribbons are loosely coiled at the clear end. Pencils rest beside blank writing paper. The supply chest is closed and no counter numeral is readable. The distant visitor display is 40 and its stop is locked OFF. The screen pocket and the near working floor remain unobstructed.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| NAVYA WORK POSITION | Lower-centre leader to kneeling floor at the near writing edge. |
+| AHANA WORK POSITION | Lower-left leader to the near corner clear of the lamp. |
+| VIHAAN WORK POSITION | Lower-right leader to the other near corner. |
+| HELPER HANDOVER POSITION | Side leader to the clear end between bench and chest. |
+# S03  Six place guide clipped before benches open
+Location  S03  |  Moon Square  |  Derived image
+Filename  CH04_S03_Six_place_guide.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE
+SIX PLACE GUIDE CLIPPED BEFORE BENCHES OPEN
+Camera and framing  4:3 landscape high oblique view over the first six-place row beside the board. Make both full ribbons and every clip countable. Include a strip of outer paving, the stage-facing orientation and the stored bench sections at the safe side.
+Location and construction  The first six-place row lies in the board-side seating area, facing the low stage. Its bench sections match the Moon Square master: indigo continuous timber seats, brass hinges, paired folding supports and a reachable side handle. Three two-place sections form the six-place row. Fixed outer paving stays outside the seat footprints and folding sweep. Two parallel ribbons bound the front and back of the straight row. Six position clips on the front ribbon align with six on the back. One end clip lies beyond each end of each ribbon, distinct from the seat marks. Clips lie flat and grip the ribbon against paving without projecting into walking space.
+Depicted reference state  Exactly two installed ribbons and sixteen identical clips: six seat clips plus two end clips on each ribbon. Six clear seating centres lie between them. Three unopened two-place bench sections remain at the safe side, outside the marked footprints. The shallow carrying tray is empty on fixed paving beside the near end. The second row is not assembled in this crop. No visitor stands within the working footprint. All clipped ribbons remain within the allotted seating area and stop before the clear outer lane.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| VIHAAN FRONT GUIDE POSITION | Lower leader to kneeling space beside the near end of the front ribbon. |
+| NAVYA BACK GUIDE POSITION | Upper leader to clear kneeling space beside the back ribbon. |
+| AHANA TRAY POSITION | Side leader to fixed paving beside the empty tray, outside all six seat footprints. |
+| HELPER BENCH APPROACH | Opposite margin leader to the clear route from stored sections to the row. |
+# S04  Two six place rows completed
+Location  S04  |  Moon Square  |  Derived image
+Filename  CH04_S04_Two_six_place_rows.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE
+TWO SIX PLACE ROWS COMPLETED
+Camera and framing  4:3 landscape medium-wide from the board-side fixed paving towards the second seating area and the curved screen beyond. Show both complete rows, the open inner path and the sightline from an adjacent pair of seats to the screen.
+Location and construction  The folding benches match the Moon Square master: indigo timber seats, brass hinges and paired folding supports. Each section provides two adjacent seating places on one continuous seat. Three sections make six places; five make ten. An opened section stands level on both supports, with its working handle accessible from the side. The original left seating area retains five rows of six places. The second area is beside the board; the final area adjoins the right-rear curved blue waiting screen. All face the low stage. Fixed outer paving stays outside every seat footprint and folding sweep. The two parallel rows in the board-side area each contain three fully opened two-place sections. Each row retains its separate front and back guide ribbons. All six seating centres on each row align with paired position clips; two end clips on each ribbon sit outside those centres. The screen-side final area still holds unopened sections, separated from waiting floor by its rope.
+Depicted reference state  Twelve seating places are ready in two rows of six. Four guide ribbons remain installed, with eight clips on each ribbon and thirty-two clips altogether. All supports are open and grounded. The previously raised bench has been lowered manually, leaving the inner path clear. The original thirty places are unchanged; the final twenty places are still unopened. Visitor display 40 and bench power locked OFF. The screen rope remains attached across its opening. The benches and waiting floor are empty for later character placement.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| IRA AND KABIR SEATS | Side leader to two adjacent seating places at the screen-facing end of the near six-place row. |
+| SCREEN GIRL POSITION | Far-side leader to protected paving behind the rope, with a view towards the marked pair of seats. |
+| HELPER ROW CHECK | Lower leader to side paving beside the open bench support. |
+| OUTER EXIT ROUTE | Margin leader along the unobstructed lane outside both rows. |
+# S06  Stock counter open with the wedge installed
+Location  S06  |  Moon Square Clip Counter  |  Derived image
+Filename  CH04_S06_Counter_wedge_installed_32.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE CLIP COUNTER
+STOCK COUNTER OPEN WITH THE WEDGE INSTALLED
+Camera and framing  4:3 landscape close elevated three-quarter view from the front-right of the bench. Show the balance face, inside the cover, the right handle and its counting arm. The left thumbwheel stays on its actual side even when partly hidden.
+Location and construction  The hand-sized clip counter rests on the low planning bench beside the supply chest. Its front has one balance display, with a quantity thumbwheel on the left and a withdrawal handle on the right. The top cover opens to expose the handle mechanism. A thin wedge can sit behind the handle, and an accessible coupling connects the mechanism to the display. The lamp lights the working area. Keep the counter’s shape and control positions consistent in every state. Leave clear access to the wedge and handle.
+Depicted reference state  The counter rests flat with its top cover open on its hinge stop. Balance 32; setting remains 16 and unreadable; handle at rest. The display coupling is engaged. One thin metal wedge bearing dark dust is lodged behind the right handle beside the counting arm, visibly holding the arm in its faulty catch position. Show one arm and one request wheel, with ordinary teeth and pivots. The open chest has its lid supported by the stay; its forty-eight remaining clips lie in an irregular shallow pile, without a counted array or a 48 label. The issue slip retains 64 before the second six-seat row and 16 issued. A blank correction sheet lies clear of the mechanism; the lamp illuminates the wedge contact.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| NAVYA COVER GRIP | Upper-side leader ending beside the cover’s free edge. |
+| WEDGE REMOVAL CONTACT | Right-margin leader ending beside the exposed wedge tip, without covering the catch geometry. |
+| HELPER COUNTER SUPPORT | Lower-side leader beside the clear base rim used to steady the unit. |
+# S07  Counter isolated for the single dry test
+Location  S07  |  Moon Square Clip Counter  |  Derived image
+Filename  CH04_S07_Counter_isolated_test_32.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE CLIP COUNTER
+COUNTER ISOLATED FOR THE SINGLE DRY TEST
+Camera and framing  4:3 landscape close elevated front-right view of the open counter on the pale bench. Keep the balance face, separated display coupling, counting wheel and handle visible together. Include the rear evidence scrap at one edge.
+Location and construction  The hand-sized clip counter rests on the low planning bench beside the supply chest. Its front has one balance display, with a quantity thumbwheel on the left and a withdrawal handle on the right. The top cover opens to expose the handle mechanism. A thin wedge can sit behind the handle, and an accessible coupling connects the mechanism to the display. The lamp lights the working area. Keep the counter’s shape and control positions consistent in every state. Leave clear access to the disconnected display coupling and the handle.
+Depicted reference state  The cover rests open. The single wedge lies on a small blank scrap at the dry rear corner, separate from clip supplies. The accessible display coupling is slid out of engagement, with a visible gap between its mating parts. The balance remains 32. The unreadable quantity setting remains 16. One handle is at the dry-test end position and one request wheel is at the end of one normal registration cycle. No second handle or motion trail appears. The actual forty-eight clips remain in the open chest, unchanged and ungrouped. The test has not removed physical clips. The bench supports the entire counter and leaves its base rim accessible.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| HELPER HANDLE CONTACT | Right leader ending beside the handle grip in its single end position. |
+| DISPLAY COUPLING CONTACT | Upper leader beside the separated coupling, clear of the visible gap. |
+| BASE STEADYING CONTACT | Lower leader beside the front-left base rim. |
+# S08  Counter reconnected at the checked balance
+Location  S08  |  Moon Square Clip Counter  |  Derived image
+Filename  CH04_S08_Counter_reconnected_48.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE CLIP COUNTER
+COUNTER RECONNECTED AT THE CHECKED BALANCE
+Camera and framing  4:3 landscape close elevated front-right view. Show the open cover, front window, engaged coupling and unchanged controls. Keep the removed wedge on its separate scrap in the rear edge of the composition.
+Location and construction  The hand-sized clip counter rests on the low planning bench beside the supply chest. Its front has one balance display, with a quantity thumbwheel on the left and a withdrawal handle on the right. The top cover opens to expose the handle mechanism. A thin wedge can sit behind the handle, and an accessible coupling connects the mechanism to the display. The lamp lights the working area. Keep the counter’s shape and control positions consistent in every state. Leave clear access to the reconnected display coupling and the handle.
+Depicted reference state  The counter is flat on the bench, cover open on its stop. The display coupling is fully re-engaged; the front balance has been reset to 48. The right handle is back at rest. The quantity setting still represents 16 and its scale remains too small to read. The wedge is absent from the catch and rests on its blank scrap; dark dust stays on that piece. The forty-eight physical clips are still in the open chest as an ungrouped stock. The separate issue slip keeps its original 64 and 16 record. Nothing is being withdrawn. Leave clear access for one fingertip at the coupling and the other hand at the base.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| HELPER RECONNECTION CONTACT | Upper leader beside the engaged coupling, without hiding the joint. |
+| BASE STEADYING CONTACT | Lower leader beside the base rim opposite the coupling. |
+# S09  Forty eight clips arranged for checking
+Location  S09  |  Moon Square Planning Bench  |  Derived image
+Filename  CH04_S09_Forty_eight_clips_checked.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE PLANNING BENCH
+FORTY EIGHT CLIPS ARRANGED FOR CHECKING
+Camera and framing  4:3 landscape high oblique view down onto the counting mat and open chest. The forty-eight individual clips must remain separate and countable. Include the staff support, lamp and counter as peripheral anchors without crowding the mat.
+Location and construction  The hand-sized clip counter rests on the low planning bench beside the supply chest. Its front has one balance display, with a quantity thumbwheel on the left and a withdrawal handle on the right. The top cover opens to expose the handle mechanism. A thin wedge can sit behind the handle, and an accessible coupling connects the mechanism to the display. The lamp lights the working area. Keep the counter’s shape and control positions consistent in every state. A clear counting mat sits beside the open chest. The lamp, staff support and a dry spot for the removed wedge remain separate from the clips.
+Depicted reference state  Exactly forty-eight identical clips lie in six visibly separated groups of eight, arranged as two rows of three groups. Each group is a clear two-by-four array. The open chest is empty. The repaired counter stands on the other side of the mat, cover open, coupling engaged, balance 48, handle at rest and unreadable setting 16. Tara’s staff stands securely in the rear corner support. Lamp, pencils and the wedge on its blank scrap occupy separate corners. No additional clips remain in a tray, packet or chest. Leave the near mat edge free for two checking hands.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| TARA CHECKING POSITION | Lower leader to working floor at the mat’s near edge. |
+| MAT STEADYING CONTACT | Side leader beside the empty near-left mat corner. |
+| HELPER PACKING POSITION | Other-side leader to clear floor between the bench end and chest. |
+# S10  Two packets packed before issue
+Location  S10  |  Moon Square Planning Bench  |  Derived image
+Filename  CH04_S10_Two_packets_before_issue.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE PLANNING BENCH
+TWO PACKETS PACKED BEFORE ISSUE
+Camera and framing  4:3 landscape elevated three-quarter view of the counting mat, two open packets, repaired counter and empty chest. Show both open packets and their labels clearly, with their contents visible.
+Location and construction  The hand-sized clip counter rests on the low planning bench beside the supply chest. Its front has one balance display, with a quantity thumbwheel on the left and a withdrawal handle on the right. The top cover opens to expose the handle mechanism. A thin wedge can sit behind the handle, and an accessible coupling connects the mechanism to the display. The lamp lights the working area. Keep the counter’s shape and control positions consistent in every state. Two open shallow packets rest on the counting mat beside the empty chest. Each has its own readable label; the counter and the removed wedge sit clear of the packets.
+Depicted reference state  The same forty-eight clips are now divided between exactly two packets. Each contains twenty-four clips; the clips remain in their respective open packets without prescribing a decorative layout. Both packet labels read “24 clips”. The mat between the packets and the open chest are empty. The repaired counter remains on the bench, cover now closed, front balance 48, handle at rest and unreadable quantity setting 16. The wedge stays on its separate scrap. The staff support is empty after Tara has retrieved her staff. The packets have not yet been issued; keep the entire counter distinct from the large visitor board.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| HELPER PACKET CONTACTS | Lower leader to the two clear packet rims, not to the countable contents. |
+| TARA OBSERVATION POSITION | Side leader to floor at the bench’s clear end. |
+# S12  One packet laid out for ten seating places
+Location  S12  |  Moon Square Planning Bench  |  Derived image
+Filename  CH04_S12_Twenty_four_clip_layout.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE PLANNING BENCH
+ONE PACKET LAID OUT FOR TEN SEATING PLACES
+Camera and framing  4:3 landscape overhead oblique insert of the counting mat, opened packet, second sealed packet and four fresh ribbons. Keep the full twenty-four-clip arrangement readable and the finished instruction board at the rear edge.
+Location and construction  The low cream planning bench stands beside the visitor board, outside the inner bench path. Its indigo trestles have brass corners. The crew works from the near edge facing the curved blue screen. A fixed rear support holds the small instruction board; the guest-register shelf is a separate stable pedestal beside the tall number board. The indigo supply chest stands at the planning bench’s outer end, with a rear-hinged lid and stay. The portable brass lamp occupies the rear corner nearest the number board; a separate rear end corner supports Tara’s staff. Pencils and papers occupy the near half. A dry rear patch separates evidence from clips. All equipment rests fully on its support. The counted clips are the same small flat brass ribbon clips used on the seating guides. The near side of the mat is clear for writing. One ribbon pair lies parallel along the rear strip of the tabletop, with loose returned ends kept on the worktop; a separate pair is coiled at the clear outer end.
+Depicted reference state  One packet is empty beside the mat. Its twenty-four clips are arranged as four isolated end clips in one group, then ten matched pairs of position clips in two aligned lines of ten. Leave a clear gap between end clips and position clips. The second packet stays sealed and labelled “24 clips”, containing the other twenty-four. Exactly four fresh ribbons are present: two laid parallel and two coiled. The upright board still reads “ROW GUIDE / 2n + 4 clips / n = number of seats in a row” in three handwritings. The working sheet reads “2n + 4 = 24”; its check line remains clear in this state. Lamp is parked. The chest is empty and its repaired counter remains on its bracket, cover closed and balance 0; keep that counter outside this tight crop.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| AHANA PACKET POSITION | Lower-left leader to the clear edge beside the empty wrapper. |
+| NAVYA WRITING CONTACT | Lower-centre leader beside the working sheet’s blank margin. |
+| HELPER SECOND PACKET CONTACT | Side leader beside the sealed packet, leaving its label visible. |
+# S13  All seating rows ready with the screen route checked
+Location  S13  |  Moon Square  |  Derived image
+Filename  CH04_S13_All_rows_ready.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE
+ALL SEATING ROWS READY WITH THE SCREEN ROUTE CHECKED
+Camera and framing  4:3 landscape elevated wide view from the board-side approach. Show the original area, both six-place rows and both ten-place rows in one coherent square. Give the screen opening, final-row guides and outer route enough foreground space to read their construction.
+Location and construction  The folding benches match the Moon Square master: indigo timber seats, brass hinges and paired folding supports. Each section provides two adjacent seating places on one continuous seat. Three sections make six places; five make ten. An opened section stands level on both supports, with its working handle accessible from the side. The original left seating area retains five rows of six places. The second area is beside the board; the final area adjoins the right-rear curved blue waiting screen. All face the low stage. Fixed outer paving stays outside every seat footprint and folding sweep. The two final rows stand beside the curved screen, each formed from five level two-place sections. Each row keeps a front and back ribbon. Each ribbon carries ten seat-position clips and two end clips: twelve clips per ribbon and twenty-four per row. The ten position clips on the front ribbon align with the ten on the back ribbon. End clips lie beyond the seat centres. The screen opening faces a clear path to these rows, with a rope fixed between its two posts. The low stage and its step remain outside the rows.
+Depicted reference state  All sixty-two seating places are prepared: thirty original places, two rows of six and two rows of ten. The four new rows retain eight guide ribbons and eighty clips in total: sixteen per six-place row and twenty-four per ten-place row. Every support is fully open and grounded. The final-area rope is still attached across the screen opening in this checked-before-release state. Empty packet wrappers rest in the helper’s supply tray off the walking path. The inner path and outer exit lane are clear. The visitor display remains 40, with power locked OFF. On the planning bench, the lamp remains parked and the small ROW GUIDE board stands on its rear support, facing the crew side. The repaired stock counter is back at the empty chest, cover closed and balance 0. The background contains empty seats ready for character placement.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| AHANA ROPE POSITION | Right-margin leader to safe floor beside the rope’s releasable post. |
+| ROPE RELEASE CONTACT | Short side leader beside the hook on that post. |
+| GIRL AND FRIEND SEATS | Far-right leader to two adjacent places in the near final row. |
+| IRA AND KABIR SEATS | Near-side leader to two adjacent places at the screen-facing end of the near six-place row. |
+| TARA LANE CHECK | Lower leader to the uninterrupted outer paving beside the final rows. |
+# S14  Cushion trolley parked beside the planning bench
+Location  S14  |  Moon Square  |  Derived image
+Filename  CH04_S14_Cushion_trolley_parked.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png  Existing costume-trolley reference: Raised rack and hand-operated trolley brake.png (Costume Bench and Trolley Working Area). Match the same red-and-blue trolley, raised fixed cushion rack, lower costume box, wheels, side handle and brake; use the location master for the surrounding setting.
+Image title  MOON SQUARE
+CUSHION TROLLEY PARKED BESIDE THE PLANNING BENCH
+Camera and framing  4:3 landscape low medium-wide from the planning bench’s outer end. Show the complete trolley, its accessible brake and handle, a clear patch beside it and the Pavilion exterior with its high store window in the distance. Crop out seating footprints and the former raised-bench obstruction.
+Location and construction  The clown’s light red-and-blue timber trolley has four small wheels, one fixed side pushing handle and a hand-operated brake on that same outward side. The hand brake sits low on the same outward-facing side as the handle, beside the lower costume box. The closed lid sits beneath a separate fixed upper cushion rack; the rack never rises with the lid. The box retains one long blue sleeve, one spare red-and-blue outfit, one spare pointed red-and-gold hat and one closed stage-paint tin, all concealed by the secured lid. The cushion rack fits within the wheelbase; its load stays above the box. The trolley parks lengthways on level paving beside the planning bench’s outer end, beyond the chest, without narrowing the continuous outer lane. Keep enough space between trolley and bench for the clown to bend and place a small cushion on the ground. The fixed upper rack holds a light secured cushion stack. The Pavilion ahead has the same indigo frontage and projecting store wing, with a high exterior window facing the square.
+Depicted reference state  This is the arrival state: trolley parked and brake applied; lower box closed and latched; all cushions still on the rack. Two conspicuously tiny cushions are visible within the stack. The paving beside the trolley is clear for Tez and the cushion handover. No cushion already lies on the ground. The bench lamp is parked in its rear corner. The Pavilion window is seen only from outside, with a solid surrounding wall. The trolley wheels touch the level paving and the upper load stays separate from the box lid.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| CLOWN HANDLE POSITION | Side leader to usable floor beside the fixed pushing handle. |
+| TEZ CUSHION POSITION | Lower leader to the clear paving beside the bench, outside the wheelbase. |
+| TARA ERRAND POSITION | Other-side leader to open floor with a sightline to the Pavilion. |
+| TROLLEY DEPARTURE ROUTE | Far-side leader along the protected outer paving towards the Pavilion entrance. |
+# S15  Return Walk junction at Moon Square
+Location  S15  |  Moon Square Return Walk  |  Derived image
+Filename  CH04_S15_Return_Walk_junction.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png  Optional continuity reference: Moonlit Covered Walkway to Entry Court(1).png; use it to match the established Covered Return Walk when available.
+Moon Square fixes the junction, square-side pillar and route origin. The covered passage continues through the junction with its roof, right boundary wall, left open fair-facing colonnade, pale paving and fixed lanterns.
+Image title  MOON SQUARE RETURN WALK
+RETURN WALK JUNCTION AT MOON SQUARE
+Camera and framing  4:3 landscape oblique view from Moon Square’s physical-left boundary, under the covered junction, looking towards Entry Court. Retain a square-side pillar and a glimpse back towards the square. Use a close enough crop to exclude the distant Gate and admission activity.
+Location and construction  Covered Return Walk starts beside Report Court along Moon Square’s physical-left boundary. Facing Entry Court along the walk, the solid cream boundary wall is on the physical right and the open fair-facing colonnade on the physical left. Preserve the continuous indigo panelled roof, heavy transverse beams, brass-braced indigo posts, low indigo-and-brass rail between open bays, pale stone paving, amber hanging lanterns and wall lamps. Restrained gold celestial motifs and wall greenery continue along the walk. The roof and beam rhythm carry across the junction; this is a sheltered passage, not an open lane. The left bays remain open to the fair above their low rail, while the right wall stays continuous. A clear meeting patch adjoins the square-side pillar. Level paving leads under the roof towards Entry Court, wide enough for the escort and two children. The distant continuation leaves the crop without introducing a new bend, gateway or ticket barrier.
+Depicted reference state  The covered passage and its junction are unobstructed. The right boundary wall, left open colonnade and overhead roof remain visible together. Warm fixed lanterns light the paving while cool moonlight enters through the open fair-side bays. The meeting patch is empty for character placement. Any visible Moon Square seating is fully prepared and stationary; the former raised bench no longer obstructs the approach. No outside queue or Gate machinery is visible.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| TARA BRIEFING POSITION | Lower leader to the square-side meeting patch beside the pillar. |
+| IRA AND KABIR POSITION | Side leader to adjacent standing floor facing that patch. |
+| ESCORT DEPARTURE ROUTE | Upper-side leader along the covered Return Walk towards Entry Court, within the visible roofed continuation. |
+# S17  Store threshold with the unloaded trolley outside
+Location  S17  |  Grand Pavilion Store  |  Derived image
+Filename  CH04_S17_Store_trolley_unloaded.png
+Master reference  CH04_M01_Grand_Pavilion_hall_master.png  Existing costume-trolley reference: Raised rack and hand-operated trolley brake.png (Costume Bench and Trolley Working Area). Match the same red-and-blue trolley, raised fixed cushion rack, lower costume box, wheels, side handle and brake; use the location master for the surrounding setting.
+Image title  GRAND PAVILION STORE
+STORE THRESHOLD WITH THE UNLOADED TROLLEY OUTSIDE
+Camera and framing  4:3 landscape medium view from the hall into the open store threshold. Include the entire door leaf and its clearance, the adjoining parking recess, unloaded trolley and a shallow real view of the store interior.
+Location and construction  The store is beside the far stage’s left edge when viewed from the Pavilion entrance. Its hall-facing door hinges outward against its solid return wall. The level threshold joins the cream hall floor; the high exterior window sits on the square-facing wall of the projecting wing, above ordinary reach. A simple low storage shelf stands inside, clear of the entrance. The parking recess lies beside the door, outside its outward sweep. The clown’s light red-and-blue timber trolley has four small wheels, one fixed side pushing handle and a hand-operated brake on that same outward side. The hand brake sits low on the same outward-facing side as the handle, beside the lower costume box. The closed lid sits beneath a separate fixed upper cushion rack; the rack never rises with the lid. The box retains one long blue sleeve, one spare red-and-blue outfit, one spare pointed red-and-gold hat and one closed stage-paint tin, all concealed by the secured lid. The cushion rack fits within the wheelbase; its load stays above the box.
+Depicted reference state  The door remains fully open and the route into the store is clear. The trolley is parked wholly in the hall recess, brake applied, all four wheels grounded. Its upper rack is empty after the cushion load has been lifted off. The lower costume box is closed and latched, with its contents concealed. Leave clear standing floor just inside the threshold for the clown carrying cushions; the background itself contains no carried or floating load. The store shelf and floor are unobstructed. No scenery panel crosses or leans against this doorway.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| CLOWN CUSHION CARRY POSITION | Side leader to usable floor just inside the threshold. |
+| TROLLEY BRAKE CONTACT | Lower leader beside the brake below the box rim. |
+| STORE DOOR CLEARANCE | Upper-side leader beside the leaf’s clear outward swing, outside the walking path. |
+# S18  Number board rear with the added cable connected
+Location  S18  |  Moon Square Number Board  |  Derived image
+Filename  CH04_S18_Number_board_rear_cable.png
+Master reference  CH03_M03_Moon_Square_master_from_Parade_Arch.png
+Image title  MOON SQUARE NUMBER BOARD
+NUMBER BOARD REAR WITH THE ADDED CABLE CONNECTED
+Camera and framing  4:3 landscape medium close from the fixed paving behind the visitor board. Show the rear service opening, reachable rim, added cable connection and the beginning of its path down to the protected floor crossing. Let the crossing lead out of frame towards the wall; do not force the distant Tower into this close view. Keep the front face out of view rather than reversing its numerals.
+Location and construction  The tall indigo visitor board remains beside the Parade Arch approach on the square’s physical-right inner edge. Its brass-framed front display faces the arch. The guest register rests on a separate stable pedestal beside the freestanding board. A separate rear service cover hinges sideways into a clear margin, leaving the fixed paving accessible. Inside the shallow rear housing, ordinary lamp-supply terminals occupy one side; the isolated bench-control circuit remains separate. A single added silver cable joins a lamp-supply terminal and exits through the casing’s lower side. The board stands away from the wall. From the housing the cable descends to the paving, crosses to the perimeter wall beneath a narrow flush protective cover and emerges at the wall; it then follows the wall towards the physical-left Clock Tower. The covered floor crossing is the production placement for this otherwise unspecified connection. Show the cable at its connection and at the start of the covered crossing; the remaining run may continue outside the crop. Keep the floor and walking route clear of loose or raised wire. The stolen-strip casing remains a separate device on the Parade Arch pier.
+Depicted reference state  The service cover is open on its stop. The added cable is connected and faintly glows; the ordinary supply connections remain intact. Show no empty counting-strip slot inside this board. Its unseen front still displays 40 and its stop remains locked OFF. The separate register pedestal still holds the guest register on the other side. The planning bench retains its lamp and papers outside this crop. The removed stock-counter wedge is no longer on the bench; it has been secured away. The nearby seating is fully prepared, with clear paving beside the service opening.
+Appearance  Premium semi-realistic painterly 2.5D graphic-novel illustration. Match the named masters’ dimensional indigo timber, warm brass, cream stone, pale textured paving and handcrafted detail. Preserve architectural depth and fixed lamp positions. Amber working light balances cool full-moon edges; usable surfaces remain clearly readable.
+## Title and labels
+Place the exact two-line title in a slim ivory band above the 4:3 scenic area. Use small dark-indigo callouts on ivory with fine short leaders. Leave inscriptions, countable clips, supports and action contacts unobscured.
+| Exact label | Placement and leader target |
+| NAVYA INSPECTION POSITION | Lower leader to level paving directly before the reachable rear rim. |
+| SERVICE COVER GRIP | Side leader beside the free edge of the open cover. |
+| CABLE INSPECTION POINT | Upper leader beside the cable’s connection, leaving the joint visible. |
+| FOLLOW CABLE ROUTE | Far-side leader along the clear paving beside the wall towards the Tower. |

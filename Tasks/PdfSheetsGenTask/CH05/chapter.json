@@ -1,0 +1,106 @@
+{
+ "chapter": "CH05",
+ "prepared": "2026-12-05T09:47:44",
+ "reference_dir": "Reference/Chap5",
+ "sources": {
+  "manuscript": "Reference/Chap5/CH05-PANELIZED-MANUSCRIPT-V02.docx",
+  "register": null,
+  "sha": {
+   "manuscript": "b65fd50dec85",
+   "register": null
+  },
+  "versions": {
+   "manuscript": 2,
+   "register": null
+  },
+  "images": [
+   "Reference/Chap5/CLOCK TOWER WORKROOM.png",
+   "Reference/Chap5/Clock Tower With Luminous Cable.png",
+   "Reference/Chap5/Moon deck, brass striker, open exit.png",
+   "Reference/Chap5/Report court arcade.png"
+  ],
+  "other_docs": [
+   "Reference/Chap5/CH05_LOCATION_IMAGE_REGISTER_V03.docx"
+  ]
+ },
+ "files": {
+  "manuscript_txt": "PdfSheetsGenTask/CH05/manuscript.txt",
+  "register_txt": "PdfSheetsGenTask/CH05/register.txt",
+  "src": "PdfSheetsGenTask/CH05/src/",
+  "survey": "PdfSheetsGenTask/CH05/survey.txt",
+  "index": "PdfSheetsGenTask/CH05/index.json",
+  "mathscan": "PdfSheetsGenTask/CH05/mathscan.txt",
+  "pages": "PdfSheetsGenTask/CH05/pages.json",
+  "review": "PdfSheetsGenTask/CH05/review.json",
+  "artifacts": "PdfSheetsGenTask/CH05/artifacts.json"
+ },
+ "workspaces": {
+  "backgrounds": "BagroundGenTask/ch05/",
+  "plates": "BagroundGenTask/ch05/out/plates/",
+  "panels": "FInalChangesTask/CH05/",
+  "library": "FInalChangesTask/library/",
+  "output": "Output/CH05/"
+ },
+ "pages": {
+  "count": 0,
+  "first": null,
+  "last": null,
+  "kinds": {},
+  "index_sha": {}
+ },
+ "register": {
+  "masters": [],
+  "records": []
+ },
+ "locations": {},
+ "cast": {
+  "Ahana": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Ira’S Refined Four-View": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Lanky": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Lanky Character Sheet with Split Checked Trousers.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Navya": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Tara": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Tez": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Vihaan": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  }
+ },
+ "status": {
+  "sources": "ok",
+  "register": "missing register docx",
+  "plates": "0/0 approved → bg-artist",
+  "masters": "agent: match each master to an image",
+  "locations": "agent: map manuscript locations to register records",
+  "characters": "ok",
+  "maths": "ok",
+  "agent_review": "todo"
+ },
+ "resolved": {},
+ "changes": null,
+ "notes": []
+}

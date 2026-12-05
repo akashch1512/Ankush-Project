@@ -1,6 +1,6 @@
 {
  "chapter": "CH03",
- "prepared": "2026-11-23T17:54:39",
+ "prepared": "2026-12-05T09:47:44",
  "reference_dir": "Reference/Chap3",
  "sources": {
   "manuscript": "Reference/Chap3/CH03-PANELIZED-MANUSCRIPT-V02.docx",
@@ -14,6 +14,9 @@
    "register": 6
   },
   "images": [
+   "Reference/Chap3/Moon Square’s raised bench and screen.png",
+   "Reference/Chap3/Raised rack and hand-operated trolley brake.png",
+   "Reference/Chap3/Second Stairway to the Ticket Platform.png",
    "Reference/Chap3/WhatsApp Image 2026-11-03 at 18.11.45(2).jpeg",
    "Reference/Chap3/WhatsApp Image 2026-11-03 at 18.11.45(3).jpeg",
    "Reference/Chap3/WhatsApp Image 2026-11-03 at 18.11.46.jpeg"
@@ -450,6 +453,16 @@
    "sheet": null,
    "pages": 14,
    "speaks": 2
+  },
+  "Ira’S Refined Four-View": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Lanky": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Lanky Character Sheet with Split Checked Trousers.png",
+   "pages": 0,
+   "speaks": 0
   },
   "Navya": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",

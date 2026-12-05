@@ -1,0 +1,134 @@
+{
+ "chapter": "CH04",
+ "prepared": "2026-12-05T09:47:46",
+ "reference_dir": "Reference/Chap4",
+ "sources": {
+  "manuscript": "Reference/Chap4/CH04-PANELIZED-MANUSCRIPT-V01.docx",
+  "register": "Reference/Chap4/CH04-LOCATION-IMAGE-REGISTER-V05.docx",
+  "sha": {
+   "manuscript": "bf2a9a5cdc55",
+   "register": "63a94188228a"
+  },
+  "versions": {
+   "manuscript": 1,
+   "register": 5
+  },
+  "images": [
+   "Reference/Chap4/Clock Tower With Luminous Cable.png",
+   "Reference/Chap4/Moon Square’s raised bench and screen.png",
+   "Reference/Chap4/Tall trolley alcove beside store.png"
+  ],
+  "other_docs": []
+ },
+ "files": {
+  "manuscript_txt": "PdfSheetsGenTask/CH04/manuscript.txt",
+  "register_txt": "PdfSheetsGenTask/CH04/register.txt",
+  "src": "PdfSheetsGenTask/CH04/src/",
+  "survey": "PdfSheetsGenTask/CH04/survey.txt",
+  "index": "PdfSheetsGenTask/CH04/index.json",
+  "mathscan": "PdfSheetsGenTask/CH04/mathscan.txt",
+  "pages": "PdfSheetsGenTask/CH04/pages.json",
+  "review": "PdfSheetsGenTask/CH04/review.json",
+  "artifacts": "PdfSheetsGenTask/CH04/artifacts.json"
+ },
+ "workspaces": {
+  "backgrounds": "BagroundGenTask/ch04/",
+  "plates": "BagroundGenTask/ch04/out/plates/",
+  "panels": "FInalChangesTask/CH04/",
+  "library": "FInalChangesTask/library/",
+  "output": "Output/CH04/"
+ },
+ "pages": {
+  "count": 0,
+  "first": null,
+  "last": null,
+  "kinds": {},
+  "index_sha": {}
+ },
+ "register": {
+  "masters": [
+   {
+    "name": "ID",
+    "identity": "Reference",
+    "image": null
+   },
+   {
+    "name": "CH03 M03",
+    "identity": "Moon Square master from Parade Arch",
+    "image": null
+   },
+   {
+    "name": "M01",
+    "identity": "Grand Pavilion hall with accessible store",
+    "image": null
+   },
+   {
+    "name": "M02",
+    "identity": "Clock Tower exterior and open approach",
+    "image": null
+   },
+   {
+    "name": "MAP01",
+    "identity": "Chapter 04 spatial authority map",
+    "image": null
+   },
+   {
+    "name": "TROLLEY REF",
+    "identity": "Raised rack and hand-operated trolley brake.png",
+    "image": null
+   }
+  ],
+  "records": []
+ },
+ "locations": {},
+ "cast": {
+  "Ahana": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Ira’S Refined Four-View": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Lanky": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Lanky Character Sheet with Split Checked Trousers.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Navya": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Tara": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Tez": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Vihaan": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+   "pages": 0,
+   "speaks": 0
+  }
+ },
+ "status": {
+  "sources": "ok",
+  "register": "no records parsed",
+  "plates": "0/0 approved → bg-artist",
+  "masters": "agent: match each master to an image",
+  "locations": "agent: map manuscript locations to register records",
+  "characters": "ok",
+  "maths": "ok",
+  "agent_review": "todo"
+ },
+ "resolved": {},
+ "changes": null,
+ "notes": []
+}
