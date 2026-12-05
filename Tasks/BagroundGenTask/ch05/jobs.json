@@ -45,64 +45,56 @@
   "S01": {
    "prompt": "prompts/S01.md",
    "refs": [
-    "item:M01",
-    "item:MAP01"
+    "item:M01"
    ],
    "note": "master: M01 + MAP01"
   },
   "S02": {
    "prompt": "prompts/S02.md",
    "refs": [
-    "item:M01",
-    "item:MAP01"
+    "item:M01"
    ],
    "note": "master: M01 + MAP01"
   },
   "S03": {
    "prompt": "prompts/S03.md",
    "refs": [
-    "item:M01",
-    "item:MAP01"
+    "item:M01"
    ],
    "note": "master: M01 + MAP01"
   },
   "S04": {
    "prompt": "prompts/S04.md",
    "refs": [
-    "item:M01",
-    "item:MAP01"
+    "item:M01"
    ],
    "note": "master: M01 + MAP01"
   },
   "S05": {
    "prompt": "prompts/S05.md",
    "refs": [
-    "item:M01",
-    "item:MAP01"
+    "item:M01"
    ],
    "note": "master: M01 + MAP01"
   },
   "S06": {
    "prompt": "prompts/S06.md",
    "refs": [
-    "item:M01",
-    "item:MAP01"
+    "item:M01"
    ],
    "note": "master: M01 + MAP01"
   },
   "S07": {
    "prompt": "prompts/S07.md",
    "refs": [
-    "item:M01",
-    "item:MAP01"
+    "item:M01"
    ],
    "note": "master: M01 + MAP01"
   },
   "S08": {
    "prompt": "prompts/S08.md",
    "refs": [
-    "item:M03",
-    "item:MAP01"
+    "item:M03"
    ],
    "note": "master: M03 + MAP01"
   },
@@ -110,8 +102,7 @@
    "prompt": "prompts/S09.md",
    "refs": [
     "item:M01",
-    "item:M04",
-    "item:MAP01"
+    "item:M04"
    ],
    "note": "master: M01 + M04 + MAP01"
   },
@@ -119,8 +110,7 @@
    "prompt": "prompts/S10.md",
    "refs": [
     "item:M01",
-    "item:M02",
-    "item:MAP01"
+    "item:M02"
    ],
    "note": "master: M01 + M02 + MAP01"
   }

@@ -47,10 +47,32 @@
    ]
   },
   "M02": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w1b",
+     "at": "2026-12-05T16:09:38",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "2a288b58bf28",
+     "refs": [
+      "Reference/Chap5/Moon deck, brass striker, open exit.png",
+      "Reference/Chap4/Moon Square’s raised bench and screen.png"
+     ],
+     "instruction": null,
+     "usd": 0.0335
+    }
+   ],
+   "note": "sheet-level: one rail, blue bar across empty rail, grille, left walkway/stairs, right operator side, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-05T16:11:05",
+     "verdict": "pass",
+     "note": "sheet-level: one rail, blue bar across empty rail, grille, left walkway/stairs, right operator side, no lettering/people"
+    }
+   ]
   },
   "M03": {
    "status": "approved",
@@ -81,54 +103,64 @@
    ]
   },
   "S01": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S02": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S03": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S04": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S05": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S06": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S07": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S08": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S09": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "S10": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": {}

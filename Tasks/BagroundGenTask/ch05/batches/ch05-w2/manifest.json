@@ -1,0 +1,130 @@
+{
+ "name": "ch05-w2",
+ "created": "2026-12-05T16:11:11",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "dcc6a78cd2c0",
+   "refs": [
+    "item:M01"
+   ],
+   "instruction": null,
+   "custom_id": "S01~gen~1"
+  },
+  {
+   "rid": "S02",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "f33b2a52083d",
+   "refs": [
+    "item:M01"
+   ],
+   "instruction": null,
+   "custom_id": "S02~gen~1"
+  },
+  {
+   "rid": "S03",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "e516b7873683",
+   "refs": [
+    "item:M01"
+   ],
+   "instruction": null,
+   "custom_id": "S03~gen~1"
+  },
+  {
+   "rid": "S04",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "a0e33273c126",
+   "refs": [
+    "item:M01"
+   ],
+   "instruction": null,
+   "custom_id": "S04~gen~1"
+  },
+  {
+   "rid": "S05",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "1914dc599eda",
+   "refs": [
+    "item:M01"
+   ],
+   "instruction": null,
+   "custom_id": "S05~gen~1"
+  },
+  {
+   "rid": "S06",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "0075c3837320",
+   "refs": [
+    "item:M01"
+   ],
+   "instruction": null,
+   "custom_id": "S06~gen~1"
+  },
+  {
+   "rid": "S07",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "88b61b644572",
+   "refs": [
+    "item:M01"
+   ],
+   "instruction": null,
+   "custom_id": "S07~gen~1"
+  },
+  {
+   "rid": "S08",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "9ad1a8ae184d",
+   "refs": [
+    "item:M03"
+   ],
+   "instruction": null,
+   "custom_id": "S08~gen~1"
+  },
+  {
+   "rid": "S09",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "cf67a28b3eda",
+   "refs": [
+    "item:M01",
+    "item:M04"
+   ],
+   "instruction": null,
+   "custom_id": "S09~gen~1"
+  },
+  {
+   "rid": "S10",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "1752979aeb04",
+   "refs": [
+    "item:M01",
+    "item:M02"
+   ],
+   "instruction": null,
+   "custom_id": "S10~gen~1"
+  }
+ ],
+ "bytes": 5128103
+}

@@ -1,0 +1,205 @@
+{
+ "name": "ch04-w2",
+ "created": "2026-12-05T15:46:34",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "f48c688efacd",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S01~gen~1"
+  },
+  {
+   "rid": "S02",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "2a67c09c3327",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S02~gen~1"
+  },
+  {
+   "rid": "S03",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "827a17ad65d4",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S03~gen~1"
+  },
+  {
+   "rid": "S04",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "a3034601907e",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S04~gen~1"
+  },
+  {
+   "rid": "S06",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "fcd26bd2ef94",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S06~gen~1"
+  },
+  {
+   "rid": "S07",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "e38ee5af3b94",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S07~gen~1"
+  },
+  {
+   "rid": "S08",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "faa56bbd833e",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S08~gen~1"
+  },
+  {
+   "rid": "S09",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "f89a14a8f189",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S09~gen~1"
+  },
+  {
+   "rid": "S10",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "147ae22065c4",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S10~gen~1"
+  },
+  {
+   "rid": "S12",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "ef06d452ae41",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S12~gen~1"
+  },
+  {
+   "rid": "S13",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "c774fb05ce2e",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S13~gen~1"
+  },
+  {
+   "rid": "S14",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "0b638c0c9877",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "Reference/Chap3/Raised rack and hand-operated trolley brake.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S14~gen~1"
+  },
+  {
+   "rid": "S15",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "4210709698c5",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S15~gen~1"
+  },
+  {
+   "rid": "S17",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "8a88cd630106",
+   "refs": [
+    "item:M01",
+    "Reference/Chap3/Raised rack and hand-operated trolley brake.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S17~gen~1"
+  },
+  {
+   "rid": "S18",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "3a069bd682e1",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "instruction": null,
+   "custom_id": "S18~gen~1"
+  }
+ ],
+ "bytes": 14992790
+}

@@ -1,10 +1,31 @@
 {
  "items": {
   "MAP01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w1",
+     "at": "2026-12-05T15:46:22",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "f6921b330453",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png"
+     ],
+     "instruction": null,
+     "usd": 0.0283
+    }
+   ],
+   "note": "no lettering; arch bottom, pavilion top, tower/report court left, games lane right, board+pedestals+bench lower right, curved screen right-rear, cable board-wall-tower, insets A/B present; extra trees/fountain decor, cosmetic",
+   "qc": [
+    {
+     "at": "2026-12-05T15:46:33",
+     "verdict": "pass",
+     "note": "no lettering; arch bottom, pavilion top, tower/report court left, games lane right, board+pedestals+bench lower right, curved screen right-rear, cable board-wall-tower, insets A/B present; extra trees/fountain decor, cosmetic"
+    }
+   ]
   },
   "M01": {
    "status": "approved",
@@ -63,79 +84,415 @@
    ]
   },
   "S01": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "f48c688efacd",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0336
+    }
+   ],
+   "note": "board 40, lever/raised bench/3 areas as sheet; fine detail not zoomed",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:19",
+     "verdict": "pass",
+     "note": "board 40, lever/raised bench/3 areas as sheet; fine detail not zoomed"
+    }
+   ]
   },
   "S02": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "2a67c09c3327",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0337
+    }
+   ],
+   "note": "bench, chest closed, lamp, 2 ribbons, diagram, board 40",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:19",
+     "verdict": "pass",
+     "note": "bench, chest closed, lamp, 2 ribbons, diagram, board 40"
+    }
+   ]
   },
   "S03": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "queued",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "827a17ad65d4",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0331
+    }
+   ],
+   "note": "",
+   "prev_status": "fixq"
   },
   "S04": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "a3034601907e",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0331
+    }
+   ],
+   "note": "2 opened rows, rope at screen, no raised bench (counts not zoomed)",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "2 opened rows, rope at screen, no raised bench (counts not zoomed)"
+    }
+   ]
   },
   "S06": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "fcd26bd2ef94",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0337
+    }
+   ],
+   "note": "display 32, open cover, chest pile, slip 64/16",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "display 32, open cover, chest pile, slip 64/16"
+    }
+   ]
   },
   "S07": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "e38ee5af3b94",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0335
+    }
+   ],
+   "note": "display 32, coupling apart, chest pile; wedge-scrap not zoomed",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "display 32, coupling apart, chest pile; wedge-scrap not zoomed"
+    }
+   ]
   },
   "S08": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "faa56bbd833e",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0334
+    }
+   ],
+   "note": "display 48, slip 64/16, chest pile",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "display 48, slip 64/16, chest pile"
+    }
+   ]
   },
   "S09": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "f89a14a8f189",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0335
+    }
+   ],
+   "note": "zoom: 48 clips, 6 groups of 8 (2x4), counter 48, empty chest",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "zoom: 48 clips, 6 groups of 8 (2x4), counter 48, empty chest"
+    }
+   ]
   },
   "S10": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "147ae22065c4",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0335
+    }
+   ],
+   "note": "2 packets labelled 24 clips, counter closed 48, chest empty",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "2 packets labelled 24 clips, counter closed 48, chest empty"
+    }
+   ]
   },
   "S12": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "ef06d452ae41",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0334
+    }
+   ],
+   "note": "board, 2n+4=24 sheet, 24 clips arranged, sealed 24 clips packet",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "board, 2n+4=24 sheet, 24 clips arranged, sealed 24 clips packet"
+    }
+   ]
   },
   "S13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "queued",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "c774fb05ce2e",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0335
+    }
+   ],
+   "note": "only ~2 row groups visible; 62-place layout (5x6 + 2x6 + 2x10) not readable; regen with higher camera",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:21",
+     "verdict": "fail",
+     "note": "only ~2 row groups visible; 62-place layout (5x6 + 2x6 + 2x10) not readable; regen with higher camera"
+    }
+   ],
+   "prev_status": "regen"
   },
   "S14": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "queued",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "0b638c0c9877",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "Reference/Chap3/Raised rack and hand-operated trolley brake.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0393
+    }
+   ],
+   "note": "",
+   "prev_status": "fixq"
   },
   "S15": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "4210709698c5",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0325
+    }
+   ],
+   "note": "wall screen-right, colonnade left, roofed junction, no queue",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "wall screen-right, colonnade left, roofed junction, no queue"
+    }
+   ]
   },
   "S17": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "8a88cd630106",
+     "refs": [
+      "item:M01",
+      "Reference/Chap3/Raised rack and hand-operated trolley brake.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0401
+    }
+   ],
+   "note": "door open, trolley in recess, rack empty, no cushions",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "door open, trolley in recess, rack empty, no cushions"
+    }
+   ]
   },
   "S18": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch04-w2",
+     "at": "2026-12-05T15:59:45",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "3a069bd682e1",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0328
+    }
+   ],
+   "note": "rear open cover, one silver cable, flush crossing, register pedestal; no numerals",
+   "qc": [
+    {
+     "at": "2026-12-05T16:00:20",
+     "verdict": "pass",
+     "note": "rear open cover, one silver cable, flush crossing, register pedestal; no numerals"
+    }
+   ]
   }
  },
  "fix_queue": {}

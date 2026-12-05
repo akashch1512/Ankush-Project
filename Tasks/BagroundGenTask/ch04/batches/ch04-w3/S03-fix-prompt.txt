@@ -1,0 +1,4 @@
+Use case: precise correction of Image 1, a ChandRush comic image (S03).
+Input images: Image 1 is the current image.
+Change only this: Change only the ribbons: each of the 2 ribbons must carry exactly 8 (eight) brass clips in total, 6 evenly spaced position clips between 2 end clips, one at each end of the ribbon. Currently each has 7; add one position clip to each ribbon so the 6 position clips on the front ribbon align exactly with the 6 on the back ribbon. Everything else unchanged.
+Keep everything else exactly as it is in Image 1: camera, framing, perspective, architecture, characters' faces, hair, clothing and proportions, materials, colours, lighting, every other object, every existing physical inscription and every empty area reserved for lettering. Output the same image with only that correction. Do not add any text, speech bubble, caption, label, arrow or watermark.
