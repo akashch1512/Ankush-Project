@@ -1,0 +1,22 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 060
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.6 | Applies to: Teaching block T4.6 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE060-PANEL01
+[PNLabel] SOURCE: Teaching block T4.6
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE060-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.6 | APPLIES TO: CH04-PAGE060-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 25 — keep both sides balanced
+[QuestionCustom] Question. A number added to 7 gives 16. Find the number, and check your answer.
+Let’s work it through. Call the number x: x + 7 = 16. We want x alone. Instead of thinking backwards, we can take 7 away from both sides and keep the equality true.
+x + 7 = 16
+x + 7 − 7 = 16 − 7
+[MathCustom] x = 9.
+Check: 9 + 7 = 16. The equation is true.
+This is balancing: if two amounts are equal, making the same change to each keeps them equal. You can add or subtract the same number on both sides. You can also multiply or divide both sides by the same non-zero number. Multiplying by zero would hide the unknown; dividing by zero is not allowed.
+[TryCustom] Try after Example 25. A number added to 4 gives 13. Find it.
+[CheckCustom] Check your method. x + 4 = 13 → x = 13 − 4 = 9.
+[PNEnd] END PANEL CH04-PAGE060-PANEL01

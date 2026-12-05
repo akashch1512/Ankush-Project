@@ -1,0 +1,19 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 007
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.1 | Applies to: Teaching block T4.1 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE007-PANEL01
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE007-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE007-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Letters that can stand for numbers
+Imagine two fruit sellers. One offers 3 apples for $2, the other offers 4 for $2. The first seller changes the offer to 4 for $2, then 5 for $2. What if the seller is not sure yet how many apples the offer will include? Instead of constantly rewriting the sign, we can write x apples for $2. The letter x stands for the unknown number of apples.
+If another seller gives one extra apple for the same $2, the offer becomes x + 1 apples. If x = 5, that is 6 apples. If x = 12, it is 13. The extra 1 stays the same.
+A letter standing for a number is called a variable. Its value can change from one question to another. But within one calculation, the same letter keeps the same value. If x = 4, then x + x = 4 + 4 = 8. The second x cannot suddenly become 5.
+An algebraic expression uses numbers, variables and operations together. Examples are x + 1, a + b and 5 − y. It tells us about an amount without giving it an exact number. An expression has no equals sign; later we’ll use equals signs in equations.
+[TryCustom] Think. In the fruit-seller example, how does x + 1 compare with x?
+[CheckCustom] Answer. It is 1 greater than x, whatever x represents.
+[PNEnd] END PANEL CH04-PAGE007-PANEL01

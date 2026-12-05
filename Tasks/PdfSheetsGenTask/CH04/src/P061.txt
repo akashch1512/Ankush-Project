@@ -1,0 +1,23 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 061
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.6 | Applies to: Teaching block T4.6 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE061-PANEL01
+[PNLabel] SOURCE: Teaching block T4.6
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE061-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.6 | APPLIES TO: CH04-PAGE061-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 26 — eggs in identical cartons
+[QuestionCustom] Question. There are two cartons holding the same number of eggs. Three eggs are used for cooking, leaving 13. How many eggs were in each carton at first?
+Let’s work it through. Let x be the eggs in one carton. Two cartons have 2x eggs. After using three, 13 remain:
+2x − 3 = 13.
+First put back the 3 that were used—add 3 to both sides:
+2x − 3 + 3 = 13 + 3 → 2x = 16.
+Two equal cartons share 16 eggs, so divide both sides by 2:
+2x/2 = 16/2 → x = 8.
+Check: 2 × 8 − 3 = 16 − 3 = 13. Answer: 8 eggs in each carton.
+[TryCustom] Try after Example 26. Three equal baskets contain some apples. Twelve apples are used for juice and six remain. How many apples were in each basket to begin with?
+[CheckCustom] Check your method. Let x be one basket’s apples. 3x − 12 = 6 → 3x = 18 → x = 6 apples. Check: 3 × 6 − 12 = 6.
+[PNEnd] END PANEL CH04-PAGE061-PANEL01

@@ -1,0 +1,24 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 039
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.4 | Applies to: Teaching block T4.4 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE039-PANEL01
+[PNLabel] SOURCE: Teaching block T4.4
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE039-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.4 | APPLIES TO: CH04-PAGE039-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 20 — beware the minus before a bracket
+[QuestionCustom] Question. Simplify (a) (4f + 2g) − (2f − 3g); (b) 3r − 4s − (7s − 4r).
+Let’s work it through. A minus sign before a bracket means subtract everything inside. So every term in that bracket changes sign when the bracket is removed.
+(a) (4f + 2g) − (2f − 3g)
+[MathCustom] = 4f + 2g − 2f + 3g
+[MathCustom] = (4 − 2)f + (2 + 3)g = 2f + 5g.
+Why did −3g become +3g? We were subtracting a negative amount: −(−3g) = +3g.
+(b) 3r − 4s − (7s − 4r)
+[MathCustom] = 3r − 4s − 7s + 4r
+[MathCustom] = (3r + 4r) + (−4s − 7s) = 7r − 11s.
+[TryCustom] Try after Example 20. Simplify (a) 2a − 3b − (a − b); (b) 4e − 4f − (2e − 5f).
+[CheckCustom] Check your method. (a) 2a − 3b − a + b = a − 2b. (b) 4e − 4f − 2e + 5f = 2e + f.
+[PNEnd] END PANEL CH04-PAGE039-PANEL01

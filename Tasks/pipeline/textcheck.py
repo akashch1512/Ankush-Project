@@ -216,7 +216,7 @@ def cmd_pages(docx, outdir):
     pages, cur, order = {}, "_preamble", []
     for l in lines:
         # page boundaries only at explicit page-id lines, never at cross-references
-        m = re.search(r"PAGE ID:\s*CH\d{2}-PAGE(\d{3})", l) or re.match(r"\[GraphicPageId\].*PAGE\s*(\d{3})", l) or re.match(r"\[CRAllocTitle\]\s*GRAPHIC-NOVEL PAGE\s*CH\d{2}-PAGE(\d{3})\s*$", l)
+        m = re.search(r"PAGE ID:\s*CH\d{2}-PAGE(\d{3})", l) or re.match(r"\[(?:GraphicPageId|PGTitle)\].*PAGE\s*(\d{3})", l) or re.match(r"\[CRAllocTitle\]\s*GRAPHIC-NOVEL PAGE\s*CH\d{2}-PAGE(\d{3})\s*$", l)
         if m:
             cur = "P" + m.group(1)
         if cur not in pages:

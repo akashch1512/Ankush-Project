@@ -1,0 +1,84 @@
+{
+  "project": "chandrush-ch05-bg",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "high",
+  "size": "1024x768",
+  "max_calls": 3,
+  "items": {
+    "MAP01": {
+      "prompt": "prompts/MAP01.md",
+      "refs": [],
+      "note": "master: "
+    },
+    "M04": {
+      "prompt": "prompts/M04.md",
+      "refs": [],
+      "note": "master: Moon Square master"
+    },
+    "M01": {
+      "prompt": "prompts/M01.md",
+      "refs": [],
+      "note": "master: Moon Square + Tower exterior"
+    },
+    "M02": {
+      "prompt": "prompts/M02.md",
+      "refs": [],
+      "note": "master: Moon Square + MAP01"
+    },
+    "M03": {
+      "prompt": "prompts/M03.md",
+      "refs": [],
+      "note": "master: Moon Square + Tower exterior"
+    },
+    "S01": {
+      "prompt": "prompts/S01.md",
+      "refs": [],
+      "note": "master: M01 + MAP01"
+    },
+    "S02": {
+      "prompt": "prompts/S02.md",
+      "refs": [],
+      "note": "master: M01 + MAP01"
+    },
+    "S03": {
+      "prompt": "prompts/S03.md",
+      "refs": [],
+      "note": "master: M01 + MAP01"
+    },
+    "S04": {
+      "prompt": "prompts/S04.md",
+      "refs": [],
+      "note": "master: M01 + MAP01"
+    },
+    "S05": {
+      "prompt": "prompts/S05.md",
+      "refs": [],
+      "note": "master: M01 + MAP01"
+    },
+    "S06": {
+      "prompt": "prompts/S06.md",
+      "refs": [],
+      "note": "master: M01 + MAP01"
+    },
+    "S07": {
+      "prompt": "prompts/S07.md",
+      "refs": [],
+      "note": "master: M01 + MAP01"
+    },
+    "S08": {
+      "prompt": "prompts/S08.md",
+      "refs": [],
+      "note": "master: M03 + MAP01"
+    },
+    "S09": {
+      "prompt": "prompts/S09.md",
+      "refs": [],
+      "note": "master: M01 + M04 + MAP01"
+    },
+    "S10": {
+      "prompt": "prompts/S10.md",
+      "refs": [],
+      "note": "master: M01 + M02 + MAP01"
+    }
+  }
+}

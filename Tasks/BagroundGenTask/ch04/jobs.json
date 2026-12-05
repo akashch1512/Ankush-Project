@@ -1,0 +1,99 @@
+{
+  "project": "chandrush-ch04-bg",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "high",
+  "size": "1024x768",
+  "max_calls": 3,
+  "items": {
+    "MAP01": {
+      "prompt": "prompts/MAP01.md",
+      "refs": [],
+      "note": "master: Moon Square and established route"
+    },
+    "M01": {
+      "prompt": "prompts/M01.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "M02": {
+      "prompt": "prompts/M02.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S01": {
+      "prompt": "prompts/S01.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S02": {
+      "prompt": "prompts/S02.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S03": {
+      "prompt": "prompts/S03.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S04": {
+      "prompt": "prompts/S04.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S06": {
+      "prompt": "prompts/S06.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S07": {
+      "prompt": "prompts/S07.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S08": {
+      "prompt": "prompts/S08.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S09": {
+      "prompt": "prompts/S09.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S10": {
+      "prompt": "prompts/S10.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S12": {
+      "prompt": "prompts/S12.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S13": {
+      "prompt": "prompts/S13.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S14": {
+      "prompt": "prompts/S14.md",
+      "refs": [],
+      "note": "master: Moon Square + trolley reference"
+    },
+    "S15": {
+      "prompt": "prompts/S15.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    },
+    "S17": {
+      "prompt": "prompts/S17.md",
+      "refs": [],
+      "note": "master: Grand Pavilion + trolley reference"
+    },
+    "S18": {
+      "prompt": "prompts/S18.md",
+      "refs": [],
+      "note": "master: Moon Square"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 016
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.1 | Applies to: Teaching block T4.1 — assigned continuation
+[PGContextSource] Carried forward from: CH04 BENCH | Applies to: Independent teaching companion T4.1 C2 — bench location and fixed lighting
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE016-PANEL01
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE016-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE016-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[QuestionCustom] Question 5. Uncle Abdul buys 15 boxes containing p cookies each. He repacks the cookies into packets of q. Find expressions for (a) total cookies; (b) number of packets.
+[CheckCustom] Check your working. (a) 15p cookies. (b) 15p/q packets, assuming the cookies divide into full packets.
+[QuestionCustom] Question 6. A farm has x chickens and y rabbits. Express the total number of chicken and rabbit legs. Check the expression for 30 chickens and 50 rabbits.
+[CheckCustom] Check your working. A chicken has 2 legs, so x chickens have 2x. A rabbit has 4, so y rabbits have 4y. Total = 2x + 4y legs. With x = 30 and y = 50, 2 × 30 + 4 × 50 = 60 + 200 = 260 legs. The formula passes that test.
+[QuestionCustom] Question 7. A train covers a km in 1 hour. It travels for b hours daily. Write expressions for (a) distance in a day; (b) number of days needed to travel 100 km.
+[CheckCustom] Check your working. (a) a × b = ab km in one day. (b) 100 ÷ (ab) = 100/(ab) days at that daily distance (with a and b positive).
+[PNEnd] END PANEL CH04-PAGE016-PANEL01
+[PNIdentifier] PANEL CH04-PAGE016-PANEL02
+[PNLabel] SOURCE: Independent teaching companion T4.1 C2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE016-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE016-PANEL02; Independent teaching companion — held story and no progression
+[PNLabel] SOURCE: CH04 BENCH | APPLIES TO: CH04-PAGE016-PANEL02; Independent teaching companion — bench location, fixed lamps and screen
+[PNQuote] DO NOT PRINT — Moon Square planning bench beside the number board, on the same full-moon night.
+[PNQuote] Warm fixed work lamps light the surface; Ahana’s portable lamp stays in its established position.
+[PNQuote] Low pale work surface, supply chest beside its outer end, clear access between bench and seating areas.
+[PNQuote] From the crew’s near side, the curved screen is visible beyond the work.
+[PNQuote] Keep the board’s fixed register shelf distinct from this bench.
+[PNLabel] SOURCE: Scene CH04 02 A rule the helpers can reuse | APPLIES TO: CH04-PAGE016-PANEL02; Independent teaching companion — parked portable lamp
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[MMeta] DO NOT PRINT — Independent teaching companion T4.1 C2. Place after the preceding completed source item. Tez sits on clear paving beside the planning bench, ears attentive, four paws grounded. No cushion has arrived yet; keep every row answer out of view. Scenery may extend into spare space after the teaching is laid out; keep all words, equations, diagrams and reading paths clear. No plot progression or pending answer is shown.
+[MLabel] DO NOT PRINT — Speaker: Tez | Tail target: Tez’s visible mouth
+[MLabel] PRINT COMPANION SPEECH
+[MSpeech] I prefer questions with snacks. I am trying the others.
+[PNEnd] END PANEL CH04-PAGE016-PANEL02
+[PNLabel] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH04-PAGE016
+[MLabel] UNCHANGED TEACHING COPY CONTINUES
+[MLabel] TEACHING COPY ENDS — T4.1
+[PNEnd] END PAGE-LEVEL SOURCE CONTENT

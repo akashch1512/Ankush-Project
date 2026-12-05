@@ -1,0 +1,40 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 051
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.5 | Applies to: Teaching block T4.5 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE051-PANEL01
+[PNLabel] SOURCE: Teaching block T4.5
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE051-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.5 | APPLIES TO: CH04-PAGE051-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 22 — multiply each term
+[QuestionCustom] Question. Simplify (a) 3(2 + x); (b) 4(a + b − 2).
+Let’s work it through. Think of three identical groups of 2 + x. Each group gives 2 and x, so three groups give three 2s and three x’s:
+(a) 3(2 + x) = 3 × 2 + 3 × x = 6 + 3x.
+(b) 4(a + b − 2) = 4a + 4b − 4 × 2 = 4a + 4b − 8.
+The −2 is multiplied too.
+[TryCustom] Try after Example 22. Simplify (a) 4(2y − 3); (b) 5(x − y + 6).
+[CheckCustom] Check your method. (a) 4 × 2y − 4 × 3 = 8y − 12. (b) 5x − 5y + 5 × 6 = 5x − 5y + 30.
+[PNEnd] END PANEL CH04-PAGE051-PANEL01
+[PNIdentifier] PANEL CH04-PAGE051-PANEL02
+[PNLabel] SOURCE: Teaching block T4.5
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE051-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.5 | APPLIES TO: CH04-PAGE051-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 23 — two groups, one subtraction
+[QuestionCustom] Question. Simplify (a) 3(x + y) + 2(x − y); (b) 3(x + 2y) − 2(x + y).
+Let’s work it through. First distribute the numbers outside the brackets. Then collect the like terms.
+(a) 3(x + y) + 2(x − y)
+[MathCustom] = 3x + 3y + 2x − 2y
+[MathCustom] = (3 + 2)x + (3 − 2)y = 5x + y.
+(b) 3(x + 2y) − 2(x + y)
+[MathCustom] = 3x + 6y − 2x − 2y
+[MathCustom] = x + 4y.
+Here the minus belongs to the entire 2(x + y). Both its x and y parts are subtracted.
+[TryCustom] Try after Example 23. Simplify (a) 2(x + 2y) + 3(x − y); (b) 2(x + 3y) − 3(y − 2x).
+[CheckCustom] Check your method. (a) 2x + 4y + 3x − 3y = 5x + y. (b) 2x + 6y − 3y + 6x = 8x + 3y. The last +6x comes from subtracting −6x.
+[PNEnd] END PANEL CH04-PAGE051-PANEL02

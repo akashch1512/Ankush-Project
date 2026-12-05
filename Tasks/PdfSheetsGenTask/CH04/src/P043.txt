@@ -1,0 +1,118 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 043
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNLabel] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH04-PAGE043
+[MScene] Scene CH04 06 One correction and one clean test
+[MMeta] DO NOT PRINT — Cast and positions. Navya kneels at the counter and papers, Ahana and Vihaan beside her; Tara at the clear end; supply helper beside the chest. Final-area helper waits. Clown and Tez remain by the parked trolley, outside this working crop.
+[MMeta] DO NOT PRINT — Objects and state at entry. Wedge still installed; cover open; counter 32. Actual remaining stock stays in the chest. Rule 2n + 4 visible. Lamp parked. Pencils on bench until writing begins. Forty-two seated, twenty waiting; number board 40, power locked OFF. Stock-counter construction: one large balance window on the front, one separate recessed quantity-setting thumbwheel on the left side, and one withdrawal handle on the right. The thumbwheel sets the whole request amount before the handle is operated; turning the handle does not change that setting. One normal handle cycle deducts the set amount once. The wedge makes the counting arm engage twice and deduct that identical amount twice. Keep this same control layout in every view. The quantity scale is too small to read in the selected views; readable quantities remain on the existing issue slip, packet labels and balance window, with no added signage. Quantity setting remains 16 through repair and the disconnected dry test. The balance is corrected to 48 in 06H; this reset does not alter the quantity setting or remove physical clips.
+[PNEnd] END PAGE-LEVEL SOURCE CONTENT
+[PNIdentifier] PANEL CH04-PAGE043-PANEL01
+[PNLabel] SOURCE: Visual beat CH04 06A Keep the whole request together
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE043-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE043-PANEL01; Assigned visual beat — retained state and current changes
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL01; Assigned visual beat — single moment and reveal timing
+[PNQuote] Show one pose per image.
+[PNQuote] No future repair, inscription or answer appears early.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL01; Assigned visual beat — location and view
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL01; Counter construction and retained visitors, rule and lamp
+[PNQuote] Rule 2n + 4 visible.
+[PNQuote] Lamp parked.
+[PNQuote] Forty-two seated, twenty waiting; number board 40, power locked OFF.
+[PNQuote] One normal handle cycle deducts the set amount once.
+[PNQuote] Keep this same control layout in every view.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL01; Waiting helper and trolley outside working crop
+[PNQuote] Final-area helper waits.
+[PNQuote] Clown and Tez remain by the parked trolley, outside this working crop.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL01; Unrepaired counter at this stage
+[PNQuote] Wedge still installed; cover open; counter 32.
+[PNQuote] Actual remaining stock stays in the chest.
+[PNQuote] The wedge makes the counting arm engage twice and deduct that identical amount twice.
+[PNQuote] Quantity setting remains 16 through repair and the disconnected dry test.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL01; Working group at bench
+[PNQuote] Navya kneels at the counter and papers, Ahana and Vihaan beside her; Tara at the clear end; supply helper beside the chest.
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[MBeat] Visual beat CH04 06A Keep the whole request together
+[MMeta] DO NOT PRINT — Frozen moment. Navya writes with right-hand pencil on a fresh correction sheet, left hand securing its blank edge. Existing rule remains beside it. On this sheet the variable definition and erroneous record are visible; do not show the corrected line until the following still.
+[MLabel] PRINT CAPTION
+[MCaption] Navya keeps S for the starting stock and 2n + 4 for one row’s whole request. The wrong record is S − (2n + 4) − (2n + 4).
+[MLabel] PRINT INSCRIPTION — Correction sheet at this stage
+[MCaption] S = starting stock
+S − (2n + 4) − (2n + 4)
+[PNEnd] END PANEL CH04-PAGE043-PANEL01
+[PNIdentifier] PANEL CH04-PAGE043-PANEL02
+[PNLabel] SOURCE: Visual beat CH04 06B Restore one group to the record
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE043-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE043-PANEL02; Assigned visual beat — retained state and current changes
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL02; Assigned visual beat — single moment and reveal timing
+[PNQuote] Show one pose per image.
+[PNQuote] No future repair, inscription or answer appears early.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL02; Assigned visual beat — location and view
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL02; Counter construction and retained visitors, rule and lamp
+[PNQuote] Rule 2n + 4 visible.
+[PNQuote] Lamp parked.
+[PNQuote] Forty-two seated, twenty waiting; number board 40, power locked OFF.
+[PNQuote] One normal handle cycle deducts the set amount once.
+[PNQuote] Keep this same control layout in every view.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL02; Waiting helper and trolley outside working crop
+[PNQuote] Final-area helper waits.
+[PNQuote] Clown and Tez remain by the parked trolley, outside this working crop.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL02; Unrepaired counter at this stage
+[PNQuote] Wedge still installed; cover open; counter 32.
+[PNQuote] Actual remaining stock stays in the chest.
+[PNQuote] The wedge makes the counting arm engage twice and deduct that identical amount twice.
+[PNQuote] Quantity setting remains 16 through repair and the disconnected dry test.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL02; Working group at bench
+[PNQuote] Navya kneels at the counter and papers, Ahana and Vihaan beside her; Tara at the clear end; supply helper beside the chest.
+[PNLabel] SOURCE: Visual beat CH04 06A Keep the whole request together | APPLIES TO: CH04-PAGE043-PANEL02; Correction sheet — existing wrong record before corrected line
+[PNQuote] Existing rule remains beside it.
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[MBeat] Visual beat CH04 06B Restore one group to the record
+[MMeta] DO NOT PRINT — Frozen moment. Close of Navya’s right-hand pencil at the completed correction line. Left steadies the paper; no counter parts move. Keep every bracket and minus sign explicit, with adequate space. This is the source’s general correction, not yet a change to the physical stock.
+[MLabel] PRINT CAPTION
+[MCaption] Adding back one complete group gives S − (2n + 4). The brackets keep the seat clips and end clips together.
+[MLabel] PRINT INSCRIPTION — Correction line beneath the wrong record
+[MCaption] S − (2n + 4) − (2n + 4) + (2n + 4) = S − (2n + 4)
+[PNEnd] END PANEL CH04-PAGE043-PANEL02
+[PNIdentifier] PANEL CH04-PAGE043-PANEL03
+[PNLabel] SOURCE: Visual beat CH04 06C A rule for the helper
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE043-PANEL03; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE043-PANEL03; Assigned visual beat — retained state and current changes
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL03; Assigned visual beat — single moment and reveal timing
+[PNQuote] Show one pose per image.
+[PNQuote] No future repair, inscription or answer appears early.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL03; Assigned visual beat — location and view
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL03; Counter construction and retained visitors, rule and lamp
+[PNQuote] Rule 2n + 4 visible.
+[PNQuote] Lamp parked.
+[PNQuote] Forty-two seated, twenty waiting; number board 40, power locked OFF.
+[PNQuote] One normal handle cycle deducts the set amount once.
+[PNQuote] Keep this same control layout in every view.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL03; Waiting helper and trolley outside working crop
+[PNQuote] Final-area helper waits.
+[PNQuote] Clown and Tez remain by the parked trolley, outside this working crop.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL03; Unrepaired counter at this stage
+[PNQuote] Wedge still installed; cover open; counter 32.
+[PNQuote] Actual remaining stock stays in the chest.
+[PNQuote] The wedge makes the counting arm engage twice and deduct that identical amount twice.
+[PNQuote] Quantity setting remains 16 through repair and the disconnected dry test.
+[PNLabel] SOURCE: Scene CH04 06 One correction and one clean test | APPLIES TO: CH04-PAGE043-PANEL03; Working group at bench
+[PNQuote] Navya kneels at the counter and papers, Ahana and Vihaan beside her; Tara at the clear end; supply helper beside the chest.
+[PNLabel] SOURCE: Visual beat CH04 06B Restore one group to the record | APPLIES TO: CH04-PAGE043-PANEL03; Correction sheet — bracket and minus-sign spacing
+[PNQuote] Keep every bracket and minus sign explicit, with adequate space.
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[MBeat] Visual beat CH04 06C A rule for the helper
+[MMeta] DO NOT PRINT — Frozen moment. Navya faces the supply helper, right empty palm beside the completed correction, pencil resting on the sheet’s upper edge; left hand relaxed. Vihaan looks at the six-place card. Counter remains 32 with wedge installed.
+[MLabel] DO NOT PRINT — Speaker: Navya | Tail target: Navya’s visible mouth
+[MLabel] PRINT SPEECH
+[MSpeech] Use that rule for one real withdrawal.
+[MMeta] DO NOT PRINT — Source attribution only: she tells the helper.
+[MLabel] DO NOT PRINT — Speaker: Navya | Tail target: Navya’s visible mouth
+[MLabel] PRINT SPEECH
+[MSpeech] It works whatever row size you put in.
+[PNEnd] END PANEL CH04-PAGE043-PANEL03

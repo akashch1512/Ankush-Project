@@ -1,0 +1,34 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 019
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.2 | Applies to: Teaching block T4.2 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE019-PANEL01
+[PNLabel] SOURCE: Teaching block T4.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE019-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.2 | APPLIES TO: CH04-PAGE019-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 9 — one variable, two values
+[QuestionCustom] Question. Find the value of 10 − 2k when (a) k = 3; (b) k = 5.
+Let’s work it through. Here 2k means 2 × k. When k = 3, it means 2 × 3, not 23.
+(a) 10 − 2 × 3 = 10 − 6 = 4.
+(b) 10 − 2 × 5 = 10 − 10 = 0.
+[TryCustom] Try after Example 9. Evaluate 10 − 2k for (a) k = 4; (b) k = 10.
+[CheckCustom] Check your method. (a) 10 − 2 × 4 = 2. (b) 10 − 2 × 10 = −10. A negative result is perfectly possible here.
+[PNEnd] END PANEL CH04-PAGE019-PANEL01
+[PNIdentifier] PANEL CH04-PAGE019-PANEL02
+[PNLabel] SOURCE: Teaching block T4.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE019-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.2 | APPLIES TO: CH04-PAGE019-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 10 — more than one variable
+[QuestionCustom] Question. Evaluate 12/x + xy for (a) x = 3 and y = 7; (b) x = 6 and y = 3.
+Let’s work it through. Do the division and multiplication before the final addition. Replace both x’s by the same given value.
+(a) 12/3 + 3 × 7 = 4 + 21 = 25.
+(b) 12/6 + 6 × 3 = 2 + 18 = 20.
+[TryCustom] Try after Example 10. Evaluate 12/x + xy when (a) x = 2 and y = 20; (b) x = 4 and y = −3.
+[CheckCustom] Check your method. (a) 12/2 + 2 × 20 = 6 + 40 = 46. (b) 12/4 + 4 × (−3) = 3 − 12 = −9. Notice how the negative y changes the product’s sign.
+[PNEnd] END PANEL CH04-PAGE019-PANEL02

@@ -1,0 +1,18 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 020
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.2 | Applies to: Teaching block T4.2 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE020-PANEL01
+[PNLabel] SOURCE: Teaching block T4.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE020-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.2 | APPLIES TO: CH04-PAGE020-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 11 — a formula for perimeter
+[QuestionCustom] Question. The perimeter P of a rectangular field is P = 2x + 2y, where x is its breadth and y its length. Find P when x = 20 and y = 30.
+Let’s work it through. Perimeter means the distance around the boundary. A rectangle has two sides of each length, which explains the two 2s in the formula.
+[MathCustom] P = 2(20) + 2(30) = 40 + 60 = 100 (in the same length unit as x and y).
+[TryCustom] Try after Example 11. Use P = 2x + 2y for x = 45 and y = 15.
+[CheckCustom] Check your method. P = 2 × 45 + 2 × 15 = 90 + 30 = 120 (same length unit).
+[PNEnd] END PANEL CH04-PAGE020-PANEL01

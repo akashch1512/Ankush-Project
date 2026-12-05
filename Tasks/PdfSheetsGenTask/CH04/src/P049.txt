@@ -1,0 +1,26 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 049
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.5 | Applies to: Teaching block T4.5 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE049-PANEL01
+[PNLabel] SOURCE: Teaching block T4.5
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE049-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.5 | APPLIES TO: CH04-PAGE049-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 21 — simplify three groups
+[QuestionCustom] Question. Simplify (a) (2x + 3) + (3x + 4) − (x + 2); (b) (3y − 5) − (2y − 3) + (y − 3).
+Let’s work it through. (a) Remove the brackets, remembering the minus before the last group:
+(2x + 3) + (3x + 4) − (x + 2)
+[MathCustom] = 2x + 3 + 3x + 4 − x − 2
+[MathCustom] = (2x + 3x − x) + (3 + 4 − 2)
+[MathCustom] = 4x + 5.
+(b) Here the middle bracket has the minus sign:
+(3y − 5) − (2y − 3) + (y − 3)
+[MathCustom] = 3y − 5 − 2y + 3 + y − 3
+[MathCustom] = (3 − 2 + 1)y + (−5 + 3 − 3)
+[MathCustom] = 2y − 5.
+[TryCustom] Try after Example 21. Simplify (a) (x + 2) + (3x − 5) − (x + 4); (b) (x + 4) − (2x − 1) + (x + 2).
+[CheckCustom] Check your working. (a) x + 2 + 3x − 5 − x − 4 = 3x − 7. (b) x + 4 − 2x + 1 + x + 2 = 7. All the x terms cancel in (b).
+[PNEnd] END PANEL CH04-PAGE049-PANEL01

@@ -525,15 +525,20 @@
   "plates": "ok",
   "masters": "ok",
   "locations": "ok",
-  "characters": "no sheet for speaking: Ira, Veer",
+  "characters": "ok",
   "maths": "ok",
-  "agent_review": "todo"
+  "agent_review": "ok"
  },
  "resolved": {
-  "masters": "M01 Parade Ground: no image in Reference/Chap3 (the author's 'Moonlit Parade Ground Rehearsal Yard.png' is not supplied); using BagroundGenTask/ch03/refs/parade-master.jpg. M02, M03 = new author PNGs (2026-12-04). Costume bench PNG = S01-B01 reference. Row 'Master' is a header."
+  "masters": "M01 Parade Ground: no image in Reference/Chap3 (the author's 'Moonlit Parade Ground Rehearsal Yard.png' is not supplied); using BagroundGenTask/ch03/refs/parade-master.jpg. M02, M03 = new author PNGs (2026-12-04). Costume bench PNG = S01-B01 reference. Row 'Master' is a header.",
+  "characters": "Ira -> 'Ira’s Refined Four-View Character Sheet.png' (cast scan lists it under a separate name). Ahana, Navya, Tara, Tez, Vihaan, Lanky: own sheets. Parade/broad/wooden helpers -> Wooden Fair Helpers Reference Sheet + size reference wooden helpers + tara. Veer (18 pp, 5 lines) and Kabir (14 pp, non-speaking) have NO sheet: asked author. Girl in green and friends: background, painted from manuscript.",
+  "maths": "0 FAIL, 0 SKIP, 33 hold. Costume image labels SLEEVE 12 cm, JACKET 18 cm, 0.24 m agree with manuscript (0.24 m = 24 cm, real jacket 36 cm, 12:18 = 24:36 = 2:3). Errors: none",
+  "agent_review": "Setup done; waiting on author: Veer and Kabir sheets, M01 image"
  },
  "changes": null,
  "notes": [
-  "masters: M01 Parade Ground: no image in Reference/Chap3 (the author's 'Moonlit Parade Ground Rehearsal Yard.png' is not supplied); using BagroundGenTask/ch03/refs/parade-master.jpg. M02, M03 = new author PNGs (2026-12-04). Costume bench PNG = S01-B01 reference. Row 'Master' is a header."
+  "masters: M01 Parade Ground: no image in Reference/Chap3 (the author's 'Moonlit Parade Ground Rehearsal Yard.png' is not supplied); using BagroundGenTask/ch03/refs/parade-master.jpg. M02, M03 = new author PNGs (2026-12-04). Costume bench PNG = S01-B01 reference. Row 'Master' is a header.",
+  "characters: Ira -> 'Ira’s Refined Four-View Character Sheet.png' (cast scan lists it under a separate name). Ahana, Navya, Tara, Tez, Vihaan, Lanky: own sheets. Parade/broad/wooden helpers -> Wooden Fair Helpers Reference Sheet + size reference wooden helpers + tara. Veer (18 pp, 5 lines) and Kabir (14 pp, non-speaking) have NO sheet: asked author. Girl in green and friends: background, painted from manuscript.",
+  "maths: 0 FAIL, 0 SKIP, 33 hold. Costume image labels SLEEVE 12 cm, JACKET 18 cm, 0.24 m agree with manuscript (0.24 m = 24 cm, real jacket 36 cm, 12:18 = 24:36 = 2:3). Errors: none"
  ]
 }

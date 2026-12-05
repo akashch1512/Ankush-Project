@@ -121,7 +121,7 @@ def find(target):
 def parse_register(path):
     lines = open(path, encoding="utf-8").read().splitlines()
     masters, index, records = [], [], {}
-    sec, cur = None, None
+    sec, cur, tbl = None, None, None
     for l in lines:
         if l.startswith("#"):
             h = l.lstrip("#").strip()
@@ -131,25 +131,48 @@ def parse_register(path):
             if l.startswith("# ") and m:
                 cur = {"n": int(m.group(1)), "title": m.group(2), "lines": [l]}
                 records[cur["n"]] = cur
+            m3 = re.match(r"([A-Z]+\d+(?:-\w+)*)\s{2,}(.*)", h)   # CH04 style: "# M01  Title"
+            if l.startswith("# ") and m3:
+                cur = {"n": 2000 + len(records), "title": m3.group(2), "lines": [l], "id": m3.group(1)}
+                records[cur["n"]] = cur
+            m2 = re.match(r"([A-Z]+\d+)\s+[—–-]\s+(.*)", h)   # CH05 style: "# S01 — title"
+            if l.startswith("# ") and m2:
+                cur = {"n": 1000 + len(records), "title": m2.group(2), "lines": [l], "id": m2.group(1)}
+                records[cur["n"]] = cur
             continue
         if cur is not None:
             cur["lines"].append(l)
             m = re.match(r"Location\s+(\S+)", l)
             if m and "id" not in cur:
                 cur["id"] = m.group(1)
-            m = re.match(r"Filename\s+(\S+)", l)
+            m = re.match(r"Filename:?\s+(\S+)", l)
             if m:
                 cur["filename"] = m.group(1)
             continue
         if not l.startswith("|"):
             continue
         cells = [c.strip() for c in l.strip("|").split("|")]
-        if sec == "master references" and cells[0] != "Reference name":
+        if sec == "reference and asset index":                      # CH05 style combined tables
+            if cells[0] in ("Reference", "ID"):
+                tbl = cells[0]
+            elif tbl == "Reference" and "master" in cells[0].lower():
+                masters.append({"name": cells[0], "identity": cells[1] if len(cells) > 1 else "", "image": None})
+            elif tbl == "ID" and re.match(r"[A-Z]+\d+$", cells[0]):
+                index.append({"id": cells[0], "title": cells[1] if len(cells) > 1 else "",
+                              "master": cells[2] if len(cells) > 2 else ""})
+        elif sec == "master references" and cells[0] == "ID":
+            continue
+        elif sec == "master references" and len(cells) > 2 and re.fullmatch(r"[A-Z0-9 ]+", cells[0]):   # CH04: ID | Reference | Status
+            masters.append({"id": cells[0], "name": cells[1], "identity": cells[2], "image": None})
+        elif sec == "master references" and cells[0] != "Reference name":
             masters.append({"name": cells[0], "identity": cells[1] if len(cells) > 1 else "", "image": None})
-        elif sec == "image index" and cells[0] != "ID":
+        elif sec in ("image index", "image creation index") and cells[0] != "ID":
             index.append({"id": cells[0], "title": cells[1] if len(cells) > 1 else "",
                           "master": cells[2] if len(cells) > 2 else ""})
     by_id = {r.get("id"): r for r in records.values() if r.get("id")}
+    for rid, r in by_id.items():                                   # records the index table omits (e.g. MAP01)
+        if rid and not any(e["id"] == rid for e in index) and re.match(r"[A-Z]+\d+$", rid) and "master" not in r["title"].lower():
+            index.insert(0, {"id": rid, "title": r["title"], "master": ""})
     out = []
     for i, e in enumerate(index):
         r = by_id.get(e["id"]) or records.get(i + 1) or {}

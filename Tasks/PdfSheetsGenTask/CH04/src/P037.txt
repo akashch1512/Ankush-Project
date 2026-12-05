@@ -1,0 +1,22 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 037
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.4 | Applies to: Teaching block T4.4 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE037-PANEL01
+[PNLabel] SOURCE: Teaching block T4.4
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE037-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.4 | APPLIES TO: CH04-PAGE037-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 18 — two brackets, several types of term
+[QuestionCustom] Question. Simplify (a) (2x + y) + (3x + 4y); (b) (6a + 2b + 3) + (3a + 10b + 5).
+Let’s work it through. We are adding two whole groups. Match x with x, and y with y.
+(a) (2x + y) + (3x + 4y)
+[MathCustom] = (2x + 3x) + (y + 4y) = 5x + 5y.
+(b) (6a + 2b + 3) + (3a + 10b + 5)
+[MathCustom] = (6a + 3a) + (2b + 10b) + (3 + 5)
+[MathCustom] = 9a + 12b + 8.
+[TryCustom] Try after Example 18. Simplify (a) (3x + 5y) + (x + 2y); (b) (2a + 2 + b) + (4a + 1 + 5b).
+[CheckCustom] Check your method. (a) (3x + x) + (5y + 2y) = 4x + 7y. (b) (2a + 4a) + (b + 5b) + (2 + 1) = 6a + 6b + 3.
+[PNEnd] END PANEL CH04-PAGE037-PANEL01

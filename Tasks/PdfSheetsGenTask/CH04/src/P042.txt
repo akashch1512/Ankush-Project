@@ -1,0 +1,53 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 042
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.4 | Applies to: Teaching block T4.4 — assigned continuation
+[PGContextSource] Carried forward from: CH04 BENCH | Applies to: Independent teaching companion T4.4 C5 — bench location and fixed lighting
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE042-PANEL01
+[PNLabel] SOURCE: Teaching block T4.4
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE042-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.4 | APPLIES TO: CH04-PAGE042-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[QuestionCustom] Question 8. Siti spends $(2t + 1) on toys and $(3t + 2) on computer games. How much does she spend altogether?
+[CheckCustom] Check your working. (2t + 1) + (3t + 2) = $(5t + 3).
+[QuestionCustom] Question 9. Saiful receives 3x birthday presents and gives away (x + 2). (a) How many are left? (b) How many are left if x = 5?
+[CheckCustom] Check your working. (a) 3x − (x + 2) = 3x − x − 2 = 2x − 2 presents. (b) 2 × 5 − 2 = 8 presents.
+[PNEnd] END PANEL CH04-PAGE042-PANEL01
+[PNIdentifier] PANEL CH04-PAGE042-PANEL02
+[PNLabel] SOURCE: Teaching block T4.4
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE042-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.4 | APPLIES TO: CH04-PAGE042-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[QuestionCustom] Question 10. David calculates:
+Addition: (3m + n) + (4m − 2n) = 7m − n.
+Subtraction: (3m + n) − (4m − n), but writes 3m + n − 4m − n = −m.
+(a) Which operation is incorrect? (b) Correct it. (c) What role do brackets play?
+[CheckCustom] Check your thinking. (a) The subtraction is wrong. His addition is fine. (b) Subtract the entire second group: 3m + n − (4m − n) = 3m + n − 4m + n = −m + 2n. (c) Brackets show that 4m − n is one group being taken away. The minus sign must reach both terms. Without the brackets, David forgot to change the sign of −n.
+[PNEnd] END PANEL CH04-PAGE042-PANEL02
+[PNIdentifier] PANEL CH04-PAGE042-PANEL03
+[PNLabel] SOURCE: Independent teaching companion T4.4 C5
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE042-PANEL03; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE042-PANEL03; Independent teaching companion — held story and no progression
+[PNLabel] SOURCE: CH04 BENCH | APPLIES TO: CH04-PAGE042-PANEL03; Independent teaching companion — bench location, fixed lamps and screen
+[PNQuote] DO NOT PRINT — Moon Square planning bench beside the number board, on the same full-moon night.
+[PNQuote] Warm fixed work lamps light the surface; Ahana’s portable lamp stays in its established position.
+[PNQuote] Low pale work surface, supply chest beside its outer end, clear access between bench and seating areas.
+[PNQuote] From the crew’s near side, the curved screen is visible beyond the work.
+[PNQuote] Keep the board’s fixed register shelf distinct from this bench.
+[PNLabel] SOURCE: Scene CH04 02 A rule the helpers can reuse | APPLIES TO: CH04-PAGE042-PANEL03; Independent teaching companion — parked portable lamp
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[MMeta] DO NOT PRINT — Independent teaching companion T4.4 C5. Place after the preceding completed source item. Vihaan stands beside the planning bench with empty hands and a thoughtful half-smile. Crop out the counter, stock and unsolved correction sheet. Scenery may extend into spare space after the teaching is laid out; keep all words, equations, diagrams and reading paths clear. No plot progression or pending answer is shown.
+[MLabel] DO NOT PRINT — Speaker: Vihaan | Tail target: Vihaan’s visible mouth
+[MLabel] PRINT COMPANION SPEECH
+[MSpeech] I gave that minus sign a second look. It deserved one.
+[PNEnd] END PANEL CH04-PAGE042-PANEL03
+[PNLabel] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH04-PAGE042
+[MLabel] UNCHANGED TEACHING COPY CONTINUES
+[MLabel] TEACHING COPY ENDS — T4.4
+[PNEnd] END PAGE-LEVEL SOURCE CONTENT

@@ -1,0 +1,68 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 026
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNLabel] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH04-PAGE026
+[MScene] Scene CH04 04 What the parts mean
+[MMeta] DO NOT PRINT — Cast and positions. The trio return to the planning bench. Navya kneels at the near edge, Ahana at the clear end and Vihaan beside her. Tara stands by the lane. Final-area helper approaches with a request. Tez on paving. Forty-two guests seated, twenty waiting at the screen.
+[MMeta] DO NOT PRINT — Objects and state at entry. Both six-seat rows and their guides stay in place. Rule sheet and definition remain at bench, lamp rear corner; pencils on surface. Counter remains at chest with face out of this view. The clown has not arrived yet.
+[PNEnd] END PAGE-LEVEL SOURCE CONTENT
+[PNIdentifier] PANEL CH04-PAGE026-PANEL01
+[PNLabel] SOURCE: Visual beat CH04 04A A question about the rule
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE026-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE026-PANEL01; Assigned visual beat — retained state and current changes
+[PNLabel] SOURCE: Scene CH04 04 What the parts mean | APPLIES TO: CH04-PAGE026-PANEL01; Assigned visual beat — single moment and reveal timing
+[PNQuote] Show one pose per image.
+[PNQuote] No future repair, inscription or answer appears early.
+[PNLabel] SOURCE: Scene CH04 04 What the parts mean | APPLIES TO: CH04-PAGE026-PANEL01; Assigned visual beat — location and view
+[PNLabel] SOURCE: Scene CH04 04 What the parts mean | APPLIES TO: CH04-PAGE026-PANEL01; Waiting visitors
+[PNQuote] Forty-two guests seated, twenty waiting at the screen.
+[PNLabel] SOURCE: Scene CH04 04 What the parts mean | APPLIES TO: CH04-PAGE026-PANEL01; Installed rows and counter outside this view
+[PNQuote] Both six-seat rows and their guides stay in place.
+[PNQuote] Counter remains at chest with face out of this view.
+[PNLabel] SOURCE: Scene CH04 02 A rule the helpers can reuse | APPLIES TO: CH04-PAGE026-PANEL01; Parked lamp
+[PNLabel] SOURCE: Visual beat CH04 02H Navya writes the rule | APPLIES TO: CH04-PAGE026-PANEL01; Existing rule sheet
+[PNQuote] The completed visible expression is 2n + 4; the diagram sits beside it.
+[PNLabel] SOURCE: Scene CH04 04 What the parts mean | APPLIES TO: CH04-PAGE026-PANEL01; Bench-side listeners
+[PNQuote] Navya kneels at the near edge, Ahana at the clear end and Vihaan beside her.
+[PNQuote] Tara stands by the lane.
+[PNQuote] Tez on paving.
+[PNLabel] SOURCE: Location and state register — “DO NOT PRINT — Every row has a separate front and back ribbon” | APPLIES TO: CH04-PAGE026-PANEL01; Installed front and back guides
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[MBeat] Visual beat CH04 04A A question about the rule
+[MMeta] DO NOT PRINT — Frozen moment. Final-area helper holds its request card in the left hand and points right index finger at the existing 2n + 4. Navya watches from the near side. No extra 6n is written: it is a spoken mistaken suggestion, not an approved inscription.
+[MLabel] PRINT CAPTION
+[MCaption] Another helper brings the request for that final seating area. It needs to understand Navya’s rule, because it will keep using it as later visitors arrive.
+[MLabel] DO NOT PRINT — Speaker: Final-area helper | Tail target: Final-area helper’s visible mouth
+[MLabel] PRINT SPEECH
+[MSpeech] Your rule says 2n + 4.
+[MMeta] DO NOT PRINT — Source attribution only: the helper says.
+[MLabel] DO NOT PRINT — Speaker: Final-area helper | Tail target: Final-area helper’s visible mouth
+[MLabel] PRINT SPEECH
+[MSpeech] What does each part count? Can I combine them as six lots of n?
+[PNEnd] END PANEL CH04-PAGE026-PANEL01
+[PNLabel] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH04-PAGE026
+[MScene] Teaching block T4.3
+[MMeta] DO NOT PRINT — Complete Section 4.3, Example 14, maze task and Practice 4C, unchanged.
+[MMeta] DO NOT PRINT — Story hold. Hold at CH04 04A; twenty still waiting, counter fault not yet introduced. No clown or cushion appears before the return. Teaching addresses the reader; no story time, repair, visitor movement or off-frame discovery is implied. No character or scenic background is required behind the lesson. Preserve every question, diagram, table, working line and answer in order; keep question blanks unanswered until their solution. The source images below are required teaching figures, not optional illustration suggestions.
+[PNEnd] END PAGE-LEVEL SOURCE CONTENT
+[PNIdentifier] PANEL CH04-PAGE026-PANEL02
+[PNLabel] SOURCE: Teaching block T4.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE026-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.3 | APPLIES TO: CH04-PAGE026-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[MLabel] PRINT FRIENDLY TEACHER BRIDGE
+[MBridge] Before we combine the parts, let’s check what each one means.
+[SectionCustom] 4.3 Algebraic Terms
+[SubsectionCustom] Which things belong in the same group?
+Three apples and six apples make nine apples. But three apples and six oranges cannot be called nine apples. The kinds must match.
+Algebra works the same way. 3x and 6x both count x, so they are like terms. The number in front is the coefficient: 3 in 3x, −3 in −3x and an unwritten 1 in x.
+Two terms are like terms when their letter parts match exactly, including any powers. So 2x and −3x match, but 2x and 3y do not. Nor do x and xy; xy has an extra letter.
+A power matters: x² means x × x, not x. But xy and yx do match, because x × y = y × x.
+A number on its own, such as −3 in 2x − 3, is a constant term. Constants are like terms with other constants.
+[TryCustom] Think. Are xy and x like terms? Explain.
+[CheckCustom] Check. No. xy has an extra y, so the letter parts are different.
+[PNEnd] END PANEL CH04-PAGE026-PANEL02

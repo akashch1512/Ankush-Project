@@ -1,0 +1,34 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 014
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.1 | Applies to: Teaching block T4.1 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE014-PANEL01
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE014-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE014-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 7 — a rental bill
+[QuestionCustom] Question. A video shop charges $c per video per month plus $1 for each day a video is overdue. If it is overdue for d days, write expressions for (a) overdue charges; (b) total rental fee.
+Let’s work it through. (a) d days × $1 each = $d. (b) Add the basic fee and the overdue charges: $(c + d).
+[TryCustom] Try after Example 7. Parking costs $k for the first hour and $1 for each later hour. A car stays for (1 + m) hours. Find (a) the number of later hours; (b) the total charge.
+[CheckCustom] Check your method. (a) (1 + m) − 1 = m later hours. (b) First hour $k plus $m → $(k + m). Do not charge k again for every later hour.
+[PNEnd] END PANEL CH04-PAGE014-PANEL01
+[PNIdentifier] PANEL CH04-PAGE014-PANEL02
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE014-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE014-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 8 — area of a rectangle
+[QuestionCustom] Question. A rectangle is x cm long and y cm wide. Write an expression for its area.
+Let’s work it through. Area of a rectangle = length × breadth. So:
+x × y = xy cm².
+The little ² belongs to cm because we are measuring an area, not a length.
+[TryCustom] Try after Example 8. A triangle has height h cm and area y cm². Write an expression for its base.
+[CheckCustom] Check your method. A triangle’s area is half of base × height. Here that half is y, so the full product must be 2y.
+base × h = 2y.
+To find the base, divide by h: base = 2y/h cm (h ≠ 0).
+[PNEnd] END PANEL CH04-PAGE014-PANEL02

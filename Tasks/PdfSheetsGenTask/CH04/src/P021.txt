@@ -1,0 +1,32 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 021
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.2 | Applies to: Teaching block T4.2 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE021-PANEL01
+[PNLabel] SOURCE: Teaching block T4.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE021-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.2 | APPLIES TO: CH04-PAGE021-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 12 — a bracket in a cost formula
+[QuestionCustom] Question. A badminton court costs $(2 + t/2) for t hours of use. How much does it cost for 4 hours?
+Let’s work it through. The entire bracket describes the cost. Replace t by 4:
+$(2 + 4/2) = $(2 + 2) = $4.
+[TryCustom] Try after Example 12. Find the cost for 6 hours.
+[CheckCustom] Check your method. $(2 + 6/2) = $(2 + 3) = $5.
+[PNEnd] END PANEL CH04-PAGE021-PANEL01
+[PNIdentifier] PANEL CH04-PAGE021-PANEL02
+[PNLabel] SOURCE: Teaching block T4.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE021-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.2 | APPLIES TO: CH04-PAGE021-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 13 — a formula with three letters
+[QuestionCustom] Question. Given P = kt/v, find P when k = 3, t = 15 and v = 40.
+Let’s work it through. The letters k and t are multiplied in the numerator. Only then do we divide by v:
+[MathCustom] P = (3 × 15)/40 = 45/40 = 1.125.
+[TryCustom] Try after Example 13. Use the same formula when k = 6, t = 30 and v = 20.
+[CheckCustom] Check your method. P = (6 × 30)/20 = 180/20 = 9.
+[PNEnd] END PANEL CH04-PAGE021-PANEL02

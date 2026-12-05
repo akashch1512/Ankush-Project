@@ -1,0 +1,37 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 013
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.1 | Applies to: Teaching block T4.1 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE013-PANEL01
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE013-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE013-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Four operations in one place
+Here is how we write and read the four basic operations when a and b are variables.
+| Expression | Read it as | Meaning |
+| a + b | a plus b | Add the amounts. |
+| a − b | a minus b | Take b away from a. |
+| ab | a times b | Multiply the amounts. |
+| a/b | a divided by b | Divide a by b, where b ≠ 0. |
+You can mix operations in one expression. What matters is reading each instruction in order, including which part the words refer to.
+[PNEnd] END PANEL CH04-PAGE013-PANEL01
+[PNIdentifier] PANEL CH04-PAGE013-PANEL02
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE013-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE013-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 6 — several instructions
+[QuestionCustom] Question. Write an algebraic expression for each instruction: (a) multiply s by 5, then add 1; (b) subtract 3 from the sum of m and n; (c) 4 divided by y, then minus x; (d) a times 5, then plus 2b.
+Let’s work it through.
+(a) s × 5, then + 1 → 5s + 1.
+(b) First the sum m + n; then remove 3 → (m + n) − 3 = m + n − 3.
+(c) First 4 ÷ y; then subtract x → 4/y − x.
+(d) First a × 5; then add 2b → 5a + 2b.
+[TryCustom] Try after Example 6. (a) Multiply 9 by c, then subtract 2. (b) Add 7 to 2x. (c) 8v divided by w, then minus d. (d) b times 2, then plus 3f.
+[CheckCustom] Check your method. (a) 9c − 2. (b) 2x + 7. (c) 8v/w − d. (d) 2b + 3f.
+[PNEnd] END PANEL CH04-PAGE013-PANEL02

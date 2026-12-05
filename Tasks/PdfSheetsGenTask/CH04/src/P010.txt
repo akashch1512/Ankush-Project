@@ -1,0 +1,32 @@
+[PGTitle] ChandRush Chapter 04 Manuscript — PAGE 010
+[PGContextHeading] NON-PRINTING PRODUCTION CONTEXT
+[PGContextSource] Carried forward from: Teaching block T4.1 | Applies to: Teaching block T4.1 — assigned continuation
+[PGContextEnd] END NON-PRINTING PRODUCTION CONTEXT
+[PNIdentifier] PANEL CH04-PAGE010-PANEL01
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE010-PANEL01; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE010-PANEL01; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 2 — translate the words
+[QuestionCustom] Question. Write algebraic expressions for (a) “5 minus y”; (b) “subtract g from 2h”.
+Let’s work it through. (a) “5 minus y” becomes 5 − y. (b) “from 2h” tells us where to begin. Take g away from 2h, giving 2h − g. The 2 in 2h tells us there are two h’s; it is called the coefficient of h.
+[TryCustom] Try after Example 2. Write expressions for (a) “x minus 10”; (b) “subtract 3x from 4z”.
+[CheckCustom] Check. (a) x − 10. (b) 4z − 3x.
+[PNEnd] END PANEL CH04-PAGE010-PANEL01
+[PNIdentifier] PANEL CH04-PAGE010-PANEL02
+[PNLabel] SOURCE: Teaching block T4.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] SOURCE: How to use this manuscript | APPLIES TO: CH04-PAGE010-PANEL02; Original fields — printable ownership and visible inscriptions
+[PNLabel] SOURCE: Teaching block T4.1 | APPLIES TO: CH04-PAGE010-PANEL02; Assigned teaching — story hold, figure requirements and unanswered blanks
+[PNEnd] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[SubsectionCustom] Example 3 — what remains?
+[QuestionCustom] Question. Mary receives $18 to last three days. She spends $s on the first day and $t on the second. Write an expression for the money she has left on the third day.
+Let’s work it through. Begin with $18. Take away the first day’s $s, then the second day’s $t:
+$(18 − s − t).
+Without values for s and t, we leave the answer as an expression.
+[TryCustom] Try after Example 3. A 150 cm rope is cut into three pieces. The first is a cm and the second is f cm. Express the third piece’s length.
+[CheckCustom] Check your method. Total length − first piece − second piece = (150 − a − f) cm.
+[PNEnd] END PANEL CH04-PAGE010-PANEL02

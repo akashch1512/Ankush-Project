@@ -1,6 +1,6 @@
 {
  "chapter": "CH04",
- "prepared": "2026-12-05T09:47:46",
+ "prepared": "2026-12-05T09:48:40",
  "reference_dir": "Reference/Chap4",
  "sources": {
   "manuscript": "Reference/Chap4/CH04-PANELIZED-MANUSCRIPT-V01.docx",
@@ -39,58 +39,294 @@
   "output": "Output/CH04/"
  },
  "pages": {
-  "count": 0,
-  "first": null,
-  "last": null,
-  "kinds": {},
-  "index_sha": {}
+  "count": 84,
+  "first": "P001",
+  "last": "P084",
+  "kinds": {
+   "story": 62,
+   "teaching": 18,
+   "text-heavy": 4
+  },
+  "index_sha": {
+   "P001": "08860a8a43",
+   "P002": "c911cf4dd3",
+   "P003": "c969b7859a",
+   "P004": "1a82dd08c8",
+   "P005": "03d60fdbaf",
+   "P006": "ef9721eec2",
+   "P007": "7caf25c76e",
+   "P008": "ca393b76e2",
+   "P009": "e600a606b6",
+   "P010": "053ec08a6c",
+   "P011": "f1d69bc6f3",
+   "P012": "c866bdf3d8",
+   "P013": "31c04de14e",
+   "P014": "dd7a41bd15",
+   "P015": "864ecb4731",
+   "P016": "0571b95153",
+   "P017": "0e73f5f9d4",
+   "P018": "96b7e87624",
+   "P019": "0916c18e6d",
+   "P020": "63d73f8866",
+   "P021": "f5850f087f",
+   "P022": "a2c321f06b",
+   "P023": "5c2261371c",
+   "P024": "52dc121467",
+   "P025": "bdb242aed4",
+   "P026": "26fd55e16d",
+   "P027": "f81744407b",
+   "P028": "7f4f64faa2",
+   "P029": "ef6f7bdd41",
+   "P030": "b97c5777a6",
+   "P031": "b4b0a2c75d",
+   "P032": "86ad79c5f9",
+   "P033": "80976d24b1",
+   "P034": "ad730195d1",
+   "P035": "d8c23c3121",
+   "P036": "f81649f215",
+   "P037": "ee7a20ab01",
+   "P038": "edb63680f4",
+   "P039": "a4df4f570a",
+   "P040": "4fdda38688",
+   "P041": "02b85129c9",
+   "P042": "ead7843685",
+   "P043": "51265147aa",
+   "P044": "4141c8a74a",
+   "P045": "bc1ec0d3d0",
+   "P046": "7180cca4a2",
+   "P047": "b273289838",
+   "P048": "15dd08554c",
+   "P049": "8a6b798da1",
+   "P050": "97b2a4e66f",
+   "P051": "b9d8bc7415",
+   "P052": "28dbbed7a7",
+   "P053": "582e9eae8c",
+   "P054": "a33c8e7b3e",
+   "P055": "66c0750369",
+   "P056": "6ef82bb937",
+   "P057": "f1adc0721a",
+   "P058": "f037256ad7",
+   "P059": "36a37f9380",
+   "P060": "a7d773f318",
+   "P061": "f731f63ce6",
+   "P062": "fdb9f22239",
+   "P063": "d6db22d3cc",
+   "P064": "047e5b646a",
+   "P065": "7a34638ef9",
+   "P066": "146f32dc2d",
+   "P067": "cd70a0657a",
+   "P068": "76ba182b66",
+   "P069": "2eae0afe69",
+   "P070": "ba1b0685ff",
+   "P071": "d59ed792e4",
+   "P072": "2c9823d4b3",
+   "P073": "92e3c6b09d",
+   "P074": "d9720d9ed6",
+   "P075": "1caf4713b1",
+   "P076": "5348e1519d",
+   "P077": "f028efd7d0",
+   "P078": "add1ae11e9",
+   "P079": "fe07442d48",
+   "P080": "4acfc627cf",
+   "P081": "184189762f",
+   "P082": "1654b03c64",
+   "P083": "2e544d8654",
+   "P084": "7f42f102d3"
+  }
  },
  "register": {
   "masters": [
    {
-    "name": "ID",
-    "identity": "Reference",
+    "id": "CH03 M03",
+    "name": "Moon Square master from Parade Arch",
+    "identity": "Existing reference to supply",
     "image": null
    },
    {
-    "name": "CH03 M03",
-    "identity": "Moon Square master from Parade Arch",
+    "id": "M01",
+    "name": "Grand Pavilion hall with accessible store",
+    "identity": "New master to create",
     "image": null
    },
    {
-    "name": "M01",
-    "identity": "Grand Pavilion hall with accessible store",
+    "id": "M02",
+    "name": "Clock Tower exterior and open approach",
+    "identity": "New master to create",
     "image": null
    },
    {
-    "name": "M02",
-    "identity": "Clock Tower exterior and open approach",
+    "id": "MAP01",
+    "name": "Chapter 04 spatial authority map",
+    "identity": "New map to create; not a location master",
     "image": null
    },
    {
-    "name": "MAP01",
-    "identity": "Chapter 04 spatial authority map",
-    "image": null
-   },
-   {
-    "name": "TROLLEY REF",
-    "identity": "Raised rack and hand-operated trolley brake.png",
+    "id": "TROLLEY REF",
+    "name": "Raised rack and hand-operated trolley brake.png",
+    "identity": "Existing object reference for S14 and S17",
     "image": null
    }
   ],
-  "records": []
+  "records": [
+   {
+    "id": "MAP01",
+    "title": "Chapter 04 spatial authority map",
+    "master": "Moon Square and established route",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "M01",
+    "title": "Grand Pavilion hall with the store accessible",
+    "master": "Moon Square",
+    "filename": "CH04_M01_Grand_Pavilion_hall_master.png",
+    "plate": null
+   },
+   {
+    "id": "M02",
+    "title": "Clock Tower exterior and open approach",
+    "master": "Moon Square",
+    "filename": "CH04_M02_Clock_Tower_exterior_master.png",
+    "plate": null
+   },
+   {
+    "id": "S01",
+    "title": "Square stopped with the power locked off",
+    "master": "Moon Square",
+    "filename": "CH04_S01_Square_locked_OFF.png",
+    "plate": null
+   },
+   {
+    "id": "S02",
+    "title": "Planning bench before the row result",
+    "master": "Moon Square",
+    "filename": "CH04_S02_Planning_bench_start.png",
+    "plate": null
+   },
+   {
+    "id": "S03",
+    "title": "Six place guide clipped before benches open",
+    "master": "Moon Square",
+    "filename": "CH04_S03_Six_place_guide.png",
+    "plate": null
+   },
+   {
+    "id": "S04",
+    "title": "Two six place rows completed",
+    "master": "Moon Square",
+    "filename": "CH04_S04_Two_six_place_rows.png",
+    "plate": null
+   },
+   {
+    "id": "S06",
+    "title": "Stock counter open with the wedge installed",
+    "master": "Moon Square",
+    "filename": "CH04_S06_Counter_wedge_installed_32.png",
+    "plate": null
+   },
+   {
+    "id": "S07",
+    "title": "Counter isolated for the single dry test",
+    "master": "Moon Square",
+    "filename": "CH04_S07_Counter_isolated_test_32.png",
+    "plate": null
+   },
+   {
+    "id": "S08",
+    "title": "Counter reconnected at the checked balance",
+    "master": "Moon Square",
+    "filename": "CH04_S08_Counter_reconnected_48.png",
+    "plate": null
+   },
+   {
+    "id": "S09",
+    "title": "Forty eight clips arranged for checking",
+    "master": "Moon Square",
+    "filename": "CH04_S09_Forty_eight_clips_checked.png",
+    "plate": null
+   },
+   {
+    "id": "S10",
+    "title": "Two packets packed before issue",
+    "master": "Moon Square",
+    "filename": "CH04_S10_Two_packets_before_issue.png",
+    "plate": null
+   },
+   {
+    "id": "S12",
+    "title": "One packet laid out for ten seating places",
+    "master": "Moon Square",
+    "filename": "CH04_S12_Twenty_four_clip_layout.png",
+    "plate": null
+   },
+   {
+    "id": "S13",
+    "title": "All seating rows ready with the screen route checked",
+    "master": "Moon Square",
+    "filename": "CH04_S13_All_rows_ready.png",
+    "plate": null
+   },
+   {
+    "id": "S14",
+    "title": "Cushion trolley parked beside the planning bench",
+    "master": "Moon Square + trolley reference",
+    "filename": "CH04_S14_Cushion_trolley_parked.png",
+    "plate": null
+   },
+   {
+    "id": "S15",
+    "title": "Return Walk junction at Moon Square",
+    "master": "Moon Square",
+    "filename": "CH04_S15_Return_Walk_junction.png",
+    "plate": null
+   },
+   {
+    "id": "S17",
+    "title": "Store threshold with the unloaded trolley outside",
+    "master": "Grand Pavilion + trolley reference",
+    "filename": "CH04_S17_Store_trolley_unloaded.png",
+    "plate": null
+   },
+   {
+    "id": "S18",
+    "title": "Number board rear with the added cable connected",
+    "master": "Moon Square",
+    "filename": "CH04_S18_Number_board_rear_cable.png",
+    "plate": null
+   }
+  ]
  },
  "locations": {},
  "cast": {
   "Ahana": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-   "pages": 0,
-   "speaks": 0
+   "pages": 39,
+   "speaks": 5
+  },
+  "Final-area helper": {
+   "sheet": null,
+   "pages": 6,
+   "speaks": 2
+  },
+  "Girl": {
+   "sheet": null,
+   "pages": 2,
+   "speaks": 1
+  },
+  "Ira": {
+   "sheet": null,
+   "pages": 16,
+   "speaks": 2
   },
   "Ira’S Refined Four-View": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
    "pages": 0,
    "speaks": 0
+  },
+  "Kabir": {
+   "sheet": null,
+   "pages": 16,
+   "speaks": 1
   },
   "Lanky": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Lanky Character Sheet with Split Checked Trousers.png",
@@ -99,33 +335,38 @@
   },
   "Navya": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
-   "pages": 0,
-   "speaks": 0
+   "pages": 30,
+   "speaks": 9
+  },
+  "Supply helper": {
+   "sheet": null,
+   "pages": 7,
+   "speaks": 1
   },
   "Tara": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-   "pages": 0,
-   "speaks": 0
+   "pages": 31,
+   "speaks": 4
   },
   "Tez": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
-   "pages": 0,
-   "speaks": 0
+   "pages": 34,
+   "speaks": 4
   },
   "Vihaan": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-   "pages": 0,
-   "speaks": 0
+   "pages": 28,
+   "speaks": 5
   }
  },
  "status": {
   "sources": "ok",
-  "register": "no records parsed",
-  "plates": "0/0 approved → bg-artist",
+  "register": "ok",
+  "plates": "0/18 approved → bg-artist",
   "masters": "agent: match each master to an image",
   "locations": "agent: map manuscript locations to register records",
-  "characters": "ok",
-  "maths": "ok",
+  "characters": "no sheet for speaking: Final-area helper, Girl, Ira, Kabir, Supply helper",
+  "maths": "agent: 21 FAIL lines in mathscan.txt",
   "agent_review": "todo"
  },
  "resolved": {},
