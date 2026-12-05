@@ -1,0 +1,1 @@
+- 2026-12-05 **S03** (3 calls): at cap: back ribbon shows 7 clips, front 8 (expected 8 each, 16 total); two ribbons, aligned, stored sections and tray correct

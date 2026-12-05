@@ -140,7 +140,7 @@
    ]
   },
   "S03": {
-   "status": "review",
+   "status": "accepted",
    "attempts": [
     {
      "n": 1,
@@ -186,7 +186,7 @@
      "usd": 0.0262
     }
    ],
-   "note": ""
+   "note": "ACCEPTED AT CALL CAP: at cap: back ribbon shows 7 clips, front 8 (expected 8 each, 16 total); two ribbons, aligned, stored sections and tray correct"
   },
   "S04": {
    "status": "approved",
