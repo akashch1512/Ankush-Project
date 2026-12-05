@@ -2,3 +2,13 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-05T09:55:02	chandrush-ch05-bg	M01	gen	batch:ch05-samples	1263	2904	1248	0.0335
 2026-12-05T09:55:02	chandrush-ch05-bg	M03	gen	batch:ch05-samples	1169	2904	1248	0.0333
 2026-12-05T16:09:38	chandrush-ch05-bg	M02	gen	batch:ch05-w1b	1250	2904	1248	0.0335
+2026-12-05T16:17:21	chandrush-ch05-bg	S01	gen	batch:ch05-w2	1109	884	1248	0.0250
+2026-12-05T16:17:21	chandrush-ch05-bg	S02	gen	batch:ch05-w2	1134	884	1248	0.0251
+2026-12-05T16:17:21	chandrush-ch05-bg	S03	gen	batch:ch05-w2	1078	884	1248	0.0250
+2026-12-05T16:17:21	chandrush-ch05-bg	S04	gen	batch:ch05-w2	1173	884	1248	0.0252
+2026-12-05T16:17:22	chandrush-ch05-bg	S05	gen	batch:ch05-w2	1088	884	1248	0.0250
+2026-12-05T16:17:22	chandrush-ch05-bg	S06	gen	batch:ch05-w2	1138	884	1248	0.0251
+2026-12-05T16:17:22	chandrush-ch05-bg	S07	gen	batch:ch05-w2	1215	884	1248	0.0253
+2026-12-05T16:17:22	chandrush-ch05-bg	S08	gen	batch:ch05-w2	1138	884	1248	0.0251
+2026-12-05T16:17:22	chandrush-ch05-bg	S09	gen	batch:ch05-w2	1153	2084	1248	0.0299
+2026-12-05T16:17:22	chandrush-ch05-bg	S10	gen	batch:ch05-w2	1241	1768	1248	0.0289

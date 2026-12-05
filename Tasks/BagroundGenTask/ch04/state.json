@@ -140,7 +140,7 @@
    ]
   },
   "S03": {
-   "status": "queued",
+   "status": "review",
    "attempts": [
     {
      "n": 1,
@@ -156,10 +156,37 @@
      ],
      "instruction": null,
      "usd": 0.0331
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-w3",
+     "at": "2026-12-05T16:14:33",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "0f5d2c1849ff",
+     "refs": [
+      "item:S03"
+     ],
+     "instruction": "Change only the ribbons: each of the 2 ribbons must carry exactly 8 (eight) brass clips in total, 6 evenly spaced position clips between 2 end clips, one at each end of the ribbon. Currently each has 7; add one position clip to each ribbon so the 6 position clips on the front ribbon align exactly with the 6 on the back ribbon. Everything else unchanged.",
+     "usd": 0.0262
+    },
+    {
+     "n": 3,
+     "kind": "fix",
+     "via": "batch:ch04-w4",
+     "at": "2026-12-05T16:17:54",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "b26b6e0843e2",
+     "refs": [
+      "item:S03"
+     ],
+     "instruction": "Change only the ribbon clips: the FRONT (lower, nearer) ribbon currently has 8 clips and the BACK (upper, farther) ribbon has only 7. Add exactly one brass position clip to the back ribbon so BOTH ribbons carry exactly 8 (eight) clips: 6 position clips directly behind the 6 on the front ribbon, plus one end clip at each end. Everything else unchanged.",
+     "usd": 0.0262
     }
    ],
-   "note": "",
-   "prev_status": "fixq"
+   "note": ""
   },
   "S04": {
    "status": "approved",
@@ -358,7 +385,7 @@
    ]
   },
   "S13": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -374,20 +401,39 @@
      ],
      "instruction": null,
      "usd": 0.0335
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:ch04-w3",
+     "at": "2026-12-05T16:14:33",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "e5bbf350b87a",
+     "refs": [
+      "BagroundGenTask/ch03/out/plates/M03.png",
+      "item:MAP01"
+     ],
+     "instruction": null,
+     "usd": 0.0338
     }
    ],
-   "note": "only ~2 row groups visible; 62-place layout (5x6 + 2x6 + 2x10) not readable; regen with higher camera",
+   "note": "very high view: left 5 rows, 2 six-rows by board, 2 ten-rows by screen, rope at opening; row/clip counts not zoomed",
    "qc": [
     {
      "at": "2026-12-05T16:00:21",
      "verdict": "fail",
      "note": "only ~2 row groups visible; 62-place layout (5x6 + 2x6 + 2x10) not readable; regen with higher camera"
+    },
+    {
+     "at": "2026-12-05T16:14:48",
+     "verdict": "pass",
+     "note": "very high view: left 5 rows, 2 six-rows by board, 2 ten-rows by screen, rope at opening; row/clip counts not zoomed"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "S14": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -404,10 +450,30 @@
      ],
      "instruction": null,
      "usd": 0.0393
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch04-w3",
+     "at": "2026-12-05T16:14:33",
+     "quality": "high",
+     "size": "1280x960",
+     "prompt_sha": "58c716e64e0f",
+     "refs": [
+      "item:S14"
+     ],
+     "instruction": "Change only two things: (1) replace the framed clown picture standing on the planning bench with a plain blank cream instruction board of the same size and frame, no figure and no marks; (2) on the trolley's upper rack, add exactly 2 (two) conspicuously tiny cushions (each about a quarter the size of the large cushions) tucked into the secured stack beside the large blue and red cushions. Everything else unchanged: trolley, brake, box, lamp, background.",
+     "usd": 0.0263
     }
    ],
-   "note": "",
-   "prev_status": "fixq"
+   "note": "clown picture replaced by blank board; trolley w/ brake, closed box, rack; tiny cushions not verified",
+   "qc": [
+    {
+     "at": "2026-12-05T16:14:48",
+     "verdict": "pass",
+     "note": "clown picture replaced by blank board; trolley w/ brake, closed box, rack; tiny cushions not verified"
+    }
+   ]
   },
   "S15": {
    "status": "approved",

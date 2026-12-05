@@ -1,0 +1,20 @@
+{
+ "name": "ch04-w4",
+ "created": "2026-12-05T16:14:48",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S03",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "b26b6e0843e2",
+   "refs": [
+    "item:S03"
+   ],
+   "instruction": "Change only the ribbon clips: the FRONT (lower, nearer) ribbon currently has 8 clips and the BACK (upper, farther) ribbon has only 7. Add exactly one brass position clip to the back ribbon so BOTH ribbons carry exactly 8 (eight) clips: 6 position clips directly behind the 6 on the front ribbon, plus one end clip at each end. Everything else unchanged.",
+   "custom_id": "S03~fix~3"
+  }
+ ],
+ "bytes": 604151
+}

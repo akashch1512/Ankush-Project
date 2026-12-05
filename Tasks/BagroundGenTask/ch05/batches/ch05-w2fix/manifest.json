@@ -1,0 +1,20 @@
+{
+ "name": "ch05-w2fix",
+ "created": "2026-12-05T16:17:44",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S04",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1088x816",
+   "prompt_sha": "a462d0cc4e56",
+   "refs": [
+    "item:S04"
+   ],
+   "instruction": "Change only the water vessel: make it a broad lower vessel with a clearly narrower neck above a visible transition ring, the water surface in the neck above the ring. Keep the chart card, wall, lamp and everything else exactly as is.",
+   "custom_id": "S04~fix~2"
+  }
+ ],
+ "bytes": 301875
+}

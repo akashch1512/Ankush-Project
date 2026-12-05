@@ -103,64 +103,270 @@
    ]
   },
   "S01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:21",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "dcc6a78cd2c0",
+     "refs": [
+      "item:M01"
+     ],
+     "instruction": null,
+     "usd": 0.025
+    }
+   ],
+   "note": "sheet-level: 5 blank cards in 5 rack slots, no text",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:43",
+     "verdict": "pass",
+     "note": "sheet-level: 5 blank cards in 5 rack slots, no text"
+    }
+   ]
   },
   "S02": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:21",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "f33b2a52083d",
+     "refs": [
+      "item:M01"
+     ],
+     "instruction": null,
+     "usd": 0.0251
+    }
+   ],
+   "note": "sheet-level: rack slots 1,2,4,5 filled and 3 empty, paper corner under foot, no text",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:43",
+     "verdict": "pass",
+     "note": "sheet-level: rack slots 1,2,4,5 filled and 3 empty, paper corner under foot, no text"
+    }
+   ]
   },
   "S03": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:21",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "e516b7873683",
+     "refs": [
+      "item:M01"
+     ],
+     "instruction": null,
+     "usd": 0.025
+    }
+   ],
+   "note": "sheet-level: 1 card above 5 in row, blank",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:43",
+     "verdict": "pass",
+     "note": "sheet-level: 1 card above 5 in row, blank"
+    }
+   ]
   },
   "S04": {
    "status": "queued",
-   "attempts": [],
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:21",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "a0e33273c126",
+     "refs": [
+      "item:M01"
+     ],
+     "instruction": null,
+     "usd": 0.0252
+    }
+   ],
    "note": "",
-   "prev_status": "todo"
+   "prev_status": "fixq"
   },
   "S05": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:22",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "1914dc599eda",
+     "refs": [
+      "item:M01"
+     ],
+     "instruction": null,
+     "usd": 0.025
+    }
+   ],
+   "note": "sheet-level: 3 blank windows, one control",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:43",
+     "verdict": "pass",
+     "note": "sheet-level: 3 blank windows, one control"
+    }
+   ]
   },
   "S06": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:22",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "0075c3837320",
+     "refs": [
+      "item:M01"
+     ],
+     "instruction": null,
+     "usd": 0.0251
+    }
+   ],
+   "note": "sheet-level: open box, plug connected, blue lever up, sleeve unlettered",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:44",
+     "verdict": "pass",
+     "note": "sheet-level: open box, plug connected, blue lever up, sleeve unlettered"
+    }
+   ]
   },
   "S07": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:22",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "88b61b644572",
+     "refs": [
+      "item:M01"
+     ],
+     "instruction": null,
+     "usd": 0.0253
+    }
+   ],
+   "note": "sheet-level: unplugged plug, lever, plan with pencil marks, no letters",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:44",
+     "verdict": "pass",
+     "note": "sheet-level: unplugged plug, lever, plan with pencil marks, no letters"
+    }
+   ]
   },
   "S08": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:22",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "9ad1a8ae184d",
+     "refs": [
+      "item:M03"
+     ],
+     "instruction": null,
+     "usd": 0.0251
+    }
+   ],
+   "note": "sheet-level: red blank cards grid ~5x5 (exact count not zoom-verified), note, lamp, bracket on cart",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:44",
+     "verdict": "pass",
+     "note": "sheet-level: red blank cards grid ~5x5 (exact count not zoom-verified), note, lamp, bracket on cart"
+    }
+   ]
   },
   "S09": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:22",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "cf67a28b3eda",
+     "refs": [
+      "item:M01",
+      "item:M04"
+     ],
+     "instruction": null,
+     "usd": 0.0299
+    }
+   ],
+   "note": "sheet-level: balcony reverse, Moon Path, solid guard, no text",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:44",
+     "verdict": "pass",
+     "note": "sheet-level: balcony reverse, Moon Path, solid guard, no text"
+    }
+   ]
   },
   "S10": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-w2",
+     "at": "2026-12-05T16:17:22",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "1752979aeb04",
+     "refs": [
+      "item:M01",
+      "item:M02"
+     ],
+     "instruction": null,
+     "usd": 0.0289
+    }
+   ],
+   "note": "sheet-level: plan with icons, pencil bell, no letters",
+   "qc": [
+    {
+     "at": "2026-12-05T16:17:44",
+     "verdict": "pass",
+     "note": "sheet-level: plan with icons, pencil bell, no letters"
+    }
+   ]
   }
  },
  "fix_queue": {}

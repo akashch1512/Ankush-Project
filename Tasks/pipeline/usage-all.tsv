@@ -218,3 +218,17 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-05T15:59:45	chandrush-ch04-bg	S17	gen	batch:ch04-w2	1514	3852	1395	0.0401
 2026-12-05T15:59:45	chandrush-ch04-bg	S18	gen	batch:ch04-w2	1600	1968	1395	0.0328
 2026-12-05T16:09:38	chandrush-ch05-bg	M02	gen	batch:ch05-w1b	1250	2904	1248	0.0335
+2026-12-05T16:14:33	chandrush-ch04-bg	S03	fix	batch:ch04-w3	210	1200	1395	0.0262
+2026-12-05T16:14:33	chandrush-ch04-bg	S13	gen	batch:ch04-w3	1998	1968	1395	0.0338
+2026-12-05T16:14:33	chandrush-ch04-bg	S14	fix	batch:ch04-w3	227	1200	1395	0.0263
+2026-12-05T16:17:21	chandrush-ch05-bg	S01	gen	batch:ch05-w2	1109	884	1248	0.0250
+2026-12-05T16:17:21	chandrush-ch05-bg	S02	gen	batch:ch05-w2	1134	884	1248	0.0251
+2026-12-05T16:17:21	chandrush-ch05-bg	S03	gen	batch:ch05-w2	1078	884	1248	0.0250
+2026-12-05T16:17:21	chandrush-ch05-bg	S04	gen	batch:ch05-w2	1173	884	1248	0.0252
+2026-12-05T16:17:22	chandrush-ch05-bg	S05	gen	batch:ch05-w2	1088	884	1248	0.0250
+2026-12-05T16:17:22	chandrush-ch05-bg	S06	gen	batch:ch05-w2	1138	884	1248	0.0251
+2026-12-05T16:17:22	chandrush-ch05-bg	S07	gen	batch:ch05-w2	1215	884	1248	0.0253
+2026-12-05T16:17:22	chandrush-ch05-bg	S08	gen	batch:ch05-w2	1138	884	1248	0.0251
+2026-12-05T16:17:22	chandrush-ch05-bg	S09	gen	batch:ch05-w2	1153	2084	1248	0.0299
+2026-12-05T16:17:22	chandrush-ch05-bg	S10	gen	batch:ch05-w2	1241	1768	1248	0.0289
+2026-12-05T16:17:54	chandrush-ch04-bg	S03	fix	batch:ch04-w4	209	1200	1395	0.0262
