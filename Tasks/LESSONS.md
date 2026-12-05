@@ -27,7 +27,7 @@ Master: after feedback (raw words to FEEDBACK.md) add a dated rule under the sec
 - 2026-10-21 · Reference images carry painted titles, white labels and arrows: tell the model to ignore them, or they leak.
 - 2026-10-21 · Never send the spatial authority map to the model. Read it yourself while writing prompts.
 - 2026-10-20 · Art direction: a mix of illustration and reality; grand, mystic and magical; real architectural detailing (see `BagroundGenTask/spec/style.txt`).
-- Even where a register lists a physical inscription (board sign, counter digits, slip, card, packet label, formula board), paint the surface BLANK; the page HTML adds every number and word. CH04 needed 8 re-draws for this (2026-12-05).
+- 2026-12-05 · Even where a register lists a physical inscription (board sign, counter digits, slip, card, packet label, formula board), paint the surface BLANK; the page HTML adds every number and word. CH04 needed 8 re-draws for this.
 
 ## panel-artist · Panel art (stage 2)
 - 2026-11-22 · Bubbles/captions are HTML (rule 4): reserve calm empty areas for them.
