@@ -2,7 +2,7 @@
  "project": "chandrush-ch04-bg",
  "model": "gpt-image-2.5-sunburst",
  "quality": "high",
- "size": "1024x768",
+ "size": "1280x960",
  "max_calls": 3,
  "items": {
   "MAP01": {
@@ -10,7 +10,7 @@
    "refs": [
     "BagroundGenTask/ch03/out/plates/M03.png"
    ],
-   "note": "master: Moon Square and established route"
+   "note": "spatial map; diagram, unlabelled"
   },
   "M01": {
    "prompt": "prompts/M01.md",
@@ -18,8 +18,7 @@
     "Reference/Chap4/Tall trolley alcove beside store.png",
     "BagroundGenTask/ch03/out/plates/M03.png"
    ],
-   "note": "master: Moon Square",
-   "size": "1280x960"
+   "note": "master: Moon Square"
   },
   "M02": {
    "prompt": "prompts/M02.md",
@@ -27,8 +26,7 @@
     "Reference/Chap4/Clock Tower With Luminous Cable.png",
     "BagroundGenTask/ch03/out/plates/M03.png"
    ],
-   "note": "master: Moon Square",
-   "size": "1280x960"
+   "note": "master: Moon Square"
   },
   "S01": {
    "prompt": "prompts/S01.md",

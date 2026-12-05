@@ -1,9 +1,10 @@
 {
  "items": {
   "MAP01": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "M01": {
    "status": "approved",

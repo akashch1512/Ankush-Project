@@ -1,0 +1,41 @@
+{
+ "id": "batch_6b14302fd06c8190b5ef3bf88473c009",
+ "object": "batch",
+ "endpoint": "/v1/images/generations",
+ "model": "gpt-image-2.5-sunburst",
+ "errors": null,
+ "input_file_id": "file-UYoKET7m7vQTEb6zKE58aN",
+ "completion_window": "24h",
+ "status": "in_progress",
+ "output_file_id": null,
+ "error_file_id": null,
+ "created_at": 1796485167,
+ "in_progress_at": 1796485169,
+ "expires_at": 1796571567,
+ "finalizing_at": null,
+ "completed_at": null,
+ "failed_at": null,
+ "expired_at": null,
+ "cancelling_at": null,
+ "cancelled_at": null,
+ "request_counts": {
+  "total": 1,
+  "completed": 0,
+  "failed": 0
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "total_tokens": 0,
+  "input_tokens_details": {
+   "cached_tokens": 0
+  },
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "metadata": {
+  "project": "chandrush-ch05-bg",
+  "batch": "ch05-w1a"
+ }
+}

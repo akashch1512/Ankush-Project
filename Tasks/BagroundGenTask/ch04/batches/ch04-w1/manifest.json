@@ -1,0 +1,20 @@
+{
+ "name": "ch04-w1",
+ "created": "2026-12-05T15:39:17",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "MAP01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1280x960",
+   "prompt_sha": "f6921b330453",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png"
+   ],
+   "instruction": null,
+   "custom_id": "MAP01~gen~1"
+  }
+ ],
+ "bytes": 422762
+}

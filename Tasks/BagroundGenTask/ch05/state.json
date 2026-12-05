@@ -1,14 +1,22 @@
 {
  "items": {
   "MAP01": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "M04": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [],
-   "note": ""
+   "note": "shared with CH04 M02 (approved plate copied, no CH05 call)",
+   "qc": [
+    {
+     "at": "2026-12-05T15:39:16",
+     "verdict": "pass",
+     "note": "shared with CH04 M02 (approved plate copied, no CH05 call)"
+    }
+   ]
   },
   "M01": {
    "status": "approved",
@@ -39,9 +47,10 @@
    ]
   },
   "M02": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "M03": {
    "status": "approved",
