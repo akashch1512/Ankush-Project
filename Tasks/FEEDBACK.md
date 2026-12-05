@@ -63,3 +63,4 @@ First open a pr to master branch and then write strong instructions to use this 
 - 2026-12-03 · "And for 17 pages, don't wait for me to confirm, you can directly start for full pages genration of 17 pages" (P091–P107: no scene-sheet stop; build, check and publish straight after the art)
 
 - 2026-12-05 · "Use highly parallel work no problem with how many agents you spawn" (with: "Go ahead use for the next chapters first commit everything" for CH02–CH05 setup and backgrounds)
+- 2026-12-05 · CH04 samples (M01 Grand Pavilion, M02 Clock Tower) and CH05 samples (M01 workroom, M03 Report Court): "approved, go ahead with both chapters"
