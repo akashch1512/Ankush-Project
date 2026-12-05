@@ -1,6 +1,6 @@
 {
  "chapter": "CH04",
- "prepared": "2026-12-05T09:48:40",
+ "prepared": "2026-12-05T17:39:31",
  "reference_dir": "Reference/Chap4",
  "sources": {
   "manuscript": "Reference/Chap4/CH04-PANELIZED-MANUSCRIPT-V01.docx",
@@ -173,126 +173,126 @@
     "title": "Chapter 04 spatial authority map",
     "master": "Moon Square and established route",
     "filename": null,
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/MAP01.png"
    },
    {
     "id": "M01",
     "title": "Grand Pavilion hall with the store accessible",
     "master": "Moon Square",
     "filename": "CH04_M01_Grand_Pavilion_hall_master.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/M01.png"
    },
    {
     "id": "M02",
     "title": "Clock Tower exterior and open approach",
     "master": "Moon Square",
     "filename": "CH04_M02_Clock_Tower_exterior_master.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/M02.png"
    },
    {
     "id": "S01",
     "title": "Square stopped with the power locked off",
     "master": "Moon Square",
     "filename": "CH04_S01_Square_locked_OFF.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S01.png"
    },
    {
     "id": "S02",
     "title": "Planning bench before the row result",
     "master": "Moon Square",
     "filename": "CH04_S02_Planning_bench_start.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S02.png"
    },
    {
     "id": "S03",
     "title": "Six place guide clipped before benches open",
     "master": "Moon Square",
     "filename": "CH04_S03_Six_place_guide.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S03.png"
    },
    {
     "id": "S04",
     "title": "Two six place rows completed",
     "master": "Moon Square",
     "filename": "CH04_S04_Two_six_place_rows.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S04.png"
    },
    {
     "id": "S06",
     "title": "Stock counter open with the wedge installed",
     "master": "Moon Square",
     "filename": "CH04_S06_Counter_wedge_installed_32.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S06.png"
    },
    {
     "id": "S07",
     "title": "Counter isolated for the single dry test",
     "master": "Moon Square",
     "filename": "CH04_S07_Counter_isolated_test_32.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S07.png"
    },
    {
     "id": "S08",
     "title": "Counter reconnected at the checked balance",
     "master": "Moon Square",
     "filename": "CH04_S08_Counter_reconnected_48.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S08.png"
    },
    {
     "id": "S09",
     "title": "Forty eight clips arranged for checking",
     "master": "Moon Square",
     "filename": "CH04_S09_Forty_eight_clips_checked.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S09.png"
    },
    {
     "id": "S10",
     "title": "Two packets packed before issue",
     "master": "Moon Square",
     "filename": "CH04_S10_Two_packets_before_issue.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S10.png"
    },
    {
     "id": "S12",
     "title": "One packet laid out for ten seating places",
     "master": "Moon Square",
     "filename": "CH04_S12_Twenty_four_clip_layout.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S12.png"
    },
    {
     "id": "S13",
     "title": "All seating rows ready with the screen route checked",
     "master": "Moon Square",
     "filename": "CH04_S13_All_rows_ready.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S13.png"
    },
    {
     "id": "S14",
     "title": "Cushion trolley parked beside the planning bench",
     "master": "Moon Square + trolley reference",
     "filename": "CH04_S14_Cushion_trolley_parked.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S14.png"
    },
    {
     "id": "S15",
     "title": "Return Walk junction at Moon Square",
     "master": "Moon Square",
     "filename": "CH04_S15_Return_Walk_junction.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S15.png"
    },
    {
     "id": "S17",
     "title": "Store threshold with the unloaded trolley outside",
     "master": "Grand Pavilion + trolley reference",
     "filename": "CH04_S17_Store_trolley_unloaded.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S17.png"
    },
    {
     "id": "S18",
     "title": "Number board rear with the added cable connected",
     "master": "Moon Square",
     "filename": "CH04_S18_Number_board_rear_cable.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch04/out/plates/S18.png"
    }
   ]
  },
@@ -481,7 +481,7 @@
  "status": {
   "sources": "ok",
   "register": "ok",
-  "plates": "0/18 approved → bg-artist",
+  "plates": "ok",
   "masters": "ok",
   "locations": "ok",
   "characters": "ok",

@@ -1,6 +1,6 @@
 {
  "chapter": "CH05",
- "prepared": "2026-12-05T09:48:45",
+ "prepared": "2026-12-05T17:39:31",
  "reference_dir": "Reference/Chap5",
  "sources": {
   "manuscript": "Reference/Chap5/CH05-PANELIZED-MANUSCRIPT-V02.docx",
@@ -202,105 +202,105 @@
     "title": "Chapter 05 spatial map extension",
     "master": "",
     "filename": "CH05_MAP01_Spatial_Map_Extension.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/MAP01.png"
    },
    {
     "id": "M04",
     "title": "Clock Tower exterior and open approach",
     "master": "Moon Square master",
     "filename": "CH05_M04_Clock_Tower_exterior_and_open_approach.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/M04.png"
    },
    {
     "id": "M01",
     "title": "Clock Tower workroom",
     "master": "Moon Square + Tower exterior",
     "filename": "CH05_M01_Clock_Tower_workroom_from_public_landing.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/M01.png"
    },
    {
     "id": "M02",
     "title": "Moon Deck launcher",
     "master": "Moon Square + MAP01",
     "filename": "CH05_M02_Moon_Deck_and_launcher.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/M02.png"
    },
    {
     "id": "M03",
     "title": "Report Court",
     "master": "Moon Square + Tower exterior",
     "filename": "CH05_M03_Report_Court_arcade.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/M03.png"
    },
    {
     "id": "S01",
     "title": "Indoor recorder: five original cards",
     "master": "M01 + MAP01",
     "filename": "CH05_S01_Indoor_recorder_with_original_cards.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S01.png"
    },
    {
     "id": "S02",
     "title": "Balcony duplicate rack and hidden card",
     "master": "M01 + MAP01",
     "filename": "CH05_S02_Balcony_duplicate_rack_and_hidden_corner.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S02.png"
    },
    {
     "id": "S03",
     "title": "Desk: checked cards and separate altered card",
     "master": "M01 + MAP01",
     "filename": "CH05_S03_Checked_cards_on_workroom_desk.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S03.png"
    },
    {
     "id": "S04",
     "title": "Water clock and 6 cm calibration",
     "master": "M01 + MAP01",
     "filename": "CH05_S04_Water_clock_and_calibrated_reading.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S04.png"
    },
    {
     "id": "S05",
     "title": "Three clocks after common reset",
     "master": "M01 + MAP01",
     "filename": "CH05_S05_Three_clock_windows_after_reset.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S05.png"
    },
    {
     "id": "S06",
     "title": "Open cable box, connected",
     "master": "M01 + MAP01",
     "filename": "CH05_S06_Added_cable_box_connected.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S06.png"
    },
    {
     "id": "S07",
     "title": "Cable disconnected and lever lowered",
     "master": "M01 + MAP01",
     "filename": "CH05_S07_Disconnected_supply_and_lowered_lever.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S07.png"
    },
    {
     "id": "S08",
     "title": "Report Court: 25 warning cards",
     "master": "M03 + MAP01",
     "filename": "CH05_S08_Report_Court_warning_card_spread.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S08.png"
    },
    {
     "id": "S09",
     "title": "Balcony lookout and Moon Path",
     "master": "M01 + M04 + MAP01",
     "filename": "CH05_S09_Balcony_lookout_towards_Moon_Path.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S09.png"
    },
    {
     "id": "S10",
     "title": "Launcher roof plan on workroom desk",
     "master": "M01 + M02 + MAP01",
     "filename": "CH05_S10_Launcher_roof_plan_on_workroom_desk.png",
-    "plate": null
+    "plate": "BagroundGenTask/ch05/out/plates/S10.png"
    }
   ]
  },
@@ -501,7 +501,7 @@
  "status": {
   "sources": "ok",
   "register": "ok",
-  "plates": "0/15 approved → bg-artist",
+  "plates": "ok",
   "masters": "ok",
   "locations": "ok",
   "characters": "ok",
