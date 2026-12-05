@@ -1,0 +1,66 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE034
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE034 | Example 5 — A function that adds two; Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE034 | Example 5 — A function that adds two; Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE034 | Example 5 — A function that adds two; Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE034-PANEL01
+[CRAllocMeta] SOURCE: Example 5 — A function that adds two
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE034-PANEL01 | Example 5 — A function that adds two
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE034-PANEL01 | Example 5 — A function that adds two
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE034-PANEL01 | Example 5 — A function that adds two
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 5 — A function that adds two
+[Question] Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[Caption] Question machine: apply + 2 to each input.
+[Production] NON-PRINTING • CH05-F019 • TEACHING • p.155 Example 5. Three boxes Input x, + 2, Output y, left-to-right arrows. Keep operation separate from input/output.
+| Input x | 2 | 3 | 4 | 5 |
+| Output y | ___ | ___ | ___ | ___ |
+[Production] NON-PRINTING • CH05-T003 • QUESTION • Example 5 unfinished table. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[CRAllocMeta] END PANEL CH05-PAGE034-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE034-PANEL02
+[CRAllocMeta] SOURCE: Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE034-PANEL02 | Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE034-PANEL02 | Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE034-PANEL02 | Question. Input x goes through “+ 2” to produce output y. Complete the table for x = 2, 3, 4, 5 and state the function.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[AnswerLabel] Worked answer. Add 2 to each input. For example, 2 + 2 = 4 and 3 + 2 = 5.
+| x | Working | y |
+| 2 | 2 + 2 | 4 |
+| 3 | 3 + 2 | 5 |
+| 4 | 4 + 2 | 6 |
+| 5 | 5 + 2 | 7 |
+[Production] NON-PRINTING • CH05-T004 • ANSWER • Retained complete table 2. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] Rule: y = x + 2.
+[CRAllocMeta] END PANEL CH05-PAGE034-PANEL02

@@ -1,0 +1,40 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE070
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE070 | Teaching insertion T5.5
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE070 | Teaching insertion T5.5
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH05-PAGE070
+[CRBeat] Teaching insertion T5.5
+[CRProduction] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night. Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light. Facing the desk from the public-stair landing, the three interior deadline windows are above it in fixed left-to-right order 83, 41, 67. The glazed balcony doorway is to the desk’s right. One connected brass sky-width recorder occupies the wall recess beside that doorway: its indoor service face carries the primary output rack and adjacent water-clock calibration face beside the desk, while its measuring head, broad fixed foot and duplicate-card rack occupy the sheltered balcony side within the rail. The head points skyward through a protected opening; do not draw a second recorder. A separate rear staff-stair door is beyond the balcony doorway, reached along the clear room edge; it is not the public stair. The cable box and blue emergency lever occupy the desk’s left end. Close-ups retain the desk edge, doorway jamb or brass recorder housing. Current props: The vessel is fixed beside the recorder. Its broad lower chamber reaches the neck at height 2 cm, measured from its base; the constant-width narrow neck has capacity to height 38 cm for the twenty-minute cycle. The inflow is steady. The connected reset mechanism is at rest. The fixed calibration card is beside it, not a sheet newly invented by the children. Lamp and drawing tools remain on the desk. The completed time–width graph remains on the desk; its 140-minute interval from the latest card is known. Keep the actual water level and calibration numerals outside readable framing throughout this teaching block: the 6 cm reading, four elapsed minutes and 136-minute remainder are not yet revealed. Do not depict the clock draining and filling simultaneously.
+[CRAllocMeta] END NON-PRINTING PAGE-LEVEL SOURCE CONTENT
+[CRAllocTitle] PANEL CH05-PAGE070-PANEL01
+[CRAllocMeta] SOURCE: Teaching insertion T5.5
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE070-PANEL01 | Teaching insertion T5.5
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE070-PANEL01 | Teaching insertion T5.5
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE070-PANEL01 | Teaching insertion T5.5
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRLabel] DO NOT PRINT — PRINT FRIENDLY NARRATOR BRIDGE — added connection, separate from unchanged teaching
+[CRCopy] The water keeps arriving steadily, but its height need not rise steadily. Let’s see what the shape of a container does to its graph.
+[CRLabel] DO NOT PRINT — PRINT TEACHING — source content begins; embedded NON-PRINTING notes remain production-only
+[Sec] 5.5  Graphs in Practical Situations
+[Topic] What does the steepness of a graph mean?
+Imagine water flowing into a straight-sided tank at the same rate throughout. If its height rises by 1 centimetre every second, we can show the height h against time t. A straight rising line means equal height increases in equal times. That is a CONSTANT or UNIFORM rate.
+When comparing steepness, use the same axis scales. Otherwise changing the scale can make a line look steeper without changing the situation.
+A steeper line means more height is gained in the same time. A flat line would mean the height is not changing. These meanings matter more than memorising the shape of a graph.
+[CRAllocMeta] END PANEL CH05-PAGE070-PANEL01

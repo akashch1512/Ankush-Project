@@ -1,0 +1,106 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE032
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0008
+[CRAllocMeta] APPLIES TO: CH05-PAGE032 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Do not place an off-frame person into a close-up merely because the scene lists them.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0021
+[CRAllocMeta] APPLIES TO: CH05-PAGE032 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Ahana’s sketchbook stays packed in her backpack.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0022
+[CRAllocMeta] APPLIES TO: CH05-PAGE032 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Vihaan’s invitation stays secured.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0023
+[CRAllocMeta] APPLIES TO: CH05-PAGE032 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Navya’s tool pouch stays closed; the Chapter 04 stock-counter wedge remains wrapped inside it.
+[CRAllocContext] Navya’s ankle is not injured yet.
+[CRAllocContext] Shared pencils are put down before other gestures.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH05-PAGE032
+[CRScene] Scene CH05-06  One rule for the checked cards
+[CRProduction] DO NOT PRINT — Cast and entry positions. Navya stands near-centre at the desk with pencil right and paper under left hand. Vihaan is to her left, Ahana to her right, Tez below the lamp corner. Tara stands by the recorder, staff right. Watcher and Pip remain at their posts.
+[CRProduction] DO NOT PRINT — Objects and entry state. Lamp remains upright far-right. Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate. The safe-width sheet lies to the left. No function rule appears before T5.3.
+[CRProduction] DO NOT PRINT — Planning and reveal limits. The input n is an observation number, never a number of minutes. Show all five checked pairs before proposing the rule.
+[CRAllocMeta] END NON-PRINTING PAGE-LEVEL SOURCE CONTENT
+[CRAllocTitle] PANEL CH05-PAGE032-PANEL01
+[CRAllocMeta] SOURCE: Visual beat CH05-06-01  Two columns
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0008
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Do not place an off-frame person into a close-up merely because the scene lists them.
+[CRAllocMeta] SOURCE: Scene CH05-06  One rule for the checked cards | source block 0500
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] The glazed balcony doorway is to the desk’s right.
+[CRAllocContext] The head points skyward through a protected opening; do not draw a second recorder.
+[CRAllocContext] The cable box and blue emergency lever occupy the desk’s left end.
+[CRAllocContext] Close-ups retain the desk edge, doorway jamb or brass recorder housing.
+[CRAllocMeta] SOURCE: Scene CH05-06  One rule for the checked cards | source block 0501
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Vihaan is to her left, Ahana to her right, Tez below the lamp corner.
+[CRAllocContext] Tara stands by the recorder, staff right.
+[CRAllocMeta] SOURCE: Scene CH05-06  One rule for the checked cards | source block 0502
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Lamp remains upright far-right.
+[CRAllocContext] Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate.
+[CRAllocContext] The safe-width sheet lies to the left.
+[CRAllocMeta] SOURCE: Scene CH05-06  One rule for the checked cards | source block 0503
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] The input n is an observation number, never a number of minutes.
+[CRAllocContext] Show all five checked pairs before proposing the rule.
+[CRAllocMeta] SOURCE: Scene CH05-06  One rule for the checked cards | source block 0502
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] No function rule appears before T5.3.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0021
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Ahana’s sketchbook stays packed in her backpack.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0022
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Vihaan’s invitation stays secured.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0023
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Visual beat CH05-06-01  Two columns
+[CRAllocContext] Navya’s tool pouch stays closed; the Chapter 04 stock-counter wedge remains wrapped inside it.
+[CRAllocContext] Navya’s ankle is not injured yet.
+[CRAllocContext] Shared pencils are put down before other gestures.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] REFERENCE: EXISTING SAFE-WIDTH PAPER
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Existing surface only; current view, pose and placement: ORIGINAL PANEL CONTENT
+[CRAllocMeta] SOURCE: CH05-PAGE013-PANEL01 | Visual beat CH05-03-04  The boundary stays open | source block 0232
+[CRAllocMeta] SOURCE: CH05-PAGE013-PANEL01 | Visual beat CH05-03-04  The boundary stays open | source block 0240
+[CRAllocContext] w > 4
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] REFERENCE: VERIFIED ROW AND SEPARATE ALTERED CARD
+[CRAllocMeta] APPLIES TO: CH05-PAGE032-PANEL01 | Verified row: observations 1, 2, duplicate 3, 4, 5. Separate altered indoor card: observation 3. Existing surfaces only; current view and pose: ORIGINAL PANEL CONTENT
+[CRAllocMeta] SOURCE: CH05-PAGE014-PANEL02 | Visual beat CH05-04-02  Readings in order | source block 0263
+[CRAllocContext] 1 — 26 m
+2 — 24 m
+[CRAllocMeta] SOURCE: CH05-PAGE030-PANEL02 | Visual beat CH05-05-09  The independent reading | source block 0469
+[CRAllocContext] 3 — 22 m
+[CRAllocMeta] SOURCE: CH05-PAGE014-PANEL02 | Visual beat CH05-04-02  Readings in order | source block 0263
+[CRAllocContext] 4 — 20 m
+5 — 18 m
+[CRAllocMeta] SOURCE: CH05-PAGE014-PANEL02 | Visual beat CH05-04-02  Readings in order | source block 0263
+[CRAllocContext] 3 — 23 m
+[CRAllocMeta] SOURCE: CH05-PAGE031-PANEL02 | Visual beat CH05-05-12  A checked sequence | source block 0484
+[CRAllocContext] The altered 23 m card lies separately above the row with its number still intact.
+[CRAllocMeta] SOURCE: CH05-PAGE031-PANEL02 | Visual beat CH05-05-12  A checked sequence | source block 0484
+[CRAllocContext] No one erases it.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRBeat] Visual beat CH05-06-01  Two columns
+[CRProduction] DO NOT PRINT — Frozen moment. Navya holds a fresh sheet flat with her left hand, pencil right at the last entry. It has headings Observation number and Width (m), then rows 1/26, 2/24, 3/22, 4/20, 5/18. Vihaan studies it without pointing; Ahana watches from the right.
+[CRLabel] DO NOT PRINT — PRINT CAPTION
+[CRCopy] Navya draws two columns. The first contains observation numbers one to five. The second contains their measured widths. Vihaan looks for a rule that connects them.
+[CRLabel] DO NOT PRINT — PRINT SPEECH
+[CRCopy] Can one rule connect the observation number to the width?
+[CRProduction] DO NOT PRINT — Inscription surface: Observation table. Exact visible wording follows. Use one inscription per named physical surface, not an additional narration box.
+[CRLabel] DO NOT PRINT — PRINT INSCRIPTION
+[CRCopy] Observation number | Width (m)
+1 | 26
+2 | 24
+3 | 22
+4 | 20
+5 | 18
+[CRAllocMeta] END PANEL CH05-PAGE032-PANEL01

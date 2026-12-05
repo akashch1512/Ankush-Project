@@ -1,0 +1,46 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE053
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE053 | Example 7 — Two special straight lines
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE053 | Example 7 — Two special straight lines
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE053 | Example 7 — Two special straight lines
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE053 | Example 7 — Two special straight lines
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE053-PANEL01
+[CRAllocMeta] SOURCE: Example 7 — Two special straight lines
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE053-PANEL01 | Example 7 — Two special straight lines
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE053-PANEL01 | Example 7 — Two special straight lines
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE053-PANEL01 | Example 7 — Two special straight lines
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE053-PANEL01 | Example 7 — Two special straight lines
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 7 — Two special straight lines
+[Question] Question. Draw (a) x = −4 and (b) y = 6.
+[Check] Worked answer. For (a), x stays −4 while we choose y-values. For (b), y stays 6 while we choose x-values. The complete tables show which coordinate changes.
+| y | −2 | −1 | 0 | 1 | 2 | 3 | 4 |
+| x | −4 | −4 | −4 | −4 | −4 | −4 | −4 |
+| (x, y) | (−4, −2) | (−4, −1) | (−4, 0) | (−4, 1) | (−4, 2) | (−4, 3) | (−4, 4) |
+[Production] NON-PRINTING • CH05-T034 • ANSWER • Example 7(a) complete source table. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] (a) Vertical line: x = −4.
+[Production] NON-PRINTING • CH05-F028 • ANSWER • p.162 Example 7(a). Axes x (horizontal), y (vertical); points [(-4, -2), (-4, -1), (-4, 0), (-4, 1), (-4, 2), (-4, 3), (-4, 4)]; title x = −4; window x=(-6, 1), y=(-3, 5); ticks 1, 1. Line continues through the visible window.
+[CRAllocMeta] END PANEL CH05-PAGE053-PANEL01

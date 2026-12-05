@@ -1,0 +1,49 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE066
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE066 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE066 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE066 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE066 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE066-PANEL01
+[CRAllocMeta] SOURCE: Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE066-PANEL01 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE066-PANEL01 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE066-PANEL01 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE066-PANEL01 | Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 6. A taxi fare F is $3 times the distance D in kilometres. (a) State an equation. (b) Make a table for D = 0 to 5. (c) Draw the graph.
+[Working] (a) F = 3D.
+[Working] (b) Multiply each D-value by 3.
+| D | 0 | 1 | 2 | 3 | 4 | 5 |
+| F | 0 | 3 | 6 | 9 | 12 | 15 |
+| (D, F) | (0, 0) | (1, 3) | (2, 6) | (3, 9) | (4, 12) | (5, 15) |
+[Production] NON-PRINTING • CH05-T045 • ANSWER • Practice 5D 6; D in km, F in dollars. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] Practice 5D 6: D horizontally, F vertically.
+[Production] NON-PRINTING • CH05-F041 • ANSWER • p.165 Practice 5D 6. Axes D (horizontal), F (vertical); points [(0, 0), (1, 3), (2, 6), (3, 9), (4, 12), (5, 15)]; title Taxi: F = 3D; window x=(-0.5, 6), y=(-1, 18); ticks 1, 3. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE066-PANEL01
+[CRAllocMeta] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH05-PAGE066
+[CRProduction] DO NOT PRINT — End of complete teaching insertion T5.4. Resume the next listed story beat. Do not repeat the bridge or previous story answer.
+[CRAllocMeta] END NON-PRINTING PAGE-LEVEL SOURCE CONTENT

@@ -1,0 +1,81 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE015
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE015 | Teaching insertion T5.2; Example 2 — A pattern that adds five; Try it. For 47, 50, 53, 56, 59, ... give the rule and next three terms.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE015 | Teaching insertion T5.2; Example 2 — A pattern that adds five; Try it. For 47, 50, 53, 56, 59, ... give the rule and next three terms.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH05-PAGE015
+[CRBeat] Teaching insertion T5.2
+[CRProduction] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night. Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light. Facing the desk from the public-stair landing, the three interior deadline windows are above it in fixed left-to-right order 83, 41, 67. The glazed balcony doorway is to the desk’s right. One connected brass sky-width recorder occupies the wall recess beside that doorway: its indoor service face carries the primary output rack and adjacent water-clock calibration face beside the desk, while its measuring head, broad fixed foot and duplicate-card rack occupy the sheltered balcony side within the rail. The head points skyward through a protected opening; do not draw a second recorder. A separate rear staff-stair door is beyond the balcony doorway, reached along the clear room edge; it is not the public stair. The cable box and blue emergency lever occupy the desk’s left end. Close-ups retain the desk edge, doorway jamb or brass recorder housing. Current props: The indoor rack has exactly five sequential cards, observations 1–5 with widths 26, 24, 23, 20, 18 m. Observation 3 is the altered card. No correct duplicate is visible yet. The earlier safe-width paper lies at the left of the writing area; lamp at far-right.
+[CRAllocMeta] END NON-PRINTING PAGE-LEVEL SOURCE CONTENT
+[CRAllocTitle] PANEL CH05-PAGE015-PANEL01
+[CRAllocMeta] SOURCE: Teaching insertion T5.2
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL01 | Teaching insertion T5.2
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL01 | Teaching insertion T5.2
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL01 | Teaching insertion T5.2
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRLabel] DO NOT PRINT — PRINT FRIENDLY NARRATOR BRIDGE — added connection, separate from unchanged teaching
+[CRCopy] Five readings, one after another. Let’s practise spotting patterns—and finding rules that describe them.
+[CRLabel] DO NOT PRINT — PRINT TEACHING — source content begins; embedded NON-PRINTING notes remain production-only
+[Sec] 5.2  Number Sequences
+[Topic] Term-to-term rules: what changes each time?
+Look at these numbers: 1, 6, 11, 16, ... . Each number is a TERM. From one term to the next, we add 5. “Add 5” is a term-to-term rule. It tells us how to move forwards from the term we already have.
+[CRAllocMeta] END PANEL CH05-PAGE015-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE015-PANEL02
+[CRAllocMeta] SOURCE: Example 2 — A pattern that adds five
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL02 | Example 2 — A pattern that adds five
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL02 | Example 2 — A pattern that adds five
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL02 | Example 2 — A pattern that adds five
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 2 — A pattern that adds five
+[Question] Question. For 1, 6, 11, 16, 21, 26, 31, ... (a) state the term-to-term rule and (b) find the next three terms.
+[Working] 6 − 1 = 5, 11 − 6 = 5, 16 − 11 = 5.
+[Working] Rule: add 5 each time.
+[Working] 31 + 5 = 36; 36 + 5 = 41; 41 + 5 = 46.
+[CRAllocMeta] END PANEL CH05-PAGE015-PANEL02
+[CRAllocTitle] PANEL CH05-PAGE015-PANEL03
+[CRAllocMeta] SOURCE: Try it. For 47, 50, 53, 56, 59, ... give the rule and next three terms.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL03 | Try it. For 47, 50, 53, 56, 59, ... give the rule and next three terms.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL03 | Try it. For 47, 50, 53, 56, 59, ... give the rule and next three terms.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE015-PANEL03 | Try it. For 47, 50, 53, 56, 59, ... give the rule and next three terms.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Try] Try it. For 47, 50, 53, 56, 59, ... give the rule and next three terms.
+[Check] Worked answer. 50 − 47 = 3, so add 3 each time. 59 + 3 = 62; 62 + 3 = 65; 65 + 3 = 68.
+[CRAllocMeta] END PANEL CH05-PAGE015-PANEL03

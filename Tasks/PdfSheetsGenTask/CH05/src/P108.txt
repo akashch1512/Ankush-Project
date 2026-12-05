@@ -1,0 +1,47 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE108
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE108 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE108 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE108 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE108 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE108-PANEL01
+[CRAllocMeta] SOURCE: Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE108-PANEL01 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE108-PANEL01 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE108-PANEL01 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE108-PANEL01 | Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of valu…
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 11. A karaoke machine charges $3 initially, plus $1 for every song. (a) Write the cost K in terms of the number of songs s. (b) Construct a table of values for s from 0 to 4. (c) Draw the graph.
+[Production] NON-PRINTING • APPROVED WORDING CORRECTION • Revision 11(b). Use s = 0, 1, 2, 3, 4 songs, as agreed after the author’s annotations and clarification. The printed question uses K, while the answer key uses s. Keep K = 3 + s, the table and matching song–cost graph. Only whole-song counts are practical choices. See editorial note 10.
+[Working] (a) K = 3 + s.
+[Working] (b) Start with $3, then add $1 for each song.
+| s | 0 | 1 | 2 | 3 | 4 |
+| K | 3 | 4 | 5 | 6 | 7 |
+| (s, K) | (0, 3) | (1, 4) | (2, 5) | (3, 6) | (4, 7) |
+[Production] NON-PRINTING • CH05-T075 • ANSWER • Revision 11; key-supported song range. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] K = 3 + s starts at $3 when s = 0. The marked whole-number song counts are the usable choices; the line displays their linear rule.
+[Production] NON-PRINTING • CH05-F083 • ANSWER • p.174 Revision 11; key-supported song-range interpretation. Axes s (horizontal), K (vertical); points [(0, 3), (1, 4), (2, 5), (3, 6), (4, 7)]; title Karaoke: K = 3 + s; window x=(0, 5), y=(0, 8); ticks 1, 1. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE108-PANEL01

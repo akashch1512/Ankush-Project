@@ -1,0 +1,59 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE021
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE021 | Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …; Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE021 | Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …; Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE021 | Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …; Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE021-PANEL01
+[CRAllocMeta] SOURCE: Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE021-PANEL01 | Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE021-PANEL01 | Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE021-PANEL01 | Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 3. Give the term-to-term rule and nth-term rule for each sequence. (a) 3, 4, 5, 6, 7, 8, … (b) 3, 6, 9, 12, 15, 18, … (c) 10, 20, 30, 40, 50, 60, …
+[Working] (a) Add 1 each time. Compare the positions 1, 2, 3, 4 with the terms 3, 4, 5, 6. Every term is 2 more than its position, so the nth term is n + 2. Check: n = 1 gives 1 + 2 = 3; n = 4 gives 4 + 2 = 6.
+[Working] (b) Add 3 each time. Positions 1, 2, 3 give 3 × 1, 3 × 2, 3 × 3, so the nth term is 3n.
+[Working] (c) Add 10 each time. The term is 10 times its position, so the nth term is 10n.
+[CRAllocMeta] END PANEL CH05-PAGE021-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE021-PANEL02
+[CRAllocMeta] SOURCE: Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE021-PANEL02 | Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE021-PANEL02 | Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE021-PANEL02 | Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 4. For 6, 8, 10, 12, 14, 16, 18, ... give (a) the rule, (b) the next three terms, (c) whether 63 belongs.
+[Working] (a) Add 2.
+[Working] (b) 20, 22, 24.
+[Working] (c) Every term is even, because we start at 6 and keep adding 2. The number 63 is odd, so it cannot appear.
+[CRAllocMeta] END PANEL CH05-PAGE021-PANEL02

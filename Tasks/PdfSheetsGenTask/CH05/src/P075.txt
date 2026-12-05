@@ -1,0 +1,66 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE075
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE075 | Example 10 — Predict the graph from the container shape; Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE075 | Example 10 — Predict the graph from the container shape; Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE075 | Example 10 — Predict the graph from the container shape; Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1843
+[CRAllocMeta] APPLIES TO: CH05-PAGE075 | Example 10 — Predict the graph from the container shape
+[CRAllocContext] Keep water flow constant in such diagrams, preserve every slope change and read time left-to-right.
+[CRAllocContext] Avoid decorative texture inside graph grids or false countable markings.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE075-PANEL01
+[CRAllocMeta] SOURCE: Example 10 — Predict the graph from the container shape
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE075-PANEL01 | Example 10 — Predict the graph from the container shape
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE075-PANEL01 | Example 10 — Predict the graph from the container shape
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE075-PANEL01 | Example 10 — Predict the graph from the container shape
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1843
+[CRAllocMeta] APPLIES TO: CH05-PAGE075-PANEL01 | Example 10 — Predict the graph from the container shape
+[CRAllocContext] Keep water flow constant in such diagrams, preserve every slope change and read time left-to-right.
+[CRAllocContext] Avoid decorative texture inside graph grids or false countable markings.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 10 — Predict the graph from the container shape
+[Question] Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[Caption] The original three container shapes. Study their changing widths before looking at the sketches.
+[Production] NON-PRINTING • CH05-F045 • QUESTION • p.167 Example 10. Three original unworked containers: (a) constant-width broad lower body/narrow neck; (b) three successively narrower steps; (c) gradually tapering upper sides. Do not include graphs in this question figure.
+[CRAllocMeta] END PANEL CH05-PAGE075-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE075-PANEL02
+[CRAllocMeta] SOURCE: Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE075-PANEL02 | Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE075-PANEL02 | Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE075-PANEL02 | Question. Three containers receive water at a constant flow rate. Sketch how height h changes with time t for each.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Working] (a) The wide lower part has constant width, so the height rises at a steady, slower rate: a straight line. In the narrower neck, it rises steadily but faster: a steeper straight line.
+[Working] (b) Each of the three sections has constant width, but each new section is narrower than the one below. Draw three straight segments, each steeper than the previous one.
+[Working] (c) The container narrows gradually. The height rises faster and faster, so the graph curves upwards and becomes steeper. It does not suddenly switch between straight segments.
+[CRAllocMeta] END PANEL CH05-PAGE075-PANEL02

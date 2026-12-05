@@ -1,0 +1,44 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE092
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE092 | Linear functions in practical situations
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE092 | Linear functions in practical situations
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE092 | Linear functions in practical situations
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE092 | Linear functions in practical situations
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE092-PANEL01
+[CRAllocMeta] SOURCE: Linear functions in practical situations
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE092-PANEL01 | Linear functions in practical situations
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE092-PANEL01 | Linear functions in practical situations
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE092-PANEL01 | Linear functions in practical situations
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE092-PANEL01 | Linear functions in practical situations
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Topic] Linear functions in practical situations
+Apples cost $2 per kilogram. Let W be the mass in kilograms and C the cost in dollars. One kilogram costs $2; two cost $4. For W kilograms, C = 2W.
+| W (kg) | 0 | 1 | 2 | 2.5 |
+| C ($) | 0 | 2 | 4 | 5 |
+[Production] NON-PRINTING • CH05-T057 • ANSWER • Key Ideas apples C = 2W. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] Apples: multiply the mass W by 2 to find the cost C.
+[Production] NON-PRINTING • CH05-F068 • ANSWER • p.171 Key Ideas. Axes W (horizontal), C (vertical); points [(0, 0), (1, 2), (2, 4), (2.5, 5)]; title Apples: C = 2W; window x=(-0.25, 3), y=(-0.5, 6); ticks 1, 1. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE092-PANEL01

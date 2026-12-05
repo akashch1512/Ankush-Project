@@ -237,22 +237,22 @@
    {
     "name": "Food Street master",
     "identity": "The approved entrance view from Lantern Street, including the intact brass bowl beside the nearest cart wheel.",
-    "image": null
+    "image": "Reference/Chap 2/WhatsApp Image 2026-11-03 at 09.29.25.jpeg"
    },
    {
     "name": "Old Blue Gate master",
     "identity": "The approved exterior with the left-leaf service door, separate equipment exit, left planter and right bench.",
-    "image": null
+    "image": "Reference/Chap 2/WhatsApp Image 2026-11-03 at 09.29.26(1).jpeg"
    },
    {
     "name": "Covered Return Walk master",
     "identity": "The covered passage along the fair’s left boundary, with the Food Street junction and route towards Entry Court.",
-    "image": null
+    "image": "Reference/Chap 2/WhatsApp Image 2026-11-03 at 09.29.25(2).jpeg"
    },
    {
     "name": "Parade Ground master",
     "identity": "The yard beyond Food Street, with the left visitor lane, central rehearsal loop and supported blue elephant at the right.",
-    "image": null
+    "image": "Reference/Chap 2/WhatsApp Image 2026-11-03 at 09.29.26.jpeg"
    }
   ],
   "records": [
@@ -453,7 +453,10 @@
     "P173",
     "P177"
    ],
-   "records": []
+   "records": [
+    "L01_A",
+    "L01_B"
+   ]
   },
   "CH02 L02": {
    "name": "Food Street — Recipe Counter and Dosa Dispenser",
@@ -487,7 +490,15 @@
     "P175",
     "P176"
    ],
-   "records": []
+   "records": [
+    "L02_A",
+    "L02_B",
+    "L02_C",
+    "L02_D",
+    "L02_E",
+    "L02_F",
+    "L02_G"
+   ]
   },
   "CH02 L03": {
    "name": "Food Street — Packing Bench and Balanced Loading Table",
@@ -515,7 +526,15 @@
     "P177",
     "P178"
    ],
-   "records": []
+   "records": [
+    "L03_A",
+    "L03_B",
+    "L03_C",
+    "L03_D",
+    "L03_E",
+    "L03_F",
+    "L03_G"
+   ]
   },
   "CH02 L04": {
    "name": "Old Blue Gate — Exterior Waiting Lane",
@@ -529,7 +548,10 @@
     "P174",
     "P177"
    ],
-   "records": []
+   "records": [
+    "L04_A",
+    "L04_B"
+   ]
   },
   "CH02 L05": {
    "name": "Food Street — Drink and Weighing Counter",
@@ -560,7 +582,11 @@
     "P142",
     "P173"
    ],
-   "records": []
+   "records": [
+    "L05_A",
+    "L05_B",
+    "L05_C"
+   ]
   },
   "CH02 L06": {
    "name": "",
@@ -569,7 +595,9 @@
     "P171",
     "P173"
    ],
-   "records": []
+   "records": [
+    "L06_A"
+   ]
   },
   "CH02 L07": {
    "name": "Parade Ground — Rehearsal Yard and Visitor Lane",
@@ -578,7 +606,10 @@
     "P177",
     "P178"
    ],
-   "records": []
+   "records": [
+    "L07_A",
+    "L07_B"
+   ]
   }
  },
  "cast": {
@@ -637,13 +668,20 @@
   "sources": "ok",
   "register": "ok",
   "plates": "ok",
-  "masters": "agent: match each master to an image",
-  "locations": "agent: map manuscript locations to register records",
-  "characters": "no sheet for speaking: Blue-waistcoated helper, Drink assistant, Food helper, Girl, Ira",
-  "maths": "agent: 24 FAIL lines in mathscan.txt",
-  "agent_review": "todo"
+  "masters": "ok",
+  "locations": "ok",
+  "characters": "ok",
+  "maths": "ok",
+  "agent_review": "ok"
  },
- "resolved": {},
+ "resolved": {
+  "characters": "Ahana/Navya/Tara/Tez/Vihaan: pack sheets. Ira: 'Ira’s Refined Four-View Character Sheet.png'. Blue-waistcoated helper, Drink assistant, Food helper: wooden helpers per manuscript, use 'Wooden Fair Helpers Reference Sheet.png' (+ 'Pear-shaped wooden kitchen helper face.png', size ref wooden helpers + tara). Girl (girl in green): background role, painted from manuscript description, no sheet.",
+  "maths": "4 deliberate (P053 x2, P068, P110), 20 artefact (leading signs, mixed numbers, units, cut words), errors: none",
+  "agent_review": "masters 4/4, locations L01-L07 mapped, characters from pack, maths clean; notes: P006 P007 P009 P010 have earlier build folders"
+ },
  "changes": null,
- "notes": []
+ "notes": [
+  "characters: Ahana/Navya/Tara/Tez/Vihaan: pack sheets. Ira: 'Ira’s Refined Four-View Character Sheet.png'. Blue-waistcoated helper, Drink assistant, Food helper: wooden helpers per manuscript, use 'Wooden Fair Helpers Reference Sheet.png' (+ 'Pear-shaped wooden kitchen helper face.png', size ref wooden helpers + tara). Girl (girl in green): background role, painted from manuscript description, no sheet.",
+  "maths: 4 deliberate (P053 x2, P068, P110), 20 artefact (leading signs, mixed numbers, units, cut words), errors: none"
+ ]
 }

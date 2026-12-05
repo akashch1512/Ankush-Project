@@ -1,0 +1,63 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE055
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE055 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE055 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE055 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE055 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE055-PANEL01
+[CRAllocMeta] SOURCE: Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL01 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL01 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL01 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL01 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Try] Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[Check] Worked answer. x = 2 is vertical; y = −3 is horizontal.
+[Caption] Try (a): x = 2.
+[Production] NON-PRINTING • CH05-F030 • ANSWER • p.163 Example 7 Try(a). Axes x (horizontal), y (vertical); points [(2, -2), (2, 0), (2, 2)]; title x = 2; window x=(-1, 5), y=(-3, 4); ticks 1, 1. Line continues through the visible window.
+[CRAllocMeta] END PANEL CH05-PAGE055-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE055-PANEL02
+[CRAllocMeta] SOURCE: Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL02 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL02 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL02 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE055-PANEL02 | Try it. Draw (a) x = 2 and (b) y = −3. Which is vertical?
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Caption] Try (b): y = −3.
+[Production] NON-PRINTING • CH05-F031 • ANSWER • p.163 Example 7 Try(b). Axes x (horizontal), y (vertical); points [(-2, -3), (0, -3), (2, -3)]; title y = −3; window x=(-3, 4), y=(-5, 1); ticks 1, 1. Line continues through the visible window.
+[CRAllocMeta] END PANEL CH05-PAGE055-PANEL02

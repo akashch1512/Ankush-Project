@@ -1,0 +1,43 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE049
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE049 | A horizontal line, and a vertical line
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE049 | A horizontal line, and a vertical line
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE049 | A horizontal line, and a vertical line
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE049 | A horizontal line, and a vertical line
+[CRAllocContext] Give the initial horizontal/vertical comparison adequate space and keep both panels at the same scale.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE049-PANEL01
+[CRAllocMeta] SOURCE: A horizontal line, and a vertical line
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE049-PANEL01 | A horizontal line, and a vertical line
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE049-PANEL01 | A horizontal line, and a vertical line
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE049-PANEL01 | A horizontal line, and a vertical line
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE049-PANEL01 | A horizontal line, and a vertical line
+[CRAllocContext] Give the initial horizontal/vertical comparison adequate space and keep both panels at the same scale.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Topic] A horizontal line, and a vertical line
+A point has two directions to move: its x-value tells us how far to go sideways, and its y-value tells us how high or low to go. Look at (5, 1), (5, 3) and (5, 5). The x-value stays 5, so the dots stand above the same place on the x-axis: a vertical line. Now look at (1, 5), (3, 5) and (5, 5). The y-value stays 5, so the dots sit at the same height: a horizontal line.
+[Caption] Same x-value → points stack up. Same y-value → points line up across. The dotted grid helps us see the difference.
+[Production] NON-PRINTING • CH05-F025 • TEACHING • 5.4 horizontal/vertical comparison. Same-scale paired coordinate grids. Left x = 5: points (5,1),(5,3),(5,5), vertical. Right y = 5: (1,5),(3,5),(5,5), horizontal. Fixed coordinate and changed coordinate explicit.
+[CRAllocMeta] END PANEL CH05-PAGE049-PANEL01

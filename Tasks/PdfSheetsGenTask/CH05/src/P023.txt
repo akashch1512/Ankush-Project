@@ -1,0 +1,65 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE023
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE023 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE023 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE023 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1841
+[CRAllocMeta] APPLIES TO: CH05-PAGE023 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] Question figures must not reveal completed answers; their result figures come afterwards.
+[CRAllocContext] Do not crop any group.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE023-PANEL01
+[CRAllocMeta] SOURCE: Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE023-PANEL01 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE023-PANEL01 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE023-PANEL01 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1841
+[CRAllocMeta] APPLIES TO: CH05-PAGE023-PANEL01 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] Question figures must not reveal completed answers; their result figures come afterwards.
+[CRAllocContext] Do not crop any group.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[Caption] Question figures: count the houses in each row.
+[Production] NON-PRINTING • CH05-F014 • QUESTION • p.153 Practice 5B Question 6. Figures1–4: houses in two rows (1+1),(1+2),(2+2),(2+3). Exact totals2,3,4,5; no answer counts printed.
+[CRAllocMeta] END PANEL CH05-PAGE023-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE023-PANEL02
+[CRAllocMeta] SOURCE: Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE023-PANEL02 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE023-PANEL02 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE023-PANEL02 | Question 6. The house pictures show Figures 1–4. (a) Write the nth term for the number of houses. (b) Find the 100th term.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Working] Figure counts: 2, 3, 4, 5, ... .
+[Working] One more house than the figure number: nth term = n + 1.
+[Working] 100th term = 100 + 1 = 101 houses.
+[CRAllocMeta] END PANEL CH05-PAGE023-PANEL02

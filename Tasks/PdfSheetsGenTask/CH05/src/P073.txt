@@ -1,0 +1,57 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE073
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE073 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE073 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE073 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1843
+[CRAllocMeta] APPLIES TO: CH05-PAGE073 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Keep water flow constant in such diagrams, preserve every slope change and read time left-to-right.
+[CRAllocContext] Avoid decorative texture inside graph grids or false countable markings.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE073-PANEL01
+[CRAllocMeta] SOURCE: Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE073-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE073-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE073-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1843
+[CRAllocMeta] APPLIES TO: CH05-PAGE073-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Keep water flow constant in such diagrams, preserve every slope change and read time left-to-right.
+[CRAllocContext] Avoid decorative texture inside graph grids or false countable markings.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Check] Worked answer. At 1 cm per second, the first 10 cm take 10 seconds. After that, 2 cm are added each second. The next 10 cm take 10 ÷ 2 = 5 seconds. The tank is full at 10 + 5 = 15 seconds.
+| t (s) | 0 | 1 | 2 | 3 | 4 | 5 |
+| h (cm) | 0 | 1 | 2 | 3 | 4 | 5 |
+| (t, h) | (0, 0) | (1, 1) | (2, 2) | (3, 3) | (4, 4) | (5, 5) |
+[Production] NON-PRINTING • CH05-T051 • ANSWER • Section 5.5 Task 2 completed table, t = 0–5 seconds. Preserve every time, height and coordinate entry and the distinct question/answer states. The corrected task stops at t = 15 seconds.
+| t (s) | 6 | 7 | 8 | 9 | 10 |
+| h (cm) | 6 | 7 | 8 | 9 | 10 |
+| (t, h) | (6, 6) | (7, 7) | (8, 8) | (9, 9) | (10, 10) |
+[Production] NON-PRINTING • CH05-T052 • ANSWER • Section 5.5 Task 2 completed table, t = 6–10 seconds. Preserve every time, height and coordinate entry and the distinct question/answer states. The corrected task stops at t = 15 seconds.
+| t (s) | 11 | 12 | 13 | 14 | 15 |
+| h (cm) | 12 | 14 | 16 | 18 | 20 |
+| (t, h) | (11, 12) | (12, 14) | (13, 16) | (14, 18) | (15, 20) |
+[Production] NON-PRINTING • CH05-T053 • ANSWER • Section 5.5 Task 2 completed table, t = 11–15 seconds. Preserve every time, height and coordinate entry and the distinct question/answer states. The corrected task stops at t = 15 seconds.
+[Caption] Completed graph: the second straight segment is steeper because the level rises twice as fast.
+[Production] NON-PRINTING • CH05-F043 • ANSWER • pp.166–167 Section 5.5 Task 2. Axes t (horizontal), h (vertical); points [(0, 0), (10, 10), (15, 20)]; title Tank: 20 cm reached at 15 s; window x=(-1, 16), y=(-1, 22); ticks 1, 2. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+(c) The first graph is one straight line. This graph has two straight segments, with a steeper second segment. (d) The same amount of water enters each second. In the narrower upper section, it has less room to spread out, so the level rises faster. The graph ends at (15, 20): after 15 seconds, the tank is full.
+[CRAllocMeta] END PANEL CH05-PAGE073-PANEL01

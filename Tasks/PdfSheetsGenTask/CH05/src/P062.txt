@@ -1,0 +1,44 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE062
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE062 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE062 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE062 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE062 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE062-PANEL01
+[CRAllocMeta] SOURCE: Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE062-PANEL01 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE062-PANEL01 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE062-PANEL01 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE062-PANEL01 | Question 2. Make tables and graph (a) y = −5, (b) x = 3.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Working] (b) x stays 3: every point stands above or below that x-position.
+| y | −2 | 0 | 2 |
+| x | 3 | 3 | 3 |
+| (x, y) | (3, −2) | (3, 0) | (3, 2) |
+[Production] NON-PRINTING • CH05-T041 • ANSWER • Practice 5D 2(b). Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] Practice 5D 2(b).
+[Production] NON-PRINTING • CH05-F037 • ANSWER • p.165 Practice 5D 2b. Axes x (horizontal), y (vertical); points [(3, -2), (3, 0), (3, 2)]; title x = 3; window x=(-1, 5), y=(-3, 3); ticks 1, 1. Line continues through the visible window.
+[CRAllocMeta] END PANEL CH05-PAGE062-PANEL01

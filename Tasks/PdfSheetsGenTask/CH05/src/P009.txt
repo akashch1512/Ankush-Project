@@ -1,0 +1,49 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE009
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0153
+[CRAllocMeta] APPLIES TO: CH05-PAGE009 | An inequality does not need one exact answer
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE009 | An inequality does not need one exact answer
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE009 | An inequality does not need one exact answer
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1840
+[CRAllocMeta] APPLIES TO: CH05-PAGE009 | An inequality does not need one exact answer
+[CRAllocContext] 5.1 Number lines: Use a restrained indigo/brass ChandRush graphic accent outside the number line.
+[CRAllocContext] Never replace a mathematically straight number line with a scenic path.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE009-PANEL01
+[CRAllocMeta] SOURCE: An inequality does not need one exact answer
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0153
+[CRAllocMeta] APPLIES TO: CH05-PAGE009-PANEL01 | An inequality does not need one exact answer
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE009-PANEL01 | An inequality does not need one exact answer
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE009-PANEL01 | An inequality does not need one exact answer
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1840
+[CRAllocMeta] APPLIES TO: CH05-PAGE009-PANEL01 | An inequality does not need one exact answer
+[CRAllocContext] 5.1 Number lines: Use a restrained indigo/brass ChandRush graphic accent outside the number line.
+[CRAllocContext] Never replace a mathematically straight number line with a scenic path.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Topic] An inequality does not need one exact answer
+Suppose I say, “Choose a number smaller than 3.” You could choose 2, 0, −10 or even 2.99. There is no single answer. We write x < 3. The sign < means “is less than”.
+At 3, draw an EMPTY circle. It means 3 itself is not allowed. Then shade or draw an arrow to the LEFT for all numbers smaller than 3.
+For x > 5, the sign > means “is greater than”. Put an empty circle at 5 and draw an arrow to the RIGHT. Five itself is not included.
+[Caption] Open circles leave out the boundary number. The arrow tells us which side to include.
+[Production] NON-PRINTING • CH05-F002 • TEACHING • p.147. Two number lines: x < 3 with open circle at 3 and arrow left; x > 5 with open circle at 5 and arrow right. Unit spacing exact; signed labels readable.
+An inequality compares values using signs such as < or >. A range such as x < 3 or x > 5 is called an open interval because its boundary number is left out. The open circle reminds us of that.
+The arrow continues beyond the edge of our page. These ranges include decimals as well as integers. Is there a greatest number below 3? No: after 2.9, we can choose 2.99, then 2.999. We can keep getting closer without reaching 3. In the same way, there is no smallest number above 5: 5.1, 5.01 and 5.001 keep getting closer to 5.
+[CRAllocMeta] END PANEL CH05-PAGE009-PANEL01

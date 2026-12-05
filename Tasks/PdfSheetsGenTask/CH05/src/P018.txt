@@ -1,0 +1,91 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE018
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE018 | The nth term: jump straight to a position; Example 4 — A border of stars; Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE018 | The nth term: jump straight to a position; Example 4 — A border of stars; Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE018 | The nth term: jump straight to a position; Example 4 — A border of stars; Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1841
+[CRAllocMeta] APPLIES TO: CH05-PAGE018 | Example 4 — A border of stars
+[CRAllocContext] Question figures must not reveal completed answers; their result figures come afterwards.
+[CRAllocContext] Do not crop any group.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE018-PANEL01
+[CRAllocMeta] SOURCE: The nth term: jump straight to a position
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL01 | The nth term: jump straight to a position
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL01 | The nth term: jump straight to a position
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL01 | The nth term: jump straight to a position
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Topic] The nth term: jump straight to a position
+“Add 4” tells you how to get the next term. But what about Figure 100? We would rather not do ninety-nine additions. Instead, use the position number: 1 for the first term, 2 for the second, and so on. We call this position n. An nth-term rule lets us calculate the value at position n directly.
+[CRAllocMeta] END PANEL CH05-PAGE018-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE018-PANEL02
+[CRAllocMeta] SOURCE: Example 4 — A border of stars
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL02 | Example 4 — A border of stars
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL02 | Example 4 — A border of stars
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL02 | Example 4 — A border of stars
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1841
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL02 | Example 4 — A border of stars
+[CRAllocContext] Question figures must not reveal completed answers; their result figures come afterwards.
+[CRAllocContext] Do not crop any group.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 4 — A border of stars
+[Question] Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[Caption] Question figures — notice how the border grows.
+[Production] NON-PRINTING • CH05-F012 • QUESTION • p.151 Example 4. Star borders with 2,3,4,5 stars along each side including shared corners; total counts 4,8,12,16. Preserve shared corners once. No answers printed.
+[CRAllocMeta] END PANEL CH05-PAGE018-PANEL02
+[CRAllocTitle] PANEL CH05-PAGE018-PANEL03
+[CRAllocMeta] SOURCE: Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL03 | Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL03 | Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE018-PANEL03 | Question. (a) Count the stars in Figures 1–4. (b) Give the term-to-term rule. (c) Write an expression for the nth term.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Working] Figure 1 = 4; Figure 2 = 8; Figure 3 = 12; Figure 4 = 16.
+[Working] Rule: add 4.
+[Working] Position 1 gives 4 × 1; position 2 gives 4 × 2; position 3 gives 4 × 3.
+| Position n | 1 | 2 | 3 | 4 | n |
+| Number of stars | 4 = 4 × 1 | 8 = 4 × 2 | 12 = 4 × 3 | 16 = 4 × 4 | 4n |
+[Production] NON-PRINTING • CH05-T001 • ANSWER • Example 4 position-to-term table. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] So at position n, the number of stars is 4 × n = 4n.
+Check n = 4: 4 × 4 = 16, matching Figure 4. If the border keeps growing in the same way, 4n predicts the later counts too. Checking the first few figures supports the rule; we must still keep the same growing pattern.
+[CRAllocMeta] END PANEL CH05-PAGE018-PANEL03

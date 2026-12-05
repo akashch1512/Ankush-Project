@@ -1,0 +1,47 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE107
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE107 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE107 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE107 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE107 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE107-PANEL01
+[CRAllocMeta] SOURCE: Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE107-PANEL01 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE107-PANEL01 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE107-PANEL01 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE107-PANEL01 | Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Dra…
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 10. A canoe costs $4 per hour to rent. (a) Write the cost C in terms of the number of hours t. (b) Construct a table of values for t from 0 to 4. (c) Draw the graph.
+[Production] NON-PRINTING • APPROVED WORDING CORRECTION • Revision 10(b). Use t = 0, 1, 2, 3, 4 hours, as agreed after the author’s annotations and clarification. The printed question uses C, while the answer key uses t. Keep C = 4t, the table and the matching time–cost graph. See editorial note 9 for the source record.
+[Working] (a) C = 4t.
+[Working] (b) Multiply each t-value by 4.
+| t | 0 | 1 | 2 | 3 | 4 |
+| C | 0 | 4 | 8 | 12 | 16 |
+| (t, C) | (0, 0) | (1, 4) | (2, 8) | (3, 12) | (4, 16) |
+[Production] NON-PRINTING • CH05-T074 • ANSWER • Revision 10; key-supported t range. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] Revision 10: C = 4t.
+[Production] NON-PRINTING • CH05-F082 • ANSWER • p.174 Revision 10; key-supported time-range interpretation. Axes t (horizontal), C (vertical); points [(0, 0), (1, 4), (2, 8), (3, 12), (4, 16)]; title Canoe hire: C = 4t; window x=(0, 5), y=(0, 20); ticks 1, 4. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE107-PANEL01

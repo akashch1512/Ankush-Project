@@ -1,0 +1,44 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE044
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE044 | Teaching insertion T5.4
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE044 | Teaching insertion T5.4
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH05-PAGE044
+[CRBeat] Teaching insertion T5.4
+[CRProduction] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night. Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light. Facing the desk from the public-stair landing, the three interior deadline windows are above it in fixed left-to-right order 83, 41, 67. The glazed balcony doorway is to the desk’s right. One connected brass sky-width recorder occupies the wall recess beside that doorway: its indoor service face carries the primary output rack and adjacent water-clock calibration face beside the desk, while its measuring head, broad fixed foot and duplicate-card rack occupy the sheltered balcony side within the rail. The head points skyward through a protected opening; do not draw a second recorder. A separate rear staff-stair door is beyond the balcony doorway, reached along the clear room edge; it is not the public stair. The cable box and blue emergency lever occupy the desk’s left end. Close-ups retain the desk edge, doorway jamb or brass recorder housing. Current props: Lamp remains upright far-right. Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate. The safe-width sheet lies to the left. The observation table, 28 − 2n and all five substitutions are now visible. The time–width graph and 140-minute result have not yet been drawn. Navya’s pencil lies flat beside the table.
+[CRAllocMeta] END NON-PRINTING PAGE-LEVEL SOURCE CONTENT
+[CRAllocTitle] PANEL CH05-PAGE044-PANEL01
+[CRAllocMeta] SOURCE: Teaching insertion T5.4
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE044-PANEL01 | Teaching insertion T5.4
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE044-PANEL01 | Teaching insertion T5.4
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE044-PANEL01 | Teaching insertion T5.4
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRLabel] DO NOT PRINT — PRINT FRIENDLY NARRATOR BRIDGE — added connection, separate from unchanged teaching
+[CRCopy] The rule gives widths. A graph will help us compare them with the safe limit. First, let’s practise turning tables and rules into graphs.
+[CRLabel] DO NOT PRINT — PRINT TEACHING — source content begins; embedded NON-PRINTING notes remain production-only
+[Sec] 5.4  Graphs of Linear Functions
+[Topic] A function rule can become a picture
+We can turn a function table into a picture. Draw two number lines crossing at zero. The horizontal one is the x-axis; the vertical one is the y-axis. Their meeting point, (0, 0), is called the origin. A pair such as (1, 3) gives two directions: move 1 right from the origin, then 3 up. Put a dot there. The order matters: x first, then y.
+For y = x + 2, putting x = 1 gives y = 1 + 2 = 3, so the point is (1, 3). Putting x = 3 gives y = 3 + 2 = 5, so the point is (3, 5). Negative coordinates work too: x = −3 gives y = −3 + 2 = −1. For (−3, −1), move 3 left, then 1 down. At x = 0, y = 2: the point (0, 2) sits on the y-axis.
+| x | −3 | −2 | −1 | 0 | 1 | 2 | 3 |
+| y = x + 2 | −1 | 0 | 1 | 2 | 3 | 4 | 5 |
+| (x, y) | (−3, −1) | (−2, 0) | (−1, 1) | (0, 2) | (1, 3) | (2, 4) | (3, 5) |
+| Point | A | B | C | D | E | F | G |
+[Production] NON-PRINTING • CH05-T025 • ANSWER • Section 5.4 introduction: points A–G. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[CRAllocMeta] END PANEL CH05-PAGE044-PANEL01

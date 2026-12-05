@@ -1,0 +1,43 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE091
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE091 | Graphs of linear functions
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE091 | Graphs of linear functions
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE091 | Graphs of linear functions
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE091 | Graphs of linear functions
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE091-PANEL01
+[CRAllocMeta] SOURCE: Graphs of linear functions
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE091-PANEL01 | Graphs of linear functions
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE091-PANEL01 | Graphs of linear functions
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE091-PANEL01 | Graphs of linear functions
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE091-PANEL01 | Graphs of linear functions
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+| x | 0 | 1 | 2 | 3 |
+| y | 1 | 2 | 3 | 4 |
+| (x, y) | (0, 1) | (1, 2) | (2, 3) | (3, 4) |
+[Production] NON-PRINTING • CH05-T056 • ANSWER • Key Ideas y = x + 1. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] The line y = x + 1 passes through (0, 1).
+[Production] NON-PRINTING • CH05-F067 • ANSWER • p.170 Key Ideas. Axes x (horizontal), y (vertical); points [(0, 1), (1, 2), (2, 3), (3, 4)]; title y = x + 1; window x=(-0.5, 4), y=(-1, 7); ticks 1, 1. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE091-PANEL01

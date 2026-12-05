@@ -1,0 +1,41 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE022
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE022 | Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE022 | Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE022 | Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE022-PANEL01
+[CRAllocMeta] SOURCE: Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE022-PANEL01 | Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE022-PANEL01 | Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE022-PANEL01 | Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 5. For 100, 97, 94, 91, 88, 85, 82, ... give (a) the rule, (b) the next three terms, (c) which of 50, 43, 37, 21 occur.
+[Working] (a) Subtract 3.
+[Working] (b) 79, 76, 73.
+[Working] (c) Let’s check the candidates in the order given. Each move subtracts 3 from 100. To reach 50, we would need a total drop of 100 − 50 = 50. But 50 ÷ 3 is not a whole number: complete jumps of 3 cannot land on 50.
+[Working] 43: (100 − 43) ÷ 3 = 57 ÷ 3 = 19 jumps, so yes. It is term 20, because 100 was already term 1.
+37: (100 − 37) ÷ 3 = 63 ÷ 3 = 21 jumps, so yes. It is term 22.
+21: (100 − 21) ÷ 3 = 79 ÷ 3 is not a whole number, so no.
+[Working] The numbers that occur are 43 and 37. In nth-term form there are n − 1 jumps, giving 100 − 3(n − 1) = 103 − 3n. At n = 1 this gives 100, as it should.
+[CRAllocMeta] END PANEL CH05-PAGE022-PANEL01

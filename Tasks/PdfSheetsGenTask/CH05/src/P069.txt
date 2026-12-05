@@ -1,0 +1,56 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE069
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0008
+[CRAllocMeta] APPLIES TO: CH05-PAGE069 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] Do not place an off-frame person into a close-up merely because the scene lists them.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0021
+[CRAllocMeta] APPLIES TO: CH05-PAGE069 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] Ahana’s sketchbook stays packed in her backpack.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH05-PAGE069
+[CRScene] Scene CH05-08  The clock with a narrow neck
+[CRProduction] DO NOT PRINT — Cast and entry positions. The trio stands beside the recorder’s indoor water-clock face: Ahana nearest the desk edge, Navya just behind her, Vihaan to the left. Tara faces them from beside the recorder, staff right. Tez stays by Ahana on clear flooring.
+[CRProduction] DO NOT PRINT — Objects and entry state. The vessel is fixed beside the recorder. Its broad lower chamber reaches the neck at height 2 cm, measured from its base; the constant-width narrow neck has capacity to height 38 cm for the twenty-minute cycle. The inflow is steady. The connected reset mechanism is at rest. The fixed calibration card is beside it, not a sheet newly invented by the children. Lamp and drawing tools remain on the desk.
+[CRProduction] DO NOT PRINT — Planning and reveal limits. Before T5.5 show the vessel’s shape but keep its exact level and calibration numerals out of readable framing. After teaching, use the supplied calibration (0,0)→(2,2)→(20,38), including (4,6). These are minutes and centimetres, distinct from the teaching tank’s seconds.
+[CRAllocMeta] END NON-PRINTING PAGE-LEVEL SOURCE CONTENT
+[CRAllocTitle] PANEL CH05-PAGE069-PANEL01
+[CRAllocMeta] SOURCE: Visual beat CH05-08-01  A clock reset by each card
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0008
+[CRAllocMeta] APPLIES TO: CH05-PAGE069-PANEL01 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] Do not place an off-frame person into a close-up merely because the scene lists them.
+[CRAllocMeta] SOURCE: Scene CH05-08  The clock with a narrow neck | source block 0929
+[CRAllocMeta] APPLIES TO: CH05-PAGE069-PANEL01 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] The glazed balcony doorway is to the desk’s right.
+[CRAllocContext] The head points skyward through a protected opening; do not draw a second recorder.
+[CRAllocContext] The cable box and blue emergency lever occupy the desk’s left end.
+[CRAllocContext] Close-ups retain the desk edge, doorway jamb or brass recorder housing.
+[CRAllocMeta] SOURCE: Scene CH05-08  The clock with a narrow neck | source block 0930
+[CRAllocMeta] APPLIES TO: CH05-PAGE069-PANEL01 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] Tara faces them from beside the recorder, staff right.
+[CRAllocContext] Tez stays by Ahana on clear flooring.
+[CRAllocMeta] SOURCE: Scene CH05-08  The clock with a narrow neck | source block 0931
+[CRAllocMeta] APPLIES TO: CH05-PAGE069-PANEL01 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] The vessel is fixed beside the recorder.
+[CRAllocContext] The inflow is steady.
+[CRAllocContext] The connected reset mechanism is at rest.
+[CRAllocContext] The fixed calibration card is beside it, not a sheet newly invented by the children.
+[CRAllocContext] Lamp and drawing tools remain on the desk.
+[CRAllocMeta] SOURCE: Scene CH05-08  The clock with a narrow neck | source block 0932
+[CRAllocMeta] APPLIES TO: CH05-PAGE069-PANEL01 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] Before T5.5 show the vessel’s shape but keep its exact level and calibration numerals out of readable framing.
+[CRAllocContext] These are minutes and centimetres, distinct from the teaching tank’s seconds.
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0021
+[CRAllocMeta] APPLIES TO: CH05-PAGE069-PANEL01 | Visual beat CH05-08-01  A clock reset by each card
+[CRAllocContext] Ahana’s sketchbook stays packed in her backpack.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRBeat] Visual beat CH05-08-01  A clock reset by each card
+[CRProduction] DO NOT PRINT — Frozen moment. Medium view of the water-clock housing and broad-base/narrow-neck silhouette. Ahana studies it, hands empty. Crop or angle the scale and calibration card so neither the 6 cm level nor 4 minutes can be read yet. Do not depict draining and filling simultaneously; the caption describes its repeating operation.
+[CRLabel] DO NOT PRINT — PRINT CAPTION
+[CRCopy] A little water clock stands beside the recorder. It empties and starts filling again whenever a new width card is printed. The rising water shows the time since that card.
+[CRLabel] DO NOT PRINT — PRINT SPEECH
+[CRCopy] How do we read this clock? The container is not the same width all the way up.
+[CRAllocMeta] END PANEL CH05-PAGE069-PANEL01

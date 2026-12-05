@@ -1,0 +1,64 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE095
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE095 | Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.; Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE095 | Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.; Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE095 | Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.; Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE095-PANEL01
+[CRAllocMeta] SOURCE: Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE095-PANEL01 | Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE095-PANEL01 | Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE095-PANEL01 | Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 3. For 16, 19, 22, 25, 28, 31, ... give (a) the term-to-term rule, (b) the next three terms, (c) which of 55, 62, 72 and 88 occur.
+[Working] (a) 19 − 16 = 3: add 3 each time.
+[Working] (b) 31 + 3 = 34; 34 + 3 = 37; 37 + 3 = 40.
+[Working] (c) Use complete jumps of 3 from the first term, 16.
+[Working] 55: (55 − 16) ÷ 3 = 39 ÷ 3 = 13 jumps — yes.
+62: (62 − 16) ÷ 3 = 46 ÷ 3 is not whole — no.
+72: (72 − 16) ÷ 3 = 56 ÷ 3 is not whole — no.
+88: (88 − 16) ÷ 3 = 72 ÷ 3 = 24 jumps — yes.
+[Working] Therefore 55 and 88 appear.
+[CRAllocMeta] END PANEL CH05-PAGE095-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE095-PANEL02
+[CRAllocMeta] SOURCE: Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE095-PANEL02 | Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE095-PANEL02 | Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE095-PANEL02 | Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 4. For 6, 1, −4, −9, −14, −19, … (a) state the term-to-term rule, (b) find the next three terms, and (c) explain whether −90 appears in the sequence.
+[Working] (a) Rule: 1 − 6 = −5, so subtract 5 each time.
+[Working] (b) Next terms: −19 − 5 = −24; −24 − 5 = −29; −29 − 5 = −34.
+[Working] (c) To reach −90 from 6, the total drop would be 6 − (−90) = 96. But 96 ÷ 5 = 19.2, not a whole number of jumps. So −90 does not occur.
+[CRAllocMeta] END PANEL CH05-PAGE095-PANEL02

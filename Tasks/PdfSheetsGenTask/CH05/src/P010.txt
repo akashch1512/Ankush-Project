@@ -1,0 +1,131 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE010
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0153
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Example 1 — Two open intervals; Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?; Companion inset T5.1-Q1
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Example 1 — Two open intervals; Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?; Companion inset T5.1-Q1
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Example 1 — Two open intervals; Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1840
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Example 1 — Two open intervals; Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[CRAllocContext] 5.1 Number lines: Use a restrained indigo/brass ChandRush graphic accent outside the number line.
+[CRAllocContext] Never replace a mathematically straight number line with a scenic path.
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0154
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Companion inset T5.1-Q1
+[CRAllocContext] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] Current props: Lamp upright at far-right desk corner.
+[CRAllocContext] Navya’s paper already carries the unfinished horizontal number line and its tick labelled 4; her pencil is in her right hand and her left hand steadies the paper in the preceding story beat.
+[CRAllocContext] Navya’s story paper must not yet show an open circle, direction arrow or completed safe-width answer; the lesson’s own mathematical figures retain their supplied content.
+[CRAllocContext] All three clocks still show their false readings.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Companion inset T5.1-Q1
+[CRAllocContext] Added companion remarks are independent teaching insets, not extra in-world tasks or messages.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0011
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Companion inset T5.1-Q1
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0025
+[CRAllocMeta] APPLIES TO: CH05-PAGE010 | Companion inset T5.1-Q1
+[CRAllocContext] Keep Tez’s approved stripe geometry with its weakened blue/grey story state.
+[CRAllocContext] Tez can draw paper from a gap with one forepaw; it never becomes a human hand.
+[CRAllocContext] Tez’s Chapter 07 confinement has not happened.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE010-PANEL01
+[CRAllocMeta] SOURCE: Example 1 — Two open intervals
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0153
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL01 | Example 1 — Two open intervals
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL01 | Example 1 — Two open intervals
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL01 | Example 1 — Two open intervals
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1840
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL01 | Example 1 — Two open intervals
+[CRAllocContext] 5.1 Number lines: Use a restrained indigo/brass ChandRush graphic accent outside the number line.
+[CRAllocContext] Never replace a mathematically straight number line with a scenic path.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 1 — Two open intervals
+[Question] Question. Sketch (a) x > −5 and (b) x < 2 on separate number lines. Then list the whole numbers that satisfy both inequalities.
+[Production] NON-PRINTING • SOURCE CORRECTION RECORDED • p.148 Example 1 asks for whole numbers, although its printed solution includes negative integers. Keep the question as written. The whole-number answer is 0 and 1; the negative integer overlap is explained briefly. See editorial note 1.
+For x > −5, start just beyond −5 and move right. For x < 2, start just before 2 and move left. Where do these ranges overlap? Between −5 and 2, without the two ends.
+[Caption] Completed solution. The two separate number lines from Example 1.
+[Production] NON-PRINTING • CH05-F003 • ANSWER • p.148 Example 1. Two separate completed lines: x > −5 open at −5 arrow right, x < 2 open at 2 arrow left. Never close endpoints.
+[Working] −5 < x < 2
+[Working] We need the whole numbers between −5 and 2. Whole numbers are 0, 1, 2, 3, …, so our answer is 0 and 1. The negative numbers −4, −3, −2 and −1 also fit the inequalities, but they are integers, not whole numbers.
+[CRAllocMeta] END PANEL CH05-PAGE010-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE010-PANEL02
+[CRAllocMeta] SOURCE: Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0153
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL02 | Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL02 | Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL02 | Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1840
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL02 | Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[CRAllocContext] 5.1 Number lines: Use a restrained indigo/brass ChandRush graphic accent outside the number line.
+[CRAllocContext] Never replace a mathematically straight number line with a scenic path.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Try] Try it. Sketch (a) x > 2 and (b) x < 7. Which whole numbers satisfy both?
+[AnswerLabel] Worked answer — completed number-line sketches
+[Caption] Solution diagrams: the common region is between 2 and 7, with both endpoints excluded.
+[Production] NON-PRINTING • CH05-F004 • ANSWER • p.148 Example 1 Try. Completed lines x > 2 open at 2 arrow right and x < 7 open at 7 arrow left. These are solutions, not given task figures.
+[Check] Worked answer. 3, 4, 5, 6. Neither 2 nor 7 belongs because both circles are open.
+[CRAllocMeta] END PANEL CH05-PAGE010-PANEL02
+[CRAllocTitle] PANEL CH05-PAGE010-PANEL03
+[CRAllocMeta] SOURCE: Companion inset T5.1-Q1
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0153
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL03 | Companion inset T5.1-Q1
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL03 | Companion inset T5.1-Q1
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching insertion T5.1 | source block 0154
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL03 | Companion inset T5.1-Q1
+[CRAllocContext] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] Current props: Lamp upright at far-right desk corner.
+[CRAllocContext] Navya’s paper already carries the unfinished horizontal number line and its tick labelled 4; her pencil is in her right hand and her left hand steadies the paper in the preceding story beat.
+[CRAllocContext] Navya’s story paper must not yet show an open circle, direction arrow or completed safe-width answer; the lesson’s own mathematical figures retain their supplied content.
+[CRAllocContext] All three clocks still show their false readings.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL03 | Companion inset T5.1-Q1
+[CRAllocContext] Added companion remarks are independent teaching insets, not extra in-world tasks or messages.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0011
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL03 | Companion inset T5.1-Q1
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0025
+[CRAllocMeta] APPLIES TO: CH05-PAGE010-PANEL03 | Companion inset T5.1-Q1
+[CRAllocContext] Keep Tez’s approved stripe geometry with its weakened blue/grey story state.
+[CRAllocContext] Tez can draw paper from a gap with one forepaw; it never becomes a human hand.
+[CRAllocContext] Tez’s Chapter 07 confinement has not happened.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRBeat] Companion inset T5.1-Q1
+[CRProduction] DO NOT PRINT — Independent teaching aside. Tez sits beside the desk leg, ears relaxed a little, paws on the floor. The lamp is above him on the desk; show no clock numerals or completed story number line. Scenery may extend into usable surrounding space while leaving all lesson text, graph axes and reading paths clear. No plot time advances, no source question is answered and no prop is moved by this inset.
+[CRProduction] DO NOT PRINT — Speaker: Tez. Tail targets Tez’s mouth. Do not print the speaker name.
+[CRLabel] DO NOT PRINT — PRINT COMPANION SPEECH
+[CRCopy] That little circle has a very firm “no”.
+[CRAllocMeta] END PANEL CH05-PAGE010-PANEL03

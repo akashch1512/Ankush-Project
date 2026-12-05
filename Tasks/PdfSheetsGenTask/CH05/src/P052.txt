@@ -1,0 +1,100 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE052
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE052 | Question Knowledge-Building Task 2. For x = 5, make a table with y = 0, 1, 2, 3, 4, 5, draw it, describe it and predict x = 2, x = −3 and x = 8.; Companion inset T5.4-Q1
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE052 | Question Knowledge-Building Task 2. For x = 5, make a table with y = 0, 1, 2, 3, 4, 5, draw it, describe it and predict x = 2, x = −3 and x = 8.; Companion inset T5.4-Q1
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE052 | Question Knowledge-Building Task 2. For x = 5, make a table with y = 0, 1, 2, 3, 4, 5, draw it, describe it and predict x = 2, x = −3 and x = 8.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0670
+[CRAllocMeta] APPLIES TO: CH05-PAGE052 | Companion inset T5.4-Q1
+[CRAllocContext] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] The glazed balcony doorway is to the desk’s right.
+[CRAllocContext] Current props: Lamp remains upright far-right.
+[CRAllocContext] Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate.
+[CRAllocContext] The safe-width sheet lies to the left.
+[CRAllocContext] The observation table, 28 − 2n and all five substitutions are now visible.
+[CRAllocContext] The time–width graph and 140-minute result have not yet been drawn.
+[CRAllocContext] Navya’s pencil lies flat beside the table.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE052 | Companion inset T5.4-Q1
+[CRAllocContext] Added companion remarks are independent teaching insets, not extra in-world tasks or messages.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0011
+[CRAllocMeta] APPLIES TO: CH05-PAGE052 | Companion inset T5.4-Q1
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0021
+[CRAllocMeta] APPLIES TO: CH05-PAGE052 | Companion inset T5.4-Q1
+[CRAllocContext] Ahana’s sketchbook stays packed in her backpack.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE052-PANEL01
+[CRAllocMeta] SOURCE: Question Knowledge-Building Task 2. For x = 5, make a table with y = 0, 1, 2, 3, 4, 5, draw it, describe it and predict x = 2, x = −3 and x = 8.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL01 | Question Knowledge-Building Task 2. For x = 5, make a table with y = 0, 1, 2, 3, 4, 5, draw it, describe it and predict x = 2, x = −3 and x = 8.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL01 | Question Knowledge-Building Task 2. For x = 5, make a table with y = 0, 1, 2, 3, 4, 5, draw it, describe it and predict x = 2, x = −3 and x = 8.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL01 | Question Knowledge-Building Task 2. For x = 5, make a table with y = 0, 1, 2, 3, 4, 5, draw it, describe it and predict x = 2, x = −3 and x = 8.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+Here are two more tables to make the fixed value visible. In y = 2, all the points have height 2. In x = 2, all the points are above or below the x-position 2.
+| x | 0 | 1 | 2 | 3 | 4 |
+| y | 2 | 2 | 2 | 2 | 2 |
+| (x, y) | (0, 2) | (1, 2) | (2, 2) | (3, 2) | (4, 2) |
+[Production] NON-PRINTING • CH05-T032 • ANSWER • Horizontal-line illustration y = 2, p.161. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+| y | 0 | 1 | 2 | 3 | 4 |
+| x | 2 | 2 | 2 | 2 | 2 |
+| (x, y) | (2, 0) | (2, 1) | (2, 2) | (2, 3) | (2, 4) |
+[Production] NON-PRINTING • CH05-T033 • ANSWER • Vertical-line illustration x = 2, p.161. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+The horizontal line y = 2 is parallel to the x-axis: they run in the same direction and do not meet. The vertical line x = 2 is parallel to the y-axis.
+[CRAllocMeta] END PANEL CH05-PAGE052-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE052-PANEL02
+[CRAllocMeta] SOURCE: Companion inset T5.4-Q1
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL02 | Companion inset T5.4-Q1
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL02 | Companion inset T5.4-Q1
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0670
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL02 | Companion inset T5.4-Q1
+[CRAllocContext] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] The glazed balcony doorway is to the desk’s right.
+[CRAllocContext] Current props: Lamp remains upright far-right.
+[CRAllocContext] Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate.
+[CRAllocContext] The safe-width sheet lies to the left.
+[CRAllocContext] The observation table, 28 − 2n and all five substitutions are now visible.
+[CRAllocContext] The time–width graph and 140-minute result have not yet been drawn.
+[CRAllocContext] Navya’s pencil lies flat beside the table.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL02 | Companion inset T5.4-Q1
+[CRAllocContext] Added companion remarks are independent teaching insets, not extra in-world tasks or messages.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0011
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL02 | Companion inset T5.4-Q1
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0021
+[CRAllocMeta] APPLIES TO: CH05-PAGE052-PANEL02 | Companion inset T5.4-Q1
+[CRAllocContext] Ahana’s sketchbook stays packed in her backpack.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRBeat] Companion inset T5.4-Q1
+[CRProduction] DO NOT PRINT — Independent teaching aside. Ahana stands beside the desk with empty hands resting lightly on the edge. A narrow balcony-jamb background may extend around her; no story graph is visible. Scenery may extend into usable surrounding space while leaving all lesson text, graph axes and reading paths clear. No plot time advances, no source question is answered and no prop is moved by this inset.
+[CRProduction] DO NOT PRINT — Speaker: Ahana. Tail targets Ahana’s mouth. Do not print the speaker name.
+[CRLabel] DO NOT PRINT — PRINT COMPANION SPEECH
+[CRCopy] The labels tell me which way to read the picture.
+[CRAllocMeta] END PANEL CH05-PAGE052-PANEL02

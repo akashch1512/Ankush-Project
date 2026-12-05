@@ -1,0 +1,44 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE104
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE104 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE104 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE104 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE104 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE104-PANEL01
+[CRAllocMeta] SOURCE: Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE104-PANEL01 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE104-PANEL01 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE104-PANEL01 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE104-PANEL01 | Question 9. Construct a table of values and draw each graph. (a) y = x for x from 0 to 4; (b) y = x − 2 for x from 0 to 4; (c) x = −3 for y from 0 to 4; (d) y = 1…
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Working] (b) Subtract 2 from each input.
+| x | 0 | 1 | 2 | 3 | 4 |
+| y | −2 | −1 | 0 | 1 | 2 |
+| (x, y) | (0, −2) | (1, −1) | (2, 0) | (3, 1) | (4, 2) |
+[Production] NON-PRINTING • CH05-T071 • ANSWER • Revision 9(b). Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] Revision 9(b).
+[Production] NON-PRINTING • CH05-F079 • ANSWER • p.174 Revision 9(b). Axes x (horizontal), y (vertical); points [(0, -2), (1, -1), (2, 0), (3, 1), (4, 2)]; title y = x − 2; window x=(0, 5), y=(-3, 3); ticks 1, 1. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE104-PANEL01

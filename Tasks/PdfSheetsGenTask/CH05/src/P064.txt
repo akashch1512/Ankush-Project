@@ -1,0 +1,46 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE064
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE064 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE064 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE064 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE064 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE064-PANEL01
+[CRAllocMeta] SOURCE: Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE064-PANEL01 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE064-PANEL01 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE064-PANEL01 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE064-PANEL01 | Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 4. Taxi Company T charges y = 3 + x dollars for x kilometres. Graph x = 0 to 4. What is the cost for James to travel 5 km?
+[Check] Worked answer. Add the fixed $3 charge to the distance x.
+| x | 0 | 1 | 2 | 3 | 4 |
+| y | 3 | 4 | 5 | 6 | 7 |
+| (x, y) | (0, 3) | (1, 4) | (2, 5) | (3, 6) | (4, 7) |
+[Production] NON-PRINTING • CH05-T043 • ANSWER • Practice 5D 4; x in km, y in dollars. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] Practice 5D 4 — graph the requested part from x = 0 to 4; extend the same rule to answer 5 km.
+[Production] NON-PRINTING • CH05-F039 • ANSWER • p.165 Practice 5D 4. Axes x (horizontal), y (vertical); points [(0, 3), (1, 4), (2, 5), (3, 6), (4, 7)]; title Taxi: y = 3 + x; window x=(-0.5, 5), y=(-1, 9); ticks 1, 1. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[Check] Worked answer. At 5 km, y = 3 + 5 = $8. The 3 is a fixed initial charge, even at x = 0.
+[CRAllocMeta] END PANEL CH05-PAGE064-PANEL01

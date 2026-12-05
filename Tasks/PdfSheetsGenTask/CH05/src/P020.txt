@@ -1,0 +1,61 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE020
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE020 | Practice 5B — Sequences; Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE020 | Practice 5B — Sequences; Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE020 | Practice 5B — Sequences; Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE020-PANEL01
+[CRAllocMeta] SOURCE: Practice 5B — Sequences
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE020-PANEL01 | Practice 5B — Sequences
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE020-PANEL01 | Practice 5B — Sequences
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE020-PANEL01 | Practice 5B — Sequences
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Sec] Practice 5B — Sequences
+[Question] Question 1. For each sequence, write the next three terms AND the term-to-term rule: (a) 17, 19, 21, 23, ... (b) 12, 10, 8, 6, ... (c) 14, 21, 28, 35, ... (d) 10, 20, 30, 40, ...
+[Working] (a) Add 2: 23 + 2 = 25; 25 + 2 = 27; 27 + 2 = 29.
+[Working] (b) Subtract 2: 6 − 2 = 4; 4 − 2 = 2; 2 − 2 = 0.
+[Working] (c) Add 7: 35 + 7 = 42; 42 + 7 = 49; 49 + 7 = 56.
+[Working] (d) Add 10: 40 + 10 = 50; 50 + 10 = 60; 60 + 10 = 70.
+[CRAllocMeta] END PANEL CH05-PAGE020-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE020-PANEL02
+[CRAllocMeta] SOURCE: Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.2 | source block 0270
+[CRAllocMeta] APPLIES TO: CH05-PAGE020-PANEL02 | Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE020-PANEL02 | Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE020-PANEL02 | Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 2. Write the next five terms given (a) first term 40, add 6; (b) first term 110, subtract 10; (c) first term 20, subtract 2.
+[Working] (a) Add 6: 40 → 46 → 52 → 58 → 64 → 70. The next five terms are 46, 52, 58, 64 and 70.
+[Working] (b) Subtract 10: 110 → 100 → 90 → 80 → 70 → 60. The next five terms are 100, 90, 80, 70 and 60.
+[Working] (c) Subtract 2: 20 → 18 → 16 → 14 → 12 → 10. The next five terms are 18, 16, 14, 12 and 10.
+[CRAllocMeta] END PANEL CH05-PAGE020-PANEL02

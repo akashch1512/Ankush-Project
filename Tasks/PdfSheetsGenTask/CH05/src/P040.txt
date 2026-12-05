@@ -1,0 +1,50 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE040
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE040 | Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16,…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE040 | Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16,…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE040 | Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16,…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE040-PANEL01
+[CRAllocMeta] SOURCE: Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16,…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE040-PANEL01 | Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16,…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE040-PANEL01 | Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16,…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE040-PANEL01 | Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16,…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Question 3. Find the missing numbers or machine rule. (a) × 3, inputs 2, 3, 4, 5, 6; (b) − 5, inputs 1, 2, 3, 4, 5; (c) inputs −1 to −5, outputs −4, −8, −12, −16, −20; (d) inputs 1 to 5, outputs 9, 10, 11, 12, 13.
+[Working] (a) × 3.
+| Input x | 2 | 3 | 4 | 5 | 6 |
+| Output y | 6 | 9 | ___ | ___ | ___ |
+[Production] NON-PRINTING • CH05-T020 • QUESTION • Practice 5C 3(a) question. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (b) subtract 5.
+| Input x | 1 | 2 | 3 | 4 | 5 |
+| Output y | −4 | −3 | ___ | ___ | ___ |
+[Production] NON-PRINTING • CH05-T021 • QUESTION • Practice 5C 3(b) question. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (c) find the rule.
+| Input x | −1 | −2 | −3 | −4 | −5 |
+| Output y | −4 | −8 | −12 | −16 | −20 |
+[Production] NON-PRINTING • CH05-T022 • QUESTION • Practice 5C 3(c) question. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (d) find the rule.
+| Input x | 1 | 2 | 3 | 4 | 5 |
+| Output y | 9 | 10 | 11 | 12 | 13 |
+[Production] NON-PRINTING • CH05-T023 • QUESTION • Practice 5C 3(d) question. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[CRAllocMeta] END PANEL CH05-PAGE040-PANEL01

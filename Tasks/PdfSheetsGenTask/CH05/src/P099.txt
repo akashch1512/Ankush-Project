@@ -1,0 +1,50 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE099
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE099 | Question 7. Fill all four function machines: (a) subtract 5 for inputs 3, 5, 7, 9, n; (b) add 10 for 1, 2, 3, 4, n; (c) add 7 to reach outputs 19, 21, 23, 25, 27;…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE099 | Question 7. Fill all four function machines: (a) subtract 5 for inputs 3, 5, 7, 9, n; (b) add 10 for 1, 2, 3, 4, n; (c) add 7 to reach outputs 19, 21, 23, 25, 27;…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE099 | Question 7. Fill all four function machines: (a) subtract 5 for inputs 3, 5, 7, 9, n; (b) add 10 for 1, 2, 3, 4, n; (c) add 7 to reach outputs 19, 21, 23, 25, 27;…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE099-PANEL01
+[CRAllocMeta] SOURCE: Question 7. Fill all four function machines: (a) subtract 5 for inputs 3, 5, 7, 9, n; (b) add 10 for 1, 2, 3, 4, n; (c) add 7 to reach outputs 19, 21, 23, 25, 27;…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion R05 | source block 1157
+[CRAllocMeta] APPLIES TO: CH05-PAGE099-PANEL01 | Question 7. Fill all four function machines: (a) subtract 5 for inputs 3, 5, 7, 9, n; (b) add 10 for 1, 2, 3, 4, n; (c) add 7 to reach outputs 19, 21, 23, 25, 27;…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE099-PANEL01 | Question 7. Fill all four function machines: (a) subtract 5 for inputs 3, 5, 7, 9, n; (b) add 10 for 1, 2, 3, 4, n; (c) add 7 to reach outputs 19, 21, 23, 25, 27;…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE099-PANEL01 | Question 7. Fill all four function machines: (a) subtract 5 for inputs 3, 5, 7, 9, n; (b) add 10 for 1, 2, 3, 4, n; (c) add 7 to reach outputs 19, 21, 23, 25, 27;…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[AnswerLabel] Worked answers
+[Working] (a) Apply “subtract 5” to every input, including n.
+| Input | 3 | 5 | 7 | 9 | n |
+| Output | −2 | 0 | 2 | 4 | n − 5 |
+[Production] NON-PRINTING • CH05-T062 • ANSWER • Revision 7(a) complete. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (b) Apply “add 10” to every input, including n.
+| Input | 1 | 2 | 3 | 4 | n |
+| Output | 11 | 12 | 13 | 14 | n + 10 |
+[Production] NON-PRINTING • CH05-T063 • ANSWER • Revision 7(b) complete. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (c) Subtract 7 from each output: 19 − 7 = 12, then 14, 16, 18 and 20.
+| Input | 12 | 14 | 16 | 18 | 20 |
+| Output | 19 | 21 | 23 | 25 | 27 |
+[Production] NON-PRINTING • CH05-T064 • ANSWER • Revision 7(c) complete. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (d) 7 − 1 = 6, 8 − 2 = 6 and 9 − 3 = 6. The missing rule is add 6.
+| Input | 1 | 2 | 3 | 4 | 5 |
+| Output | 7 | 8 | 9 | 10 | 11 |
+[Production] NON-PRINTING • CH05-T065 • ANSWER • Revision 7(d) complete. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[CRAllocMeta] END PANEL CH05-PAGE099-PANEL01

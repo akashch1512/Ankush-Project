@@ -1,1 +1,11 @@
-# manuscript maths pre-scan: 0 statements hold. FAIL = evaluates false: a manuscript error, a deliberate mistake shown to students, or a scan artefact (words cut the statement). Read each in src/Pxxx.txt. SKIP = not evaluable
+# manuscript maths pre-scan: 86 statements hold. FAIL = evaluates false: a manuscript error, a deliberate mistake shown to students, or a scan artefact (words cut the statement). Read each in src/Pxxx.txt. SKIP = not evaluable
+P012	FAIL	7 < 5
+P018	FAIL	1 = 4
+P018	FAIL	2 = 8
+P018	FAIL	3 = 12
+P018	FAIL	4 = 16
+P022	SKIP	1) = 103 − 3
+P041	FAIL	2 × 4 = −8
+P097	FAIL	6 = 30
+P097	FAIL	7 = 35
+P097	FAIL	8 = 40

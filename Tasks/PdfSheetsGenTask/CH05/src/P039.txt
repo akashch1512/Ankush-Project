@@ -1,0 +1,50 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE039
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE039 | Question 2. Work BACKWARDS to find each input: (a) subtract 3 to give outputs 13, 15, 17, 19; (b) subtract 6 to give 1, 2, 3, 4; (c) add 4 to give 12, 14, 16, 18;…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE039 | Question 2. Work BACKWARDS to find each input: (a) subtract 3 to give outputs 13, 15, 17, 19; (b) subtract 6 to give 1, 2, 3, 4; (c) add 4 to give 12, 14, 16, 18;…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE039 | Question 2. Work BACKWARDS to find each input: (a) subtract 3 to give outputs 13, 15, 17, 19; (b) subtract 6 to give 1, 2, 3, 4; (c) add 4 to give 12, 14, 16, 18;…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE039-PANEL01
+[CRAllocMeta] SOURCE: Question 2. Work BACKWARDS to find each input: (a) subtract 3 to give outputs 13, 15, 17, 19; (b) subtract 6 to give 1, 2, 3, 4; (c) add 4 to give 12, 14, 16, 18;…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE039-PANEL01 | Question 2. Work BACKWARDS to find each input: (a) subtract 3 to give outputs 13, 15, 17, 19; (b) subtract 6 to give 1, 2, 3, 4; (c) add 4 to give 12, 14, 16, 18;…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE039-PANEL01 | Question 2. Work BACKWARDS to find each input: (a) subtract 3 to give outputs 13, 15, 17, 19; (b) subtract 6 to give 1, 2, 3, 4; (c) add 4 to give 12, 14, 16, 18;…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE039-PANEL01 | Question 2. Work BACKWARDS to find each input: (a) subtract 3 to give outputs 13, 15, 17, 19; (b) subtract 6 to give 1, 2, 3, 4; (c) add 4 to give 12, 14, 16, 18;…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[AnswerLabel] Worked answers. Undo the operation: subtraction is undone by addition, and addition by subtraction.
+[Working] (a) Undo with + 3: 13 + 3 = 16; 15 + 3 = 18; 17 + 3 = 20; 19 + 3 = 22.
+| Input x | 16 | 18 | 20 | 22 |
+| Output y | 13 | 15 | 17 | 19 |
+[Production] NON-PRINTING • CH05-T016 • ANSWER • Practice 5C 2(a) answer. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (b) Undo with + 6: 1 + 6 = 7; 2 + 6 = 8; 3 + 6 = 9; 4 + 6 = 10.
+| Input x | 7 | 8 | 9 | 10 |
+| Output y | 1 | 2 | 3 | 4 |
+[Production] NON-PRINTING • CH05-T017 • ANSWER • Practice 5C 2(b) answer. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (c) Undo with − 4: 12 − 4 = 8; 14 − 4 = 10; 16 − 4 = 12; 18 − 4 = 14.
+| Input x | 8 | 10 | 12 | 14 |
+| Output y | 12 | 14 | 16 | 18 |
+[Production] NON-PRINTING • CH05-T018 • ANSWER • Practice 5C 2(c) answer. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Working] (d) Undo with − 5: 10 − 5 = 5; 11 − 5 = 6; 12 − 5 = 7; 13 − 5 = 8.
+| Input x | 5 | 6 | 7 | 8 |
+| Output y | 10 | 11 | 12 | 13 |
+[Production] NON-PRINTING • CH05-T019 • ANSWER • Practice 5C 2(d) answer. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[CRAllocMeta] END PANEL CH05-PAGE039-PANEL01

@@ -1,0 +1,79 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE056
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE056 | Graphs can show what something costs; Example 8 — Buying plums by mass; Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE056 | Graphs can show what something costs; Example 8 — Buying plums by mass; Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE056 | Graphs can show what something costs; Example 8 — Buying plums by mass; Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE056-PANEL01
+[CRAllocMeta] SOURCE: Graphs can show what something costs
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL01 | Graphs can show what something costs
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL01 | Graphs can show what something costs
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL01 | Graphs can show what something costs
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Topic] Graphs can show what something costs
+Imagine a car park charging exactly $2 per hour. One hour costs $2; two hours cost $4; three hours cost $6; four hours cost $8. Half an hour costs $1, and 2.5 hours cost 2 × 2.5 = $5. If n is the number of hours and C is the cost in dollars, the rule is C = 2n.
+The rule connects two quantities. Whenever the hours increase by 1, the cost increases by $2. On a graph, that gives the same rise each step: a straight line.
+[CRAllocMeta] END PANEL CH05-PAGE056-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE056-PANEL02
+[CRAllocMeta] SOURCE: Example 8 — Buying plums by mass
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL02 | Example 8 — Buying plums by mass
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL02 | Example 8 — Buying plums by mass
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL02 | Example 8 — Buying plums by mass
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 8 — Buying plums by mass
+[Question] Question. Plums cost $3 per kilogram. If C is the cost of w kilograms, write an equation.
+[Working] 1 kg → $3; 2 kg → $6; 3 kg → $9; 4 kg → $12.
+[Working] w kg → $3 × w = $3w.
+[Working] Equation: C = 3w.
+[CRAllocMeta] END PANEL CH05-PAGE056-PANEL02
+[CRAllocTitle] PANEL CH05-PAGE056-PANEL03
+[CRAllocMeta] SOURCE: Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL03 | Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL03 | Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE056-PANEL03 | Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Try] Try it. Fish costs $10 per kilogram. Let F be the total cost of t kilograms. Write the equation.
+[Check] Worked answer. F = 10t. For instance, t = 2 gives $20.
+[CRAllocMeta] END PANEL CH05-PAGE056-PANEL03

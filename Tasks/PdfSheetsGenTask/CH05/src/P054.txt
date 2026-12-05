@@ -1,0 +1,43 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE054
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE054 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE054 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE054 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE054 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE054-PANEL01
+[CRAllocMeta] SOURCE: Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE054-PANEL01 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE054-PANEL01 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE054-PANEL01 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE054-PANEL01 | Question. Draw (a) x = −4 and (b) y = 6.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+| x | −2 | −1 | 0 | 1 | 2 | 3 | 4 |
+| y | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
+| (x, y) | (−2, 6) | (−1, 6) | (0, 6) | (1, 6) | (2, 6) | (3, 6) | (4, 6) |
+[Production] NON-PRINTING • CH05-T035 • ANSWER • Example 7(b) complete source table. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] (b) Horizontal line: y = 6.
+[Production] NON-PRINTING • CH05-F029 • ANSWER • p.162 Example 7(b). Axes x (horizontal), y (vertical); points [(-2, 6), (-1, 6), (0, 6), (1, 6), (2, 6), (3, 6), (4, 6)]; title y = 6; window x=(-3, 5), y=(-1, 8); ticks 1, 1. Line continues through the visible window.
+[CRAllocMeta] END PANEL CH05-PAGE054-PANEL01

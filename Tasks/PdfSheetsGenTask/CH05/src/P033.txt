@@ -1,0 +1,50 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE033
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE033 | Teaching insertion T5.3
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE033 | Teaching insertion T5.3
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] NON-PRINTING PAGE-LEVEL SOURCE CONTENT | OWNER: CH05-PAGE033
+[CRBeat] Teaching insertion T5.3
+[CRProduction] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night. Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light. Facing the desk from the public-stair landing, the three interior deadline windows are above it in fixed left-to-right order 83, 41, 67. The glazed balcony doorway is to the desk’s right. One connected brass sky-width recorder occupies the wall recess beside that doorway: its indoor service face carries the primary output rack and adjacent water-clock calibration face beside the desk, while its measuring head, broad fixed foot and duplicate-card rack occupy the sheltered balcony side within the rail. The head points skyward through a protected opening; do not draw a second recorder. A separate rear staff-stair door is beyond the balcony doorway, reached along the clear room edge; it is not the public stair. The cable box and blue emergency lever occupy the desk’s left end. Close-ups retain the desk edge, doorway jamb or brass recorder housing. Current props: Lamp remains upright far-right. Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate. The safe-width sheet lies to the left. The completed observation table is already on the desk: Observation number | Width (m), with pairs 1/26, 2/24, 3/22, 4/20 and 5/18. The story’s function rule and its substitutions have not yet been written.
+[CRAllocMeta] END NON-PRINTING PAGE-LEVEL SOURCE CONTENT
+[CRAllocTitle] PANEL CH05-PAGE033-PANEL01
+[CRAllocMeta] SOURCE: Teaching insertion T5.3
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.3 | source block 0515
+[CRAllocMeta] APPLIES TO: CH05-PAGE033-PANEL01 | Teaching insertion T5.3
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE033-PANEL01 | Teaching insertion T5.3
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE033-PANEL01 | Teaching insertion T5.3
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRLabel] DO NOT PRINT — PRINT FRIENDLY NARRATOR BRIDGE — added connection, separate from unchanged teaching
+[CRCopy] An observation number goes in; a width comes out. Let’s see how a function connects an input to its output.
+[CRLabel] DO NOT PRINT — PRINT TEACHING — source content begins; embedded NON-PRINTING notes remain production-only
+[Sec] 5.3  Functions
+[Topic] The input-output machine
+Imagine a calculator button that doubles whatever number you enter. If you enter 3, the machine produces 6. If you enter 4, it produces 8. The number you enter is the INPUT; the number produced is the OUTPUT. A function is a rule that gives one output for each input.
+We can show the rule without drawing the whole calculator. The box tells us the operation; arrows show the direction from input to output.
+[Caption] A function applies the same rule to each input.
+[Production] NON-PRINTING • CH05-F018 • TEACHING • pp.154–155 Functions introduction. Three boxes Input x, × 2, Output y, left-to-right arrows. Keep operation separate from input/output.
+| Input | Rule | Output |
+| 3 | × 2 | 6 |
+| 4 | × 2 | 8 |
+| 5 | × 2 | 10 |
+| 6 | × 2 | 12 |
+| 7 | × 2 | 14 |
+[Production] NON-PRINTING • CH05-T002 • ANSWER • Retained complete table 1. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+If the input is called x and the output is called y, the rule is y = 2x. The same letter x keeps its value while we work out that one output. When we try another input, x can take a different value.
+Using n instead of x does not change the rule: input n gives output 2n. The letter stands for the input number.
+[CRAllocMeta] END PANEL CH05-PAGE033-PANEL01

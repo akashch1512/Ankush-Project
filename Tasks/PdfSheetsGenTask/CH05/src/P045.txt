@@ -1,0 +1,40 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE045
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE045 | A function rule can become a picture
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE045 | A function rule can become a picture
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE045 | A function rule can become a picture
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE045 | A function rule can become a picture
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE045-PANEL01
+[CRAllocMeta] SOURCE: A function rule can become a picture
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE045-PANEL01 | A function rule can become a picture
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE045-PANEL01 | A function rule can become a picture
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE045-PANEL01 | A function rule can become a picture
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE045-PANEL01 | A function rule can become a picture
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+Plot the pairs A–G from the table. The points line up. Use a ruler to draw one straight line through them, and label it y = x + 2. A function with a straight-line graph is called a linear function. For this rule, the points between our chosen integer inputs belong to the line too.
+[Caption] Graph of y = x + 2. Notice the point (0, 2) on the vertical axis.
+[Production] NON-PRINTING • CH05-F021 • ANSWER • p.158 Section 5.4 introduction. Axes x (horizontal), y (vertical); points [(-3, -1), (-2, 0), (-1, 1), (0, 2), (1, 3), (2, 4), (3, 5)]; title y = x + 2; window x=(-4, 4), y=(-2, 6); ticks 1, 1. Connect only the supplied interval endpoints; do not extend beyond the requested domain. Point labels ['A', 'B', 'C', 'D', 'E', 'F', 'G'] correspond in that order.
+[CRAllocMeta] END PANEL CH05-PAGE045-PANEL01

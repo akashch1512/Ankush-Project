@@ -1,0 +1,47 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE057
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE057 | Example 9 — Currency exchange as a graph
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE057 | Example 9 — Currency exchange as a graph
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE057 | Example 9 — Currency exchange as a graph
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE057 | Example 9 — Currency exchange as a graph
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE057-PANEL01
+[CRAllocMeta] SOURCE: Example 9 — Currency exchange as a graph
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE057-PANEL01 | Example 9 — Currency exchange as a graph
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE057-PANEL01 | Example 9 — Currency exchange as a graph
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE057-PANEL01 | Example 9 — Currency exchange as a graph
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE057-PANEL01 | Example 9 — Currency exchange as a graph
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Ex] Example 9 — Currency exchange as a graph
+[Question] Question. At the stated example rate, 1 Australian dollar exchanges for 3 UAE dirhams. If A is the Australian-dollar amount and U the dirham amount, write an equation and graph it.
+[Working] One A gives 3 U, so multiply the amount A by 3: U = 3A.
+[Working] Use A = 1, 2, 3 and 4. Multiply each amount by 3.
+| A | 1 | 2 | 3 | 4 |
+| U | 3 | 6 | 9 | 12 |
+| (A, U) | (1, 3) | (2, 6) | (3, 9) | (4, 12) |
+[Production] NON-PRINTING • CH05-T036 • ANSWER • Example 9 exchange table. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] A is measured along the horizontal axis and U up the vertical axis. Each extra Australian dollar adds 3 dirhams.
+[Production] NON-PRINTING • CH05-F032 • ANSWER • p.164 Example 9. Axes A (horizontal), U (vertical); points [(1, 3), (2, 6), (3, 9), (4, 12)]; title U = 3A; window x=(0, 5), y=(0, 15); ticks 1, 3. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE057-PANEL01

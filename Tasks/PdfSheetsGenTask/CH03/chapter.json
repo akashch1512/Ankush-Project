@@ -141,17 +141,17 @@
    {
     "name": "M01  Parade Ground",
     "identity": "Existing approved image: Moonlit Parade Ground Rehearsal Yard.png. Preserve its architecture, near gallery stair, distant gallery door and elephant design.",
-    "image": null
+    "image": "BagroundGenTask/ch03/refs/parade-master.jpg"
    },
    {
     "name": "M02  Rear staff passage",
     "identity": "Master brief below: CH03_M02_Rear_staff_passage_master.png. Its finished image is the reference for the hidden passage, arch platform, two approaches and low recess.",
-    "image": null
+    "image": "Reference/Chap3/Second Stairway to the Ticket Platform.png"
    },
    {
     "name": "M03  Moon Square",
     "identity": "Master brief below: CH03_M03_Moon_Square_master_from_Parade_Arch.png. Its finished image is the reference for the square, folding bench, board and fixed outer paving.",
-    "image": null
+    "image": "Reference/Chap3/Moon Square’s raised bench and screen.png"
    }
   ],
   "records": [
@@ -366,7 +366,10 @@
     "P074",
     "P075"
    ],
-   "records": []
+   "records": [
+    "M01-D01",
+    "S03-D14"
+   ]
   },
   "CH03 L02": {
    "name": "",
@@ -384,7 +387,14 @@
     "P033",
     "P034"
    ],
-   "records": []
+   "records": [
+    "S01-B01",
+    "S02-B01",
+    "S03-D12",
+    "S03-D07",
+    "S03-D13",
+    "S03-D08"
+   ]
   },
   "CH03 L03": {
    "name": "",
@@ -404,7 +414,14 @@
     "P069",
     "P070"
    ],
-   "records": []
+   "records": [
+    "S03-B01",
+    "S03-D03",
+    "S03-D04",
+    "S03-D05",
+    "S03-D11",
+    "S03-D06"
+   ]
   },
   "CH03 L04": {
    "name": "",
@@ -419,7 +436,10 @@
     "P064",
     "P065"
    ],
-   "records": []
+   "records": [
+    "S04-D01",
+    "S04-D03"
+   ]
   },
   "CH03 L05": {
    "name": "",
@@ -432,7 +452,13 @@
     "P074",
     "P075"
    ],
-   "records": []
+   "records": [
+    "M02",
+    "S05-B01",
+    "S05-D01",
+    "S05-D02",
+    "S05-D05"
+   ]
   },
   "CH03 L06": {
    "name": "",
@@ -440,7 +466,10 @@
     "P076",
     "P077"
    ],
-   "records": []
+   "records": [
+    "M03",
+    "S06-B01"
+   ]
   }
  },
  "cast": {
@@ -494,13 +523,17 @@
   "sources": "ok",
   "register": "ok",
   "plates": "ok",
-  "masters": "agent: match each master to an image",
-  "locations": "agent: map manuscript locations to register records",
+  "masters": "ok",
+  "locations": "ok",
   "characters": "no sheet for speaking: Ira, Veer",
   "maths": "ok",
   "agent_review": "todo"
  },
- "resolved": {},
+ "resolved": {
+  "masters": "M01 Parade Ground: no image in Reference/Chap3 (the author's 'Moonlit Parade Ground Rehearsal Yard.png' is not supplied); using BagroundGenTask/ch03/refs/parade-master.jpg. M02, M03 = new author PNGs (2026-12-04). Costume bench PNG = S01-B01 reference. Row 'Master' is a header."
+ },
  "changes": null,
- "notes": []
+ "notes": [
+  "masters: M01 Parade Ground: no image in Reference/Chap3 (the author's 'Moonlit Parade Ground Rehearsal Yard.png' is not supplied); using BagroundGenTask/ch03/refs/parade-master.jpg. M02, M03 = new author PNGs (2026-12-04). Costume bench PNG = S01-B01 reference. Row 'Master' is a header."
+ ]
 }

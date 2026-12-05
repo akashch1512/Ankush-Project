@@ -1,0 +1,103 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE058
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.; Companion inset T5.4-Q2
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.; Companion inset T5.4-Q2
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0670
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Companion inset T5.4-Q2
+[CRAllocContext] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] The glazed balcony doorway is to the desk’s right.
+[CRAllocContext] Current props: Lamp remains upright far-right.
+[CRAllocContext] Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate.
+[CRAllocContext] The safe-width sheet lies to the left.
+[CRAllocContext] The observation table, 28 − 2n and all five substitutions are now visible.
+[CRAllocContext] The time–width graph and 140-minute result have not yet been drawn.
+[CRAllocContext] Navya’s pencil lies flat beside the table.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Companion inset T5.4-Q2
+[CRAllocContext] Added companion remarks are independent teaching insets, not extra in-world tasks or messages.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0011
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Companion inset T5.4-Q2
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0022
+[CRAllocMeta] APPLIES TO: CH05-PAGE058 | Companion inset T5.4-Q2
+[CRAllocContext] Vihaan’s invitation stays secured.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE058-PANEL01
+[CRAllocMeta] SOURCE: Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL01 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL01 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL01 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1842
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL01 | Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Try] Try it. At the stated rate, 1 Singapore dollar exchanges for 5 Chinese yuan. Let S be Singapore dollars and Y be yuan. Give the correct equation, a table and graph.
+[Working] Each S dollar gives 5 yuan, so Y = 5S.
+[Working] If S = 1, 2, 3, 4, 5, the matching Y values are 5, 10, 15, 20, 25.
+| S | 1 | 2 | 3 | 4 | 5 |
+| Y | 5 | 10 | 15 | 20 | 25 |
+| (S, Y) | (1, 5) | (2, 10) | (3, 15) | (4, 20) | (5, 25) |
+[Production] NON-PRINTING • CH05-T037 • ANSWER • Example 9 Try exchange table. Preserve this table’s exact rows, columns, values and blanks; do not merge its question and answer states.
+[Caption] Put the input S along the bottom and the output Y up the side. Each step of 1 along S gives a rise of 5 in Y.
+[Production] NON-PRINTING • CH05-F033 • ANSWER • p.165 Example 9 Try. Axes S (horizontal), Y (vertical); points [(1, 5), (2, 10), (3, 15), (4, 20), (5, 25)]; title Y = 5S; window x=(0, 6), y=(0, 30); ticks 1, 5. Connect only the supplied interval endpoints; do not extend beyond the requested domain.
+[CRAllocMeta] END PANEL CH05-PAGE058-PANEL01
+[CRAllocTitle] PANEL CH05-PAGE058-PANEL02
+[CRAllocMeta] SOURCE: Companion inset T5.4-Q2
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0669
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL02 | Companion inset T5.4-Q2
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL02 | Companion inset T5.4-Q2
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching insertion T5.4 | source block 0670
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL02 | Companion inset T5.4-Q2
+[CRAllocContext] DO NOT PRINT — Local story setting for teaching insets: Clock Tower workroom, full-moon night.
+[CRAllocContext] Warm fixed lamps light a pale desk and blue timber; brass fittings catch cool balcony light.
+[CRAllocContext] The glazed balcony doorway is to the desk’s right.
+[CRAllocContext] Current props: Lamp remains upright far-right.
+[CRAllocContext] Verified cards are in order 26, 24, 22, 20, 18 m; altered card is separate.
+[CRAllocContext] The safe-width sheet lies to the left.
+[CRAllocContext] The observation table, 28 − 2n and all five substitutions are now visible.
+[CRAllocContext] The time–width graph and 140-minute result have not yet been drawn.
+[CRAllocContext] Navya’s pencil lies flat beside the table.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL02 | Companion inset T5.4-Q2
+[CRAllocContext] Added companion remarks are independent teaching insets, not extra in-world tasks or messages.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0011
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL02 | Companion inset T5.4-Q2
+[CRAllocMeta] SOURCE: Character and fixed-location continuity | source block 0022
+[CRAllocMeta] APPLIES TO: CH05-PAGE058-PANEL02 | Companion inset T5.4-Q2
+[CRAllocContext] Vihaan’s invitation stays secured.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[CRBeat] Companion inset T5.4-Q2
+[CRProduction] DO NOT PRINT — Independent teaching aside. Vihaan leans lightly against the desk’s near-left edge, hands empty, looking at the reader with a small wry smile. Keep the paper work outside the inset crop. Scenery may extend into usable surrounding space while leaving all lesson text, graph axes and reading paths clear. No plot time advances, no source question is answered and no prop is moved by this inset.
+[CRProduction] DO NOT PRINT — Speaker: Vihaan. Tail targets Vihaan’s mouth. Do not print the speaker name.
+[CRLabel] DO NOT PRINT — PRINT COMPANION SPEECH
+[CRCopy] A straight line. My ruler finally gets a starring role.
+[CRAllocMeta] END PANEL CH05-PAGE058-PANEL02

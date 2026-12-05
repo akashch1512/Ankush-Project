@@ -1,0 +1,59 @@
+[CRAllocTitle] GRAPHIC-NOVEL PAGE CH05-PAGE072
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE072 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE072 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE072 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1843
+[CRAllocMeta] APPLIES TO: CH05-PAGE072 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Keep water flow constant in such diagrams, preserve every slope change and read time left-to-right.
+[CRAllocContext] Avoid decorative texture inside graph grids or false countable markings.
+[CRAllocContext] In CH05-F042A, preserve the two labelled 10 cm sections, total 20 cm, given rise rates and constant incoming-flow condition.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocTitle] PANEL CH05-PAGE072-PANEL01
+[CRAllocMeta] SOURCE: Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocMeta] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] SOURCE: Teaching insertion T5.5 | source block 0941
+[CRAllocMeta] APPLIES TO: CH05-PAGE072-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Complete supplied teaching follows.
+[CRAllocContext] No character or scenic background is required behind lesson text, tables or mathematical figures.
+[CRAllocContext] Keep the lesson’s own question/answer roles, all labels and its ordered working.
+[CRAllocMeta] SOURCE: Reading and handoff instructions | source block 0009
+[CRAllocMeta] APPLIES TO: CH05-PAGE072-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] DO NOT PRINT — Teaching pauses address the reader without advancing an unseen plot clock.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1844
+[CRAllocMeta] APPLIES TO: CH05-PAGE072-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Preserve mathematical fidelity first; atmosphere comes second.
+[CRAllocContext] Keep source discrepancies in the non-printing editorial notes.
+[CRAllocMeta] SOURCE: Teaching source editorial record — illustration handoff | source block 1843
+[CRAllocMeta] APPLIES TO: CH05-PAGE072-PANEL01 | Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, an…
+[CRAllocContext] Keep water flow constant in such diagrams, preserve every slope change and read time left-to-right.
+[CRAllocContext] Avoid decorative texture inside graph grids or false countable markings.
+[CRAllocContext] In CH05-F042A, preserve the two labelled 10 cm sections, total 20 cm, given rise rates and constant incoming-flow condition.
+[CRAllocMeta] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[CRAllocMeta] ORIGINAL PANEL CONTENT
+[Question] Knowledge-Building Task 2. Water flows into the empty tank below at a constant rate: the same amount enters each second. The broad lower section is 10 cm high, and the narrower upper section is another 10 cm high. The water level rises by 1 cm each second through the lower section, then by 2 cm each second through the upper section. (a) Complete the time, height and coordinate table for t = 0 to 15 seconds. (b) Draw the height–time graph. (c) How does it differ from the first tank’s graph? (d) Why?
+[Caption] Question diagram: the water flow stays the same in both sections.
+[Production] NON-PRINTING • CH05-F042A • QUESTION • Source pp.166–167, Section 5.5 Task 2. Open-topped stepped tank with closed base: broad, straight-sided lower section 10 cm high; narrower, straight-sided upper section 10 cm high; total vertical height 20 cm. Label constant incoming flow, lower rise rate 1 cm/s and upper rise rate 2 cm/s. Both vertical sections are the same height. This is a schematic side view; no horizontal measurements are given. Do not add a worked graph, completed table or 15-second answer to the question image.
+For each time, write the water height h and the pair (t, h). Time t is in seconds; height h is in centimetres. Start at (0, 0), with the tank empty.
+| t (s) | 0 | 1 | 2 | 3 | 4 | 5 |
+| h (cm) | ___ | ___ | ___ | ___ | ___ | ___ |
+| (t, h) | ___ | ___ | ___ | ___ | ___ | ___ |
+[Production] NON-PRINTING • CH05-T048 • QUESTION • Section 5.5 Task 2 unfinished table, t = 0–5 seconds. Preserve every time, height and coordinate entry and the distinct question/answer states. The corrected task stops at t = 15 seconds.
+| t (s) | 6 | 7 | 8 | 9 | 10 |
+| h (cm) | ___ | ___ | ___ | ___ | ___ |
+| (t, h) | ___ | ___ | ___ | ___ | ___ |
+[Production] NON-PRINTING • CH05-T049 • QUESTION • Section 5.5 Task 2 unfinished table, t = 6–10 seconds. Preserve every time, height and coordinate entry and the distinct question/answer states. The corrected task stops at t = 15 seconds.
+| t (s) | 11 | 12 | 13 | 14 | 15 |
+| h (cm) | ___ | ___ | ___ | ___ | ___ |
+| (t, h) | ___ | ___ | ___ | ___ | ___ |
+[Production] NON-PRINTING • CH05-T050 • QUESTION • Section 5.5 Task 2 unfinished table, t = 11–15 seconds. Preserve every time, height and coordinate entry and the distinct question/answer states. The corrected task stops at t = 15 seconds.
+[CRAllocMeta] END PANEL CH05-PAGE072-PANEL01

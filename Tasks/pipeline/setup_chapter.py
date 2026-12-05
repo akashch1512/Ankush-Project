@@ -90,7 +90,7 @@ def folders():
         if not ms:
             continue
         ch = ms[0][:4].upper()
-        reg = [f for f in files if re.match(r"CH\d{2}-.*REGISTER.*\.docx$", f, re.I)]
+        reg = [f for f in files if re.match(r"CH\d{2}[-_].*REGISTER.*\.docx$", f, re.I)]
         out[ch].append({
             "dir": d,
             "manuscript": max(ms, key=version),
