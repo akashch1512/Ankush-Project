@@ -103,7 +103,9 @@
  },
  "P010": {
   "panels": 0,
-  "speakers": [],
+  "speakers": [
+   "Tez"
+  ],
   "locations": [],
   "sha": "199cadedd1",
   "characters": [
@@ -181,7 +183,9 @@
  },
  "P019": {
   "panels": 0,
-  "speakers": [],
+  "speakers": [
+   "Vihaan"
+  ],
   "locations": [],
   "sha": "36f75df6b5",
   "characters": [
@@ -335,7 +339,9 @@
  },
  "P035": {
   "panels": 0,
-  "speakers": [],
+  "speakers": [
+   "Navya"
+  ],
   "locations": [],
   "sha": "e84b310ddb",
   "characters": [
@@ -470,7 +476,9 @@
  },
  "P052": {
   "panels": 0,
-  "speakers": [],
+  "speakers": [
+   "Ahana"
+  ],
   "locations": [],
   "sha": "35a1c95803",
   "characters": [
@@ -515,7 +523,9 @@
  },
  "P058": {
   "panels": 0,
-  "speakers": [],
+  "speakers": [
+   "Vihaan"
+  ],
   "locations": [],
   "sha": "a71dbc6d7e",
   "characters": [
@@ -682,7 +692,9 @@
  },
  "P079": {
   "panels": 0,
-  "speakers": [],
+  "speakers": [
+   "Tez"
+  ],
   "locations": [],
   "sha": "e6471121ba",
   "characters": [
@@ -804,7 +816,9 @@
  },
  "P093": {
   "panels": 0,
-  "speakers": [],
+  "speakers": [
+   "Navya"
+  ],
   "locations": [],
   "sha": "8999dbba48",
   "characters": [

@@ -1,6 +1,6 @@
 {
  "chapter": "CH05",
- "prepared": "2026-12-05T09:48:27",
+ "prepared": "2026-12-05T09:48:45",
  "reference_dir": "Reference/Chap5",
  "sources": {
   "manuscript": "Reference/Chap5/CH05-PANELIZED-MANUSCRIPT-V02.docx",
@@ -309,7 +309,7 @@
   "Ahana": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
    "pages": 46,
-   "speaks": 0
+   "speaks": 1
   },
   "Ira’S Refined Four-View": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
@@ -324,7 +324,7 @@
   "Navya": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
    "pages": 49,
-   "speaks": 0
+   "speaks": 2
   },
   "Tara": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
@@ -334,12 +334,12 @@
   "Tez": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
    "pages": 47,
-   "speaks": 0
+   "speaks": 2
   },
   "Vihaan": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
    "pages": 42,
-   "speaks": 0
+   "speaks": 2
   }
  },
  "status": {

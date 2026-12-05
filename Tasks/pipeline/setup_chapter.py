@@ -181,7 +181,7 @@ def parse_register(path):
 
 
 # ---------- manuscript pages ----------
-SPEAKER = re.compile(r"Speaker:\s*([^|\]]+?)\s*(?:\||$)")
+SPEAKER = re.compile(r"Speaker:\s*([^|\].]+?)\s*(?:\||\.(?:\s|$)|$)")
 LOCREF = re.compile(r"Location (CH\d{2} [A-Z]\d{2}[A-Z0-9_-]*)\b(?: ([A-Z][^;\n\]—]*— [^;\n\].]+?)(?= geography|;|\.|$))?")
 PANEL = re.compile(r"\[PanelizationHeading\] PANEL|\[GraphicPanelId\]|PANEL\s+\d{2}\b")
 EQ_TAGS = ("[Equation]", "[WorkedStep]")
