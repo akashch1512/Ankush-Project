@@ -1,99 +1,156 @@
 {
-  "project": "chandrush-ch04-bg",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "size": "1024x768",
-  "max_calls": 3,
-  "items": {
-    "MAP01": {
-      "prompt": "prompts/MAP01.md",
-      "refs": [],
-      "note": "master: Moon Square and established route"
-    },
-    "M01": {
-      "prompt": "prompts/M01.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "M02": {
-      "prompt": "prompts/M02.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S01": {
-      "prompt": "prompts/S01.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S02": {
-      "prompt": "prompts/S02.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S03": {
-      "prompt": "prompts/S03.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S04": {
-      "prompt": "prompts/S04.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S06": {
-      "prompt": "prompts/S06.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S07": {
-      "prompt": "prompts/S07.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S08": {
-      "prompt": "prompts/S08.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S09": {
-      "prompt": "prompts/S09.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S10": {
-      "prompt": "prompts/S10.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S12": {
-      "prompt": "prompts/S12.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S13": {
-      "prompt": "prompts/S13.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S14": {
-      "prompt": "prompts/S14.md",
-      "refs": [],
-      "note": "master: Moon Square + trolley reference"
-    },
-    "S15": {
-      "prompt": "prompts/S15.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    },
-    "S17": {
-      "prompt": "prompts/S17.md",
-      "refs": [],
-      "note": "master: Grand Pavilion + trolley reference"
-    },
-    "S18": {
-      "prompt": "prompts/S18.md",
-      "refs": [],
-      "note": "master: Moon Square"
-    }
+ "project": "chandrush-ch04-bg",
+ "model": "gpt-image-2.5-sunburst",
+ "quality": "high",
+ "size": "1024x768",
+ "max_calls": 3,
+ "items": {
+  "MAP01": {
+   "prompt": "prompts/MAP01.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png"
+   ],
+   "note": "master: Moon Square and established route"
+  },
+  "M01": {
+   "prompt": "prompts/M01.md",
+   "refs": [
+    "Reference/Chap4/Tall trolley alcove beside store.png",
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "M02": {
+   "prompt": "prompts/M02.md",
+   "refs": [
+    "Reference/Chap4/Clock Tower With Luminous Cable.png",
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S01": {
+   "prompt": "prompts/S01.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S02": {
+   "prompt": "prompts/S02.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S03": {
+   "prompt": "prompts/S03.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S04": {
+   "prompt": "prompts/S04.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S06": {
+   "prompt": "prompts/S06.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S07": {
+   "prompt": "prompts/S07.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S08": {
+   "prompt": "prompts/S08.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S09": {
+   "prompt": "prompts/S09.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S10": {
+   "prompt": "prompts/S10.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S12": {
+   "prompt": "prompts/S12.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S13": {
+   "prompt": "prompts/S13.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S14": {
+   "prompt": "prompts/S14.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "Reference/Chap3/Raised rack and hand-operated trolley brake.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square + trolley reference"
+  },
+  "S15": {
+   "prompt": "prompts/S15.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
+  },
+  "S17": {
+   "prompt": "prompts/S17.md",
+   "refs": [
+    "item:M01",
+    "Reference/Chap3/Raised rack and hand-operated trolley brake.png",
+    "item:MAP01"
+   ],
+   "note": "master: Grand Pavilion + trolley reference"
+  },
+  "S18": {
+   "prompt": "prompts/S18.md",
+   "refs": [
+    "BagroundGenTask/ch03/out/plates/M03.png",
+    "item:MAP01"
+   ],
+   "note": "master: Moon Square"
   }
+ }
 }

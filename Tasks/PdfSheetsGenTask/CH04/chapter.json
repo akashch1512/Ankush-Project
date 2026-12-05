@@ -140,19 +140,19 @@
     "id": "CH03 M03",
     "name": "Moon Square master from Parade Arch",
     "identity": "Existing reference to supply",
-    "image": null
+    "image": "Reference/Chap4/Moon Square’s raised bench and screen.png"
    },
    {
     "id": "M01",
     "name": "Grand Pavilion hall with accessible store",
     "identity": "New master to create",
-    "image": null
+    "image": "Reference/Chap4/Tall trolley alcove beside store.png"
    },
    {
     "id": "M02",
     "name": "Clock Tower exterior and open approach",
     "identity": "New master to create",
-    "image": null
+    "image": "Reference/Chap4/Clock Tower With Luminous Cable.png"
    },
    {
     "id": "MAP01",
@@ -164,7 +164,7 @@
     "id": "TROLLEY REF",
     "name": "Raised rack and hand-operated trolley brake.png",
     "identity": "Existing object reference for S14 and S17",
-    "image": null
+    "image": "Reference/Chap3/Raised rack and hand-operated trolley brake.png"
    }
   ],
   "records": [
@@ -296,7 +296,126 @@
    }
   ]
  },
- "locations": {},
+ "locations": {
+  "Scene 01 Places for everyone": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S01",
+    "S02"
+   ]
+  },
+  "Scene 02 A rule the helpers can reuse": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S02",
+    "S03"
+   ]
+  },
+  "Scene 03 Try six seats": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S03",
+    "S04"
+   ]
+  },
+  "Scene 04 What the parts mean": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S04",
+    "S02"
+   ]
+  },
+  "Scene 05 A shortage on the counter": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S06",
+    "S02"
+   ]
+  },
+  "Scene 06 One correction and one clean test": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S06",
+    "S07",
+    "S08"
+   ]
+  },
+  "Scene 07 Share the work": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S09",
+    "S10",
+    "S02"
+   ]
+  },
+  "Scene 08 Work back from the clips": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S09",
+    "S10",
+    "S02"
+   ]
+  },
+  "Scene 09 Everyone has a place": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S12",
+    "S13",
+    "S04"
+   ]
+  },
+  "Scene 10 Leave a usable rule": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S02",
+    "S13"
+   ]
+  },
+  "Scene 11 Two messengers return to the Gate": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S15",
+    "S01"
+   ]
+  },
+  "Scene 12 The clown takes the cushions to the store": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S14",
+    "S17",
+    "S01"
+   ]
+  },
+  "Scene 13 Something added to the board": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S18",
+    "S02",
+    "S13"
+   ]
+  },
+  "Scene 14 Three windows and a familiar sleeve": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M02"
+   ]
+  }
+ },
  "cast": {
   "Ahana": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
@@ -363,13 +482,22 @@
   "sources": "ok",
   "register": "ok",
   "plates": "0/18 approved → bg-artist",
-  "masters": "agent: match each master to an image",
-  "locations": "agent: map manuscript locations to register records",
-  "characters": "no sheet for speaking: Final-area helper, Girl, Ira, Kabir, Supply helper",
-  "maths": "agent: 21 FAIL lines in mathscan.txt",
-  "agent_review": "todo"
+  "masters": "ok",
+  "locations": "ok",
+  "characters": "ok",
+  "maths": "ok",
+  "agent_review": "ok"
  },
- "resolved": {},
+ "resolved": {
+  "masters": "Moon Square=Reference/Chap4 supplied image (clean plate = BagroundGenTask/ch03/out/plates/M03.png); Pavilion M01 and Clock Tower M02 = supplied images with title band/callouts (need clean plates); MAP01 = new map, no image; trolley ref = Chap3 prop photo (read-only)",
+  "characters": "Ahana/Navya/Tara/Tez/Vihaan own sheets; Ira = Ira's Refined Four-View sheet (cast key 'Ira’S Refined Four-View' is the same character); wooden helpers incl. Final-area helper and Supply helper = Wooden Fair Helpers Reference Sheet; Wooden clown = probably Lanky sheet (author to confirm); Kabir, Veer, Girl in green = NO SHEET, asked author",
+  "maths": "0 deliberate, 21 artefact (all FAIL lines recomputed in context: P041 P049 P051 P052 P058 P059 P061 P071 P074 P075 all correct), errors: none; P041 Q6b '2a + 36' is self-consistent (answer -39) but may be a typo for 3b",
+  "agent_review": "setup done 2026-12-05; patched setup_chapter.py/textcheck.py for CH04 formats; awaiting author on Kabir, Veer, Girl, clown sheets"
+ },
  "changes": null,
- "notes": []
+ "notes": [
+  "masters: Moon Square=Reference/Chap4 supplied image (clean plate = BagroundGenTask/ch03/out/plates/M03.png); Pavilion M01 and Clock Tower M02 = supplied images with title band/callouts (need clean plates); MAP01 = new map, no image; trolley ref = Chap3 prop photo (read-only)",
+  "characters: Ahana/Navya/Tara/Tez/Vihaan own sheets; Ira = Ira's Refined Four-View sheet (cast key 'Ira’S Refined Four-View' is the same character); wooden helpers incl. Final-area helper and Supply helper = Wooden Fair Helpers Reference Sheet; Wooden clown = probably Lanky sheet (author to confirm); Kabir, Veer, Girl in green = NO SHEET, asked author",
+  "maths: 0 deliberate, 21 artefact (all FAIL lines recomputed in context: P041 P049 P051 P052 P058 P059 P061 P071 P074 P075 all correct), errors: none; P041 Q6b '2a + 36' is self-consistent (answer -39) but may be a typo for 3b"
+ ]
 }

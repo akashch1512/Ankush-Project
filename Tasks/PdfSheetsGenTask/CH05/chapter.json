@@ -188,12 +188,12 @@
    {
     "name": "Moon Square master",
     "identity": "Existing approved fair reference; attach it for Tower exterior, public square and visual style.",
-    "image": null
+    "image": "Reference/Chap4/Moon Square’s raised bench and screen.png"
    },
    {
     "name": "Chapter 04 Clock Tower exterior master",
     "identity": "Not yet supplied. Create M04 below from the Chapter 04 exterior description, then attach the reviewed image to the Chapter 05 jobs that name it. It is the same shared exterior for both chapters.",
-    "image": null
+    "image": "Reference/Chap5/Clock Tower With Luminous Cable.png"
    }
   ],
   "records": [
@@ -304,7 +304,163 @@
    }
   ]
  },
- "locations": {},
+ "locations": {
+  "Scene CH05-01 An empty room and a moving door": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "M04",
+    "S05",
+    "S06"
+   ]
+  },
+  "Scene CH05-02 The only road out": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S05",
+    "S06"
+   ]
+  },
+  "Scene CH05-03 Which side of four": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S01"
+   ]
+  },
+  "Scene CH05-04 Five readings": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S01",
+    "S03"
+   ]
+  },
+  "Scene CH05-05 The card by the wall": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S02",
+    "S09",
+    "M04"
+   ]
+  },
+  "Scene CH05-06 One rule for the checked cards": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S03"
+   ]
+  },
+  "Scene CH05-07 A graph measured in minutes": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S03",
+    "S01"
+   ]
+  },
+  "Scene CH05-08 The clock with a narrow neck": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S04"
+   ]
+  },
+  "Scene CH05-09 The checked countdown": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S05"
+   ]
+  },
+  "Scene CH05-10 Where the stolen light goes": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S06",
+    "S05"
+   ]
+  },
+  "Scene CH05-11 What the Bell could destroy": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S06",
+    "S10",
+    "M02"
+   ]
+  },
+  "Scene CH05-12 The blue emergency bar": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S07",
+    "S06"
+   ]
+  },
+  "Scene CH05-13 The ticket and the two roof routes": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01",
+    "S10",
+    "M02"
+   ]
+  },
+  "Scene CH05-14 The last spare": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M03",
+    "S08"
+   ]
+  },
+  "Scene CH05-15 The Gate needs it first": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M03",
+    "S08"
+   ]
+  },
+  "Scene CH05-16 A familiar face without the greeting": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M03",
+    "S08"
+   ]
+  },
+  "Scene CH05-17 The note he takes": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M03",
+    "S08"
+   ]
+  },
+  "Scene CH05-18 Why would a friend do that": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M03",
+    "S08"
+   ]
+  }
+ },
  "cast": {
   "Ahana": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
@@ -346,13 +502,20 @@
   "sources": "ok",
   "register": "ok",
   "plates": "0/15 approved → bg-artist",
-  "masters": "agent: match each master to an image",
-  "locations": "agent: map manuscript locations to register records",
+  "masters": "ok",
+  "locations": "ok",
   "characters": "ok",
-  "maths": "agent: 9 FAIL lines in mathscan.txt",
-  "agent_review": "todo"
+  "maths": "ok",
+  "agent_review": "ok"
  },
- "resolved": {},
+ "resolved": {
+  "characters": "Tara, Ahana, Navya, Vihaan, Tez: own sheets + size reference children + tara. Pip: Pip the brass bird reference sheet. Wooden helpers/escort/watcher (Gate, Pavilion, repair): Wooden Fair Helpers Reference Sheet + size reference wooden helpers + tara. Veer, Ira, Kabir: off-stage in CH05 (no silhouette, no appearance); Ira has a sheet if ever needed, Veer and Kabir have none. Lanky not in CH05.",
+  "maths": "0 deliberate, 10 artefact (P012 -7<5 sign; P018/P097 figure labels; P022 -1 split; P041 -2x4 sign), errors: none; 83/41/67 and 140-4=136, 28-2n, water clock (0,0)-(2,2)-(4,6)-(20,38) all verified",
+  "agent_review": "setup done; plates and prompts for bg-artist outstanding"
+ },
  "changes": null,
- "notes": []
+ "notes": [
+  "characters: Tara, Ahana, Navya, Vihaan, Tez: own sheets + size reference children + tara. Pip: Pip the brass bird reference sheet. Wooden helpers/escort/watcher (Gate, Pavilion, repair): Wooden Fair Helpers Reference Sheet + size reference wooden helpers + tara. Veer, Ira, Kabir: off-stage in CH05 (no silhouette, no appearance); Ira has a sheet if ever needed, Veer and Kabir have none. Lanky not in CH05.",
+  "maths: 0 deliberate, 10 artefact (P012 -7<5 sign; P018/P097 figure labels; P022 -1 split; P041 -2x4 sign), errors: none; 83/41/67 and 140-4=136, 28-2n, water clock (0,0)-(2,2)-(4,6)-(20,38) all verified"
+ ]
 }
