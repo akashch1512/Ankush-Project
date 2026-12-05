@@ -16,19 +16,19 @@
    "prompt": "prompts/M01.md",
    "refs": [
     "Reference/Chap4/Tall trolley alcove beside store.png",
-    "BagroundGenTask/ch03/out/plates/M03.png",
-    "item:MAP01"
+    "BagroundGenTask/ch03/out/plates/M03.png"
    ],
-   "note": "master: Moon Square"
+   "note": "master: Moon Square",
+   "size": "1280x960"
   },
   "M02": {
    "prompt": "prompts/M02.md",
    "refs": [
     "Reference/Chap4/Clock Tower With Luminous Cable.png",
-    "BagroundGenTask/ch03/out/plates/M03.png",
-    "item:MAP01"
+    "BagroundGenTask/ch03/out/plates/M03.png"
    ],
-   "note": "master: Moon Square"
+   "note": "master: Moon Square",
+   "size": "1280x960"
   },
   "S01": {
    "prompt": "prompts/S01.md",
