@@ -11,10 +11,32 @@
    "note": ""
   },
   "M01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-samples",
+     "at": "2026-12-05T09:55:02",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "5d72165186f9",
+     "refs": [
+      "Reference/Chap5/CLOCK TOWER WORKROOM.png",
+      "Reference/Chap4/Moon Square’s raised bench and screen.png"
+     ],
+     "instruction": null,
+     "usd": 0.0335
+    }
+   ],
+   "note": "sheet-level: 3 blank dark boards, no lettering/people/title, rear door open, no desk lamp; recorder tripod by balcony door",
+   "qc": [
+    {
+     "at": "2026-12-05T09:55:09",
+     "verdict": "pass",
+     "note": "sheet-level: 3 blank dark boards, no lettering/people/title, rear door open, no desk lamp; recorder tripod by balcony door"
+    }
+   ]
   },
   "M02": {
    "status": "todo",
@@ -22,10 +44,32 @@
    "note": ""
   },
   "M03": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch05-samples",
+     "at": "2026-12-05T09:55:02",
+     "quality": "high",
+     "size": "1088x816",
+     "prompt_sha": "b1b36521095b",
+     "refs": [
+      "Reference/Chap5/Report court arcade.png",
+      "Reference/Chap4/Moon Square’s raised bench and screen.png"
+     ],
+     "instruction": null,
+     "usd": 0.0333
+    }
+   ],
+   "note": "sheet-level: empty table, bracket in open chest, empty cart, speaker above, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-05T09:55:09",
+     "verdict": "pass",
+     "note": "sheet-level: empty table, bracket in open chest, empty cart, speaker above, no lettering/people"
+    }
+   ]
   },
   "S01": {
    "status": "todo",

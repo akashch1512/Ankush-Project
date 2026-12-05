@@ -197,3 +197,5 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-03T06:53:35	chandrush-ch01-panels	P106-1	gen	batch:CH01-P101-107-w1	1317	7428	967	0.0475
 2026-12-03T06:53:35	chandrush-ch01-panels	P106-2	gen	batch:CH01-P101-107-w1	1165	7428	655	0.0424
 2026-12-03T07:01:03	chandrush-ch01-panels	P105-2	gen	batch:CH01-P105-2-w2	1033	5958	1408	0.0475
+2026-12-05T09:55:02	chandrush-ch05-bg	M01	gen	batch:ch05-samples	1263	2904	1248	0.0335
+2026-12-05T09:55:02	chandrush-ch05-bg	M03	gen	batch:ch05-samples	1169	2904	1248	0.0333
