@@ -84,7 +84,7 @@
    ]
   },
   "S01": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -112,7 +112,7 @@
    ]
   },
   "S02": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -217,7 +217,7 @@
    ]
   },
   "S06": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -245,7 +245,7 @@
    ]
   },
   "S07": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -273,7 +273,7 @@
    ]
   },
   "S08": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -301,7 +301,7 @@
    ]
   },
   "S09": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -329,7 +329,7 @@
    ]
   },
   "S10": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -357,7 +357,7 @@
    ]
   },
   "S12": {
-   "status": "approved",
+   "status": "fixq",
    "attempts": [
     {
      "n": 1,
@@ -561,5 +561,46 @@
    ]
   }
  },
- "fix_queue": {}
+ "fix_queue": {
+  "S01": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the board sign that read 40 becomes a blank plain board.",
+   "refs": [],
+   "at": "2026-12-05T16:20:06"
+  },
+  "S02": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 40 sign becomes a blank plain sign.",
+   "refs": [],
+   "at": "2026-12-05T16:20:06"
+  },
+  "S06": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the counter windows that showed 32 become blank dark windows, and the slip that read 64 / 16 becomes a blank plain paper slip.",
+   "refs": [],
+   "at": "2026-12-05T16:20:06"
+  },
+  "S07": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the counter that showed 32 becomes a blank dark window.",
+   "refs": [],
+   "at": "2026-12-05T16:20:06"
+  },
+  "S08": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 40 sign becomes blank, the 48 counter window becomes blank, and the 64 / 16 slip becomes a blank plain slip.",
+   "refs": [],
+   "at": "2026-12-05T16:20:06"
+  },
+  "S09": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 48 counter window becomes blank, and the 40 sign at the right edge becomes a blank sign.",
+   "refs": [],
+   "at": "2026-12-05T16:20:07"
+  },
+  "S10": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the 40 sign becomes blank, the 48 counter window becomes blank, and the 24 clips packet labels become blank plain unmarked labels.",
+   "refs": [],
+   "at": "2026-12-05T16:20:07"
+  },
+  "S12": {
+   "instruction": "Keep the identical scene, camera, composition, lighting and every object, including the physical clip groups and counts. Only change: every sign, board face, counter window, slip, card and packet label must be left completely BLANK and plain (smooth unmarked painted surface, dark blank display glass), with NO digits, letters, numerals or symbols anywhere in the image. Specifically: the board text (Row Guide 2n + 4 clips) is removed leaving a blank board face, the 2n + 4 = 24 card becomes a blank plain card, and the 24 clips label becomes a blank plain label.",
+   "refs": [],
+   "at": "2026-12-05T16:20:07"
+  }
+ }
 }
