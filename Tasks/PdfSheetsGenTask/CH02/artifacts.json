@@ -74,7 +74,7 @@
  "P010": {
   "url": "https://claude.ai/artifact/FVDeB1uVhgvVhSPDYqLfw5",
   "file_path": "PdfSheetsGenTask/CH02/P010/artifact.html",
-  "math": "math-checker pending (story page)",
+  "math": "math-checker PASS 2026-12-13",
   "pdf": "Output/CH02/CH02-P010.pdf",
   "version": "1797187394-68df",
   "note": "2026-12-13 v1, P010-1 children on customer side"
@@ -142,6 +142,14 @@
   "pdf": "Output/CH02/CH02-P018.pdf",
   "version": "1797187201-4a7a",
   "note": "2026-12-13 v1 after review fixes"
+ },
+ "P019": {
+  "url": "https://claude.ai/artifact/4j93Fi1vWRFNHPcLXTiuQC",
+  "file_path": "PdfSheetsGenTask/CH02/P019/artifact.html",
+  "math": "mathcheck 17 PASS; math-checker tick FAIL was a false alarm (sixth lines drawn as heavy lines)",
+  "pdf": "Output/CH02/CH02-P019.pdf",
+  "version": "1797187503-e2fa",
+  "note": "2026-12-13 v1"
  },
  "P020": {
   "url": "https://claude.ai/artifact/1cJkvoy4LiYynz96PLS9XG",
