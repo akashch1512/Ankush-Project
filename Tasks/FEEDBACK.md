@@ -67,3 +67,4 @@ First open a pr to master branch and then write strong instructions to use this 
 
 - 2026-12-13 · "yes start chapter 2, first 10 pages" (CH02 P001–P010; re-plan all ten under the character pack, scenes first)
 - 2026-12-13 · "skip the sample, paint all scenes directly" (CH02 P001–P010: no 2-panel sample gate; full panel batch after briefs; still stop at the scene sheet before building pages)
+- 2026-12-13 · "Create full pages" (CH02 P001–P010, after the scene sheet)
