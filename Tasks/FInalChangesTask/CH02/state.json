@@ -821,7 +821,7 @@
    ]
   },
   "P010-1": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -874,7 +874,8 @@
      "verdict": "pass",
      "note": "jars match P010-3, levels half"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "P010-2": {
    "status": "approved",
@@ -963,6 +964,29 @@
      "note": "contact sheet QC: identities/count/reserve ok"
     }
    ]
+  },
+  "P011-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P011-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P011-3": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "V-NAVYA-P019": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": {}

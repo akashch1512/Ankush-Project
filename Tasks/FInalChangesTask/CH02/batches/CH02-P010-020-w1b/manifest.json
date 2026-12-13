@@ -1,0 +1,66 @@
+{
+ "name": "CH02-P010-020-w1b",
+ "created": "2026-12-13T18:27:07",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P011-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x768",
+   "prompt_sha": "da6ef8592c41",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L02_B.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P011-1~gen~1"
+  },
+  {
+   "rid": "P011-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "31c4ecdb9864",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L02_B.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+   ],
+   "instruction": null,
+   "custom_id": "P011-2~gen~1"
+  },
+  {
+   "rid": "V-NAVYA-P019",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "ccdcfdc5d361",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L02_B.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "V-NAVYA-P019~gen~1"
+  },
+  {
+   "rid": "P010-1",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1536x768",
+   "prompt_sha": "7156ad04c8dd",
+   "refs": [
+    "item:P010-1"
+   ],
+   "instruction": "Move Ahana, Navya and Vihaan (copy their faces, hair and outfits exactly as already painted, same left-to-right order Vihaan, Navya, Ahana) from behind the counter to the CUSTOMER side: stand them in FRONT of the counter's pale front edge at the bottom of the frame, seen three-quarter from behind (heads and shoulders, lost profile, looking toward the jars), spread across the lower-left and lower-centre, their shoulders overlapping the lower front edge of the counter. Behind the counter the wooden food helper stands ALONE at the right of the jars exactly as now; where the children stood, show only the empty blue timber wall, brass pillar and lane view, with the balance and open book at the left unblocked. Keep the two jars (half full, same sizes, brass lids, blank tags), the plate and bowls, the helper and the camera unchanged. No lettering, no extra characters.",
+   "custom_id": "P010-1~fix~3"
+  }
+ ],
+ "bytes": 5371433
+}
