@@ -821,7 +821,7 @@
    ]
   },
   "P010-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -876,7 +876,7 @@
      "usd": 0.0191
     }
    ],
-   "note": "",
+   "note": "children customer side, helper alone, jars half",
    "qc": [
     {
      "at": "2026-12-13T03:34:41",
@@ -887,6 +887,11 @@
      "at": "2026-12-13T03:50:01",
      "verdict": "pass",
      "note": "jars match P010-3, levels half"
+    },
+    {
+     "at": "2026-12-13T18:40:28",
+     "verdict": "pass",
+     "note": "children customer side, helper alone, jars half"
     }
    ]
   },
@@ -979,7 +984,7 @@
    ]
   },
   "P011-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1001,10 +1006,17 @@
      "usd": 0.046
     }
    ],
-   "note": ""
+   "note": "contact QC: cast, blank props",
+   "qc": [
+    {
+     "at": "2026-12-13T18:40:28",
+     "verdict": "pass",
+     "note": "contact QC: cast, blank props"
+    }
+   ]
   },
   "P011-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1024,15 +1036,23 @@
      "usd": 0.0404
     }
    ],
-   "note": ""
+   "note": "contact QC: Vihaan point, blank props, 2 cards 7 weights",
+   "qc": [
+    {
+     "at": "2026-12-13T18:40:28",
+     "verdict": "pass",
+     "note": "contact QC: Vihaan point, blank props, 2 cards 7 weights"
+    }
+   ]
   },
   "P011-3": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "V-NAVYA-P019": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1051,7 +1071,14 @@
      "usd": 0.0339
     }
    ],
-   "note": ""
+   "note": "contact QC: Navya open palm, blank book",
+   "qc": [
+    {
+     "at": "2026-12-13T18:40:28",
+     "verdict": "pass",
+     "note": "contact QC: Navya open palm, blank book"
+    }
+   ]
   }
  },
  "fix_queue": {}
