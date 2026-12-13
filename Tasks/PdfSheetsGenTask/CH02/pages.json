@@ -3738,7 +3738,38 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Plate L02_B is the manuscript's view exactly; stage inside it, move nothing. Numerals are never painted: book '1¾ kg' and cards '7/4 kg', '5/4 kg' are HTML over blank painted surfaces (the plate's painted numerals and the weights' '¼ kg' must be painted out). From this page the amounts are readable (manuscript: 'Render the exact three given amounts clearly'). Typeset 1¾ as a mixed number (1 and a stacked 3/4), never '13/4'; 7/4 and 5/4 as stacked fractions. The seven weights stay UNLABELLED on this page: seven ¼ kg weights total 7/4 kg = 1¾ kg, so labelling them beside the cards would hint at the answer (P011-3: 'No solution is visible'). Do not show which card is right, no comparison marks, no tick. Maths check (for the checker only, nothing printed): 7/4 = 1¾ and 5/4 = 1¼ ≠ 1¾, so the cards really do conflict; the answer is revealed later, not here. Children stand on the customer side at the front edge (manuscript: Vihaan's left hand on the 'clear front edge'; register L02_A 'CHILDREN STAND HERE'). CONTINUITY FLAG: the accepted P010 art shows the children BEHIND the counter beside the helper, against P010's own plan; master to decide whether P010 is fixed or P011 bridges it. Tara stays at the accessible end, out of frame right as in P010-1, keeping each request at 6 images; wherever she is shown later she is calm and composed. Tez absent. Pip, Kabir and the girl in green are not on P011-P015. Next pages P012-P016 are a T2.1 teaching pause (paused story state; no scenic background), story resumes after."
+   "notes": "Plate L02_B is the manuscript's view exactly; stage inside it, move nothing. Numerals are never painted: book '1¾ kg' and cards '7/4 kg', '5/4 kg' are HTML over blank painted surfaces (the plate's painted numerals and the weights' '¼ kg' must be painted out). From this page the amounts are readable (manuscript: 'Render the exact three given amounts clearly'). Typeset 1¾ as a mixed number (1 and a stacked 3/4), never '13/4'; 7/4 and 5/4 as stacked fractions. The seven weights stay UNLABELLED on this page: seven ¼ kg weights total 7/4 kg = 1¾ kg, so labelling them beside the cards would hint at the answer (P011-3: 'No solution is visible'). Do not show which card is right, no comparison marks, no tick. Maths check (for the checker only, nothing printed): 7/4 = 1¾ and 5/4 = 1¼ ≠ 1¾, so the cards really do conflict; the answer is revealed later, not here. Children stand on the customer side at the front edge (manuscript: Vihaan's left hand on the 'clear front edge'; register L02_A 'CHILDREN STAND HERE'). CONTINUITY FLAG: the accepted P010 art shows the children BEHIND the counter beside the helper, against P010's own plan; master to decide whether P010 is fixed or P011 bridges it. Tara stays at the accessible end, out of frame right as in P010-1, keeping each request at 6 images; wherever she is shown later she is calm and composed. Tez absent. Pip, Kabir and the girl in green are not on P011-P015. Next pages P012-P016 are a T2.1 teaching pause (paused story state; no scenic background), story resumes after.",
+   "art": {
+    "idea": "Three amounts, one tray: the book says 1 3/4 kg, two loose cards say 7/4 and 5/4. They cannot all agree, and the brass balance waits unused.",
+    "scene": {
+     "plate": "L02_B (the manuscript's own view): one wide high three-quarter band, then two lower-left, closer crops of the same counter",
+     "grade": "Cool indigo cupboard wall, warm brass and lamp pull on the slab; lamp glow raised on the hanging lantern, wall kept dark and calm behind the captions",
+     "mirror": false,
+     "blank": [
+      "plate px (1024x768): 64,396,164,442 book numeral '1 3/4 kg'",
+      "362,438,666,476 the seven weights' quarter-kg labels (weights stay unlabelled)",
+      "746,454,873,516 and 865,450,992,512 the two card faces (numerals are HTML)"
+     ],
+     "crop": "P011-1 full plate pulled back; P011-2/-3 the book-balance-tray-cards run of the slab at 1.6x, same object placement"
+    },
+    "hero": "The batter tray with its brass clip, the two blank cards beside it and the open book at left: three amounts in one glance, the unused balance and seven brass weights between them",
+    "panes": {
+     "P011-1 caption": ".tbox caption (cream, copper hairline) on the blue wall upper-left, 40% x 27% reserve, never over a head",
+     "P011-2 / P011-3 bubbles": "white sans balloons, short tail from the open side to Vihaan's mouth, tip 2-6 pt off the face; upper-left wall reserve",
+     "amount labels": "HTML only: book '1 3/4 kg' (whole number + stacked 3/4), cards '7/4 kg' and '5/4 kg' stacked, set on the blanked surfaces in the book's ink and the cards' brass-edged cream; no tick, no comparison mark"
+    },
+    "illustrate": "The three amounts typeset on the surfaces exactly as the manuscript gives them. The seven weights stay unlabelled and the balance pans empty (labelling 7 x 1/4 would give the answer away).",
+    "cast": "Wooden food helper behind the counter sets the tray down; Ahana, Navya, Vihaan from behind at the front edge (heads and shoulders) in P011-1; then Vihaan alone, finger at the gap between the cards (P011-2) and an open palm to the empty balance (P011-3). Tara out of frame at the accessible end.",
+    "colour": "Warm brass and paper amounts against the cold indigo wall: the two cards (cool-lit by the aisle) read as the odd ones out",
+    "delights": [
+     "the hanging lantern throws one slow gold glint along the balance beam",
+     "the tray clip catches a pinpoint of light as the helper lets go",
+     "the empty pans hang dead level, perfectly still, in both crops"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Wide establishing band over two equal crops, unlike P010's counter band and P009's tall pair; same plate family as P010 but nearer, with children seen from behind.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P012",
@@ -3784,7 +3815,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. text[0] is the [TeacherBridge]: print it as the friendly bridge note before the lesson (a .tbox), not as body prose. Grandpa, Charmaine, Dennis and Edward are textbook names in the example, not cast: never draw them."
+   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. text[0] is the [TeacherBridge]: print it as the friendly bridge note before the lesson (a .tbox), not as body prose. Grandpa, Charmaine, Dennis and Edward are textbook names in the example, not cast: never draw them.",
+   "art": {
+    "idea": "One pie is the whole: cut into four equal pieces, it makes four fair shares. A quarter is the unit the rest of the chapter counts in.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "a slim cream stone-slab edge along the top (hairline brass trim), an indigo cupboard-timber band down the LEFT edge with brass corner plates top and bottom and the cupboard's gold star-in-circle medallion set low in the band, well away from the figure"
+    },
+    "hero": "The V01 pie in two states: one whole circle, then the same four quarter sectors drawn apart with brass hairline gaps, same radius, each labelled 1/4",
+    "panes": {
+     "bridge note": ".tbox with italic voice at the very top, cream, copper hairline, a brass rule under it",
+     "prose": "two flowing paragraphs left of and below the figure, Source Sans 3 14/18",
+     "figure caption": ".tbox caption under the figure",
+     "equation 4 - 3 = 1": "single centred ledger line below the last paragraph, teal for the 1"
+    },
+    "illustrate": "Exact SVG: quarter sectors at 90 degrees each; the whole as a circle with a thin brass rim and warm pastry-gold fill seen from above (painterly gradient, no cartoon icon); apart-state quarters identical. Labels 1/4 stacked; no names.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Warm pastry gold quarters on cream; teal marks the one quarter being counted (Edward's remaining piece: 4 - 3 = 1)",
+    "delights": [
+     "a fine brass crosshair guide hairline passes through the whole pie before the cut",
+     "the quarters pull apart with soft contact shadows on the cream, as if slid across the slab",
+     "the gold star-in-circle in the left band is the only ornament; nothing countable near the pies"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Left-band border, a single large hero in the middle-right; unlike P013's four crates and P014's section opener.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P013",
@@ -3837,7 +3897,37 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. Grandpa is a textbook name, not cast: never draw him."
+   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. Grandpa is a textbook name, not cast: never draw him.",
+   "art": {
+    "idea": "A fraction of a group: all 12 pies are the whole, four equal trays hold 3 each, and 3/4 of the 12 is 9.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "the brass tank base band running along the BOTTOM edge (stepped brass rings, riveted studs at wide intervals) with the cream slab edge as the top rule; no side bands, so the page opens wide for the figure"
+    },
+    "hero": "V02: four identical brass-clipped batter trays, three filled with 3 pies each (teal-tinted) and one outline-only tray (nothing in it), 12 identical whole pies in all, key: one circle = 1 pie",
+    "panes": {
+     "opening": "short prose above the figure, 14/18",
+     "figure": "hero across the page width, caption .tbox under it",
+     "steps": "narrow side band to the right of the figure: 12 / 4 = 3, 3 x 3 = 9, 3/4 x 12 = 9 as a ledger, teal for the answer 9",
+     "check": "9 + 3 = 12 as a plaque under the ledger",
+     "closing 'Next we will...' line": "footer .tbox note, italic voice"
+    },
+    "illustrate": "Exact SVG: exactly 12 identical whole small pie circles, four equal separated trays of 3 in a row, same tray size; three trays tinted teal, one outline only. No 3/4 of a single pie anywhere.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for the three taken trays, plain brass outline for the one that stays: tracked quantity against the rest",
+    "delights": [
+     "each tray carries the L02 tray's little brass clip at its edge",
+     "a thin brass shelf line under the four trays catches a glint at its left end",
+     "a soft slab-reflection under the row of trays"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Bottom-band border and wide row figure; unlike P012's left band and P014's door-panel frame.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P014",
@@ -3891,7 +3981,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. Typeset every mixed number (1 1/2) as a whole number beside a stacked fraction, never '11/2'. '1 + 1/2' and '1 × 1/2' in the last paragraph are prose contrasts, not equations to evaluate. Text-heavy page (about 1,500 characters): two columns or a definition band; keep 14/18."
+   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. Typeset every mixed number (1 1/2) as a whole number beside a stacked fraction, never '11/2'. '1 + 1/2' and '1 × 1/2' in the last paragraph are prose contrasts, not equations to evaluate. Text-heavy page (about 1,500 characters): two columns or a definition band; keep 14/18.",
+   "art": {
+    "idea": "Section opener 2.1: one whole pie and a half make three half-pies; the same amount, counted in a different unit.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "a cupboard-door panel frame: a double indigo moulding line with brass studs at the four corners, the gold star-in-circle medallion centred above the heading; the heading sits on a cream slab-edge band"
+    },
+    "hero": "V03: two half-rectangle pies, the first whole (2 halves) and the second with one shaded half, counted 1, 2, 3 with brass pointer ticks above; below sits the 3/2 reading",
+    "panes": {
+     "section heading": "Source Sans 3 Semibold 19 pt, ink, with a brass rule under it; no display font",
+     "opening prose + figure": "left column prose, figure right of it",
+     "count ledger": "1 = 2/2, 2 + 1 = 3, 1 1/2 = 2/2 + 1/2 = 3/2 as a short ledger, teal for the counted halves",
+     "definitions band": "full-width calm band at the foot, four small .tbox cells: denominator / numerator, proper, improper, mixed number (verbatim text only; cell edges copper hairline)"
+    },
+    "illustrate": "Exact SVG: rectangles are whole pies, each cut in 2 equal halves; shaded halves teal, the third (half pie) terracotta-edged so the extra half reads as the 'one more'. Typeset 1 1/2 and 3/2 as stacked fractions, never '11/2'.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for the counted halves, terracotta only for the added half (second role)",
+    "delights": [
+     "blueprint-style dimension tick above the first whole pie",
+     "the heading's brass rule ends in a tiny star echoing the medallion",
+     "definition cells share a faint marble vein under the cream"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Full door-panel frame and a heading-led page; P013 has no heading and a bottom band, P015 a ledger walk.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P015",
@@ -3953,7 +4072,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. No question on this page: the steps are a demonstration, so use the worked-example ledger without inventing a question card; nothing is hidden. Keep the order: there (2 3/4 → 11/4) before back (11/4 → 2 3/4). Typeset 2 3/4 as a mixed number, never '23/4'; '(2 × 4 + 3)/4' as a stacked fraction with the bracketed numerator. '11 ÷ 4 = 2 remainder 3' is a division with remainder, not a decimal. P016 next starts 'Comparing Improper Fractions or Mixed Numbers' with Example 1."
+   "notes": "Teaching block T2.1, friendly teacher narrator to the reader; manuscript: no character and no scenic background behind the mathematics, paused story state only. No companion quote falls on this page, so no companion figure (LESSONS 2026-11-26): use the space for the maths figure. Figure captions ([Caption]) are inside text[] in reading order and print as the figure's caption. Production-note figures are exact SVG; their teaching colours and accuracy take priority over decoration. No [Question], [WorkedStep], [MathExample] or [AnswerLead] lines on this page. No question on this page: the steps are a demonstration, so use the worked-example ledger without inventing a question card; nothing is hidden. Keep the order: there (2 3/4 → 11/4) before back (11/4 → 2 3/4). Typeset 2 3/4 as a mixed number, never '23/4'; '(2 × 4 + 3)/4' as a stacked fraction with the bracketed numerator. '11 ÷ 4 = 2 remainder 3' is a division with remainder, not a decimal. P016 next starts 'Comparing Improper Fractions or Mixed Numbers' with Example 1.",
+   "art": {
+    "idea": "There and back: 2 3/4 becomes 11/4, then 11/4 turns back into 2 3/4, with arrows walking the route.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "a brass hinge-strap rule across the top and bottom with riveted studs, and a narrow indigo timber strip on the RIGHT edge only; corner plates at the two left corners"
+    },
+    "hero": "V03a-R7: two rectangles of 4 quarters (whole pies) plus a third with 3 quarters shaded, with the two brass arrows (x denominator, then + numerator) drawn over it, beside the ledger",
+    "panes": {
+     "ledger": "left two-thirds, worked steps top to bottom: there, 2 x 4 = 8, 8 + 3 = 11, then the full chain (2 x 4 + 3)/4 = (8 + 3)/4 = 11/4; then back: 11 - 8 = 3, 11 / 4 = 2 remainder 3",
+     "figure": "right third beside the first steps, caption .tbox under it",
+     "check": "12/4 = 3 check as a plaque",
+     "bridge line": "closing italic .tbox"
+    },
+    "illustrate": "Exact SVG as V03a: quarters of three rectangles (4 + 4 + 3 shaded), the two arrows labelled only from the manuscript steps. Typeset 2 3/4 whole + stacked fraction, never '23/4'; bracketed stacked numerator.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for the 'there' route (to 11/4), terracotta for the 'back' route (to 2 3/4): two roles, one page",
+    "delights": [
+     "the arrows are thin brass rails with a rivet at each end",
+     "11/4 and 2 3/4 sit on two small brass plaques at either end of the route",
+     "a faint hinge line folds the ledger between 'there' and 'back'"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Ledger with the hinge and the right-edge strip; unlike P014's framed opener and P016's blue-timber corner plates.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P016",
@@ -4102,7 +4250,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching only: no companion (no manuscript quote on this page). Story paused at scene CH02 03B (two cards for the batter tray); do not show the stock-card values anywhere. Question precedes its steps; the Your turn Check stays separable. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Teaching only: no companion (no manuscript quote on this page). Story paused at scene CH02 03B (two cards for the batter tray); do not show the stock-card values anywhere. Question precedes its steps; the Your turn Check stays separable. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Which is smaller, 4/3 or 11/9? Split the thirds into ninths so the pieces match, then say what an LCM is.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "blue timber backdrop on the page edge with brass corner plates, the cream stone-slab edge as a rule between Example 1 and the Your turn strip"
+    },
+    "hero": "F1: two identical whole bars, top in 3 thirds (first shaded teal, dashed into 9 small parts: '1/3 = 3/9') above the bottom bar of 9 ninths (2 shaded terracotta: '2/9')",
+    "panes": {
+     "title band": "Source Sans 3 Semibold title on a cream slab-edge band",
+     "Example 1": "two columns: ledger of steps left, F1 right, question first",
+     "Your turn": "full-width strip below: question .tbox card left (23/18 vs 7/6), Check flap right, separable and placed after the question",
+     "LCM note": "definition .tbox at the foot of Example 1"
+    },
+    "illustrate": "Exact SVG as spec: small parts identical in both bars, dashed splits fine and aligned, no other numbers; 3 x 3 = 9 shown in the steps only.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal 1/3 against terracotta 2/9 (the two compared amounts)",
+    "delights": [
+     "fine dashed splitting lines slide a hair across the bar as if mid-cut",
+     "multiples lists run as two brass-dotted rulers of 3s and 9s that meet at the first shared 9",
+     "corner plates carry tiny studs matched to the L02 cupboard"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Horizontal two-band layout; P017 is tall-left, P018 two columns.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P017",
@@ -4252,7 +4429,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching only: no companion (no manuscript quote). Order results 6/5 < 13/10 < 3/2 and 21/10 < 12/5 < 5/2 recomputed (1.2 < 1.3 < 1.5; 2.1 < 2.4 < 2.5). data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Teaching only: no companion (no manuscript quote). Order results 6/5 < 13/10 < 3/2 and 21/10 < 12/5 < 5/2 recomputed (1.2 < 1.3 < 1.5; 2.1 < 2.4 < 2.5). data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Three improper fractions share the whole 1, so ordering is about tenths: 6/5 < 13/10 < 3/2, pinned on a number line.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "the two-pan beam balance's brass arm as the top rule (pivot at page centre, pans hanging as small silhouettes at the corners, empty, no tags), indigo cupboard fronts as side bands with brass studs"
+    },
+    "hero": "F3: number line from 1 to 2 in tenths with three brass pins at 1 2/10, 1 3/10, 1 5/10 along a balance-beam rule",
+    "panes": {
+     "left column": "Example 2 ledger: question, 8 steps, F3 at its foot",
+     "right column": "Your turn question card on top, Check flap below (answers after the question)",
+     "pins": "labels 6/5, 13/10, 3/2 only after the ordering step"
+    },
+    "illustrate": "Exact SVG: ticks tenths, labels 1 and 2 plus the three marks, must not show 2 1/10, 2 4/10 or 2 5/10.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Brass pins on indigo beam, teal for the three compared parts; terracotta for denominator 10",
+    "delights": [
+     "the beam arm's pivot throws a soft highlight",
+     "each pin drops a small shadow on the rule",
+     "the two empty top-corner pans sway slightly off level (no weights)"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Tall-left plus tall-right columns with a balance rule; P016 is bands, P018 gate line.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P018",
@@ -4405,7 +4610,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching only: no companion (no manuscript quote). '3/18 = (3 ÷ 3)/(18 ÷ 3) = 1/6' is tagged with '/' for ÷ (mathcheck reads ÷ as / anyway). data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Teaching only: no companion (no manuscript quote). '3/18 = (3 ÷ 3)/(18 ÷ 3) = 1/6' is tagged with '/' for ÷ (mathcheck reads ÷ as / anyway). data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Fractions with different whole parts: cross the gate at 2 and the order is already decided.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "the compass-star medallion of the cupboard doors at each of the four corners, blue timber bands with brass studs along the left and right edges"
+    },
+    "hero": "F4: number line 1 to 3 with a raised brass gate at 2, eighths between 1 and 2, thirds between 2 and 3, pins 5/4, 15/8 left of the gate and 7/3 right of it",
+    "panes": {
+     "P018-1": "wider Example 3 column with F4 beside 'Let's work it through'",
+     "P018-2": "Your turn question card, separable Check flap below it",
+     "bridge": "descending-order .tbox line under the flap"
+    },
+    "illustrate": "Exact SVG: gate is a brass arch at 2 (whole-number divide); positions exact; no Your turn values (19/9, 21/18, 16/5).",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for the left-of-gate pair, terracotta for the 7/3 beyond the gate",
+    "delights": [
+     "the gate's brass arch catches a gold highlight",
+     "the four corner medallions each point their star one way, like a compass",
+     "a thin shadow of the gate falls across the line"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Two side-by-side columns with corner medallions; P017 uses a beam balance rule.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P019",
@@ -4593,7 +4826,35 @@
      "desc": "Navya (pack sheet) at the dry recipe-book end of the L02 counter, open right palm to the reader, left hand on the slab edge; cards, tray and weights cropped out"
     }
    ],
-   "notes": "Companion inset Q01 is printed because the manuscript gives Navya's quote; it follows the completed teaching passage (bottom-right, read last). Location CH02 L02, paused state 03B. The inset must not show the unresolved stock-card values (7/4 kg, 5/4 kg), the book amount or the weight tags. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Companion inset Q01 is printed because the manuscript gives Navya's quote; it follows the completed teaching passage (bottom-right, read last). Location CH02 L02, paused state 03B. The inset must not show the unresolved stock-card values (7/4 kg, 5/4 kg), the book amount or the weight tags. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Common denominator 30: 2/5 = 12/30 and 5/6 = 25/30, so 31/15 > 11/6 > 7/5, and Navya adds a thought at the counter.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "cream stone slab edge with brass trim along the bottom, blue timber with the brass tank base column rising up the right edge beside the inset (manuscript staging)"
+    },
+    "hero": "F5: two identical bars of 30 equal parts, 12 shaded (fifths marked every 6 parts) and 25 shaded (sixths every 5 parts), with the Navya vignette below it",
+    "panes": {
+     "left two-thirds": "Example 4 ledger, then Your turn question card, Check flap below",
+     "F5": "right column top, x 620-840, y 24-360",
+     "Navya inset": "bottom-right pane, x 620-840, y 368-618, read last, with her verbatim quote in a speech balloon, never covering her head"
+    },
+    "illustrate": "Exact SVG: 30 equal parts per bar, fifths and sixths marked by heavier ticks; labels '2/5 = 12/30' and '5/6 = 25/30'; no Your turn values.",
+    "cast": "Navya vignette V-NAVYA-P019 at the recipe-counter end (open right palm, left hand on slab edge), entering from the right edge and cropped by the trim; calm, no stock-card values behind her",
+    "colour": "Teal for 12/30 and terracotta for 25/30; Navya's warm brass counter light against the paper",
+    "delights": [
+     "Navya's vignette sits on the brass tank base ledge",
+     "the tank base column carries a soft vertical highlight",
+     "an unlabelled weight sits near her hand (no tags, no count)"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Right-column figure and companion inset; P018 two even columns.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P020",
@@ -4706,7 +4967,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Practice set; questions 2 and 3 continue on P021. No companion (no manuscript quote). Question cards must not leak answers (no circled fraction, no highlight); answers only in the separable Check. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Practice set; questions 2 and 3 continue on P021. No companion (no manuscript quote). Question cards must not leak answers (no circled fraction, no highlight); answers only in the separable Check. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Practice 2A Q1: six pairs to circle the greater fraction by making denominators match.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_B",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_B materials; B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "a cream stone slab edge with brass trim as a single continuous bottom rail, and a plain brass rule with one weight-shaped finial at each end of the top band (two, not seven: no countable motif near the fractions)"
+    },
+    "hero": "A 3 x 2 grid of six cream pair cards (a)-(f), each with its pair of stacked fractions and two empty circles to ring; a calm reading card on top",
+    "panes": {
+     "title band": "Practice 2A, instruction and the direct-method reminder 7/6 = (7 x 3)/(6 x 3) = 21/18",
+     "six pair cards": "cream cards, copper hairline, fraction pairs only, empty ovals, no circled fraction",
+     "Check strip": "separable fold-up strip along the bottom with each common denominator, after the questions"
+    },
+    "illustrate": "Exact SVG: each oval is an empty thin brass ring around its fraction; no circle drawn in a card and no highlight on the greater one.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal only for the reminder's matching denominator; cards stay ink on cream",
+    "delights": [
+     "each card has a small brass corner stud",
+     "the Check strip folds up with a hinge shadow",
+     "the title's brass rule ends in the star medallion"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Grid practice sheet over a bottom strip; P019's mixed layout.",
+    "needs_new_art": false
+   }
   }
  ]
 }
