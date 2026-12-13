@@ -1046,10 +1046,35 @@
    ]
   },
   "P011-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P010-020-w2",
+     "at": "2026-12-13T18:42:32",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "dad7dd37ea88",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "item:P011-2"
+     ],
+     "instruction": null,
+     "usd": 0.0466
+    }
+   ],
+   "note": "palm to empty balance, 7 weights, 2 blank cards",
+   "qc": [
+    {
+     "at": "2026-12-13T18:42:36",
+     "verdict": "pass",
+     "note": "palm to empty balance, 7 weights, 2 blank cards"
+    }
+   ]
   },
   "V-NAVYA-P019": {
    "status": "approved",
