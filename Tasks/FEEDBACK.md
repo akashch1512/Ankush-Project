@@ -64,3 +64,5 @@ First open a pr to master branch and then write strong instructions to use this 
 
 - 2026-12-05 · "Use highly parallel work no problem with how many agents you spawn" (with: "Go ahead use for the next chapters first commit everything" for CH02–CH05 setup and backgrounds)
 - 2026-12-05 · CH04 samples (M01 Grand Pavilion, M02 Clock Tower) and CH05 samples (M01 workroom, M03 Report Court): "approved, go ahead with both chapters"
+
+- 2026-12-13 · "yes start chapter 2, first 10 pages" (CH02 P001–P010; re-plan all ten under the character pack, scenes first)
