@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChandRush CH02 P017</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/kit.css">
+<style>
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 5pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 5pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 20pt; line-height: 24pt; }
+  .ledger .sh.nr::after { display: none; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger b.m { font-weight: 600; white-space: nowrap; }
+  .ledger p.dl { font-size: 17pt; line-height: 23pt; font-weight: 600; margin: 0 0 3pt; white-space: nowrap; }
+  .qcard { background: #FBF7EE; border: .8pt solid #b3722f; padding: 6pt 12pt 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .qcard p { margin: 0; font-family: "Source Serif 4", Georgia, serif; }
+  .qrow { display: flex; align-items: center; gap: 14pt; margin: 0 0 8pt; }
+  .qrow .sh { margin: 0; }
+  .qrow .qcard { flex: 0 0 auto; }
+  .tag { background: #EFE6D2; border: .8pt solid #b3722f; border-left: 5pt solid #1F6F6B; padding: 5pt 10pt 3pt; margin: 4pt 0 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .tag p { margin: 0 0 2pt; }
+  .note { background: #FBF7EE; border: .8pt solid #b3722f; border-left: 5pt solid #b3722f; padding: 5pt 10pt 3pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .note p { margin: 0 0 2pt; }
+  /* the separable check flap: hinge on top, dashed cut edges */
+  .flap { position: absolute; background: #EFE6D2; border: .9pt dashed #b3722f; border-top: 0; padding: 12pt 14pt 6pt; box-shadow: 0 4pt 7pt rgba(60,40,10,.28); }
+  .flap::before { content: ""; position: absolute; left: -1pt; right: -1pt; top: 0; height: 14pt; background: linear-gradient(#cdb98f, #EFE6D2); }
+  .flap .hinge { position: absolute; left: -3pt; right: -3pt; top: -5pt; height: 8pt; background: #b3722f; border-radius: 2pt; border-bottom: 1pt solid #6e4318; }
+  .flap .hinge i { position: absolute; top: -1.5pt; width: 26pt; height: 11pt; background: #d7a256; border: .6pt solid #6e4318; border-radius: 2pt; }
+  .flap > * { position: relative; }
+  .flap .sh { margin-top: 2pt; }
+  .eqgrid { display: grid; grid-template-columns: auto; margin: 0 0 4pt; }
+  .pair { position: absolute; background: #FBF7EE; border: .8pt solid #b3722f; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); display: flex; align-items: center; padding-left: 12pt; gap: 10pt; }
+  .pair .lt { font-weight: 700; font-size: 14pt; color: #122A45; width: 22pt; }
+  .pair .ov { position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1pt solid #b3722f; border-radius: 50%; padding: 4pt 15pt; min-width: 72pt; height: 50pt; background: #FFFDF6; box-shadow: inset 0 0 0 2pt #FFFDF6, inset 0 0 0 2.5pt rgba(179,114,47,.35); }
+  .pair .frac { font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 18pt; line-height: 1.1; }
+  .pair .c1::after { content: ","; position: absolute; right: -8pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .cmx { position: absolute; right: -7pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .stud { position: absolute; width: 5pt; height: 5pt; border-radius: 50%; background: #c98f45; border: .5pt solid #6e4318; }
+</style>
+</head>
+<body>
+<div class="page ledger" id="page" data-chapter="CH02" data-page="P017">
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+<defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gI" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".6" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient>
+    <linearGradient id="gIR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".6" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1e8d1"/><stop offset=".5" stop-color="#e4d8bb"/><stop offset="1" stop-color="#c9b890"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".4" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".6"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  </defs>
+<rect x="16" y="16" width="832" height="616" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+<polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/><polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/>
+<rect x="0" y="0" width="22" height="648" fill="url(#gI)"/><rect x="842" y="0" width="22" height="648" fill="url(#gIR)"/>
+<rect x="3.5" y="40" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="4.5" y="41" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="11" cy="48" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="47.5" r=".55" fill="#fff0c4"/><circle cx="11" cy="128" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="127.5" r=".55" fill="#fff0c4"/>
+<rect x="3.5" y="152" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="4.5" y="153" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="11" cy="160" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="159.5" r=".55" fill="#fff0c4"/><circle cx="11" cy="240" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="239.5" r=".55" fill="#fff0c4"/>
+<rect x="3.5" y="264" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="4.5" y="265" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="11" cy="272" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="271.5" r=".55" fill="#fff0c4"/><circle cx="11" cy="352" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="351.5" r=".55" fill="#fff0c4"/>
+<rect x="3.5" y="376" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="4.5" y="377" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="11" cy="384" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="383.5" r=".55" fill="#fff0c4"/><circle cx="11" cy="464" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="463.5" r=".55" fill="#fff0c4"/>
+<rect x="3.5" y="488" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="4.5" y="489" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="11" cy="496" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="495.5" r=".55" fill="#fff0c4"/><circle cx="11" cy="576" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="10.5" cy="575.5" r=".55" fill="#fff0c4"/>
+<rect x="845.5" y="40" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="846.5" y="41" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="853" cy="48" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="47.5" r=".55" fill="#fff0c4"/><circle cx="853" cy="128" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="127.5" r=".55" fill="#fff0c4"/>
+<rect x="845.5" y="152" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="846.5" y="153" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="853" cy="160" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="159.5" r=".55" fill="#fff0c4"/><circle cx="853" cy="240" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="239.5" r=".55" fill="#fff0c4"/>
+<rect x="845.5" y="264" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="846.5" y="265" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="853" cy="272" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="271.5" r=".55" fill="#fff0c4"/><circle cx="853" cy="352" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="351.5" r=".55" fill="#fff0c4"/>
+<rect x="845.5" y="376" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="846.5" y="377" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="853" cy="384" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="383.5" r=".55" fill="#fff0c4"/><circle cx="853" cy="464" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="463.5" r=".55" fill="#fff0c4"/>
+<rect x="845.5" y="488" width="15" height="96" rx="1.5" fill="none" stroke="#0c1033" stroke-width=".8"/><rect x="846.5" y="489" width="13" height="94" rx="1" fill="none" stroke="#7a86d0" stroke-opacity=".45" stroke-width=".5"/>
+<circle cx="853" cy="496" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="495.5" r=".55" fill="#fff0c4"/><circle cx="853" cy="576" r="1.6" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="852.5" cy="575.5" r=".55" fill="#fff0c4"/>
+<rect x="21" y="16" width=".7" height="616" fill="#c9a24a"/><rect x="842.3" y="16" width=".7" height="616" fill="#c9a24a"/>
+<g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4"><path d="M0 4.2 H864 M0 7.6 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/><path d="M0 643.8 H556 M0 640.4 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/></g>
+<g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4"><path d="M4.2 0 V648 M7.6 0 V648" stroke-dasharray="64 11 140 6 50 9"/><path d="M859.8 0 V648 M856.4 0 V648" stroke-dasharray="110 8 46 13 90 6"/></g>
+<g stroke="#0a1730" stroke-width=".5" stroke-opacity=".8"><path d="M60 0V16 M120 0V16 M180 0V16 M240 0V16 M300 0V16 M360 0V16 M420 0V16 M480 0V16 M540 0V16 M600 0V16 M660 0V16 M720 0V16 M780 0V16 M804 0V16"/><path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M420 632V648 M480 632V648"/></g>
+<rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".55" stroke-width=".6"/><rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/>
+<path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/><rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+<circle cx="578" cy="637" r="6.4" fill="url(#moonG)" stroke="#a8702c" stroke-width=".4"/><clipPath id="mc"><circle cx="578" cy="637" r="6.4"/></clipPath><circle cx="584" cy="637" r="6.4" fill="#F7F1E3" clip-path="url(#mc)"/><circle cx="578" cy="637" r="8.6" fill="none" stroke="#c9a24a" stroke-width=".5"/>
+
+<g transform="translate(0 648) scale(1 -1)"><path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/><circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/></g><g transform="translate(864 648) scale(-1 -1)"><path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/><circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/></g>
+<path d="M30 11.4 L834 7.2" stroke="#4a2b0e" stroke-width="5.4" stroke-linecap="round"/><path d="M30 11 L834 6.8" stroke="url(#beam)" stroke-width="4" stroke-linecap="round"/><path d="M34 9.8 L830 5.8" stroke="#fff0c4" stroke-opacity=".7" stroke-width=".7"/>
+<path d="M414 0 H450 V26 L432 36 L414 26 Z" fill="#122A45" stroke="#0c1933" stroke-width=".6"/><circle cx="432" cy="9.2" r="9" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/><circle cx="432" cy="9.2" r="3.3" fill="#7a4a18"/><circle cx="431" cy="8" r="1.2" fill="#fff0c4"/>
+<circle cx="432" cy="9.2" r="26" fill="url(#glow)" opacity=".55"/><path d="M426 3.6 A7 7 0 0 1 436 3.2" fill="none" stroke="#fff6d6" stroke-width=".8" stroke-opacity=".9"/>
+<g stroke="#8a5a22" stroke-width=".5"><path d="M30 11.4 L19 28 M30 11.4 L41 28 M834 7.2 L823 22 M834 7.2 L845 22"/></g>
+<path d="M16 28 Q30 38 44 28 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".5"/><path d="M820 22 Q834 32 848 22 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".5"/>
+</svg>
+<div class="blk" style="left:40pt; top:38pt; width:488pt; ">
+<div class="sh big">Example 2</div><div style="margin-bottom:9pt"><div class="qcard"><p>Arrange 3/2, 6/5 and 13/10 in ascending order.</p></div></div><div class="sh">Let’s work it through</div><p>We want the smallest fraction first. Write each fraction as a mixed number:</p>
+<p class="dl"><b class="m" data-math="3/2 = 2/2 + 1/2 = 1 + 1/2">3/2 = 2/2 + 1/2 = 1 1/2</b>.</p>
+<p class="dl"><b class="m" data-math="6/5 = 5/5 + 1/5 = 1 + 1/5">6/5 = 5/5 + 1/5 = 1 1/5</b>.</p>
+<p class="dl"><b class="m" data-math="13/10 = 10/10 + 3/10 = 1 + 3/10">13/10 = 10/10 + 3/10 = 1 3/10</b>.</p>
+<p>The whole-number part is 1 in all three. Compare the fraction parts: 1/2, 1/5 and 3/10. Use denominator 10, because <b class="m" data-math="2 × 5 = 10">2 × 5 = 10</b> and <b class="m" data-math="5 × 2 = 10">5 × 2 = 10</b>.</p>
+<p class="dl"><b class="m" data-math="1/2 = (1 × 5)/(2 × 5) = 5/10">1/2 = (1 × 5)/(2 × 5) = 5/10</b>.</p>
+<p><b class="m" data-math="1/5 = (1 × 2)/(5 × 2) = 2/10">1/5 = (1 × 2)/(5 × 2) = 2/10</b>. The third fraction, 3/10, already has denominator 10.</p>
+<p>Compare the fraction parts: <b class="m mr" data-math="2/10 &lt; 3/10 &lt; 5/10">2/10 &lt; 3/10 &lt; 5/10</b>.</p>
+<div class="tag"><p>So <b class="m" data-math="1 + 2/10 &lt; 1 + 3/10 &lt; 1 + 5/10">1 2/10 &lt; 1 3/10 &lt; 1 5/10</b>. In the original fractions, the ascending order is 6/5, 13/10, 3/2.</p></div><div style="margin-top:2pt"><svg viewBox="0 0 488 108" width="488pt" height="108pt" role="img" aria-hidden="true"><rect x="16" y="64" width="456" height="8" rx="2" fill="#1b2a63" stroke="#0c1033" stroke-width=".6"/><rect x="16" y="64" width="456" height="2.2" rx="1" fill="#d7a256"/><path d="M18 65 H470" stroke="#fff0c4" stroke-width=".5" stroke-opacity=".8"/><path d="M24 72 V83" stroke="#122A45" stroke-width="1.4"/><path d="M68 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M112 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M156 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M200 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M244 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M288 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M332 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M376 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M420 72 V78" stroke="#6b5a3a" stroke-width="0.9"/><path d="M464 72 V83" stroke="#122A45" stroke-width="1.4"/><text x="24" y="98" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">1</text><text x="464" y="98" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">2</text><ellipse cx="112" cy="65.5" rx="5" ry="1.6" fill="#0c1933" fill-opacity=".35"/><path d="M112 31 V64" stroke="#8a5a22" stroke-width="1.3"/><path d="M111.5 31 V64" stroke="#f3d58f" stroke-width=".4"/><circle cx="112" cy="26" r="6" fill="#c98f45" stroke="#5a3510" stroke-width=".6"/><circle cx="112" cy="26" r="3.6" fill="#1F6F6B"/><circle cx="110.6" cy="24.6" r="1" fill="#fff0c4"/><text x="112" y="14" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#1F6F6B">6/5</text><ellipse cx="156" cy="65.5" rx="5" ry="1.6" fill="#0c1933" fill-opacity=".35"/><path d="M156 31 V64" stroke="#8a5a22" stroke-width="1.3"/><path d="M155.5 31 V64" stroke="#f3d58f" stroke-width=".4"/><circle cx="156" cy="26" r="6" fill="#c98f45" stroke="#5a3510" stroke-width=".6"/><circle cx="156" cy="26" r="3.6" fill="#1F6F6B"/><circle cx="154.6" cy="24.6" r="1" fill="#fff0c4"/><text x="156" y="14" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#1F6F6B">13/10</text><ellipse cx="244" cy="65.5" rx="5" ry="1.6" fill="#0c1933" fill-opacity=".35"/><path d="M244 31 V64" stroke="#8a5a22" stroke-width="1.3"/><path d="M243.5 31 V64" stroke="#f3d58f" stroke-width=".4"/><circle cx="244" cy="26" r="6" fill="#c98f45" stroke="#5a3510" stroke-width=".6"/><circle cx="244" cy="26" r="3.6" fill="#1F6F6B"/><circle cx="242.6" cy="24.6" r="1" fill="#fff0c4"/><text x="244" y="14" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#1F6F6B">3/2</text></svg></div>
+</div>
+<div class="blk" style="left:556pt; top:38pt; width:268pt; ">
+<div class="sh">Your turn after Example 2</div><div class="qcard"><p>Arrange 5/2, 21/10 and 12/5 in ascending order.</p></div>
+</div>
+<div class="flap" style="left:556pt; top:168pt; width:268pt; "><div class="hinge"><i style="left:10%"></i><i style="left:45%"></i><i style="left:80%"></i></div>
+<div class="sh">Check your method</div><p>Write each fraction as a mixed number: <b class="m" data-math="5/2 = 2 + 1/2">5/2 = 2 1/2</b>, <b class="m" data-math="21/10 = 2 + 1/10">21/10 = 2 1/10</b>, and <b class="m" data-math="12/5 = 2 + 2/5">12/5 = 2 2/5</b>.</p><p>All three have a whole-number part of 2. Compare 1/2, 1/10 and 2/5 by using denominator 10:</p><p><b class="m" data-math="1/2 = (1 × 5)/(2 × 5) = 5/10">1/2 = (1 × 5)/(2 × 5) = 5/10</b>; <b class="m" data-math="2/5 = (2 × 2)/(5 × 2) = 4/10">2/5 = (2 × 2)/(5 × 2) = 4/10</b>.</p><p>Since <b class="m" data-math="1/10 &lt; 4/10 &lt; 5/10">1/10 &lt; 4/10 &lt; 5/10</b>, the mixed numbers are <b class="m" data-math="2 + 1/10 &lt; 2 + 4/10 &lt; 2 + 5/10">2 1/10 &lt; 2 4/10 &lt; 2 5/10</b>.</p><p>Smallest to greatest, in the original fractions: 21/10, 12/5, 5/2.</p>
+</div>
+<div class="blk" style="left:556pt; top:508pt; width:268pt; ">
+<div class="note"><p style="margin:0 0 3pt">In that question, all the whole-number parts were 2. The next question has different whole-number parts. Check those before comparing the fractions.</p></div>
+</div>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 02 · FRACTIONS · PG 17</span></div>
+</div>
+<script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
+  (function () {
+    var p = document.getElementById("page");
+    function fit() {
+      p.style.zoom = 1;
+      var s = Math.min(document.documentElement.clientWidth / p.offsetWidth, window.innerHeight / p.offsetHeight);
+      p.style.zoom = s;
+    }
+    if (window.matchMedia && !window.matchMedia("print").matches) { window.addEventListener("resize", fit); fit(); }
+  })();
+</script>
+</body>
+</html>
