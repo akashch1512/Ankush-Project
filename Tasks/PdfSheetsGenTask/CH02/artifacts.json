@@ -71,6 +71,14 @@
   "version": "1797187051-2a36",
   "note": "2026-12-13 v1, character pack, current look"
  },
+ "P010": {
+  "url": "https://claude.ai/artifact/FVDeB1uVhgvVhSPDYqLfw5",
+  "file_path": "PdfSheetsGenTask/CH02/P010/artifact.html",
+  "math": "math-checker pending (story page)",
+  "pdf": "Output/CH02/CH02-P010.pdf",
+  "version": "1797187394-68df",
+  "note": "2026-12-13 v1, P010-1 children on customer side"
+ },
  "P012": {
   "url": "https://claude.ai/artifact/S9TayBf1szat3xkGtcspqn",
   "file_path": "PdfSheetsGenTask/CH02/P012/artifact.html",
