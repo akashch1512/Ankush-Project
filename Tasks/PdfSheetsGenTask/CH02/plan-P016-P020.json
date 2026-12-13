@@ -1,0 +1,757 @@
+{
+ "pages": [
+  {
+   "page": "P016",
+   "category": "worked-example",
+   "pattern": "title band + Example 1 as a two-column ledger (steps left, F1/F2 figures right) over a full-width Your turn strip: question card left, separable Check flap right",
+   "theme": "b1 ledger plate (calm cream #F7F1E3 field); border from L02_B: blue timber backdrop with brass corner plates and the cream stone slab edge",
+   "title": "Comparing Improper Fractions or Mixed Numbers",
+   "purpose": "teaching (worked example, T2.1): comparing an improper fraction with another by whole-number parts and a common denominator (Example 1), then Your turn 23/18 vs 7/6 with a separable Check; introduces LCM.",
+   "beats": [
+    "CH02-PAGE016-PANEL01 Example 1",
+    "CH02-PAGE016-PANEL01 Your turn after Example 1"
+   ],
+   "panels": [
+    {
+     "id": "P016-1",
+     "beat": "CH02-PAGE016-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      384
+     ],
+     "art": {
+      "kind": "none",
+      "note": "title band (heading) then Example 1: question card first, 'Let’s work it through' ledger of 8 steps; F1 bars beside the 1/3 = 3/9 step, F2 rails beside the LCM step"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P016-2",
+     "beat": "CH02-PAGE016-PANEL01",
+     "box": [
+      24,
+      416,
+      816,
+      202
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Your turn question card (left ~40%), then 'Check your method' on a separable fold/flap (right ~60%); the last line (three fractions in ascending order) is the bridge to Example 2"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.1",
+     "heading": "Example 1",
+     "questions": [
+      "Which is smaller, 4/3 or 11/9?"
+     ],
+     "text": [
+      "Let’s work it through",
+      "Let’s find the whole-number parts first. We have already practised this conversion:",
+      "4/3: 4 ÷ 3 = 1 remainder 1, so 4/3 = 1 1/3.",
+      "11/9: 11 ÷ 9 = 1 remainder 2, so 11/9 = 1 2/9.",
+      "Both have 1 whole, so compare 1/3 and 2/9. Split each third into 3 equal pieces. The whole now has 3 × 3 = 9 pieces, and our 1/3 has 1 × 3 = 3 of them:",
+      "1/3 = (1 × 3)/(3 × 3) = 3/9. The pieces are smaller, but the amount is unchanged.",
+      "Now 2/9 < 3/9, so 1 2/9 < 1 3/9. The smaller original fraction is 11/9.",
+      "The shared bottom number, 9, is a common denominator. It makes the pieces the same size, so we can compare how many we have.",
+      "Multiples of 3: 3, 6, 9, 12, … . Multiples of 9: 9, 18, 27, … . The first number in both lists is 9. This is the least common multiple (LCM): the smallest positive multiple shared by 3 and 9."
+     ],
+     "equations": [
+      "4 = 1 × 3 + 1",
+      "4/3 = 1 + 1/3",
+      "11 = 1 × 9 + 2",
+      "11/9 = 1 + 2/9",
+      "3 × 3 = 9",
+      "1 × 3 = 3",
+      "1/3 = (1 × 3)/(3 × 3) = 3/9",
+      "2/9 < 3/9",
+      "1 + 2/9 < 1 + 3/9",
+      "LCM(3, 9) = 9"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-fraction-bars",
+       "id": "F1",
+       "spec": "Beside the step 'Split each third into 3 equal pieces': two identical whole bars, same length. Top: 3 equal thirds, 1 third shaded teal, each third split by fine dashed lines into 3 (so the shaded third covers exactly 3 of 9 small pieces); label '1/3 = 3/9'. Bottom: 9 equal ninths, 2 shaded terracotta; label '2/9'. Small parts identical in size in both bars. Exact SVG, no other numbers."
+      },
+      {
+       "type": "svg-multiples-rails",
+       "id": "F2",
+       "spec": "Beside the last step: two short rails, 'Multiples of 3: 3, 6, 9, 12, …' and 'Multiples of 9: 9, 18, 27, …', the shared 9 ringed in both with a brass link between them, tag 'LCM'. Exactly the manuscript's lists."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.1",
+     "heading": "Your turn after Example 1",
+     "questions": [
+      "Which is smaller, 23/18 or 7/6?"
+     ],
+     "text": [
+      "Check your method",
+      "We can also compare 23/18 and 7/6 directly. Since 6 × 3 = 18, multiply both parts of 7/6 by 3:",
+      "7/6 = (7 × 3)/(6 × 3) = 21/18.",
+      "Since 21/18 < 23/18, the smaller fraction is 7/6.",
+      "We have compared two fractions. In the next question, we will put three fractions in ascending order. That means smallest first, then the next larger, then the greatest."
+     ],
+     "equations": [
+      "6 × 3 = 18",
+      "7/6 = (7 × 3)/(6 × 3) = 21/18",
+      "21/18 < 23/18"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only: no companion (no manuscript quote on this page). Story paused at scene CH02 03B (two cards for the batter tray); do not show the stock-card values anywhere. Question precedes its steps; the Your turn Check stays separable. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P017",
+   "category": "worked-example",
+   "pattern": "tall left column: Example 2 ledger (question, 8 steps, F3 number line at its foot); right column: Your turn question card on top, Check flap below (vary from P016's horizontal bands)",
+   "theme": "b1 ledger plate; border from L02_B: the two-pan beam balance's brass arm as the top rule, indigo cupboard fronts as side bands",
+   "title": "Example 2",
+   "purpose": "teaching (worked example, T2.1): ordering three improper fractions with the same whole-number part via denominator 10 (Example 2), then Your turn 5/2, 21/10, 12/5 with a separable Check.",
+   "beats": [
+    "CH02-PAGE017-PANEL01 Example 2",
+    "CH02-PAGE017-PANEL01 Your turn after Example 2"
+   ],
+   "panels": [
+    {
+     "id": "P017-1",
+     "beat": "CH02-PAGE017-PANEL01",
+     "box": [
+      24,
+      24,
+      520,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 2: question card first, 'Let’s work it through' ledger, result order on a brass tag; F3 at the foot"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P017-2",
+     "beat": "CH02-PAGE017-PANEL01",
+     "box": [
+      552,
+      24,
+      288,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Your turn question card on top; 'Check your method' on a separable flap below; last line is the bridge to Example 3 (different whole-number parts)"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.1",
+     "heading": "Example 2",
+     "questions": [
+      "Arrange 3/2, 6/5 and 13/10 in ascending order."
+     ],
+     "text": [
+      "Let’s work it through",
+      "We want the smallest fraction first. Write each fraction as a mixed number:",
+      "3/2 = 2/2 + 1/2 = 1 1/2.",
+      "6/5 = 5/5 + 1/5 = 1 1/5.",
+      "13/10 = 10/10 + 3/10 = 1 3/10.",
+      "The whole-number part is 1 in all three. Compare the fraction parts: 1/2, 1/5 and 3/10. Use denominator 10, because 2 × 5 = 10 and 5 × 2 = 10.",
+      "1/2 = (1 × 5)/(2 × 5) = 5/10.",
+      "1/5 = (1 × 2)/(5 × 2) = 2/10. The third fraction, 3/10, already has denominator 10.",
+      "Compare the fraction parts: 2/10 < 3/10 < 5/10.",
+      "So 1 2/10 < 1 3/10 < 1 5/10. In the original fractions, the ascending order is 6/5, 13/10, 3/2."
+     ],
+     "equations": [
+      "3/2 = 2/2 + 1/2 = 1 + 1/2",
+      "6/5 = 5/5 + 1/5 = 1 + 1/5",
+      "13/10 = 10/10 + 3/10 = 1 + 3/10",
+      "2 × 5 = 10",
+      "5 × 2 = 10",
+      "1/2 = (1 × 5)/(2 × 5) = 5/10",
+      "1/5 = (1 × 2)/(5 × 2) = 2/10",
+      "2/10 < 3/10 < 5/10",
+      "1 + 2/10 < 1 + 3/10 < 1 + 5/10"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-numberline",
+       "id": "F3",
+       "spec": "Under the last Example 2 step: a number line from 1 to 2 in tenths (ticks 1, 1 1/10 … 2; label only 1 and 2 and the three marks). Marks: 1 2/10 (6/5), 1 3/10 (13/10), 1 5/10 (3/2), left to right, as brass pins on a balance-beam rule. Must not show any Your turn value (2 1/10, 2 4/10, 2 5/10)."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.1",
+     "heading": "Your turn after Example 2",
+     "questions": [
+      "Arrange 5/2, 21/10 and 12/5 in ascending order."
+     ],
+     "text": [
+      "Check your method",
+      "Write each fraction as a mixed number: 5/2 = 2 1/2, 21/10 = 2 1/10, and 12/5 = 2 2/5.",
+      "All three have a whole-number part of 2. Compare 1/2, 1/10 and 2/5 by using denominator 10:",
+      "1/2 = (1 × 5)/(2 × 5) = 5/10; 2/5 = (2 × 2)/(5 × 2) = 4/10.",
+      "Since 1/10 < 4/10 < 5/10, the mixed numbers are 2 1/10 < 2 4/10 < 2 5/10.",
+      "Smallest to greatest, in the original fractions: 21/10, 12/5, 5/2.",
+      "In that question, all the whole-number parts were 2. The next question has different whole-number parts. Check those before comparing the fractions."
+     ],
+     "equations": [
+      "5/2 = 2 + 1/2",
+      "21/10 = 2 + 1/10",
+      "12/5 = 2 + 2/5",
+      "1/2 = (1 × 5)/(2 × 5) = 5/10",
+      "2/5 = (2 × 2)/(5 × 2) = 4/10",
+      "1/10 < 4/10 < 5/10",
+      "2 + 1/10 < 2 + 4/10 < 2 + 5/10"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only: no companion (no manuscript quote). Order results 6/5 < 13/10 < 3/2 and 21/10 < 12/5 < 5/2 recomputed (1.2 < 1.3 < 1.5; 2.1 < 2.4 < 2.5). data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P018",
+   "category": "worked-example",
+   "pattern": "two columns side by side: P018-1 Example 3 (wider, F4 number line with the gate at 2), P018-2 Your turn with a separable Check; bridge line under the flap (vary from P016 bands / P017 tall-left)",
+   "theme": "b1 ledger plate; border from L02_A/L02_B: the compass-star medallion of the cupboard doors at the corners, blue timber bands with brass studs",
+   "title": "Example 3",
+   "purpose": "teaching (worked example, T2.1): ordering fractions whose whole-number parts differ (Example 3), then Your turn 19/9, 21/18, 16/5 including simplifying 3/18 = 1/6; bridge line defines descending order.",
+   "beats": [
+    "CH02-PAGE018-PANEL01 Example 3",
+    "CH02-PAGE018-PANEL02 Your turn after Example 3"
+   ],
+   "panels": [
+    {
+     "id": "P018-1",
+     "beat": "CH02-PAGE018-PANEL01",
+     "box": [
+      24,
+      24,
+      452,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 3: question card, 'Let’s work it through' ledger, F4 beside the 'greater than 2' step, order on a tag"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P018-2",
+     "beat": "CH02-PAGE018-PANEL02",
+     "box": [
+      484,
+      24,
+      356,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Your turn question card, then 'Check your method' on a separable flap; the final plain line ('Descending order means…') prints after the flap, outside it, as the bridge to Example 4"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.1",
+     "heading": "Example 3",
+     "questions": [
+      "Arrange 7/3, 5/4 and 15/8 in ascending order."
+     ],
+     "text": [
+      "Let’s work it through",
+      "First write each fraction as a mixed number. Divide the top number by the bottom number:",
+      "7 ÷ 3 = 2 remainder 1, so 7/3 = 2 1/3.",
+      "5 ÷ 4 = 1 remainder 1, so 5/4 = 1 1/4.",
+      "15 ÷ 8 = 1 remainder 7, so 15/8 = 1 7/8.",
+      "The number 2 1/3 is greater than 2. Both 1 1/4 and 1 7/8 are less than 2. So 7/3 is the greatest fraction.",
+      "Now compare 1 1/4 and 1 7/8. Their whole-number parts are both 1. Change 1/4 to eighths: 1/4 = (1 × 2)/(4 × 2) = 2/8.",
+      "Since 2/8 < 7/8, we have 1 1/4 < 1 7/8.",
+      "Ascending order: 5/4, 15/8, 7/3. Check: 1 1/4 < 1 7/8 < 2 1/3."
+     ],
+     "equations": [
+      "7 = 2 × 3 + 1",
+      "7/3 = 2 + 1/3",
+      "5 = 1 × 4 + 1",
+      "5/4 = 1 + 1/4",
+      "15 = 1 × 8 + 7",
+      "15/8 = 1 + 7/8",
+      "1/4 = (1 × 2)/(4 × 2) = 2/8",
+      "2/8 < 7/8",
+      "1 + 1/4 < 1 + 7/8",
+      "1 + 1/4 < 1 + 7/8 < 2 + 1/3"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-numberline",
+       "id": "F4",
+       "spec": "Beside the step '2 1/3 is greater than 2': number line from 1 to 3 with a raised brass gate at 2 (whole-number divide). Between 1 and 2 ticks in eighths; between 2 and 3 ticks in thirds. Marks 1 1/4 (5/4), 1 7/8 (15/8) left of the gate, 2 1/3 (7/3) right of it. Exact positions; no Your turn values."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.1",
+     "heading": "Your turn after Example 3",
+     "questions": [
+      "Arrange 19/9, 21/18 and 16/5 in ascending order."
+     ],
+     "text": [
+      "Check your method",
+      "19 ÷ 9 = 2 remainder 1, so 19/9 = 2 1/9.",
+      "21 ÷ 18 = 1 remainder 3, so 21/18 = 1 3/18.",
+      "Let’s simplify 3/18: divide both numbers by 3. Then 3/18 = (3 ÷ 3)/(18 ÷ 3) = 1/6. We call this simplifying because we use smaller numbers for the same amount. So 1 3/18 = 1 1/6.",
+      "16 ÷ 5 = 3 remainder 1, so 16/5 = 3 1/5.",
+      "The whole-number parts are 2, 1 and 3. Put the number beginning with 1 first, then the number beginning with 2, then the number beginning with 3: 1 1/6 < 2 1/9 < 3 1/5.",
+      "Ascending order: 21/18, 19/9, 16/5.",
+      "Descending order means greatest first, then the next smaller, then the smallest. Let’s use that order in Example 4."
+     ],
+     "equations": [
+      "19 = 2 × 9 + 1",
+      "19/9 = 2 + 1/9",
+      "21 = 1 × 18 + 3",
+      "21/18 = 1 + 3/18",
+      "3/18 = (3 / 3)/(18 / 3) = 1/6",
+      "1 + 3/18 = 1 + 1/6",
+      "16 = 3 × 5 + 1",
+      "16/5 = 3 + 1/5",
+      "1 + 1/6 < 2 + 1/9 < 3 + 1/5"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only: no companion (no manuscript quote). '3/18 = (3 ÷ 3)/(18 ÷ 3) = 1/6' is tagged with '/' for ÷ (mathcheck reads ÷ as / anyway). data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P019",
+   "category": "worked-example",
+   "pattern": "left two-thirds: Example 4 ledger then Your turn card + Check flap; right column: F5 bars on top, Navya companion inset (Q01) at the bottom-right after the completed teaching",
+   "theme": "b1 ledger plate; border from L02_B: cream stone slab edge with brass trim along the bottom, blue timber and the brass tank base extending up the right edge beside the inset (manuscript staging)",
+   "title": "Example 4",
+   "purpose": "teaching (worked example, T2.1): descending order with an LCM of 30 (Example 4), Your turn 17/9, 23/10, 14/5 with a separable Check; companion inset CH02 Q01 (Navya) after the completed passage.",
+   "beats": [
+    "CH02-PAGE019-PANEL01 Example 4",
+    "CH02-PAGE019-PANEL01 Your turn after Example 4",
+    "CH02-PAGE019-PANEL02 Companion inset CH02 Q01"
+   ],
+   "panels": [
+    {
+     "id": "P019-1",
+     "beat": "CH02-PAGE019-PANEL01",
+     "box": [
+      24,
+      24,
+      588,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 4: question card, 'Let’s work it through' ledger (8 steps); then Your turn question card and the separable 'Check your method' flap. F5 sits in the right column above the inset (figure area x 620–840, y 24–360) and belongs to this panel"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P019-2",
+     "beat": "CH02-PAGE019-PANEL02 Companion inset CH02 Q01",
+     "box": [
+      620,
+      368,
+      220,
+      250
+     ],
+     "art": {
+      "kind": "new",
+      "item": "V-NAVYA-P019",
+      "aspect": "portrait 1024x1536 (cropped to ~0.88:1 inset)",
+      "as": "companion inset (jharokha-like opening in the blue timber), soft edges into the page; balloon = the panel bubble",
+      "frame": "child-eye-height view along the customer side of the cooking counter's DRY ENTRANCE END (L02_B as painted, camera lower and pulled back so a child stands at the slab's front edge). Navya stands at frame-centre-right in front of the cream slab edge beside the open recipe book (book at frame-left, its pages BLANK: no amount painted). Right palm open, turned up towards the reader at chest height; left hand empty, resting on the clear stone front edge. Smiling towards the reader, three-quarter front. The top 26% is calm blue timber wall (the brass wall lamp may sit at the upper-left corner) for the balloon; her head top below 30%, nothing on the wall above her. CROP OUT the batter stock tray, both stock cards and the seven weights (they lie right of the frame); the left balance pan may show at the edge, empty. No lettering or numerals anywhere.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_B.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Vihaan, Tara, Tez, the food helper (independent companion moment; no plot)"
+      ],
+      "reuse_checked": "P001–P010 art (FInalChangesTask/CH02/out/) has Navya only in group shots looking at the jars/balance; none gives her open palm to the reader at the dry book end, and C-NAVYA-LEAN-01 is a soft CH01 Lantern Street cut-out. New vignette needed (1 image)."
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "lower, child eye height, closer on the dry book end (left ~45% of the plate)"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre-right of the inset, standing at the slab's front edge beside the recipe-book corner, three-quarter front",
+       "action": "right palm open towards the reader; left hand empty, resting on the clear front edge",
+       "gaze": "the reader",
+       "expression": "warm smile",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "open original recipe book at the dry entrance end, pages blank in the art",
+      "two-pan balance: pans empty (only the left pan at the frame edge, if at all)",
+      "batter stock tray, its brass card clip and the two loose stock cards: OUT OF FRAME (unresolved values never shown)",
+      "seven ¼ kg weights: out of frame",
+      "closed blue-lidded box above the cupboard may show at the far left",
+      "no plot progression or equipment-state change (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top of the inset over the calm blue wall, tail down to Navya's mouth from the open side (41 chars at ~196 pt = 2 lines = 54 pt)",
+       "w": 0.9,
+       "h": 0.26
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "Same amount. Different way of writing it.",
+       "where": "top of the inset",
+       "tail_to": "Navya's mouth (tip 2–6 pt short of the face)",
+       "role": "companion remark: .say.aside, warm-cream tint"
+      }
+     ]
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.1",
+     "heading": "Example 4",
+     "questions": [
+      "Arrange 7/5, 31/15 and 11/6 in descending order."
+     ],
+     "text": [
+      "Let’s work it through",
+      "Write the fractions as mixed numbers: 7/5 = 1 2/5, 31/15 = 2 1/15, and 11/6 = 1 5/6.",
+      "The number 2 1/15 is greater than 2; the other two numbers are less than 2. So 31/15 comes first in descending order.",
+      "Now compare the fraction parts of 1 2/5 and 1 5/6: 2/5 and 5/6. We need a common denominator for 5 and 6.",
+      "Multiples of 5: 5, 10, 15, 20, 25, 30. Multiples of 6: 6, 12, 18, 24, 30. The first shared multiple is 30.",
+      "2/5 = (2 × 6)/(5 × 6) = 12/30.",
+      "5/6 = (5 × 5)/(6 × 5) = 25/30.",
+      "Since 25/30 > 12/30, we have 1 5/6 > 1 2/5. So 11/6 comes before 7/5.",
+      "Descending order: 31/15, 11/6, 7/5."
+     ],
+     "equations": [
+      "7/5 = 1 + 2/5",
+      "31/15 = 2 + 1/15",
+      "11/6 = 1 + 5/6",
+      "LCM(5, 6) = 30",
+      "2/5 = (2 × 6)/(5 × 6) = 12/30",
+      "5/6 = (5 × 5)/(6 × 5) = 25/30",
+      "25/30 > 12/30",
+      "1 + 5/6 > 1 + 2/5"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-fraction-bars",
+       "id": "F5",
+       "spec": "In the right column above the companion inset (x 620–840, y 24–360): two identical whole bars each cut into 30 equal parts; top 12 parts shaded (label '2/5 = 12/30', fifths marked by heavier ticks every 6 parts); bottom 25 parts shaded (label '5/6 = 25/30', sixths marked every 5 parts). Exact SVG; no Your turn values."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.1",
+     "heading": "Your turn after Example 4",
+     "questions": [
+      "Arrange 17/9, 23/10 and 14/5 in descending order."
+     ],
+     "text": [
+      "Check your method",
+      "17/9 = 1 8/9; 23/10 = 2 3/10; 14/5 = 2 4/5.",
+      "Compare 2 3/10 and 2 4/5. Change 4/5 to tenths: 4/5 = (4 × 2)/(5 × 2) = 8/10.",
+      "Since 8/10 > 3/10, the order is 2 8/10 > 2 3/10 > 1 8/9.",
+      "Descending order in the original fractions: 14/5, 23/10, 17/9."
+     ],
+     "equations": [
+      "17/9 = 1 + 8/9",
+      "23/10 = 2 + 3/10",
+      "14/5 = 2 + 4/5",
+      "4/5 = (4 × 2)/(5 × 2) = 8/10",
+      "8/10 > 3/10",
+      "2 + 8/10 > 2 + 3/10 > 1 + 8/9"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [
+    {
+     "item": "V-NAVYA-P019",
+     "kind": "vignette",
+     "desc": "Navya (pack sheet) at the dry recipe-book end of the L02 counter, open right palm to the reader, left hand on the slab edge; cards, tray and weights cropped out"
+    }
+   ],
+   "notes": "Companion inset Q01 is printed because the manuscript gives Navya's quote; it follows the completed teaching passage (bottom-right, read last). Location CH02 L02, paused state 03B. The inset must not show the unresolved stock-card values (7/4 kg, 5/4 kg), the book amount or the weight tags. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P020",
+   "category": "practice-set",
+   "pattern": "title band (Practice 2A, instruction, direct-method reminder) over a 3 x 2 grid of six pair cards (a)–(f) with empty ovals to circle; Check your method as a separate fold-up strip along the bottom",
+   "theme": "b1 ledger plate; border from L02_B: the row of seven brass weights as an unmarked rule motif (no tags), cream stone with brass trim",
+   "title": "Practice 2A",
+   "purpose": "teaching (practice set, T2.1): Practice 2A Question 1, circle the greater fraction in six pairs; separable Check with each common denominator.",
+   "beats": [
+    "CH02-PAGE020-PANEL01 Practice 2A intro",
+    "CH02-PAGE020-PANEL01 Practice 2A Question 1"
+   ],
+   "panels": [
+    {
+     "id": "P020-1",
+     "beat": "CH02-PAGE020-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "title band (heading, instruction line, direct-method reminder with its equation); six equal question cards (a)–(f), each pair on blank ovals (NEVER pre-circle an answer); 'Check your method' on a covered strip/flap below the cards, items (a)–(f) in order"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 03B; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.1",
+     "heading": "Practice 2A",
+     "questions": [],
+     "text": [
+      "Try each question before checking its solution. When a question asks you to explain, give your reason as well as your answer.",
+      "We used the direct method after Example 1: 7/6 = (7 × 3)/(6 × 3) = 21/18. Let’s use the same idea below: make the denominators match, then compare the top numbers."
+     ],
+     "equations": [
+      "7/6 = (7 × 3)/(6 × 3) = 21/18"
+     ],
+     "diagrams": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.1",
+     "heading": "Practice 2A Question 1",
+     "questions": [
+      "Circle the greater fraction in each pair.",
+      "(a)  11/7, 33/28",
+      "(b)  11/9, 29/18",
+      "(c)  27/10, 37/15",
+      "(d)  9/2, 14/3",
+      "(e)  19/10, 15/8",
+      "(f)  19/12, 31/15"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  Use denominator 28 for both fractions: 11/7 = (11 × 4)/(7 × 4) = 44/28.",
+      "Since 44/28 > 33/28, circle 11/7, the greater fraction.",
+      "(b)  Use denominator 18 for both fractions: 11/9 = (11 × 2)/(9 × 2) = 22/18.",
+      "Since 22/18 < 29/18, circle 29/18, the greater fraction.",
+      "(c)  Use denominator 30 for both fractions: 27/10 = (27 × 3)/(10 × 3) = 81/30, 37/15 = (37 × 2)/(15 × 2) = 74/30.",
+      "Since 81/30 > 74/30, circle 27/10, the greater fraction.",
+      "(d)  Use denominator 6 for both fractions: 9/2 = (9 × 3)/(2 × 3) = 27/6, 14/3 = (14 × 2)/(3 × 2) = 28/6.",
+      "Since 27/6 < 28/6, circle 14/3, the greater fraction.",
+      "(e)  Use denominator 40 for both fractions: 19/10 = (19 × 4)/(10 × 4) = 76/40, 15/8 = (15 × 5)/(8 × 5) = 75/40.",
+      "Since 76/40 > 75/40, circle 19/10, the greater fraction.",
+      "(f) Compare with 2 first: 19/12 = 1 7/12 < 2, while 31/15 = 2 1/15 > 2.",
+      "So circle 31/15, the greater fraction."
+     ],
+     "equations": [
+      "11/7 = (11 × 4)/(7 × 4) = 44/28",
+      "44/28 > 33/28",
+      "11/9 = (11 × 2)/(9 × 2) = 22/18",
+      "22/18 < 29/18",
+      "27/10 = (27 × 3)/(10 × 3) = 81/30",
+      "37/15 = (37 × 2)/(15 × 2) = 74/30",
+      "81/30 > 74/30",
+      "9/2 = (9 × 3)/(2 × 3) = 27/6",
+      "14/3 = (14 × 2)/(3 × 2) = 28/6",
+      "27/6 < 28/6",
+      "19/10 = (19 × 4)/(10 × 4) = 76/40",
+      "15/8 = (15 × 5)/(8 × 5) = 75/40",
+      "76/40 > 75/40",
+      "19/12 = 1 + 7/12 < 2",
+      "31/15 = 2 + 1/15 > 2"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Practice set; questions 2 and 3 continue on P021. No companion (no manuscript quote). Question cards must not leak answers (no circled fraction, no highlight); answers only in the separable Check. data-math notation: the manuscript prints mixed numbers as '1 1/3'; tag them as '1 + 1/3'. '4 ÷ 3 = 1 remainder 1' is tagged as '4 = 1 × 3 + 1' (the division-with-remainder fact). LCM claims stated in words are tagged 'LCM(a, b) = n'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  }
+ ]
+}
