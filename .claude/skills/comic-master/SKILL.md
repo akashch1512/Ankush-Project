@@ -23,7 +23,7 @@ Say your reading in one line first ("Reading this as: CH01 P069").
 | "generate page 69", "P069" | **page** `<CHxx> P069` |
 | "pages 40 to 44", "next 5 pages" / "pages 40 to 60" | ≤5 pages: **page** `<CHxx> P040-P044`; 6+: **run** `<CHxx> P040-P060` |
 | "a text heavy sample", "a math heavy page" | **sample** `<kind>` |
-| "do chapter 2", "continue the chapter" | **plan** then **run**, with chapter gates |
+| "do chapter 2", "continue the chapter", "do 10 pages" | **plan** then **run**, straight through to published pages (no gates) |
 | "change colour / move bubble / typo on page 39" | **fix** |
 | "from now on …", "I don't like …", "always …" | **feedback** (+ fix the current page if it applies) |
 | "ok / approved" after a gate | continue; log approval in `FEEDBACK.md` |
@@ -34,7 +34,7 @@ Say your reading in one line first ("Reading this as: CH01 P069").
 - **Page already in `artifacts.json`:** treat as **fix**/rebuild; republish the same `file_path` (same URL), never a second artifact.
 - **Page ids** are the manuscript's (`CH01-PAGE069` → `P069`). Never renumber.
 - **First, per chapter:** `python3 pipeline/setup_chapter.py check <CHxx>`; `new`/`stale` → **setup**. `needs-agent` items waiting on the author block only the pages they name.
-- A single page or sample request is itself the sample: batch its art at once. The 2-panel and first-page gates are for chapter runs only.
+- **No gates (user, 2026-12-13):** every request runs straight through plan → art → build → check → review → publish. No sample batches, scene-sheet stops or first-page approvals. Stop only for a real blocker (manuscript maths error, author question that changes the page, missing character sheet that changes the art, a cap leaving a visible defect).
 
 ## Chapter data
 `PdfSheetsGenTask/<CHxx>/chapter.json` (from setup) holds every path: `sources`, `files`, `workspaces` (`backgrounds`, `plates`, `panels`, `library`, `output`), `register.records` (id, view, plate), `locations` (group → records), `cast`, `status`, `notes`. Never hard-code `Reference/` folder names. `setup_chapter.py scan` lists all chapters. Character sheets are in `Charactors/CHANDRUSH CHARACTERS/`, already mapped in `cast`: don't search for them.
@@ -79,8 +79,8 @@ Kinds: `story` (no maths), `story+math`, `math-heavy`, `text-heavy` (long prose,
 ## plan / run <CHxx> [pages] (6+ pages)
 - **Chunks of 20–25 pages:** plan → briefs → art → build → check → review → publish, report, next chunk. Long context → ask the user to `/clear` and say `run <CHxx> <next range>` (state is on disk).
 - **Backgrounds (bg-artist):** only if a page needs a missing view (`status.plates`; CH01–CH03 approved). Give chapter, register path, record list; it uses `workspaces.backgrounds` and `pipeline/imggen.py`. Gate: 2-plate sample → approval → full batch.
-- **Panel art:** panels with `art.kind == "new"` + `spot_art` not in the library; one **panel-artist** per ≤10 pages grouped by scene, in the background, mode "samples" or "full". New chapter: first 2 panels as a sample batch → **user gate**. They return item ids, status (approved / accepted-at-cap), flags. One Batch job per chunk.
-- **Build/check/review/publish:** page recipe steps 4–7, same caps and spawn sizes. New chapter: first finished page → **user gate**, then to the end.
+- **Panel art:** panels with `art.kind == "new"` + `spot_art` not in the library; one **panel-artist** per ≤10 pages grouped by scene, in the background, mode "samples" or "full". They return item ids, status (approved / accepted-at-cap), flags. One Batch job per chunk.
+- **Build/check/review/publish:** page recipe steps 4–7, same caps and spawn sizes. Straight to the end of the range.
 - Don't override agent models unless asked.
 
 ## fix <CHxx> <Pxxx> "<problem>"

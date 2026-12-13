@@ -25,5 +25,5 @@ This file is loaded automatically: don't re-read it. Your role's procedure is in
 7. Artifacts contain only the page: no notes, headings or controls.
 8. Never edit `Reference/`, `Charactors/` or `CharacterPack-2026-11-28/`. Never print the API key (`BagroundGenTask/.env`, `CHATGPT_API`).
 
-## Gates (whole-chapter runs only)
-A single page or sample request has no gate: it is the sample. A chapter run waits for the user after the 2-panel sample batch (and new-chapter background samples) and after the first finished page; details in `comic-master`.
+## Gates
+None (user, 2026-12-13): every requested range runs straight through to finished, published pages. Stop only for a real blocker (manuscript maths error, an author question that changes a page, a cap leaving a visible defect); details in `comic-master`.
