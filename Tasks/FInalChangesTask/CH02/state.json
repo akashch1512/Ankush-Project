@@ -821,7 +821,7 @@
    ]
   },
   "P010-1": {
-   "status": "queued",
+   "status": "review",
    "attempts": [
     {
      "n": 1,
@@ -860,9 +860,23 @@
      ],
      "instruction": null,
      "usd": 0.0459
+    },
+    {
+     "n": 3,
+     "kind": "fix",
+     "via": "batch:CH02-P010-020-w1b",
+     "at": "2026-12-13T18:40:18",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "7156ad04c8dd",
+     "refs": [
+      "item:P010-1"
+     ],
+     "instruction": "Move Ahana, Navya and Vihaan (copy their faces, hair and outfits exactly as already painted, same left-to-right order Vihaan, Navya, Ahana) from behind the counter to the CUSTOMER side: stand them in FRONT of the counter's pale front edge at the bottom of the frame, seen three-quarter from behind (heads and shoulders, lost profile, looking toward the jars), spread across the lower-left and lower-centre, their shoulders overlapping the lower front edge of the counter. Behind the counter the wooden food helper stands ALONE at the right of the jars exactly as now; where the children stood, show only the empty blue timber wall, brass pillar and lane view, with the balance and open book at the left unblocked. Keep the two jars (half full, same sizes, brass lids, blank tags), the plate and bowls, the helper and the camera unchanged. No lettering, no extra characters.",
+     "usd": 0.0191
     }
    ],
-   "note": "jars match P010-3, levels half",
+   "note": "",
    "qc": [
     {
      "at": "2026-12-13T03:34:41",
@@ -874,8 +888,7 @@
      "verdict": "pass",
      "note": "jars match P010-3, levels half"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "P010-2": {
    "status": "approved",
@@ -966,16 +979,52 @@
    ]
   },
   "P011-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P010-020-w1b",
+     "at": "2026-12-13T18:40:18",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "da6ef8592c41",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.046
+    }
+   ],
+   "note": ""
   },
   "P011-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P010-020-w1b",
+     "at": "2026-12-13T18:40:18",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "31c4ecdb9864",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+     ],
+     "instruction": null,
+     "usd": 0.0404
+    }
+   ],
+   "note": ""
   },
   "P011-3": {
    "status": "todo",
@@ -983,10 +1032,26 @@
    "note": ""
   },
   "V-NAVYA-P019": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P010-020-w1b",
+     "at": "2026-12-13T18:40:18",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "ccdcfdc5d361",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0339
+    }
+   ],
+   "note": ""
   }
  },
  "fix_queue": {}
