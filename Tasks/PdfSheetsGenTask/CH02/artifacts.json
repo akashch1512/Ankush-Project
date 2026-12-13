@@ -79,6 +79,14 @@
   "version": "1797187394-68df",
   "note": "2026-12-13 v1, P010-1 children on customer side"
  },
+ "P011": {
+  "url": "https://claude.ai/artifact/FKRC1uhmwkWRgGcYY8nnum",
+  "file_path": "PdfSheetsGenTask/CH02/P011/artifact.html",
+  "math": "mathcheck 9 PASS (labels only)",
+  "pdf": "Output/CH02/CH02-P011.pdf",
+  "version": "1797187436-bc69",
+  "note": "2026-12-13 v1"
+ },
  "P012": {
   "url": "https://claude.ai/artifact/S9TayBf1szat3xkGtcspqn",
   "file_path": "PdfSheetsGenTask/CH02/P012/artifact.html",
