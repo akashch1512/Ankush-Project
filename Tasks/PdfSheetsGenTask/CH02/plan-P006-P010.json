@@ -1,0 +1,1461 @@
+{
+ "pages": [
+  {
+   "page": "P006",
+   "category": "dialogue-story",
+   "pattern": "two scene bands: top band = recipe counter (wide P006-1 + medium P006-2), bottom band = packing bench conversation strip (P006-3 wide, P006-4 close two-shot, P006-5 wide). Grid placeholder; the art-director varies it.",
+   "theme": "a4",
+   "title": "",
+   "purpose": "story: Scene CH02 01G (the food helper brings the original book, scale and weights; Ahana looks back towards the Gate) then Scene CH02 02A (Ahana asks to send food while they work; Tara: as soon as a recipe and its portions are right; no need to finish every counter). No maths printed.",
+   "beats": [
+    "CH02 01G A",
+    "CH02 01G B",
+    "CH02 02A A",
+    "CH02 02A B",
+    "CH02 02A C"
+   ],
+   "panels": [
+    {
+     "id": "P006-1",
+     "beat": "CH02 01G A",
+     "box": [
+      24,
+      24,
+      532,
+      300
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P006-1",
+      "aspect": "landscape 1536x1024",
+      "frame": "WIDE shot of the recipe counter from the customer aisle (L02_A), camera pulled back and a little lower than the plate so the counter top sits at about 58% of frame height; the top 38% is empty blue timber wall (text reserve), the hanging lamp right of the reserve. Dry book end left of centre, cupboard door below it open; clear lane to the entrance at the left frame edge. The food helper behind the counter at the dry end lowers the original recipe book beside the balance and weights with both hands. Ahana, Navya and Vihaan stand on the paving in front, three-quarter view, looking at the balance and weights. Every head below 42% of frame height.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara (stands at the accessible shut-off end, just beyond the right edge; she is seen in P006-2)",
+       "Tez (6-image cap; beside Ahana off-frame)"
+      ]
+     },
+     "background": {
+      "record": "L02_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_A.png",
+      "camera": "wider and slightly lower than the plate; dry book end left of centre; customer paving in the foreground"
+     },
+     "characters": [
+      {
+       "name": "Food helper (wooden helper: Wooden Fair Helpers sheet; never a robot)",
+       "position": "behind the counter at the dry end, left of centre",
+       "action": "has set the balance and weights on the dry counter and is placing the original recipe book beside them with both hands",
+       "gaze": "the book",
+       "expression": "careful, attentive",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "front paving, left, beside the recipe book",
+       "action": "leans in a little to look at the measuring equipment, hands at his sides",
+       "gaze": "the balance and weights",
+       "expression": "curious, focused",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "front paving, centre-right, beside the measuring-cup control",
+       "action": "looks along the counter at the equipment",
+       "gaze": "the weights",
+       "expression": "interested",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "front paving, right, nearest the dry plate shelf",
+       "action": "looks at the reliable measuring equipment, hands clear of the counter",
+       "gaze": "the balance",
+       "expression": "thoughtful",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "original recipe book being set down beside the balance: pages show NO legible text (the plate's '1¾ kg' entry must not be readable; it is first read on P011)",
+      "two-pan beam balance with both pans empty; the weights stand in a row with NO numerals or fraction marks",
+      "the two false loose cards lie separate and face down / unreadable",
+      "cupboard door beneath the dry end open",
+      "supply tap CLOSED, no batter stream; the two wrongly sized cooked dosas kept aside on their plates (P005)",
+      "batter and wrap filling in separate vessels; cooking plate behind the counter; nobody reaches over the hot plate",
+      "Ahana's sketchbook packed; her lamp is on the packing bench (not in this view); Tara's evidence sleeve in her sash pocket (off-frame)",
+      "the Gate is NOT visible anywhere"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the blue timber wall",
+       "w": 0.68,
+       "h": 0.38,
+       "lines": 5,
+       "height_pt": 108,
+       "heads_below": 0.42
+      }
+     ],
+     "captions": [
+      "The book is kept in a cupboard beneath the counter. The helper brings it out, along with the scale and weights it uses to measure ingredients. The children will not have to trust one loose label over another. They can check the actual food as well."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P006-2",
+     "beat": "CH02 01G B",
+     "box": [
+      564,
+      24,
+      276,
+      300
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P006-2",
+      "aspect": "portrait 1024x1536",
+      "frame": "same counter camera (L02_A), closer on the entrance (left) end, medium-wide, full figures: the top 22% is calm blue wall (caption reserve), every head below 30%. Ahana turns her head and shoulders towards the frame-left edge (the entrance lane and the Return Walk direction), hands clear of the book; a cool moonlight rim on her face from that side while the counter behind stays lamp-warm. Tara a step behind her right shoulder notices her concern. The food helper, behind the counter, closes the cupboard door below. Equipment stays on the counter.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+      ],
+      "out_of_frame": [
+       "Navya",
+       "Vihaan",
+       "Tez"
+      ]
+     },
+     "background": {
+      "record": "L02_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_A.png",
+      "camera": "same dry-counter camera, closer on the entrance end; clear lane towards the entrance at the left frame edge"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "centre, front paving",
+       "action": "turns her head and shoulders towards the entrance (frame-left), hands clear of the book",
+       "gaze": "off-frame left, towards the entrance",
+       "expression": "concerned, thoughtful",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "a step behind Ahana's right shoulder",
+       "action": "notices Ahana's concern; left hand relaxed",
+       "gaze": "Ahana",
+       "expression": "calm and composed: serene face, soft closed-mouth near-smile, relaxed brows, no raised eyebrows, no head tilt, small slow gesture, upright posture",
+       "holding": "bell staff (right hand)"
+      },
+      {
+       "name": "Food helper (wooden helper sheet + pear-shaped kitchen helper face)",
+       "position": "behind/below the counter, right",
+       "action": "closes the cupboard door before leaving it unattended",
+       "gaze": "the cupboard door",
+       "expression": "calm",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "book, balance and weights stay on the counter, no legible text or numbers",
+      "cupboard door closing",
+      "supply tap closed",
+      "no Gate visible: it is only in Ahana's thoughts"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, over the blue timber wall",
+       "w": 0.88,
+       "h": 0.2,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.24
+      }
+     ],
+     "captions": [
+      "Before they begin, Ahana looks back towards the Gate."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P006-3",
+     "beat": "CH02 02A A",
+     "box": [
+      24,
+      332,
+      324,
+      288
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P006-3",
+      "aspect": "landscape 1024x768",
+      "frame": "WIDE medium at the packing bench (L03_A as painted): the Return Walk doorway (upper-left of the plate) directly behind Tara. Tara left of centre in front of the doorway; Ahana right of centre, three-quarter view facing left towards Tara, left palm open towards the doorway, right hand relaxed. Navya beside the trolley's lower shelf; Vihaan at the bench corner, back three-quarters to camera in the near-left foreground; Tez on the clear paving in front, looking up. The upper-right 58% x 27% (lane canopies, moonlit sky) stays empty for the bubble; Ahana's head is below 31% and just left of that area so the tail is short.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L03_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+      ],
+      "turned_away": [
+       "Vihaan (back three-quarters to camera, face not shown; 6-image cap)"
+      ]
+     },
+     "background": {
+      "record": "L03_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "camera": "medium near the packing bench, facing Ahana and Tara, with the Return Walk doorway behind Tara"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "right of centre, near the bench's entrance side",
+       "action": "left palm open towards the Return Walk doorway, right hand relaxed at her side",
+       "gaze": "Tara",
+       "expression": "earnest",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "left of centre, in front of the Return Walk doorway",
+       "action": "listens",
+       "gaze": "Ahana",
+       "expression": "calm and composed: serene face, soft closed-mouth near-smile, relaxed brows, no raised eyebrows, no head tilt, small slow gesture, upright posture",
+       "holding": "bell staff (right hand)"
+      },
+      {
+       "name": "Navya",
+       "position": "beside the trolley's lower shelf",
+       "action": "stands, listening",
+       "gaze": "Ahana",
+       "expression": "concerned",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "near-left foreground at the bench corner, back three-quarters to camera",
+       "action": "stands beside the bench",
+       "gaze": "Ahana",
+       "expression": "listening",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tez",
+       "position": "clear paving in front, clear of the trolley wheels",
+       "action": "looks up",
+       "gaze": "Ahana",
+       "expression": "alert",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "clip above the bench EMPTY (Ira's drawing arrives on P009)",
+      "trolley parked, as painted: sixteen EMPTY cups in four rows of four, one empty snack tray on the lower shelf; nothing filled",
+      "crooked cart against the near-left wall clear of both doorways",
+      "Ahana's portable lamp at the bench's entrance corner",
+      "round two-tray loading table empty",
+      "the trolley's MAXIMUM LOAD plaque unreadable or turned away; no numbers",
+      "no delivery has left"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-right, over the lane canopies and moonlit sky",
+       "w": 0.58,
+       "h": 0.27,
+       "lines": 3,
+       "height_pt": 72,
+       "heads_below": 0.31
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Ahana",
+       "text": "Those children are still waiting. Can we send food while we work?",
+       "where": "upper-right",
+       "tail_to": "Ahana's mouth, short, from the open side above-right"
+      }
+     ]
+    },
+    {
+     "id": "P006-4",
+     "beat": "CH02 02A B",
+     "box": [
+      356,
+      332,
+      196,
+      288
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P006-4",
+      "aspect": "portrait 768x1024",
+      "frame": "closer two-shot from the same bench camera, knees-up with generous headroom: the top 25% is the doorway lintel and wall (bubble reserve), both heads below 30%. Tara right, in front of the Return Walk doorway, raises her free left index finger gently, staff steady in her right hand, reassuring. Ahana left, partly in frame, has lowered her hand to listen. The empty trolley edge may show.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L03_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+      ]
+     },
+     "background": {
+      "record": "L03_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "camera": "same bench camera, closer two-shot on Tara and Ahana"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "right, in front of the Return Walk doorway",
+       "action": "raises her free left index finger gently, staff steady in her right hand",
+       "gaze": "Ahana",
+       "expression": "calm and composed: serene face, soft closed-mouth near-smile, relaxed brows, no raised eyebrows, no head tilt, small slow gesture, upright posture",
+       "holding": "bell staff (right hand)"
+      },
+      {
+       "name": "Ahana",
+       "position": "left, partly in frame",
+       "action": "has lowered her hand to listen",
+       "gaze": "Tara",
+       "expression": "listening, hopeful",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "trolley stays empty (empty cups only)",
+      "clip above the bench empty"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top, over the Return Walk doorway lintel and wall",
+       "w": 0.9,
+       "h": 0.21,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.25
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "As soon as a recipe and its portions are right.",
+       "where": "top",
+       "tail_to": "Tara's mouth, from above"
+      }
+     ]
+    },
+    {
+     "id": "P006-5",
+     "beat": "CH02 02A C",
+     "box": [
+      560,
+      332,
+      280,
+      288
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P006-5",
+      "aspect": "landscape 1024x768",
+      "frame": "same camera and character places as P006-3, framed a little wider to the right so the two smaller saffron wooden assistants are seen waiting beside the empty trolley. Tara, left, in front of the doorway, turns her raised left finger into an open palm towards the assistants and looks at them. Ahana and Navya in their P006-3 places, listening. The upper-left 62% x 21% (compass-rose wall left of the doorway) is empty for the bubble; Tara's head top below 27%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L03_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Vihaan (left of the crop)",
+       "Tez (below the crop)"
+      ]
+     },
+     "background": {
+      "record": "L03_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "camera": "same as P006-3, a little wider to the right"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "left of centre, in front of the Return Walk doorway",
+       "action": "changes her raised left finger to an open palm towards the food helpers, staff in her right hand",
+       "gaze": "the two assistants",
+       "expression": "calm and composed: serene face, soft closed-mouth near-smile, relaxed brows, no raised eyebrows, no head tilt, small slow gesture, upright posture",
+       "holding": "bell staff (right hand)"
+      },
+      {
+       "name": "two smaller saffron wooden assistants (Wooden Fair Helpers sheet; smaller than the Carrying Helper; never robots)",
+       "position": "behind the empty trolley, right",
+       "action": "wait, hands on the handle and rail",
+       "gaze": "Tara",
+       "expression": "attentive",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "as P006-3",
+       "action": "listens, hands relaxed",
+       "gaze": "Tara",
+       "expression": "relieved",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "beside the trolley's lower shelf",
+       "action": "listens",
+       "gaze": "Tara",
+       "expression": "relieved",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "children and trolley in their established places; trolley empty (empty cups only)",
+      "clip empty",
+      "lamp at the bench's entrance corner"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the compass-rose wall left of the doorway",
+       "w": 0.62,
+       "h": 0.21,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.25
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "We don’t need to finish every counter first.",
+       "where": "upper-left",
+       "tail_to": "Tara's mouth, from above-left"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Re-planned 2026-12-13 from src (old 2026-11-23 plan predates the character pack). User review of the old build: 'Text boxes are appearing on the faces which should be avoided': every panel is a wide or headroom shot with a measured reserve (reserve[].heads_below = fraction of panel height above which no head may sit; builders keep >= 12 pt from any head). No maths and no numbers printed or painted: the counter's book/cards/weights stay unreadable until P011. The Gate is only in Ahana's thoughts. Old panel art in FInalChangesTask/CH02/out/P006-*.png used the superseded Charactors/ sheets: do not reuse it. Continuity from P005: supply tap closed, cooked dosas aside. Into P007: same bench/trolley state."
+  },
+  {
+   "page": "P007",
+   "category": "action-story",
+   "pattern": "two wide bands: P007-1 the trolley (hero, the dedicated clear 4 x 4 view), P007-2 an overhead strip of the bench corner with the note large enough to read.",
+   "theme": "a4",
+   "title": "",
+   "purpose": "story: Scene CH02 02B Plan the first drink delivery: the trolley carries sixteen cups (four rows of four) plus one snack tray below; this is delivery size, not crowd size. Ahana writes to Ira and Kabir. No equation in the manuscript: print none.",
+   "beats": [
+    "CH02 02B A",
+    "CH02 02B B"
+   ],
+   "panels": [
+    {
+     "id": "P007-1",
+     "beat": "CH02 02B A",
+     "box": [
+      24,
+      24,
+      816,
+      392
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P007-1",
+      "aspect": "landscape 1536x1024",
+      "frame": "moderately elevated three-quarter view over the packing bench towards the trolley and the Return Walk door (L03_A). The trolley's upper carrier is the hero, large and unobstructed: exactly sixteen EMPTY cups in four rows of four (as painted on the plate), every one separate and countable; the lower snack shelf with its one empty snack tray clearly separate below. The two smaller saffron wooden assistants stand behind the trolley, hands on the handle and rail. Ahana, Navya and Vihaan inspect from the bench side (left), three-quarter view. The upper-right 42% x 35% (lane canopies, moon) stays empty for the caption; every head below 39%. No hand, figure or shadow crosses the carrier.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L03_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara and Tez (they stand clear of the wheels just right of the crop; 6-image cap)",
+       "Pip (on its perch by the doorway, just outside the crop; seen in P007-2)"
+      ]
+     },
+     "background": {
+      "record": "L03_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "camera": "three-quarter view over the packing bench towards the sixteen-place trolley and Return Walk door; upper carrier framed clearly"
+     },
+     "characters": [
+      {
+       "name": "two smaller saffron wooden assistants (Wooden Fair Helpers sheet; never robots)",
+       "position": "behind the trolley",
+       "action": "wait, hands on the handle and rail",
+       "gaze": "the children",
+       "expression": "patient",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "bench side, left, on the entrance side of the bench",
+       "action": "inspects the carrier",
+       "gaze": "the cup places",
+       "expression": "thoughtful",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "beside the lower trolley shelf",
+       "action": "inspects the snack shelf",
+       "gaze": "the lower shelf",
+       "expression": "interested",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "dispatch-book corner of the bench",
+       "action": "inspects the carrier",
+       "gaze": "the cup places",
+       "expression": "focused",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "upper carrier: 16 cup places = 4 rows x 4, each holding an EMPTY cup (plate as painted); no drink anywhere",
+      "lower shelf: one empty snack tray",
+      "blank paper and an ordinary pencil on the dry bench corner",
+      "clip above the bench empty",
+      "crooked cart against the near-left wall clear of both doorways",
+      "Ahana's portable lamp at the bench's entrance corner",
+      "round two-tray loading table empty",
+      "MAXIMUM LOAD plaque unreadable or turned away; no numbers painted"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-right, over the lane canopies and moonlit sky",
+       "w": 0.42,
+       "h": 0.34,
+       "lines": 6,
+       "height_pt": 126,
+       "heads_below": 0.37
+      }
+     ],
+     "captions": [
+      "Two smaller wooden assistants wait beside a delivery trolley. The trolley has space for sixteen cups, with a snack tray underneath. That decides the size of each drink delivery. It does not limit how many people the helpers will serve during the night."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P007-2",
+     "beat": "CH02 02B B",
+     "box": [
+      24,
+      424,
+      816,
+      196
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P007-2",
+      "aspect": "landscape 1536x1024 (cropped to the strip)",
+      "frame": "overhead close view of the dry packing-bench corner, pale bench edge and doorway post as anchors (L03_A). One cream sheet square-on to the camera (no perspective, rotation within 4 degrees) in the centre-right, about 40% of the strip width and 80% of its height, completely BLANK (the note is HTML). Ahana's hands only: right hand writing with an ordinary pencil at the sheet's lower-right, left hand flat at its left edge (teal sleeves as on her sheet). Pip stands beside the sheet on the right, clip empty, carrying nothing. Ahana's brass lamp warms one side. The upper-left 30% x 33% of bench top stays clear for the caption. No faces in frame.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L03_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
+      ]
+     },
+     "background": {
+      "record": "L03_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "camera": "overhead close view of the dry packing-bench corner"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "hands and sleeves only (overhead)",
+       "action": "writes with her right hand; her left holds the note flat",
+       "gaze": "the note",
+       "expression": "n/a (face out of frame)",
+       "holding": "ordinary pencil (right hand)"
+      },
+      {
+       "name": "Pip (Pip sheet)",
+       "position": "beside the paper, right",
+       "action": "waits, its clip empty",
+       "gaze": "the note",
+       "expression": "alert",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "one blank sheet flat on the bench with a large clear writing area",
+      "ordinary pencil",
+      "no speech bubble"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "We are at Food Street. The helpers will start bringing food as soon as it is ready. Our trolley carries sixteen drinks. Please help the Gate helper keep the delivery order.",
+       "on": "the blank sheet under Ahana's pencil: handwriting font, readable, exactly once, no names added"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the bench top",
+       "w": 0.3,
+       "h": 0.2,
+       "lines": 1,
+       "height_pt": 36,
+       "heads_below": 0.26
+      }
+     ],
+     "captions": [
+      "Ahana writes to Ira and Kabir:"
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Re-planned 2026-12-13. Maths: the trolley holds 16 cups as 4 rows of 4 (4 x 4 = 16 checked); the manuscript prints no equation, so print none. A numberless 4 x 4 slot motif is allowed as decoration-with-a-job; never write 4 x 4 = 16. Capacity is NOT the crowd size (caption says so). The plate L03_A shows sixteen EMPTY cups in the carrier; the register calls this the 'empty trolley', so keep them (no drinks). Old art P007-*.png used superseded sheets: do not reuse. The SurfaceCopy is printed once, on the sheet (overlay), not as a caption."
+  },
+  {
+   "page": "P008",
+   "category": "action-story",
+   "pattern": "wide establishing band (the Gate, Pip arriving) over a two-panel row: P008-2 the line and the names, P008-3 a close-up of Ira's cup drawing.",
+   "theme": "a4",
+   "title": "",
+   "purpose": "story: Scene CH02 02C The first sixteen names, outside the Old Blue Gate: Pip delivers Ahana's note; Kabir writes the first sixteen names; Ira draws one cup and writes 16 on her reply. Ira, Kabir and the girl in green are among the waiting. No equation.",
+   "beats": [
+    "CH02 02C A",
+    "CH02 02C B",
+    "CH02 02C C"
+   ],
+   "panels": [
+    {
+     "id": "P008-1",
+     "beat": "CH02 02C A",
+     "box": [
+      24,
+      24,
+      816,
+      296
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P008-1",
+      "aspect": "landscape 1536x1024 (keep the action in the middle 60% of the height)",
+      "frame": "exterior wide from the waiting lane (L04_A as painted): the small service door open in the left blue leaf, pale left pier and planter anchoring the view, main leaves CLOSED. Ira stands nearest the service door, right hand extended to take the folded note from Pip, who hovers beside her with it in its beak clip; her left hand holds a blank reply sheet against her purse. Kabir beside her, notebook in his left hand, pencil in his right, seen from behind (face away). The green Gate helper in the lit doorway. The girl in green with her two friends small in the midground group to the right; the rest of the line suggested. The upper-left 24% x 21% (night sky, treetops) stays empty for the caption; every head below 25%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L04_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "turned_away": [
+       "Kabir (no sheet in the pack: back or lost profile only)",
+       "the girl in green and friends (no sheet: small, midground, faces not a focus; cast note: background role)"
+      ]
+     },
+     "background": {
+      "record": "L04_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L04_A.png",
+      "camera": "exterior medium-wide from the waiting lane towards the small service door in the left blue leaf; pale left pier and planter anchor the view"
+     },
+     "characters": [
+      {
+       "name": "Ira",
+       "position": "nearest the service doorway, left of centre",
+       "action": "extends her right hand to receive the folded note; left hand holds a blank reply sheet against her purse",
+       "gaze": "Pip / the note",
+       "expression": "attentive, pleased",
+       "holding": "nothing"
+      },
+      {
+       "name": "Pip (Pip sheet)",
+       "position": "hovering beside Ira at head height but clear of her face",
+       "action": "holds Ahana's folded note in its beak clip",
+       "gaze": "Ira",
+       "expression": "alert",
+       "holding": "nothing"
+      },
+      {
+       "name": "Kabir (NO pack sheet)",
+       "position": "beside Ira, seen from behind",
+       "action": "waits, notebook in left hand, pencil in right",
+       "gaze": "Ira",
+       "expression": "n/a (face not shown)",
+       "holding": "ruled notebook (left), pencil (right)"
+      },
+      {
+       "name": "Gate helper (wooden, green: Wooden Fair Helpers sheet)",
+       "position": "inside the lit service doorway",
+       "action": "controls the doorway",
+       "gaze": "the handover",
+       "expression": "calm",
+       "holding": "nothing"
+      },
+      {
+       "name": "girl in green + her two friends (no sheet)",
+       "position": "midground group right of Ira, small",
+       "action": "the girl watches",
+       "gaze": "Ira",
+       "expression": "curious",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "main Gate leaves CLOSED; only the small service door open",
+      "separate equipment exit beyond the left pier closed (not this door)",
+      "Ira's reply paper BLANK",
+      "Kabir's notebook and pencil out",
+      "a few unnamed waiting children (8-13, contemporary casual clothes) as background figures, the rest of the line suggested; they must not resemble Ahana, Navya or Vihaan",
+      "the trio and Tara are NOT here",
+      "full-moon night, warm lanterns, cool shadows"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the night sky and trees left of the arch",
+       "w": 0.24,
+       "h": 0.2,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.24
+      }
+     ],
+     "captions": [
+      "Pip carries the note to them."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P008-2",
+     "beat": "CH02 02C B",
+     "box": [
+      24,
+      328,
+      540,
+      292
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P008-2",
+      "aspect": "landscape 1536x1024",
+      "frame": "same exterior camera and group places (L04_A), wide with a low horizon so the top 40% is the upper Gate leaves, arch and sky (caption reserve, upper-left 70% of the width); every head below 44%. Kabir, back three-quarters to camera, writes in his notebook with his right hand (no legible names). Ira holds Ahana's folded note in her left hand and points with her right towards the girl in green's two friends; her blank reply sheet lies on the bench at the right. A few foreground waiting children readable as people, the rest of the line suggested.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L04_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "turned_away": [
+       "Kabir (no sheet)",
+       "girl in green and friends (no sheet; faces small)"
+      ]
+     },
+     "background": {
+      "record": "L04_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L04_A.png",
+      "camera": "same exterior camera, retaining group locations; a little lower so the Gate's upper half is clear"
+     },
+     "characters": [
+      {
+       "name": "Kabir (NO pack sheet)",
+       "position": "beside Ira, back three-quarters to camera",
+       "action": "writes the first names with his right hand, notebook in his left",
+       "gaze": "his notebook",
+       "expression": "n/a (face not shown)",
+       "holding": "notebook and pencil"
+      },
+      {
+       "name": "Ira",
+       "position": "near the service doorway",
+       "action": "holds Ahana's note in her left hand, points with her right towards the girl's two friends",
+       "gaze": "the two friends",
+       "expression": "focused",
+       "holding": "nothing"
+      },
+      {
+       "name": "girl in green + her two friends (no sheet)",
+       "position": "close to Ira and Kabir, right",
+       "action": "stand together in the line",
+       "gaze": "Ira",
+       "expression": "friendly",
+       "holding": "nothing"
+      },
+      {
+       "name": "Pip (Pip sheet)",
+       "position": "perched on the bench arm, right",
+       "action": "waits",
+       "gaze": "Ira",
+       "expression": "alert",
+       "holding": "nothing"
+      },
+      {
+       "name": "Gate helper (wooden, green)",
+       "position": "inside the doorway",
+       "action": "keeps the doorway",
+       "gaze": "the line",
+       "expression": "calm",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "blank reply sheet on the bench seat",
+      "notebook pages with marks only, no legible names",
+      "main leaves closed",
+      "a few unnamed waiting children (8-13, contemporary casual clothes) as background figures, the rest of the line suggested; they must not resemble Ahana, Navya or Vihaan",
+      "no parent or human stall worker"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top-left band, over the upper Gate leaves and sky",
+       "w": 0.7,
+       "h": 0.39,
+       "lines": 5,
+       "height_pt": 108,
+       "heads_below": 0.43
+      }
+     ],
+     "captions": [
+      "At the Gate, Kabir writes down the first sixteen names from the waiting line. Ira, Kabir and the girl in green are already among those waiting at the front. Ira checks where their friends are so the food helpers can find the whole group."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P008-3",
+     "beat": "CH02 02C C",
+     "box": [
+      572,
+      328,
+      268,
+      292
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P008-3",
+      "aspect": "portrait 1024x1536 (cropped)",
+      "frame": "close view of Ira's hands at the near corner of the Gate bench (L04_B seat patch), slightly above seat height: the new reply sheet flat on the slatted seat, her left hand steadies it, her right holds a pencil just after drawing ONE simple pencil cup on the left half of the sheet; the right half is BLANK (the '16' is HTML). Ahana's folded note lies beside the work area. Pip waits nearby on the bench arm. The top 27% (blue Gate leaf behind) stays clear for the caption. No face in frame.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L04_B.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
+      ]
+     },
+     "background": {
+      "record": "L04_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L04_B.png",
+      "camera": "close on the bench's near seat corner (writing patch), slightly above seat height"
+     },
+     "characters": [
+      {
+       "name": "Ira",
+       "position": "hands and sleeves only",
+       "action": "left hand steadies the reply sheet; right hand has drawn one cup and holds the pencil beside the blank area",
+       "gaze": "the sheet",
+       "expression": "n/a (face out of frame)",
+       "holding": "pencil (right hand)"
+      },
+      {
+       "name": "Pip (Pip sheet)",
+       "position": "on the bench arm",
+       "action": "waits",
+       "gaze": "the sheet",
+       "expression": "alert",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "reply sheet: ONE pencil cup drawing on the left half, blank right half for the overlaid 16",
+      "Ahana's incoming note folded beside the work area",
+      "Kabir's notebook outside the crop",
+      "this sheet is the original drawing that travels to Food Street on P009"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "16",
+       "on": "the blank right half of the reply sheet, beside the cup, pencil handwriting at the cup's height"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, over the blue Gate leaf behind the bench",
+       "w": 0.9,
+       "h": 0.2,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.24
+      }
+     ],
+     "captions": [
+      "She draws a cup on her reply and writes 16 beside it."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "FLAG: the user said 'Stop working on P8' on 2026-11-23; it is planned now because the user asked for pages 1-10. First planning of this page. Kabir has no sheet in the character pack: he is shown from behind / lost profile only until the author supplies one. Girl in green: background role per chapter.json cast note (no sheet), kept small. Ira uses her pack sheet ('Ira's Refined Four-View Character Sheet.png'), size from 'size reference characters + tara.png'. Do not invent sixteen readable names. The drawing (one cup + 16) is not also at Food Street until P009. Numbers: only '16', as HTML overlay (sixteen = one trolley load, P007)."
+  },
+  {
+   "page": "P009",
+   "category": "dialogue-story",
+   "pattern": "two tall portrait panels side by side (contrast with P007's wide bands): the clip goes up, then Ahana turns to the crew.",
+   "theme": "a4",
+   "title": "",
+   "purpose": "story: Scene CH02 02D The reply reaches Food Street: Pip brings back Ira's cup-and-16 drawing; Ahana clips it above the packing bench and says they now know who is waiting for the first drinks. No equation.",
+   "beats": [
+    "CH02 02D A",
+    "CH02 02D B"
+   ],
+   "panels": [
+    {
+     "id": "P009-1",
+     "beat": "CH02 02D A",
+     "box": [
+      24,
+      24,
+      452,
+      596
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P009-1",
+      "aspect": "portrait 1024x1536",
+      "frame": "medium at the pale packing bench and the small wall clip above its dry writing corner, Return Walk door post beside the bench (L03_A, the left part of the plate). Ahana has just fastened the sheet's upper edge in the clip (right hand at the clip, left hand just released it). The sheet hangs square-on and clearly visible: ONE pencil cup on its left half, right half BLANK (16 is HTML). Pip perches on the door post, clip empty. Navya and Vihaan beside Ahana, reading the sheet. The top 13% (canopy and wall) stays empty for the caption; every head and the clipped sheet below 16%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L03_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
+      ],
+      "out_of_frame": [
+       "Tara (watching from the round loading table, right of the crop; she is seen in P009-2)",
+       "Tez"
+      ]
+     },
+     "background": {
+      "record": "L03_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "camera": "medium at the pale packing bench and the clip above it, Return Walk post beside the bench"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "at the bench's entrance side, under the clip",
+       "action": "has taken the drawing from Pip's clip with her left hand and fastened its upper edge at the bench clip with her right; frozen just after it is secure",
+       "gaze": "the drawing",
+       "expression": "pleased, focused",
+       "holding": "nothing"
+      },
+      {
+       "name": "Pip (Pip sheet)",
+       "position": "on the Return Walk door post",
+       "action": "perches, clip now empty",
+       "gaze": "Ahana",
+       "expression": "content",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "beside Ahana, by the lower trolley shelf side",
+       "action": "reads the drawing",
+       "gaze": "the drawing",
+       "expression": "interested",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "beside Ahana, at the dispatch-book corner",
+       "action": "reads the drawing",
+       "gaze": "the drawing",
+       "expression": "interested",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "one sheet clipped above the bench: one pencil cup + blank area for the overlaid 16 (it stays here until Visual beat CH02 14A A)",
+      "Ahana's outgoing note is NOT here (it stays with Ira at the Gate)",
+      "drink trolley still empty (empty cups only)",
+      "Ahana's lamp at the bench's entrance corner",
+      "crooked cart against the near-left wall"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "16",
+       "on": "blank right half of the clipped sheet, pencil handwriting matching P008-3"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, over the canopy/wall above the bench clip",
+       "w": 0.88,
+       "h": 0.11,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.13
+      }
+     ],
+     "captions": [
+      "When Pip brings the paper back, Ahana clips it above the packing bench."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P009-2",
+     "beat": "CH02 02D B",
+     "box": [
+      484,
+      24,
+      356,
+      596
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P009-2",
+      "aspect": "portrait 1024x1536",
+      "frame": "same camera and positions, turned a little to include the loading table: Ahana has lowered both hands, left palm open towards the clipped cup sheet (upper-left, same drawing, blank half), looking at the crew. Navya and Vihaan near her; Tara by the round loading table, listening. The top 13% stays empty for the bubble; every head below 16%, Ahana's head nearest the top-left so the tail is short. No filled cups anywhere.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L03_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Pip (on the door post, left of the crop)",
+       "Tez"
+      ]
+     },
+     "background": {
+      "record": "L03_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "camera": "same as P009-1, panned slightly right to include the loading table"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "under the clip, left",
+       "action": "both hands lowered; left palm opens towards the clipped cup-and-16 sheet",
+       "gaze": "the crew",
+       "expression": "confident, warm",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "beside Ahana",
+       "action": "listens",
+       "gaze": "Ahana",
+       "expression": "smiling",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "beside Ahana",
+       "action": "listens",
+       "gaze": "Ahana",
+       "expression": "smiling",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "by the round loading table, right, slightly back",
+       "action": "listens",
+       "gaze": "Ahana",
+       "expression": "calm and composed: serene face, soft closed-mouth near-smile, relaxed brows, no raised eyebrows, no head tilt, small slow gesture, upright posture",
+       "holding": "bell staff (right hand)"
+      }
+     ],
+     "props_state": [
+      "the clipped sheet stays fixed above the bench, same drawing",
+      "no drinks filled yet",
+      "trolley empty cups only"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "16",
+       "on": "the same blank half of the clipped sheet, if legible at this size"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top, over the wall and lane above the bench",
+       "w": 0.86,
+       "h": 0.11,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.13
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Ahana",
+       "text": "Now we know who is waiting for the first drinks.",
+       "where": "top",
+       "tail_to": "Ahana's mouth, short, from above"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Re-planned 2026-12-13. The drawing is never at the Gate and the bench at once: P008-3 makes it, P009 receives it. Its only marks are one cup and 16 (HTML overlay, identical handwriting to P008-3). Old art P009-*.png used superseded sheets: do not reuse."
+  },
+  {
+   "page": "P010",
+   "category": "story-maths",
+   "pattern": "wide counter band (the two half-used jars as the hero) over two story panels; no teaching block, the maths is in the scene.",
+   "theme": "a4",
+   "title": "",
+   "purpose": "story + concept: Sequence 03 Check the stock, Scene CH02 03A Half of which whole: two similar containers of different full size, each half used; Tara asks 'Half of which container?'; Ahana sees that half of the larger is a larger amount. No numbers, no equation.",
+   "beats": [
+    "CH02 03A A",
+    "CH02 03A B",
+    "CH02 03A C"
+   ],
+   "panels": [
+    {
+     "id": "P010-1",
+     "beat": "CH02 03A A",
+     "box": [
+      24,
+      24,
+      816,
+      330
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P010-1",
+      "aspect": "landscape 1536x1024 (keep the action in the lower 75%)",
+      "frame": "medium-wide across the cool recipe counter (L02_C as painted), brass tank and blue wall behind. The two jars stand side by side, centre, on the dry slab in clear space, fully visible, nothing in front of them. The food helper behind the counter has just released them (both wooden hands lifted away). Ahana, Navya and Vihaan on the cool street side look at their different full sizes. The upper-left 40% x 24% (lane view and wall) stays empty for the caption; every head below 28%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara (at the accessible shut-off end, right of the crop; she gestures in P010-2)",
+       "Tez"
+      ]
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "medium across the cool recipe counter, brass tank and blue wall behind the two containers"
+     },
+     "characters": [
+      {
+       "name": "Food helper (Wooden Fair Helpers sheet; never a robot)",
+       "position": "behind the counter, centre",
+       "action": "has placed the two jars side by side and released them with both hands",
+       "gaze": "the jars",
+       "expression": "calm",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "cool street side, nearest the dry plate shelf",
+       "action": "looks from one jar to the other",
+       "gaze": "the jars",
+       "expression": "curious",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "cool side, beside the measuring-cup control",
+       "action": "looks at the jars",
+       "gaze": "the jars",
+       "expression": "curious",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "cool side, beside the recipe book",
+       "action": "looks at the jars",
+       "gaze": "the jars",
+       "expression": "thinking",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "TWO geometrically similar STRAIGHT-SIDED cylindrical clear glass jars with brass lids (so half the height is half the capacity), the large one about twice the small one's height and width; each filled with the same pale stock to exactly HALF its own inside height (level at 50% +- 3%); the larger half is visibly the larger amount; each has one small BLANK cream card tied to it (HTML 'HALF USED'); NO numbers, scales or volume marks",
+      "these are NOT the later one-litre bottle and jug",
+      "the plate's covered filling bowls: their '1¾ kg' / '2½ kg' labels unreadable (blank or turned away); book page unreadable",
+      "book, balance and weights at the dry end; batter and filling separate; supply tap closed; nobody reaches over the hot plate",
+      "Ahana's lamp on the packing bench (off-frame); sketchbook packed; Tara's evidence sleeve in her sash pocket"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "HALF USED",
+       "on": "blank card on the small jar"
+      },
+      {
+       "text": "HALF USED",
+       "on": "blank card on the large jar"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left, over the lane view and wall left of the hanging lamp",
+       "w": 0.4,
+       "h": 0.24,
+       "lines": 3,
+       "height_pt": 72,
+       "heads_below": 0.28
+      }
+     ],
+     "captions": [
+      "The food helper brings the two containers marked HALF USED. One is much larger than the other."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P010-2",
+     "beat": "CH02 03A B",
+     "box": [
+      24,
+      362,
+      396,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P010-2",
+      "aspect": "landscape 1024x768",
+      "frame": "same counter camera, closer: the two jars (same fills, same blank cards) centre-left on the slab, Tara at the right on the cool side turning her open left palm between the two jars, right hand on her staff, looking towards Ahana (left foreground, three-quarter back). Navya and Vihaan beside Ahana. The upper-left 36% x 23% (blue wall) stays empty for the bubble; every head below 28%. No measuring action.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ]
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "same counter camera, closer on Tara and the two jars"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "right, cool side of the counter",
+       "action": "turns her open left palm between the two jars, right hand on her staff",
+       "gaze": "Ahana",
+       "expression": "calm and composed: serene face, soft closed-mouth near-smile, relaxed brows, no raised eyebrows, no head tilt, small slow gesture, upright posture",
+       "holding": "bell staff (right hand)"
+      },
+      {
+       "name": "Ahana",
+       "position": "left foreground, three-quarter back",
+       "action": "listens, hands at her sides",
+       "gaze": "the jars",
+       "expression": "thinking",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "beside Ahana",
+       "action": "looks at the jars",
+       "gaze": "the jars",
+       "expression": "curious",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "beside Navya",
+       "action": "looks at the jars",
+       "gaze": "the jars",
+       "expression": "curious",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "the same two jars, same half levels, same positions, blank cards (HTML 'HALF USED' if legible)",
+      "children stay on the cool side"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "HALF USED",
+       "on": "each blank card, only if legible at this size"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the blue wall",
+       "w": 0.36,
+       "h": 0.23,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.28
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tara",
+       "text": "Half of which container?",
+       "where": "upper-left",
+       "tail_to": "Tara's mouth, approaching from the left above the jars"
+      }
+     ]
+    },
+    {
+     "id": "P010-3",
+     "beat": "CH02 03A C",
+     "box": [
+      428,
+      362,
+      412,
+      258
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P010-3",
+      "aspect": "landscape 1024x768",
+      "frame": "same camera, container places and character places: Ahana looks from the smaller jar to the larger with recognition, right index finger indicating the larger half-filled part without touching it, left hand resting on the clear front edge of the slab. Tara at the right lowers her left hand, calm. Jars mid-height in frame; the bottom 30% (counter front, cupboard doors) stays clear for the caption; all heads in the upper half, nothing important below 66%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ]
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "same counter camera, retaining container positions and character locations"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "left of the jars, cool side",
+       "action": "looks from the smaller jar to the larger; right index finger indicates the larger half-filled part without touching food; left hand rests on the clear counter edge",
+       "gaze": "the larger jar",
+       "expression": "dawning recognition",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "right",
+       "action": "lowers her left hand, staff in her right",
+       "gaze": "Ahana",
+       "expression": "calm and composed: serene face, soft closed-mouth near-smile, relaxed brows, no raised eyebrows, no head tilt, small slow gesture, upright posture",
+       "holding": "bell staff (right hand)"
+      },
+      {
+       "name": "Navya",
+       "position": "behind Ahana",
+       "action": "follows Ahana's finger",
+       "gaze": "the larger jar",
+       "expression": "understanding",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "beside Navya",
+       "action": "nods",
+       "gaze": "the jars",
+       "expression": "understanding",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "same two jars, same half levels, blank cards",
+      "nobody touches the food"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "HALF USED",
+       "on": "each blank card, only if legible at this size"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "bottom band, over the counter front and cupboard doors",
+       "w": 0.86,
+       "h": 0.23,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_above": 0.72
+      }
+     ],
+     "captions": [
+      "Ahana sees why the full size matters: half of the larger container is a larger amount."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Re-planned 2026-12-13. Maths (concept, nothing printed but the manuscript words): half means half of the container's OWN whole. Jars must be similar straight-sided cylinders so a level at half height is exactly half the capacity; the large jar is about twice the small one in each dimension, so its half is visibly larger (about 8 times the amount: never imply the two halves are equal, never attach masses). Math-check: compare each fill level to half its inside height. A numberless SVG of the two similar jars with a half-level line on each is allowed as drawn maths. The plate's '1¾ kg' book and '1¾ kg'/'2½ kg' bowl labels must not be readable (they belong to P011 and later). Old art P010-*.png used superseded sheets: do not reuse. Next page P011 starts the batter-tray cards (1¾, 7/4, 5/4 kg)."
+  }
+ ]
+}
