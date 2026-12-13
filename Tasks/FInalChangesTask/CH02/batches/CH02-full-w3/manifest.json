@@ -1,0 +1,42 @@
+{
+ "name": "CH02-full-w3",
+ "created": "2026-12-13T03:34:44",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P010-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x768",
+   "prompt_sha": "97167f09cca4",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L02_C.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "item:P010-3"
+   ],
+   "instruction": null,
+   "custom_id": "P010-1~gen~2"
+  },
+  {
+   "rid": "P010-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "ae54f8431309",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L02_C.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "item:P010-3"
+   ],
+   "instruction": null,
+   "custom_id": "P010-2~gen~2"
+  }
+ ],
+ "bytes": 5350710
+}

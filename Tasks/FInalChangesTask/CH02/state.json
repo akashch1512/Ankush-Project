@@ -1,178 +1,968 @@
 {
  "items": {
   "P001-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "5405bfc00d54",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L01_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0584
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P001-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "730dfbbe4c3d",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L01_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0524
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P001-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "c4a1189a1999",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L01_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0526
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P001-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "b45110d2c16d",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L01_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0529
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P002-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "0672228acbc8",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0529
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P002-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "8f76591b5866",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0526
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P003-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "a9d2f64e6589",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0532
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P003-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "e3a2cb6be33c",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_G.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0398
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P003-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "2826d7759b63",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_G.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0404
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:39",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P004-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "15182de800e4",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0528
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P004-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "66b443f4d54e",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0527
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P005-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "9858e2e5f9db",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0528
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P005-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "e7eeb5d0b005",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0581
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P005-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "87d937220323",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0528
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P006-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "351f8daacec0",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0527
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P006-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "0e799485b063",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+     ],
+     "instruction": null,
+     "usd": 0.0523
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P006-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "67372dcc4775",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0502
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P006-4": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "768x1024",
+     "prompt_sha": "499acc753d2f",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0378
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P006-5": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "527f656675f2",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.05
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P007-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "4655b02047aa",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0458
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P007-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "d84d760441f7",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0403
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P008-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "0849cfdfd716",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L04_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0464
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P008-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "8c6513c829b6",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L04_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0393
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:40",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P008-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "e2d136070c35",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L04_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0456
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:41",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P009-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "14f2ca9e2e32",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0524
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:41",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P009-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "6292fcf3e18f",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0523
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:41",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   },
   "P010-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "e4f27150a08c",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0459
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-full-w3",
+     "at": "2026-12-13T03:49:54",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "97167f09cca4",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "item:P010-3"
+     ],
+     "instruction": null,
+     "usd": 0.0459
+    }
+   ],
+   "note": "jars match P010-3, levels half",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:41",
+     "verdict": "fail",
+     "note": "jar sizes/levels/colour inconsistent with P010-3"
+    },
+    {
+     "at": "2026-12-13T03:50:01",
+     "verdict": "pass",
+     "note": "jars match P010-3, levels half"
+    }
+   ]
   },
   "P010-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "e0f74fd7c490",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.05
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-full-w3",
+     "at": "2026-12-13T03:49:54",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "ae54f8431309",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "item:P010-3"
+     ],
+     "instruction": null,
+     "usd": 0.0472
+    }
+   ],
+   "note": "jars match P010-3, levels half",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:41",
+     "verdict": "fail",
+     "note": "jar sizes/levels/colour inconsistent with P010-3"
+    },
+    {
+     "at": "2026-12-13T03:50:01",
+     "verdict": "pass",
+     "note": "jars match P010-3, levels half"
+    }
+   ]
   },
   "P010-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-full-w1",
+     "at": "2026-12-13T03:33:58",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "e3c9a4737457",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0501
+    }
+   ],
+   "note": "contact sheet QC: identities/count/reserve ok",
+   "qc": [
+    {
+     "at": "2026-12-13T03:34:41",
+     "verdict": "pass",
+     "note": "contact sheet QC: identities/count/reserve ok"
+    }
+   ]
   }
  },
  "fix_queue": {}

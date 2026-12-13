@@ -1,0 +1,41 @@
+{
+ "id": "batch_6b1e125689748190a1d372b4b3273bdc",
+ "object": "batch",
+ "endpoint": "/v1/images/edits",
+ "model": "gpt-image-2.5-sunburst",
+ "errors": null,
+ "input_file_id": "file-WLyGxLfRdBy2kMzbcmLcvg",
+ "completion_window": "24h",
+ "status": "completed",
+ "output_file_id": "file-8Ai5JtAp93JnAeeKJWPwkU",
+ "error_file_id": null,
+ "created_at": 1797132886,
+ "in_progress_at": 1797132887,
+ "expires_at": 1797219286,
+ "finalizing_at": 1797133765,
+ "completed_at": 1797133767,
+ "failed_at": null,
+ "expired_at": null,
+ "cancelling_at": null,
+ "cancelled_at": null,
+ "request_counts": {
+  "total": 2,
+  "completed": 2,
+  "failed": 0
+ },
+ "usage": {
+  "input_tokens": 16040,
+  "output_tokens": 2120,
+  "total_tokens": 18160,
+  "input_tokens_details": {
+   "cached_tokens": 0
+  },
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "metadata": {
+  "project": "chandrush-ch02-panels",
+  "batch": "CH02-full-w3"
+ }
+}
