@@ -1,0 +1,25 @@
+Use case: ChandRush CH02 comic panel P006-1, visual beat CH02 01G A.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L02_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of the wooden kitchen helpers (WOODEN FOOD HELPER with the cream cap and orange apron; the two WOODEN FOOD ASSISTANTS in cream tunics with orange sashes). Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Wooden Food Helper (middle figure of Image 3, cream cap and orange apron, copy exactly): behind the counter at the dry end, left of centre; has set the balance and weights on the dry counter and is placing the original recipe book beside them with both hands; careful; gaze at the book.
+2. Vihaan: front paving, left, beside the recipe book; leans in a little to look at the measuring equipment, hands at his sides; curious.
+3. Navya: front paving, centre-right, beside the measuring-cup control; looks along the counter at the weights; interested.
+4. Ahana: front paving, right, nearest the dry plate shelf; looks at the balance, hands clear of the counter; thoughtful.
+Props and states at this moment (exact):
+1. The recipe book is being set down beside the balance: its pages show NO legible text or numerals; the plate's paper label near the book must be blank or turned away.
+2. Two-pan beam balance with both pans empty; the weights stand in a row with no numerals or fraction marks.
+3. The two false loose cards lie separate and face down, blank.
+4. The cupboard door beneath the dry end is open; supply tap CLOSED, no batter stream; the two wrongly sized cooked dosas are kept aside on their plates; batter and wrap filling in separate vessels; nobody reaches over the hot plate.
+5. The Gate is not visible anywhere. Tara and Tez are out of frame.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): upper-left over the blue timber wall, 68% wide x 38% high: calm.
+Composition: Wider and slightly lower than the plate; the dry book end left of centre; customer paving in the foreground; heads below 40%.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

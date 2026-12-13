@@ -1,0 +1,21 @@
+Use case: ChandRush CH02 comic panel P003-3, visual beat CH02 01C B.
+Asset: one 1536x768 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L02_G. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of the wooden kitchen helpers (WOODEN FOOD HELPER with the cream cap and orange apron; the two WOODEN FOOD ASSISTANTS in cream tunics with orange sashes). Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Tez the tiger cub. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Ahana: right foreground at the raised dry shelf, three-quarter profile; leans slightly towards the shelf, hands resting apart on its clear front edge; gaze at the oversized dosa; concerned, puzzled.
+2. Wooden Food Helper (the middle figure of Image 4, cream cap and orange apron, copy it exactly): behind the brass tank at top centre, stands with hands off the handle; uneasy; gaze at the two dosas.
+3. Tez the tiger cub: on the paving at Ahana's feet, right, stands on four paws beside Ahana; curious; gaze at the shelf; face visible.
+Props and states at this moment (exact):
+1. two faulty cooked dosas on the raised dry shelf as the plate paints it: one oversized dosa overhanging its small plate, one tiny dosa on its own small plate beside it; neither is raw batter.
+2. Tank, measuring cup and separate cooking surface clearly distinct; no corrected pour; supply tap open without a stream.
+3. Book, balance and weights are inside the closed cupboard; Tara, Navya and Vihaan are out of frame.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): the lower-left 68% wide x 44% high (paving and left cupboard fronts) completely empty for a caption; no face there.
+Composition: Same as the plate: low medium view along the cool plate shelf towards the brass tank and measuring cup. Ahana and Tez stay in the right third.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

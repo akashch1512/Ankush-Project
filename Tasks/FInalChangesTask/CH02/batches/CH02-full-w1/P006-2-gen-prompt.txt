@@ -1,0 +1,21 @@
+Use case: ChandRush CH02 comic panel P006-2, visual beat CH02 01G B.
+Asset: one 1024x1024 square graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L02_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of the wooden kitchen helpers (WOODEN FOOD HELPER with the cream cap and orange apron; the two WOODEN FOOD ASSISTANTS in cream tunics with orange sashes). Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Ahana: centre, front paving; turns her head and shoulders towards the entrance at frame-left, hands clear of the book; concerned, thoughtful; gaze off-frame left.
+2. Tara: a step behind Ahana's right shoulder; notices Ahana's concern; left hand relaxed.
+3. Wooden Food Helper (middle figure of Image 5, cream cap and orange apron, copy exactly): behind and below the counter, right; closes the cupboard door before leaving it unattended; calm; gaze at the door.
+Tara is a wise old lady and is always calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture. Her staff is a bell staff, held upright in her right hand.
+Props and states at this moment (exact):
+1. Book, balance and weights stay on the counter with no legible text or numbers.
+2. The cupboard door is closing; supply tap closed; the Gate is not visible (only in Ahana's thoughts); clear lane towards the entrance at the left frame edge.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): top band, 88% wide x 20% high, over the blue timber wall: calm.
+Composition: Same dry-counter camera as the plate, closer on the entrance end.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

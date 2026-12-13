@@ -1,0 +1,23 @@
+Use case: ChandRush CH02 comic panel P001-2, visual beat CH02 01A C.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L01_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: character sheet of Tez the tiger cub. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Ahana: midground left at the cart frame, both hands on the stationary cart frame, feet braced; effort easing into relief; gaze at the freed bowl.
+2. Navya: midground right at the cart frame, both hands on the cart frame, feet braced; determined; gaze at the wheel.
+3. Vihaan: foreground, crouching outside the wheel track, holds the now-free intact brass bowl in both hands; pleased.
+4. Tez: behind Ahana, clear of the wheel path, peeks out from behind her legs on four paws; curious; gaze at the bowl.
+Props and states at this moment (exact):
+1. The cart is stationary, moved a short way from the entrance; no wheel overlaps any hand or foot.
+2. The recovered bowl is intact; other loose bowls stay where the plate has them.
+3. Tara is out of frame.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): a top band across the full width, about 39% of the height (sky, awnings, far lane): keep it calm and keep every head below 44% from the top.
+Composition: Low wide camera near the cart's wheel; full figures in the lower 56% of the frame; all faces visible.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

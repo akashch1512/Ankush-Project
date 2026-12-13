@@ -1,0 +1,25 @@
+Use case: ChandRush CH02 comic panel P010-3, visual beat CH02 03A C.
+Asset: one 1024x768 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L02_C. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Ahana: left of the jars, cool side; looks from the smaller jar to the larger; her right index finger indicates the larger half-filled part without touching the stock; left hand rests on the clear counter edge; dawning recognition.
+2. Tara: right; lowers her left hand, staff in her right; gaze at Ahana.
+3. Navya: behind Ahana; follows Ahana's finger; understanding; gaze at the larger jar.
+4. Vihaan: beside Navya; nods; understanding; gaze at the jars.
+Tara is a wise old lady and is always calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture. Her staff is a bell staff, held upright in her right hand.
+Props and states at this moment (exact):
+1. TWO geometrically similar STRAIGHT-SIDED cylindrical clear glass jars with brass lids stand side by side on the counter; the large jar is about twice the small jar's height and width.
+2. Each jar is filled with the same pale stock to EXACTLY HALF of its own inside height (level at 50%, within 3%): the larger half is visibly the larger amount.
+3. Each jar has one small BLANK cream card tied to it; no numbers, scales or volume marks anywhere on the jars.
+4. Same jar positions and half levels as the previous panel; nobody touches the food.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): bottom band over the counter front and cupboard doors, 86% wide x 23% high: calm.
+Composition: Same counter camera, retaining the container positions and the characters' places.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

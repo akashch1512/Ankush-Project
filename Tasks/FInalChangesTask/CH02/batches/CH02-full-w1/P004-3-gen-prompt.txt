@@ -1,0 +1,25 @@
+Use case: ChandRush CH02 comic panel P004-3, visual beat CH02 01E B.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L02_D. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Tara: screen-left, three-quarter towards Ahana; turns her head to Ahana, her left palm indicates the counter at waist height, staff planted in her right hand; sober.
+2. Navya: centre-right midground by the long cup handle; leans slightly forward, both hands free near the cool edge, listening hard; firm, intent; gaze at Tara; face large and clear.
+3. Ahana: right edge, three-quarter view, partly cut by the frame; lowers her left hand and listens; serious; gaze at Tara.
+4. Vihaan: left edge behind Tara, partly cut by the frame; listens; gaze at Tara.
+Tara is a wise old lady and is always calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture. Her staff is a bell staff, held upright in her right hand.
+Props and states at this moment (exact):
+1. Book, balance and weights stay inside the closed cupboard.
+2. two faulty cooked dosas on the raised dry shelf as the plate paints it: one oversized dosa overhanging its small plate, one tiny dosa on its own small plate beside it, unchanged.
+3. The helper's two loose cards lie flat and blank at the dry end; supply tap open, no batter stream.
+4. No flashback, no Veer, no photograph, no black dust; Tez and the food helper are out of frame.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): upper-left above Tara, 50% wide x 30% high; all heads below 34% from the top.
+Composition: Reverse emphasis on the same counter axis: medium-close on Tara (screen-left) across the cool corner, Navya mid-frame (large enough to crop later) and Ahana at the right edge.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

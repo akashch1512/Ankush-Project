@@ -1,0 +1,24 @@
+Use case: ChandRush CH02 comic panel P001-1, visual beat CH02 01A A.
+Asset: one 1024x1024 square graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L01_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Ahana: screen-left at the packing bench's entrance corner; with her right hand sets her portable brass lamp upright on the bench corner, left hand steadies its base; gaze at the lamp; focused, careful. Holding: the lamp.
+2. Tara: screen-right foreground at the threshold; left hand slips the protected evidence sleeve (a flat blank clear sleeve) into her sash pocket, right hand keeps the staff planted upright; gaze at the sleeve; calm.
+3. Navya: midground right beside the crooked cart, hands at her sides, looking at Ahana; ready.
+4. Vihaan: midground right beside the cart's trapped wheel, looking down at the trapped bowl; thoughtful.
+Tara is a wise old lady and is always calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture. Her staff is a bell staff, held upright in her right hand.
+Props and states at this moment (exact):
+1. The crooked wooden cart still blocks the entrance at right, unmoved, with one brass bowl trapped beneath its wheel; other loose bowls as the plate shows.
+2. Tez is hidden behind Ahana and not visible; the helper and its handcart are out of frame.
+3. Lantern Street behind is lit as the plate shows.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): none (silent panel); keep the whole frame calm but nothing is reserved.
+Composition: Close view from the Lantern Street threshold at child eye height, nearer than the plate, on the near-left packing bench's entrance corner; all four faces fully visible and inside the central 80%.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

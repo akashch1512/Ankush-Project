@@ -1,0 +1,26 @@
+Use case: ChandRush CH02 comic panel P001-4, visual beat CH02 01A D (reveal).
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L01_B. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Ahana: mid-lane left of centre, three-quarter back view with face in profile, looks left towards the cooking counter; awed.
+2. Navya: mid-lane right of Ahana, three-quarter back view with face in profile, looks right towards the drinks counter; curious.
+3. Vihaan: mid-lane between them, three-quarter back view, looks left and right around the lane; excited.
+4. Tara: just inside the threshold, behind the trio, screen-right of centre, face visible, stands with the staff planted in her right hand, watching the children explore.
+5. Tez the tiger cub (no sheet attached in this frame): seen from behind only, face not visible, small on four paws. Beside Ahana, looking down the lane.
+Tara is a wise old lady and is always calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture. Her staff is a bell staff, held upright in her right hand.
+Props and states at this moment (exact):
+1. The recovered bowl sits on the dry packing bench at screen-left next to Ahana's lamp on the bench's entrance corner.
+2. The crooked cart is parked against the near-left wall; the right-wall cart is the helper's empty handcart, parked.
+3. Round two-tray table central with both trays empty; far Parade shutters closed.
+4. Distant detail unreadable; no repair shown; no crowd anywhere; the helper is out of frame.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): the top 40% across the full width (awnings, lamps, moon) must stay calm; also keep the lower-left foreground paving (about 60% wide x 13% high at the bottom-left) free of faces. Every head below 45% of the height... place the figures in the lower half.
+Composition: Wide view from the entrance into the lane, the entrance pillars framing it like a gate, same camera as the plate. Trio in the middle ground, small; Tara behind them. No face in the bottom-right 20% x 4%.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.

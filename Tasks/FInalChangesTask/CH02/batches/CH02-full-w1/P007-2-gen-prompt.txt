@@ -1,0 +1,19 @@
+Use case: ChandRush CH02 comic panel P007-2, visual beat CH02 02B B.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L03_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any sign text on it: it must not appear readable.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height (his head below her knee). Ignore its layout, labels and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Pip the brass bird. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Characters and action (every character not listed is absent):
+1. Ahana: only her hands and sleeves seen from overhead (face out of frame); writes with her right hand holding an ordinary pencil; her left hand holds the note flat.
+2. Pip the brass bird: beside the paper, right, perched on the bench; waits, its beak clip empty; alert; gaze at the note.
+Props and states at this moment (exact):
+1. One blank sheet of paper lies flat on the dry bench with a large clear blank writing area (completely blank: no writing, no lines).
+2. An ordinary pencil in Ahana's right hand.
+3. No speech bubble.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page and paper blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): upper-left over the bench top, 30% wide x 20% high: only plain bench surface, nothing on it.
+Composition: Overhead close view of the dry packing-bench corner; the action stays within the middle 45% of the height (the panel is cropped to a wide strip).
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; any state from another beat.
