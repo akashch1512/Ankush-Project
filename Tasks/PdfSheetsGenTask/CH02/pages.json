@@ -391,7 +391,34 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "No manuscript title: print none (the page mark carries the chapter). Reading order: P001-1 (silent) > P001-2 > P001-3 across the top, then the world caption. The waiting Gate crowd never appears (it has its own cutaway later). Cart mapping (judgement): L01_A has the crooked cart centre-right; L01_B shows a cart at the right wall and one under the near-left bench. The manuscript parks the crooked cart at the near-left wall (L03_A agrees), so the near-left cart is the crooked cart and the right-wall cart is the helper's handcart. Existing FInalChangesTask/CH02/out/P001-*.png predate the character pack: do not reuse."
+   "notes": "No manuscript title: print none (the page mark carries the chapter). Reading order: P001-1 (silent) > P001-2 > P001-3 across the top, then the world caption. The waiting Gate crowd never appears (it has its own cutaway later). Cart mapping (judgement): L01_A has the crooked cart centre-right; L01_B shows a cart at the right wall and one under the near-left bench. The manuscript parks the crooked cart at the near-left wall (L03_A agrees), so the near-left cart is the crooked cart and the right-wall cart is the helper's handcart. Existing FInalChangesTask/CH02/out/P001-*.png predate the character pack: do not reuse.",
+   "art": {
+    "idea": "Chapter opener: Food Street seen as a gate being opened. The page is the Lantern Street threshold; the three inset panels are a strip of film frames, the world panel is the reveal.",
+    "scene": {
+     "plate": "L01_B (full-bleed P001-4); L01_A in the insets",
+     "grade": "Cool moonlit blue at the top fading to lamp-gold on the paving; vignette; gold light spilling from the lane as if just unlocked",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "The lane itself, pillars as a gate, with the blue-waistcoated helper stepping in small at the threshold",
+    "panes": {
+     "inset strip": "three light-matte film frames with 1 pt brass hairline and royal-blue lacquer gutters",
+     "P001-2/3 captions": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head",
+     "P001-4 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head lower-left over paving"
+    },
+    "illustrate": "none (no maths); no title text, page mark only",
+    "cast": "Helper enters from the near-right edge at threshold scale; children small in mid-lane; Tez at Ahana's feet",
+    "colour": "Warm gold lane against cool blue night; teal and saffron awnings as accent only",
+    "delights": [
+     "a long warm light-path on the wet paving runs from the viewer's feet to the lane end",
+     "the moon in the sky echoes the folio moon, new-crescent for the chapter's start",
+     "the cart wheel and the freed bowl catch one sharp brass glint"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Opens the chapter; wide full-bleed, unlike P002's tall left panel.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P002",
@@ -656,7 +683,34 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Reading order: P002-1 caption, then Tara's bubble; P002-2; P002-3. Do not show the trays balanced or loaded. The latch holds rotation only; the tilt damper is not engaged. Ira's drawing is not on the clip yet. Existing P002-1/P002-3 art predates the pack: do not reuse."
+   "notes": "Reading order: P002-1 caption, then Tara's bubble; P002-2; P002-3. Do not show the trays balanced or loaded. The latch holds rotation only; the tilt damper is not engaged. Ira's drawing is not on the clip yet. Existing P002-1/P002-3 art predates the pack: do not reuse.",
+   "art": {
+    "idea": "Return Walk: a shortcut doorway and the table that turns. Tara points the way; the brake locks the table.",
+    "scene": {
+     "plate": "L03_A (P002-1 portrait, left half); L03_C (P002-2, P002-3 close)",
+     "grade": "Neutral lamp-warm, slight cool shade on the far lane; mild depth blur on the background",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "Tara pointing at the Return Walk doorway, with the lopsided round table behind",
+    "panes": {
+     "P002-1 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head top-left",
+     "P002-1 bubble": "speech balloon (white, sans) with short tail from the open side, tip 2-6 pt off the face, upper band right of caption, above Tara's head",
+     "P002-2/3 captions": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head top band"
+    },
+    "illustrate": "none; trays shown unequal, never balanced or loaded",
+    "cast": "Tara tall and upright at the left-centre, pointing; children behind her in a row; Tez on the bench corner",
+    "colour": "Compass-rose wall blue against warm brass table",
+    "delights": [
+     "the doorway frames a sliver of cool Entry Court moonlight",
+     "brass brake lever glints in P002-3 close",
+     "the unequal trays cast two different shadow lengths"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Tall portrait panel plus two stacked; differs from P001's wide reveal and P003's counter.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P003",
@@ -994,7 +1048,34 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "L02_A, L02_B and L02_C are NOT used: they paint the book, balance, weights and fraction labels on the counter, which must stay in the cupboard until P006. Cards carry no lettering. Counter order left to right in P003-P005: Vihaan (dry end), Tara (supply tap), Navya (cup handle), Ahana (dosa shelf), Tez at Ahana's feet; the food helper behind the counter."
+   "notes": "L02_A, L02_B and L02_C are NOT used: they paint the book, balance, weights and fraction labels on the counter, which must stay in the cupboard until P006. Cards carry no lettering. Counter order left to right in P003-P005: Vihaan (dry end), Tara (supply tap), Navya (cup handle), Ahana (dosa shelf), Tez at Ahana's feet; the food helper behind the counter.",
+   "art": {
+    "idea": "Two instruction cards, one helper: the counter as a puzzle of conflicting orders, ending in Tez's joke.",
+    "scene": {
+     "plate": "L02_D (P003-1,2), L02_G (P003-3,4)",
+     "grade": "Cool blue wall, warm brass tank highlights",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "The wooden helper holding two blank cards, one in each hand",
+    "panes": {
+     "P003-1 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head upper-left over the blue wall",
+     "bubbles": "speech balloon (white, sans) with short tail from the open side, tip 2-6 pt off the face above helper/Tez",
+     "P003-3 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head lower-left over paving and cupboards"
+    },
+    "illustrate": "none; cards carry no lettering; big and tiny dosa side by side",
+    "cast": "Helper centred behind counter; Tez low at the right of the shelf; the group lined up in front",
+    "colour": "Cool blue wall against warm gold dosa and tank",
+    "delights": [
+     "the huge dosa hangs over its plate while the tiny one sits small beside it",
+     "two cards cast crossing shadows",
+     "brass tank reflection holds a tiny lantern"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Counter after the open-lane pages; P004 shifts to angled medium shots.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P004",
@@ -1308,7 +1389,32 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "No flashback and no image of Veer, his photograph, motive or the black dust. Same counter, same order as P003/P005. The manuscript says Navya and Vihaan stand beside Ahana; Vihaan is kept at the dry end for continuity with P003/P005 (minor)."
+   "notes": "No flashback and no image of Veer, his photograph, motive or the black dust. Same counter, same order as P003/P005. The manuscript says Navya and Vihaan stand beside Ahana; Vihaan is kept at the dry end for continuity with P003/P005 (minor).",
+   "art": {
+    "idea": "The mark of Veer: a quiet conversation, drawn as two angled shots with a close crop for each speaker.",
+    "scene": {
+     "plate": "L02_D, camera angled from cool end",
+     "grade": "Slightly darker, intimate; lamp-warm halos near the speakers",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "Ahana and Tara facing each other across the counter corner",
+    "panes": {
+     "bubbles": "speech balloon (white, sans) with short tail from the open side, tip 2-6 pt off the face above the speaking head"
+    },
+    "illustrate": "none; no Veer image, no photograph, no dust",
+    "cast": "Ahana and Tara in profile at the left and right; Navya close at the middle; Vihaan at the dry end",
+    "colour": "Deep blue against a single lamp-gold edge-light",
+    "delights": [
+     "a small hanging lamp swings gently in the background",
+     "brass tank reflection shows Ahana's silhouette",
+     "the 2x2 grid gutters are brass pinstripes"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "2x2 close crops, unlike P003's mixed grid and P005's top-row of three.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P005",
@@ -1714,7 +1820,33 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "The correct one-sixth setting is NOT shown. A new setting changes the next pour, never the dosas already cooked. Heat is not yet switched off (that comes before a later cold test). Continues into P006 (helper brings the book, balance and weights out of the cupboard, at L02_B)."
+   "notes": "The correct one-sixth setting is NOT shown. A new setting changes the next pour, never the dosas already cooked. Heat is not yet switched off (that comes before a later cold test). Continues into P006 (helper brings the book, balance and weights out of the cupboard, at L02_B).",
+   "art": {
+    "idea": "Close the supply before checking: the tap shut, the cooked dosas set aside.",
+    "scene": {
+     "plate": "L02_D wide plus tap close crop",
+     "grade": "Cooler and quieter; steam fades as the tap closes",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "Tara's calm hand on the brass supply tap",
+    "panes": {
+     "bubbles": "speech balloon (white, sans) with short tail from the open side, tip 2-6 pt off the face upper area above heads",
+     "P005-3 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head top band"
+    },
+    "illustrate": "none; correct setting never shown",
+    "cast": "Tara and the helper at the tank; children behind",
+    "colour": "Cool blue against brass",
+    "delights": [
+     "a last drop hangs from the spout",
+     "the two cooked plates stay lit on the raised slab",
+     "steam line ends the moment the tap closes"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Top row of three, bottom row two; moves to tap close-up after P004's faces.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P006",
@@ -2182,7 +2314,33 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Re-planned 2026-12-13 from src (old 2026-11-23 plan predates the character pack). User review of the old build: 'Text boxes are appearing on the faces which should be avoided': every panel is a wide or headroom shot with a measured reserve (reserve[].heads_below = fraction of panel height above which no head may sit; builders keep >= 12 pt from any head). No maths and no numbers printed or painted: the counter's book/cards/weights stay unreadable until P011. The Gate is only in Ahana's thoughts. Old panel art in FInalChangesTask/CH02/out/P006-*.png used the superseded Charactors/ sheets: do not reuse it. Continuity from P005: supply tap closed, cooked dosas aside. Into P007: same bench/trolley state."
+   "notes": "Re-planned 2026-12-13 from src (old 2026-11-23 plan predates the character pack). User review of the old build: 'Text boxes are appearing on the faces which should be avoided': every panel is a wide or headroom shot with a measured reserve (reserve[].heads_below = fraction of panel height above which no head may sit; builders keep >= 12 pt from any head). No maths and no numbers printed or painted: the counter's book/cards/weights stay unreadable until P011. The Gate is only in Ahana's thoughts. Old panel art in FInalChangesTask/CH02/out/P006-*.png used the superseded Charactors/ sheets: do not reuse it. Continuity from P005: supply tap closed, cooked dosas aside. Into P007: same bench/trolley state.",
+   "art": {
+    "idea": "The book comes out of the cupboard, then a quiet planning talk at the bench; the Gate in Ahana's thoughts.",
+    "scene": {
+     "plate": "L02_A (top band), L03_A (bottom band)",
+     "grade": "Top: cool counter with a book-and-brass warm accent; bottom: lamp-gold bench, warm rim light",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "The helper laying the book, scale and weights on the counter (unreadable)",
+    "panes": {
+     "all captions and balloons": "placed in the measured reserves over wall/canopy/sky; every head at least 12 pt below (heads_below); NO text over faces",
+     "P006-2 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head"
+    },
+    "illustrate": "none; book, cards and weights stay unreadable",
+    "cast": "Helper steps in from the left cupboard; children in a row; the bottom band has Tara and Ahana facing",
+    "colour": "Cool counter above, warm bench below",
+    "delights": [
+     "the cupboard door still swings a few degrees",
+     "a distant glow at the lane end where the Gate is",
+     "the helper's apron strings in a gentle loop"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Two horizontal bands with three close crops; different from P005's grid and P007's wide band.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P007",
@@ -2366,7 +2524,33 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Re-planned 2026-12-13. Maths: the trolley holds 16 cups as 4 rows of 4 (4 x 4 = 16 checked); the manuscript prints no equation, so print none. A numberless 4 x 4 slot motif is allowed as decoration-with-a-job; never write 4 x 4 = 16. Capacity is NOT the crowd size (caption says so). The plate L03_A shows sixteen EMPTY cups in the carrier; the register calls this the 'empty trolley', so keep them (no drinks). Old art P007-*.png used superseded sheets: do not reuse. The SurfaceCopy is printed once, on the sheet (overlay), not as a caption."
+   "notes": "Re-planned 2026-12-13. Maths: the trolley holds 16 cups as 4 rows of 4 (4 x 4 = 16 checked); the manuscript prints no equation, so print none. A numberless 4 x 4 slot motif is allowed as decoration-with-a-job; never write 4 x 4 = 16. Capacity is NOT the crowd size (caption says so). The plate L03_A shows sixteen EMPTY cups in the carrier; the register calls this the 'empty trolley', so keep them (no drinks). Old art P007-*.png used superseded sheets: do not reuse. The SurfaceCopy is printed once, on the sheet (overlay), not as a caption.",
+   "art": {
+    "idea": "The trolley as the hero: sixteen cups in four rows of four, and the note being written.",
+    "scene": {
+     "plate": "L03_A, overhead crop on the bench for P007-2",
+     "grade": "Cool pre-dawn tone on the lane with warm brass on the trolley; shallow depth",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "The empty trolley with sixteen cups, four by four, countable",
+    "panes": {
+     "P007-1 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head upper-right over canopies/sky",
+     "P007-2 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head upper-left over bench top"
+    },
+    "illustrate": "16 empty cups in 4 rows of 4 plus one snack tray; no equation or numbers",
+    "cast": "Two saffron wooden assistants flank the trolley; Ahana at the bench corner; Pip enters at P007-2 low",
+    "colour": "Gold brass cups against cool night",
+    "delights": [
+     "a thin brass level line across the cups",
+     "a pencil rolls to rest at the bench note",
+     "the snack tray casts a small shadow"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Two wide bands (not a grid); differs from P006 and P008.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P008",
@@ -2656,7 +2840,32 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "FLAG: the user said 'Stop working on P8' on 2026-11-23; it is planned now because the user asked for pages 1-10. First planning of this page. Kabir has no sheet in the character pack: he is shown from behind / lost profile only until the author supplies one. Girl in green: background role per chapter.json cast note (no sheet), kept small. Ira uses her pack sheet ('Ira's Refined Four-View Character Sheet.png'), size from 'size reference characters + tara.png'. Do not invent sixteen readable names. The drawing (one cup + 16) is not also at Food Street until P009. Numbers: only '16', as HTML overlay (sixteen = one trolley load, P007)."
+   "notes": "FLAG: the user said 'Stop working on P8' on 2026-11-23; it is planned now because the user asked for pages 1-10. First planning of this page. Kabir has no sheet in the character pack: he is shown from behind / lost profile only until the author supplies one. Girl in green: background role per chapter.json cast note (no sheet), kept small. Ira uses her pack sheet ('Ira's Refined Four-View Character Sheet.png'), size from 'size reference characters + tara.png'. Do not invent sixteen readable names. The drawing (one cup + 16) is not also at Food Street until P009. Numbers: only '16', as HTML overlay (sixteen = one trolley load, P007).",
+   "art": {
+    "idea": "The first sixteen names at the Gate: a night-sky wide shot, then Ira's cup drawing.",
+    "scene": {
+     "plate": "L04_A (P008-1,2); L04_B (P008-3)",
+     "grade": "Deep night, starry, gold Gate lamps; slightly cooler than the street pages",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "The Old Blue Gate with Pip flying in",
+    "panes": {
+     "captions": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head over sky/trees/Gate leaf, off the faces"
+    },
+    "illustrate": "none; no readable names; Ira's reply shows one cup and 16 in HTML overlay on P008-3",
+    "cast": "Pip enters from the upper-left; Kabir seen from behind; Ira and the girl in green small at the front of the line; Gate helper beside",
+    "colour": "Deep blue sky and gold lamps",
+    "delights": [
+     "the Gate's moon medallion catches a glint",
+     "leaves move in a slight breeze",
+     "Pip casts a tiny shadow on the paving"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Exterior night, new location; breaks from P007's counter.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P009",
@@ -2869,7 +3078,33 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Re-planned 2026-12-13. The drawing is never at the Gate and the bench at once: P008-3 makes it, P009 receives it. Its only marks are one cup and 16 (HTML overlay, identical handwriting to P008-3). Old art P009-*.png used superseded sheets: do not reuse."
+   "notes": "Re-planned 2026-12-13. The drawing is never at the Gate and the bench at once: P008-3 makes it, P009 receives it. Its only marks are one cup and 16 (HTML overlay, identical handwriting to P008-3). Old art P009-*.png used superseded sheets: do not reuse.",
+   "art": {
+    "idea": "The reply comes home: Ahana clips the drawing, then turns to the crew.",
+    "scene": {
+     "plate": "L03_A, two tall portrait crops",
+     "grade": "Warm lamp pull on the bench; cool lane behind",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "Ahana clipping Ira's cup-and-16 paper above the bench",
+    "panes": {
+     "P009-1 caption": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head top",
+     "P009-2 bubble": "speech balloon (white, sans) with short tail from the open side, tip 2-6 pt off the face top, over the wall and lane"
+    },
+    "illustrate": "the paper shows one cup and 16 only",
+    "cast": "Pip lands on the bench post; Ahana centre; crew turning to her in P009-2",
+    "colour": "Warm paper and lamp against cool lane",
+    "delights": [
+     "the clip's brass catches a glint",
+     "Pip folds his wings on the post",
+     "the paper sways slightly"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Two tall portraits, unlike P007's wide bands; scene treatment warmer than P007.",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P010",
@@ -3171,7 +3406,33 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Re-planned 2026-12-13. Maths (concept, nothing printed but the manuscript words): half means half of the container's OWN whole. Jars must be similar straight-sided cylinders so a level at half height is exactly half the capacity; the large jar is about twice the small one in each dimension, so its half is visibly larger (about 8 times the amount: never imply the two halves are equal, never attach masses). Math-check: compare each fill level to half its inside height. A numberless SVG of the two similar jars with a half-level line on each is allowed as drawn maths. The plate's '1¾ kg' book and '1¾ kg'/'2½ kg' bowl labels must not be readable (they belong to P011 and later). Old art P010-*.png used superseded sheets: do not reuse. Next page P011 starts the batter-tray cards (1¾, 7/4, 5/4 kg)."
+   "notes": "Re-planned 2026-12-13. Maths (concept, nothing printed but the manuscript words): half means half of the container's OWN whole. Jars must be similar straight-sided cylinders so a level at half height is exactly half the capacity; the large jar is about twice the small one in each dimension, so its half is visibly larger (about 8 times the amount: never imply the two halves are equal, never attach masses). Math-check: compare each fill level to half its inside height. A numberless SVG of the two similar jars with a half-level line on each is allowed as drawn maths. The plate's '1¾ kg' book and '1¾ kg'/'2½ kg' bowl labels must not be readable (they belong to P011 and later). Old art P010-*.png used superseded sheets: do not reuse. Next page P011 starts the batter-tray cards (1¾, 7/4, 5/4 kg).",
+   "art": {
+    "idea": "Half of which container? Two similar jars, each half used, on the counter.",
+    "scene": {
+     "plate": "L02_C",
+     "grade": "Cool wall, warm jars; a little brighter than P009",
+     "mirror": false,
+     "blank": [],
+     "crop": null
+    },
+    "hero": "The two jars with fill lines at half height, the big one visibly larger",
+    "panes": {
+     "captions": "caption .tbox (cream #f7f1e3, copper hairline) on the plate's calm wall/sky/paving reserve, never over a head upper-left over the lane view",
+     "P010-2 bubble": "speech balloon (white, sans) with short tail from the open side, tip 2-6 pt off the face upper-left over the blue wall"
+    },
+    "illustrate": "numberless: two straight-sided cylinders, fill at exactly half inside height each",
+    "cast": "Helper behind counter; Tara close at left in P010-2; Ahana ponders",
+    "colour": "Brass jars against blue wall",
+    "delights": [
+     "the liquid surface catches the lamp",
+     "a small ripple settles",
+     "the large jar casts a longer shadow"
+    ],
+    "folio": "moon phase for page/last page, bottom-right pagemark spot kept clear",
+    "varies": "Wide counter band plus two panels; distinct from P009's tall pair.",
+    "needs_new_art": false
+   }
   }
  ]
 }
