@@ -1,0 +1,45 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 150
+[PNRunning] CH06-PAGE150 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F057  Countries of origin of the 180 tourists
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F057: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 9, given question pie. Construction angles clockwise from the top: China 90°, United Kingdom 40°, Other countries 40°, Australia 40°, Thailand 70°, Malaysia 80°. In the visible question, show a right-angle mark only for China; leave the Other countries angle unlabelled; print the other four angles. Do not give frequencies. Country names must match the numbered, coloured sectors.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F057  Countries of origin of the 180 tourists
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE150-PANEL01
+[PNMeta] SOURCE: Question 9  Where did the tourists come from?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE150-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE150-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE150-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F057  Countries of origin of the 180 tourists  |  APPLIES TO: CH06-PAGE150-PANEL01 / CH06-F057 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 9, given question pie. Construction angles clockwise from the top: China 90°, United Kingdom 40°, Other countries 40°, Australia 40°, Thailand 70°, Malaysia 80°. In the visible question, show a right-angle mark only for China; leave the Other countries angle unlabelled; print the other four angles. Do not give frequencies. Country names must match the numbered, coloured sectors.
+[PNMeta] SOURCE: CH06-F057  Countries of origin of the 180 tourists  |  APPLIES TO: CH06-PAGE150-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 9  Where did the tourists come from?
+[Question] A team interviewed 180 tourists at an airport. The pie chart shows the countries they came from.
+(a) Which country had the most tourists among the 180 people interviewed?
+(b) Show the same data in a waffle diagram with 180 squares.
+[Visualcaption] Countries of origin of the 180 tourists   CH06-F057
+[PNEnd] END PANEL CH06-PAGE150-PANEL01
+[PNRunning] CH06-PAGE150-PANEL02
+[PNMeta] SOURCE: Question 9  Where did the tourists come from?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE150-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE150-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE150-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F057  Countries of origin of the 180 tourists  |  APPLIES TO: CH06-PAGE150-PANEL02 / CH06-F057 — source reference only; no additional assigned figure/table
+[PNContext] Revision 9, given question pie. Construction angles clockwise from the top: China 90°, United Kingdom 40°, Other countries 40°, Australia 40°, Thailand 70°, Malaysia 80°. In the visible question, show a right-angle mark only for China; leave the Other countries angle unlabelled; print the other four angles. Do not give frequencies. Country names must match the numbered, coloured sectors.
+[PNMeta] SOURCE: CH06-F057  Countries of origin of the 180 tourists  |  APPLIES TO: CH06-PAGE150-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+(a) The largest group of tourists in this survey came from China. It has the largest sector. The little square at the centre marks a right angle, or 90°. Malaysia, the next largest, has 80°.
+(b) The full circle of 360° represents 180 tourists. So one tourist is represented by 360° ÷ 180 = 2°. In the waffle diagram, one square represents one tourist. Divide each sector angle by 2° to find how many squares it needs.
+[Calculation] Other countries: 360° − (90° + 80° + 70° + 40° + 40°) = 40°.
+[PNEnd] END PANEL CH06-PAGE150-PANEL02

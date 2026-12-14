@@ -1,0 +1,58 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 043
+[PNRunning] CH06-PAGE043 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T026  Eight students · lunch and walking
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T026: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Brings own lunch | Walks to school
+Row 1 · Abhay | Yes | Yes
+Row 2 · Dhruv | Yes | No
+Row 3 · Jai | No | No
+Row 4 · Harsh | No | Yes
+Row 5 · Anika | Yes | No
+Row 6 · Devi | Yes | No
+Row 7 · Mihir | No | Yes
+Row 8 · Yash | No | No
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T026  Eight students · lunch and walking
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE043-PANEL01
+[PNMeta] SOURCE: Example 3 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE043-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE043-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE043-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T026  Eight students · lunch and walking  |  APPLIES TO: CH06-PAGE043-PANEL01 / CH06-T026 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Brings own lunch | Walks to school
+Row 1 · Abhay | Yes | Yes
+Row 2 · Dhruv | Yes | No
+Row 3 · Jai | No | No
+Row 4 · Harsh | No | Yes
+Row 5 · Anika | Yes | No
+Row 6 · Devi | Yes | No
+Row 7 · Mihir | No | Yes
+Row 8 · Yash | No | No
+[PNMeta] SOURCE: CH06-T026  Eight students · lunch and walking  |  APPLIES TO: CH06-PAGE043-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 3 · Now you try
+[Question] Use the lunch and walking survey to draw a Venn diagram and a Carroll diagram. Then make a two-way frequency table.
+[Visualcaption] Eight students · lunch and walking   CH06-T026
+| Name | Brings own lunch | Walks to school |
+| Abhay | Yes | Yes |
+| Dhruv | Yes | No |
+| Jai | No | No |
+| Harsh | No | Yes |
+| Anika | Yes | No |
+| Devi | Yes | No |
+| Mihir | No | Yes |
+| Yash | No | No |
+[PNEnd] END PANEL CH06-PAGE043-PANEL01

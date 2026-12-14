@@ -1,0 +1,36 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 074
+[PNRunning] CH06-PAGE074 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F031  Worked answer (c) · Enrolment shown in pairs
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F031: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer dual bar chart, five pairs Year 5 through Year 9. Boys then girls: (15,10), (20,2), (5,12), (10,6), (5,5). Scale 0–25, units marked by grid, number every five. Preserve legend and common zero baseline.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F030  Enrolment by year group
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F030: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question compound bar chart. Year 5 through Year 9: boys 15,20,5,10,5 in solid blue; girls 10,2,12,6,5 in hatched green stacked on top. Totals 25,22,17,16,10. Vertical axis Number of foreign students, 0–30, unit grid, labelled every five. Key only; do not write answers on chart.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F031  Worked answer (c) · Enrolment shown in pairs
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE074-PANEL01
+[PNMeta] SOURCE: Worked answer (c) · Enrolment shown in pairs   CH06-F031
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE074-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE074-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE074-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F031  Worked answer (c) · Enrolment shown in pairs  |  APPLIES TO: CH06-PAGE074-PANEL01 / CH06-F031 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer dual bar chart, five pairs Year 5 through Year 9. Boys then girls: (15,10), (20,2), (5,12), (10,6), (5,5). Scale 0–25, units marked by grid, number every five. Preserve legend and common zero baseline.
+[PNMeta] SOURCE: CH06-F030  Enrolment by year group  |  APPLIES TO: CH06-PAGE074-PANEL01 / CH06-F030 — source reference only; no additional assigned figure/table
+[PNContext] Question compound bar chart. Year 5 through Year 9: boys 15,20,5,10,5 in solid blue; girls 10,2,12,6,5 in hatched green stacked on top. Totals 25,22,17,16,10. Vertical axis Number of foreign students, 0–30, unit grid, labelled every five. Key only; do not write answers on chart.
+[PNMeta] SOURCE: CH06-F031  Worked answer (c) · Enrolment shown in pairs  |  APPLIES TO: CH06-PAGE074-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Now draw the dual bar chart.
+[Teachingstep] 1.	Label the horizontal axis “Year group” and the vertical axis “Number of foreign students”.
+[Teachingstep] 2.	Let each small grid square stand for 1 student. Label the scale 0, 5, 10, 15, 20 and 25 at equal distances.
+[Teachingstep] 3.	Draw two equally wide bars for each year group, one for boys and one for girls. Start every bar at zero.
+[Teachingstep] 4.	Leave a gap between year groups and add a key for boys and girls.
+[Visualcaption] Worked answer (c) · Enrolment shown in pairs   CH06-F031
+(d) One possible answer is a school library survey. Suppose each Year 7 class records how many boys and girls visited the library. Paired bars let you compare the two groups in each class straight away. Both lengths start at zero.
+[PNEnd] END PANEL CH06-PAGE074-PANEL01

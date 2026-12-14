@@ -1,0 +1,79 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 069
+[PNRunning] CH06-PAGE069 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F025  Worked answer (a) · Favourite fruit
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F025: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer pie. Five sectors: apple 135°, orange 72°, watermelon 63°, grape 45°, papaya 45°. Keep apple and orange separate shades; show angle labels and a matching fruit key. From noon counterclockwise: apple, papaya, grape, watermelon, orange.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F026  Worked answer (b) · Favourite fruit
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F026: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer grid. Show 10 rows by 12 columns. Fill whole cells in column order from top to bottom: apple 45, orange 24, watermelon 21, grape 15, papaya 15. Give each a separate letter and matched key; the two 15-square areas are equal.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T045  Favourite fruit
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-T045: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. Display all five fruit counts and the total in this order. Keep the table free of angles and solved grid counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Number of students
+Row 1 · Apple | 45
+Row 2 · Orange | 24
+Row 3 · Watermelon | 21
+Row 4 · Grape | 15
+Row 5 · Papaya | 15
+Row 6 · Total | 120
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F024  Measuring the first sector
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F024: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Teaching steps in the worked solution. Both panels show the same circle and upward starting radius. At left centre a semicircular protractor on the circle centre, align its 0° mark with the upward radius; show counterclockwise 0°, 45°, 90°, 135°, 180°. The protractor rim coincides with the paper circle; place the pencil mark against its outer rim at 135°. At right remove the protractor, draw centre to mark and label the 135° apple sector. Keep orientation and mark fixed.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F025  Worked answer (a) · Favourite fruit
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE069-PANEL01
+[PNMeta] SOURCE: Worked answer (a) · Favourite fruit   CH06-F025
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE069-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE069-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE069-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F025  Worked answer (a) · Favourite fruit  |  APPLIES TO: CH06-PAGE069-PANEL01 / CH06-F025 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer pie. Five sectors: apple 135°, orange 72°, watermelon 63°, grape 45°, papaya 45°. Keep apple and orange separate shades; show angle labels and a matching fruit key. From noon counterclockwise: apple, papaya, grape, watermelon, orange.
+[PNMeta] SOURCE: CH06-T045  Favourite fruit  |  APPLIES TO: CH06-PAGE069-PANEL01 / CH06-T045 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Display all five fruit counts and the total in this order. Keep the table free of angles and solved grid counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Number of students
+Row 1 · Apple | 45
+Row 2 · Orange | 24
+Row 3 · Watermelon | 21
+Row 4 · Grape | 15
+Row 5 · Papaya | 15
+Row 6 · Total | 120
+[PNMeta] SOURCE: CH06-F025  Worked answer (a) · Favourite fruit  |  APPLIES TO: CH06-PAGE069-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Visualcaption] Worked answer (a) · Favourite fruit   CH06-F025
+[PNEnd] END PANEL CH06-PAGE069-PANEL01
+[PNRunning] CH06-PAGE069-PANEL02
+[PNMeta] SOURCE: Worked answer (b) · Favourite fruit   CH06-F026
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE069-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE069-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE069-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F026  Worked answer (b) · Favourite fruit  |  APPLIES TO: CH06-PAGE069-PANEL02 / CH06-F026 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer grid. Show 10 rows by 12 columns. Fill whole cells in column order from top to bottom: apple 45, orange 24, watermelon 21, grape 15, papaya 15. Give each a separate letter and matched key; the two 15-square areas are equal.
+[PNMeta] SOURCE: CH06-T045  Favourite fruit  |  APPLIES TO: CH06-PAGE069-PANEL02 / CH06-T045 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Display all five fruit counts and the total in this order. Keep the table free of angles and solved grid counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Number of students
+Row 1 · Apple | 45
+Row 2 · Orange | 24
+Row 3 · Watermelon | 21
+Row 4 · Grape | 15
+Row 5 · Papaya | 15
+Row 6 · Total | 120
+[PNMeta] SOURCE: CH06-F026  Worked answer (b) · Favourite fruit  |  APPLIES TO: CH06-PAGE069-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(b) Here 120 squares stand for 120 students, so one square is one student. Make 10 rows of 12 squares. Mark 45 squares for apple, 24 for orange, 21 for watermelon, 15 for grape and 15 for papaya. Four full columns give you the first 40 apple squares. Five more squares finish its share.
+[Visualcaption] Worked answer (b) · Favourite fruit   CH06-F026
+[PNEnd] END PANEL CH06-PAGE069-PANEL02

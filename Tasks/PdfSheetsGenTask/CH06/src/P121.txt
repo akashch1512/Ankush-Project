@@ -1,0 +1,81 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 121
+[PNRunning] CH06-PAGE121 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T063  Science test scores
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T063: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question table. Pair score with students in this order: 51 → 10, 52 → 4, 53 → 6, 54 → 9, 55 → 10, 56 → 9, 57 → 11, 58 → 9, 59 → 2, 60 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | Students
+Row 1 · 51 | 10
+Row 2 · 52 | 4
+Row 3 · 53 | 6
+Row 4 · 54 | 9
+Row 5 · 55 | 10
+Row 6 · 56 | 9
+Row 7 · 57 | 11
+Row 8 · 58 | 9
+Row 9 · 59 | 2
+Row 10 · 60 | 0
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T063  Science test scores
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE121-PANEL01
+[PNMeta] SOURCE: 2 · Science test
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE121-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE121-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE121-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T063  Science test scores  |  APPLIES TO: CH06-PAGE121-PANEL01 / CH06-T063 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair score with students in this order: 51 → 10, 52 → 4, 53 → 6, 54 → 9, 55 → 10, 56 → 9, 57 → 11, 58 → 9, 59 → 2, 60 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | Students
+Row 1 · 51 | 10
+Row 2 · 52 | 4
+Row 3 · 53 | 6
+Row 4 · 54 | 9
+Row 5 · 55 | 10
+Row 6 · 56 | 9
+Row 7 · 57 | 11
+Row 8 · 58 | 9
+Row 9 · 59 | 2
+Row 10 · 60 | 0
+[PNMeta] SOURCE: CH06-T063  Science test scores  |  APPLIES TO: CH06-PAGE121-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+The highest frequency is 11, for a score of 57 marks. So the mode is 57 marks.
+Count the students with scores from 51 to 54: 10 + 4 + 6 + 9 = 29. The next ten students scored 55, so they fill positions 30 to 39. The 35th and 36th scores are both 55. So the median is 55 marks.
+(b) Look carefully at the 60 row. Its frequency is 0, so the highest score anyone actually got is 59. Range = 59 − 51 = 8 marks.
+[PNEnd] END PANEL CH06-PAGE121-PANEL01
+[PNRunning] CH06-PAGE121-PANEL02
+[PNMeta] SOURCE: 2 · Science test
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE121-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE121-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE121-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T063  Science test scores  |  APPLIES TO: CH06-PAGE121-PANEL02 / CH06-T063 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair score with students in this order: 51 → 10, 52 → 4, 53 → 6, 54 → 9, 55 → 10, 56 → 9, 57 → 11, 58 → 9, 59 → 2, 60 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | Students
+Row 1 · 51 | 10
+Row 2 · 52 | 4
+Row 3 · 53 | 6
+Row 4 · 54 | 9
+Row 5 · 55 | 10
+Row 6 · 56 | 9
+Row 7 · 57 | 11
+Row 8 · 58 | 9
+Row 9 · 59 | 2
+Row 10 · 60 | 0
+[PNMeta] SOURCE: CH06-T063  Science test scores  |  APPLIES TO: CH06-PAGE121-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Calculation] (c) New mean = (3,843 + 60) ÷ 71 = 3,903 ÷ 71 ≈ 55.0 marks (one decimal place). This is higher than 54.9.
+Eleven students still have a score of 57, and only one has 60. So the mode stays at 57 marks.
+There are now 71 students. The middle position is the 36th, which still has a score of 55. So the median stays at 55 marks. The highest score is now 60, so the range increases to 60 − 51 = 9 marks.
+[PNEnd] END PANEL CH06-PAGE121-PANEL02

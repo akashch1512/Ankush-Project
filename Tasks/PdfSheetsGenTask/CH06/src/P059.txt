@@ -1,0 +1,45 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 059
+[PNRunning] CH06-PAGE059 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F014  Votes for six teachers
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F014: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching chart. Six equal-width vertical bars in order: Aditi 100, Pranav 200, Jiya 300, Bhavna 400, Leela 200, Harit 500. Horizontal axis Teacher. Vertical axis Number of votes, starting 0 and ending 600 with 100-vote intervals. Blue bars from zero. Keep labels fully readable; no winner badges or additional data.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F015  Two profit trends
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F015: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching pair. Each horizontal axis is Year and each vertical axis Profit ($). Leave numerical ticks off both. Left line rises overall with two short dips; right line falls overall with one small rise. These qualitative graphs support trends only.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F014  Votes for six teachers
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE059-PANEL01
+[PNMeta] SOURCE: Votes for six teachers   CH06-F014
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE059-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE059-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE059-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F014  Votes for six teachers  |  APPLIES TO: CH06-PAGE059-PANEL01 / CH06-F014 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching chart. Six equal-width vertical bars in order: Aditi 100, Pranav 200, Jiya 300, Bhavna 400, Leela 200, Harit 500. Horizontal axis Teacher. Vertical axis Number of votes, starting 0 and ending 600 with 100-vote intervals. Blue bars from zero. Keep labels fully readable; no winner badges or additional data.
+[PNMeta] SOURCE: CH06-F014  Votes for six teachers  |  APPLIES TO: CH06-PAGE059-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+A simple bar chart is an infographic too. It has one bar for each category. In the next chart, each teacher is a category. The numbered scale uses equal steps of 100 votes, from 0 to 600. Move from the top of a bar across to the scale to read its number of votes.
+[Visualcaption] Votes for six teachers   CH06-F014
+Harit’s bar reaches 500, more votes than any other teacher. Aditi’s reaches 100, the fewest. Pranav and Leela are level at 200. Equal bar heights mean equal numbers of votes.
+[PNEnd] END PANEL CH06-PAGE059-PANEL01
+[PNRunning] CH06-PAGE059-PANEL02
+[PNMeta] SOURCE: Two profit trends   CH06-F015
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE059-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE059-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE059-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F015  Two profit trends  |  APPLIES TO: CH06-PAGE059-PANEL02 / CH06-F015 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching pair. Each horizontal axis is Year and each vertical axis Profit ($). Leave numerical ticks off both. Left line rises overall with two short dips; right line falls overall with one small rise. These qualitative graphs support trends only.
+[PNMeta] SOURCE: CH06-F015  Two profit trends  |  APPLIES TO: CH06-PAGE059-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Visualcaption] Two profit trends   CH06-F015
+Follow each line from left to right. On the left, profit goes up overall, although it falls at some points. On the right, profit goes down overall. This overall direction is called a trend.
+We can see the direction of each line. To find an exact profit in dollars, we would need a value written beside the point or a numbered profit scale we could read it from.
+[PNEnd] END PANEL CH06-PAGE059-PANEL02

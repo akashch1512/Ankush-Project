@@ -1,0 +1,42 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 106
+[PNRunning] CH06-PAGE106 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T051  Siblings of students in one class
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T051: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair number of siblings with students in this order: 0 → 5, 1 → 10, 2 → 7, 3 → 3. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Number of siblings | 0 | 1 | 2 | 3
+Row 1 · Students | 5 | 10 | 7 | 3
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T051  Siblings of students in one class
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE106-PANEL01
+[PNMeta] SOURCE: Example 6 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE106-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE106-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE106-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T051  Siblings of students in one class  |  APPLIES TO: CH06-PAGE106-PANEL01 / CH06-T051 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair number of siblings with students in this order: 0 → 5, 1 → 10, 2 → 7, 3 → 3. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Number of siblings | 0 | 1 | 2 | 3
+Row 1 · Students | 5 | 10 | 7 | 3
+[PNMeta] SOURCE: CH06-T051  Siblings of students in one class  |  APPLIES TO: CH06-PAGE106-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 6 · Now you try
+[Question] The 25 students in a class counted their siblings. A sibling is a brother or sister. What is the mean number of siblings per student?
+[Visualcaption] Siblings of students in one class   CH06-T051
+| Number of siblings | 0 | 1 | 2 | 3 |
+| Students | 5 | 10 | 7 | 3 |
+[Answer] Worked answer
+[Calculation] Total siblings counted = (5 × 0) + (10 × 1) + (7 × 2) + (3 × 3) = 0 + 10 + 14 + 9 = 33.
+[Calculation] Total students = 5 + 10 + 7 + 3 = 25. Mean = 33 ÷ 25 = 1.32 siblings per student.
+A frequency table puts equal values together and shows how often each value occurs. In this chapter, we call this grouped data. When the table lists exact values, use the rule below.
+[Calculation] Mean = sum of all the products (frequency × value) ÷ total frequency.
+[PNEnd] END PANEL CH06-PAGE106-PANEL01

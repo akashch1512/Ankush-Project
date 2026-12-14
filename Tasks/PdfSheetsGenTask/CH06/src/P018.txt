@@ -1,0 +1,58 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 018
+[PNRunning] CH06-PAGE018 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F003  Venn diagram · even numbers
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F003: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution Venn. Label the oval Even number. Inside: 2   4   6   8   10. Below it, inside the outer rectangle: 1   3   5   7   9. Keep every entry clear of its boundary.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T005  Carroll diagram · even numbers
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-T005: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Even number | Not even
+Row 1 · 2 | 1
+Row 2 · 4 | 3
+Row 3 · 6 | 5
+Row 4 · 8 | 7
+Row 5 · 10 | 9
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F003  Venn diagram · even numbers
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE018-PANEL01
+[PNMeta] SOURCE: Example 1 · Sorting integers
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE018-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE018-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE018-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F003  Venn diagram · even numbers  |  APPLIES TO: CH06-PAGE018-PANEL01 / CH06-F003 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution Venn. Label the oval Even number. Inside: 2   4   6   8   10. Below it, inside the outer rectangle: 1   3   5   7   9. Keep every entry clear of its boundary.
+[PNMeta] SOURCE: CH06-T005  Carroll diagram · even numbers  |  APPLIES TO: CH06-PAGE018-PANEL01 / CH06-T005 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Even number | Not even
+Row 1 · 2 | 1
+Row 2 · 4 | 3
+Row 3 · 6 | 5
+Row 4 · 8 | 7
+Row 5 · 10 | 9
+[PNMeta] SOURCE: CH06-F003  Venn diagram · even numbers  |  APPLIES TO: CH06-PAGE018-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 1 · Sorting integers
+[Question] Sort the set of integers {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} using a Venn diagram and a Carroll diagram. Use the category “Even number”. What name can you give the numbers in the other category?
+[Answer] Worked answer
+A set is a collection of items. Here it contains the integers from 1 to 10. Try making pairs. From 6 counters you can make three pairs and have none left. Six is even. Seven leaves one counter without a partner. Seven is odd. Take each integer from 1 to 10 and apply that same test.
+[Visualcaption] Venn diagram · even numbers   CH06-F003
+[Visualcaption] Carroll diagram · even numbers   CH06-T005
+| Even number | Not even |
+| 2 | 1 |
+| 4 | 3 |
+| 6 | 5 |
+| 8 | 7 |
+| 10 | 9 |
+The other category is odd numbers. Both diagrams use each of the ten integers once.
+[PNEnd] END PANEL CH06-PAGE018-PANEL01

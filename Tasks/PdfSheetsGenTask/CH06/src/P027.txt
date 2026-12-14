@@ -1,0 +1,29 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 027
+[PNRunning] CH06-PAGE027 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F008  The mystery circle
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F008: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question Venn. Keep the category unlabelled. Inside, two rows: 1, 2, 3 then 4, 6, 12. Outside are 5, 7, 9 above; 10 left, 8 right, 11 below right. Keep all numbers inside the rectangle.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F008  The mystery circle
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE027-PANEL01
+[PNMeta] SOURCE: 7 · Find the sorting rule
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE027-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE027-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE027-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F008  The mystery circle  |  APPLIES TO: CH06-PAGE027-PANEL01 / CH06-F008 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question Venn. Keep the category unlabelled. Inside, two rows: 1, 2, 3 then 4, 6, 12. Outside are 5, 7, 9 above; 10 left, 8 right, 11 below right. Keep all numbers inside the rectangle.
+[PNMeta] SOURCE: CH06-F008  The mystery circle  |  APPLIES TO: CH06-PAGE027-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 7 · Find the sorting rule
+[Question] The diagram contains all the integers from 1 to 12. What could the label on the circle be?
+[Visualcaption] The mystery circle   CH06-F008
+[Answer] One possible label
+Factors of 12. Try pairing the circled numbers. We get 1 × 12 = 12, 2 × 6 = 12 and 3 × 4 = 12. That accounts for all six circled numbers. None of the six outside divides 12 exactly.
+[PNEnd] END PANEL CH06-PAGE027-PANEL01

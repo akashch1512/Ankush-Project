@@ -1,0 +1,33 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 061
+[PNRunning] CH06-PAGE061 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F018  Birth months split into boys and girls
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F018: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching graphic. January through December, bottom blue boys segments 1,1,2,2,1,2,1,2,6,2,6,1; upper hatched green girls segments 0,1,1,2,1,3,2,0,2,0,1,1. Vertical Number of students from 0 to 9 in ones; horizontal Month. Include both legend entries.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F016  Birth months shown with vertical bars
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F016: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Teaching graphic. January to December in order; heights 1, 2, 3, 4, 2, 5, 3, 2, 8, 2, 7, 2. Horizontal axis Month; vertical Number of students, numbered 0 to 9 in ones.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F017  The same birth months shown with horizontal bars
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F017: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Teaching graphic. Horizontal values 0–9 in ones; December at top and January at bottom. Month totals, January–December: 1, 2, 3, 4, 2, 5, 3, 2, 8, 2, 7, 2. Horizontal axis Number of students, vertical Month.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F018  Birth months split into boys and girls
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE061-PANEL01
+[PNMeta] SOURCE: Birth months split into boys and girls   CH06-F018
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE061-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE061-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE061-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F018  Birth months split into boys and girls  |  APPLIES TO: CH06-PAGE061-PANEL01 / CH06-F018 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching graphic. January through December, bottom blue boys segments 1,1,2,2,1,2,1,2,6,2,6,1; upper hatched green girls segments 0,1,1,2,1,3,2,0,2,0,1,1. Vertical Number of students from 0 to 9 in ones; horizontal Month. Include both legend entries.
+[PNMeta] SOURCE: CH06-F018  Birth months split into boys and girls  |  APPLIES TO: CH06-PAGE061-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Suppose you also want to show how many boys and girls have birthdays in each month. Use one part of the bar for boys and another part for girls. Put one part above the other, and use different colours or patterns to tell them apart. This is a compound bar chart. The top of the whole bar shows the month’s total.
+[Visualcaption] Birth months split into boys and girls   CH06-F018
+Look at June. The blue part reaches 2, so there are 2 boys. The whole bar reaches 5. The striped part stretches from 2 to 5, so it stands for 5 − 2 = 3 girls. Its length is 3 even though its top is at 5.
+[PNEnd] END PANEL CH06-PAGE061-PANEL01

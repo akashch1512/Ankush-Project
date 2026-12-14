@@ -1,0 +1,25 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 111
+[PNRunning] CH06-PAGE111 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE111-PANEL01
+[PNMeta] SOURCE: Can one high score change the picture?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE111-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE111-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE111-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Can one high score change the picture?
+Four students took a class test. Their scores, from lowest to highest, were 52, 53, 55 and 100. Someone sees a mean of 65 and thinks the class has improved. What can we tell from the four scores?
+[Answer] Think it through
+[Calculation] Mean = (52 + 53 + 55 + 100) ÷ 4 = 260 ÷ 4 = 65.
+[Calculation] Median = (53 + 55) ÷ 2 = 54.
+An extreme value is much higher or much lower than most of the other values. Here, the score of 100 raises the mean to 65. Three of the four scores are below 60. So the median of 54 gives a better idea of most students’ scores here. To know whether the class has improved, we would also need its earlier scores.
+Suppose the highest score changed from 100 to 90. The two middle scores would still be 53 and 55. The mean would fall to (52 + 53 + 55 + 90) ÷ 4 = 62.5, but the median would stay at 54.
+Adding another score is different from changing a score already in the list. Adding a score can change which value is in the middle.
+[PNEnd] END PANEL CH06-PAGE111-PANEL01

@@ -1,0 +1,32 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 025
+[PNRunning] CH06-PAGE025 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F006  (a) Venn diagram · divisibility by 3
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F006: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution Venn. Label the oval Divisible by 3. Inside: 3   9   12   15   33   60. Below it, inside the outer rectangle: 1   2   8   10   13   14   32   35. Keep every entry clear of its boundary.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F006  (a) Venn diagram · divisibility by 3
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE025-PANEL01
+[PNMeta] SOURCE: 6 · Divisibility
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE025-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE025-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE025-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F006  (a) Venn diagram · divisibility by 3  |  APPLIES TO: CH06-PAGE025-PANEL01 / CH06-F006 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution Venn. Label the oval Divisible by 3. Inside: 3   9   12   15   33   60. Below it, inside the outer rectangle: 1   2   8   10   13   14   32   35. Keep every entry clear of its boundary.
+[PNMeta] SOURCE: CH06-F006  (a) Venn diagram · divisibility by 3  |  APPLIES TO: CH06-PAGE025-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 6 · Divisibility
+[Question] Use 1, 2, 3, 8, 9, 10, 12, 13, 14, 15, 32, 33, 35, 60.
+(a) Draw a Venn diagram for “Divisible by 3”.
+(b) Use a Carroll diagram for “Divisible by 5”.
+(c) Copy your Venn diagram from (a) and add 145 to it.
+[Answer] Worked answer
+(a) A number is divisible by 3 when dividing it by 3 leaves no remainder. To check, add its digits. If that sum is divisible by 3, the original number is too. For 33, 3 + 3 = 6, so 33 is divisible by 3. For 32, 3 + 2 = 5, so 32 is not.
+[Visualcaption] (a) Venn diagram · divisibility by 3   CH06-F006
+[PNEnd] END PANEL CH06-PAGE025-PANEL01

@@ -1,0 +1,34 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 148
+[PNRunning] CH06-PAGE148 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F055  Latecomers from Monday to Friday
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F055: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 8, given dual bar chart. Boys 30,32,40,28,36 and girls 26,28,10,25,26 Monday to Friday. Each pair begins at zero. Vertical axis 0–45, major ticks 5, minor ticks 1.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F055  Latecomers from Monday to Friday
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE148-PANEL01
+[PNMeta] SOURCE: Question 8  Late arrivals over a week
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE148-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE148-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE148-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F055  Latecomers from Monday to Friday  |  APPLIES TO: CH06-PAGE148-PANEL01 / CH06-F055 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 8, given dual bar chart. Boys 30,32,40,28,36 and girls 26,28,10,25,26 Monday to Friday. Each pair begins at zero. Vertical axis 0–45, major ticks 5, minor ticks 1.
+[PNMeta] SOURCE: CH06-F055  Latecomers from Monday to Friday  |  APPLIES TO: CH06-PAGE148-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 8  Late arrivals over a week
+[Question] The school recorded late arrivals each day. Read the two bars for each day.
+[Visualcaption] Latecomers from Monday to Friday   CH06-F055
+[Question] (a) Which day had the most late boys?
+(b) On which day were the most students late altogether?
+(c) Draw a compound bar chart for the same data.
+(d) Give a real situation where a dual bar chart would be more suitable than a compound bar chart.
+[Answer] Check your method
+(a) Wednesday’s boys’ bar reaches 40, the highest of the five.
+(b) Add the two groups for each day. Monday gives 30 + 26 = 56, Tuesday 32 + 28 = 60, Wednesday 40 + 10 = 50, Thursday 28 + 25 = 53 and Friday 36 + 26 = 62. Friday has the highest total.
+[PNEnd] END PANEL CH06-PAGE148-PANEL01

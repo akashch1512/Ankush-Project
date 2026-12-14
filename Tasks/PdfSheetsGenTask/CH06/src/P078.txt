@@ -1,0 +1,53 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 078
+[PNRunning] CH06-PAGE078 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F035  Worked answer (b) · Hobbies
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F035: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer waffle. 10 rows by 12 columns: jogging 36, swimming 27, cycling 24, singing 15 and reading 18. All cells equal; letter and colour key must distinguish swimming from singing.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T047  Favourite hobbies
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-T047: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question table. Keep the five source frequencies and total. Leave out worked angles and square counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Hobby | Number of students
+Row 1 · Jogging | 12
+Row 2 · Swimming | 9
+Row 3 · Cycling | 8
+Row 4 · Singing | 5
+Row 5 · Reading | 6
+Row 6 · Total | 40
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F035  Worked answer (b) · Hobbies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE078-PANEL01
+[PNMeta] SOURCE: Worked answer (b) · Hobbies   CH06-F035
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE078-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE078-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE078-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F035  Worked answer (b) · Hobbies  |  APPLIES TO: CH06-PAGE078-PANEL01 / CH06-F035 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer waffle. 10 rows by 12 columns: jogging 36, swimming 27, cycling 24, singing 15 and reading 18. All cells equal; letter and colour key must distinguish swimming from singing.
+[PNMeta] SOURCE: CH06-T047  Favourite hobbies  |  APPLIES TO: CH06-PAGE078-PANEL01 / CH06-T047 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Keep the five source frequencies and total. Leave out worked angles and square counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Hobby | Number of students
+Row 1 · Jogging | 12
+Row 2 · Swimming | 9
+Row 3 · Cycling | 8
+Row 4 · Singing | 5
+Row 5 · Reading | 6
+Row 6 · Total | 40
+[PNMeta] SOURCE: CH06-F035  Worked answer (b) · Hobbies  |  APPLIES TO: CH06-PAGE078-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(b) Each student gets 120 ÷ 40 = 3 squares.
+[Calculation] Jogging: 12 × 3 = 36 squares.   Swimming: 9 × 3 = 27.
+Cycling: 8 × 3 = 24.   Singing: 5 × 3 = 15.   Reading: 6 × 3 = 18.
+[Visualcaption] Worked answer (b) · Hobbies   CH06-F035
+Here is one way to compare the diagrams. In the pie chart, you can quickly see that jogging has the biggest share. That is an advantage. But sectors that are nearly the same size can be hard to compare, especially when there are many.
+In the waffle diagram, you can count squares to compare swimming’s 27 with cycling’s 24. That is an advantage. But counting takes time when there are many squares or when squares from the same group are far apart.
+[PNEnd] END PANEL CH06-PAGE078-PANEL01

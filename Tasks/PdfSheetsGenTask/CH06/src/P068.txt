@@ -1,0 +1,55 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 068
+[PNRunning] CH06-PAGE068 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F024  Measuring the first sector
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F024: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching steps in the worked solution. Both panels show the same circle and upward starting radius. At left centre a semicircular protractor on the circle centre, align its 0° mark with the upward radius; show counterclockwise 0°, 45°, 90°, 135°, 180°. The protractor rim coincides with the paper circle; place the pencil mark against its outer rim at 135°. At right remove the protractor, draw centre to mark and label the 135° apple sector. Keep orientation and mark fixed.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T045  Favourite fruit
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-T045: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. Display all five fruit counts and the total in this order. Keep the table free of angles and solved grid counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Number of students
+Row 1 · Apple | 45
+Row 2 · Orange | 24
+Row 3 · Watermelon | 21
+Row 4 · Grape | 15
+Row 5 · Papaya | 15
+Row 6 · Total | 120
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F024  Measuring the first sector
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE068-PANEL01
+[PNMeta] SOURCE: Measuring the first sector   CH06-F024
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE068-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE068-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE068-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F024  Measuring the first sector  |  APPLIES TO: CH06-PAGE068-PANEL01 / CH06-F024 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching steps in the worked solution. Both panels show the same circle and upward starting radius. At left centre a semicircular protractor on the circle centre, align its 0° mark with the upward radius; show counterclockwise 0°, 45°, 90°, 135°, 180°. The protractor rim coincides with the paper circle; place the pencil mark against its outer rim at 135°. At right remove the protractor, draw centre to mark and label the 135° apple sector. Keep orientation and mark fixed.
+[PNMeta] SOURCE: CH06-T045  Favourite fruit  |  APPLIES TO: CH06-PAGE068-PANEL01 / CH06-T045 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Display all five fruit counts and the total in this order. Keep the table free of angles and solved grid counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Number of students
+Row 1 · Apple | 45
+Row 2 · Orange | 24
+Row 3 · Watermelon | 21
+Row 4 · Grape | 15
+Row 5 · Papaya | 15
+Row 6 · Total | 120
+[PNMeta] SOURCE: CH06-F024  Measuring the first sector  |  APPLIES TO: CH06-PAGE068-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Draw the pie chart in this order.
+[Teachingstep] 1.	Draw a circle and mark its centre. Draw a straight line from the centre to the edge. That line is called a radius.
+[Teachingstep] 2.	Put the centre mark of your protractor on the circle’s centre. Line up its 0° line with the radius.
+[Teachingstep] 3.	Find the angle you need, starting from 0°. Make a pencil mark at that angle, beside the protractor’s outer edge. Lift the protractor. Use a ruler to draw from the circle’s centre towards your mark, stopping at the circle’s edge. This is the new radius.
+[Teachingstep] 4.	Start the next angle from the new radius. Keep going round in the same direction until every sector is drawn.
+[Teachingstep] 5.	Add the fruit labels or a key. Check that the angles add up to 360°.
+[Visualcaption] Measuring the first sector   CH06-F024
+In the protractor drawing, apple starts at the top. Use the scale that begins at 0° there and measure 135° round to the left. Then add papaya at 45°, grape at 45°, watermelon at 63° and orange at 72°, continuing in the same direction.
+[PNEnd] END PANEL CH06-PAGE068-PANEL01

@@ -1,0 +1,52 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 050
+[PNRunning] CH06-PAGE050 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T038  Shoe survey · read each size and group together
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T038: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Thirty size/group pairs in five rows of six. B and G identify the group. Keep each pair intact.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5 | 6
+Row 1 · 1 | (35, G) | (34, G) | (36, G) | (38, B) | (39, B) | (34, G)
+Row 2 · 2 | (36, B) | (37, B) | (37, B) | (41, B) | (40, G) | (36, G)
+Row 3 · 3 | (38, B) | (41, B) | (37, G) | (35, G) | (36, B) | (40, B)
+Row 4 · 4 | (40, B) | (35, G) | (37, B) | (37, B) | (40, B) | (41, B)
+Row 5 · 5 | (36, B) | (37, G) | (35, G) | (37, G) | (39, G) | (34, G)
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T038  Shoe survey · read each size and group together
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE050-PANEL01
+[PNMeta] SOURCE: 5 · Shoe sizes
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE050-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE050-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE050-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T038  Shoe survey · read each size and group together  |  APPLIES TO: CH06-PAGE050-PANEL01 / CH06-T038 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Thirty size/group pairs in five rows of six. B and G identify the group. Keep each pair intact.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5 | 6
+Row 1 · 1 | (35, G) | (34, G) | (36, G) | (38, B) | (39, B) | (34, G)
+Row 2 · 2 | (36, B) | (37, B) | (37, B) | (41, B) | (40, G) | (36, G)
+Row 3 · 3 | (38, B) | (41, B) | (37, G) | (35, G) | (36, B) | (40, B)
+Row 4 · 4 | (40, B) | (35, G) | (37, B) | (37, B) | (40, B) | (41, B)
+Row 5 · 5 | (36, B) | (37, G) | (35, G) | (37, G) | (39, G) | (34, G)
+[PNMeta] SOURCE: CH06-T038  Shoe survey · read each size and group together  |  APPLIES TO: CH06-PAGE050-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 5 · Shoe sizes
+[Question] The pairs record shoe size and group, B for boy and G for girl.
+(a) Sort the pairs in a two-way table.
+(b) Which shoe size occurs most often among the boys?
+(c) What can you say about the shoe sizes in the two groups? Use your table to explain.
+[Visualcaption] Shoe survey · read each size and group together   CH06-T038
+| Row | 1 | 2 | 3 | 4 | 5 | 6 |
+| 1 | (35, G) | (34, G) | (36, G) | (38, B) | (39, B) | (34, G) |
+| 2 | (36, B) | (37, B) | (37, B) | (41, B) | (40, G) | (36, G) |
+| 3 | (38, B) | (41, B) | (37, G) | (35, G) | (36, B) | (40, B) |
+| 4 | (40, B) | (35, G) | (37, B) | (37, B) | (40, B) | (41, B) |
+| 5 | (36, B) | (37, G) | (35, G) | (37, G) | (39, G) | (34, G) |
+[PNEnd] END PANEL CH06-PAGE050-PANEL01

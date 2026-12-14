@@ -1,0 +1,35 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 123
+[PNRunning] CH06-PAGE123 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F041  Points awarded in the competition
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-F041: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question chart. Left to right, label 1–5 points; corresponding bars green, blue, orange, turquoise and purple, with heights 12, 15, 9, 9, 15. Vertical axis number of participants (frequency), major labels 0, 3, 6, 9, 12, 15. Keep tied bars exactly level.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F041  Points awarded in the competition
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE123-PANEL01
+[PNMeta] SOURCE: 4 · Competition points
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE123-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE123-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE123-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F041  Points awarded in the competition  |  APPLIES TO: CH06-PAGE123-PANEL01 / CH06-F041 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question chart. Left to right, label 1–5 points; corresponding bars green, blue, orange, turquoise and purple, with heights 12, 15, 9, 9, 15. Vertical axis number of participants (frequency), major labels 0, 3, 6, 9, 12, 15. Keep tied bars exactly level.
+[PNMeta] SOURCE: CH06-F041  Points awarded in the competition  |  APPLIES TO: CH06-PAGE123-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 4 · Competition points
+[Question] The chart shows the points awarded in a competition. Find:
+(a) the mode or modes;
+(b) the mean;
+(c) the range.
+[Visualcaption] Points awarded in the competition   CH06-F041
+[Answer] Worked answer
+(a) Two bars reach the highest frequency of 15. They belong to 2 points and 5 points. Both are modes.
+[Calculation] (b) Participants = 12 + 15 + 9 + 9 + 15 = 60. Total points = (12 × 1) + (15 × 2) + (9 × 3) + (9 × 4) + (15 × 5) = 180.
+[Calculation] Mean = 180 ÷ 60 = 3 points.
+[Calculation] (c) Range = 5 − 1 = 4 points.
+[PNEnd] END PANEL CH06-PAGE123-PANEL01

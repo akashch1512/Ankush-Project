@@ -1,0 +1,75 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 048
+[PNRunning] CH06-PAGE048 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T035  Completed daily TV time table
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T035: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. School groups as rows; 1, 2 and 3 hours as columns; total numbers of students by time 5, 3, 7, and 15 overall.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | 1 hour | 2 hours | 3 hours | Total
+Row 1 · Primary (P) | 3 | 1 | 1 | 5
+Row 2 · Lower secondary (L) | 1 | 0 | 2 | 3
+Row 3 · Upper secondary (U) | 1 | 2 | 4 | 7
+Row 4 · Total | 5 | 3 | 7 | 15
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T033  Daily TV time · 15 replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T033: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question records. Three rows of five pairs. Keep the hours first and the school group second.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (1, P) | (3, L) | (3, L) | (3, U) | (2, U)
+Row 2 · 2 | (3, P) | (3, U) | (3, U) | (1, L) | (1, P)
+Row 3 · 3 | (1, P) | (2, P) | (3, U) | (2, U) | (1, U)
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T034  Your two-way table · hours of TV
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T034: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question template. Keep all 16 numerical cells empty, including totals.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | 1 hour | 2 hours | 3 hours | Total
+Row 1 · Primary (P) | [blank] | [blank] | [blank] | [blank]
+Row 2 · Lower secondary (L) | [blank] | [blank] | [blank] | [blank]
+Row 3 · Upper secondary (U) | [blank] | [blank] | [blank] | [blank]
+Row 4 · Total | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T035  Completed daily TV time table
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE048-PANEL01
+[PNMeta] SOURCE: Completed daily TV time table   CH06-T035
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE048-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE048-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE048-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T035  Completed daily TV time table  |  APPLIES TO: CH06-PAGE048-PANEL01 / CH06-T035 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. School groups as rows; 1, 2 and 3 hours as columns; total numbers of students by time 5, 3, 7, and 15 overall.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | 1 hour | 2 hours | 3 hours | Total
+Row 1 · Primary (P) | 3 | 1 | 1 | 5
+Row 2 · Lower secondary (L) | 1 | 0 | 2 | 3
+Row 3 · Upper secondary (U) | 1 | 2 | 4 | 7
+Row 4 · Total | 5 | 3 | 7 | 15
+[PNMeta] SOURCE: CH06-T033  Daily TV time · 15 replies  |  APPLIES TO: CH06-PAGE048-PANEL01 / CH06-T033 — source reference only; no additional assigned figure/table
+[PNContext] Question records. Three rows of five pairs. Keep the hours first and the school group second.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (1, P) | (3, L) | (3, L) | (3, U) | (2, U)
+Row 2 · 2 | (3, P) | (3, U) | (3, U) | (1, L) | (1, P)
+Row 3 · 3 | (1, P) | (2, P) | (3, U) | (2, U) | (1, U)
+[PNMeta] SOURCE: CH06-T035  Completed daily TV time table  |  APPLIES TO: CH06-PAGE048-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) Every (1, P) adds one to the primary row in the 1-hour column. There are three such pairs. Keep the same row-and-column rule for the other 12 replies.
+[Visualcaption] Completed daily TV time table   CH06-T035
+| Group | 1 hour | 2 hours | 3 hours | Total |
+| Primary (P) | 3 | 1 | 1 | 5 |
+| Lower secondary (L) | 1 | 0 | 2 | 3 |
+| Upper secondary (U) | 1 | 2 | 4 | 7 |
+| Total | 5 | 3 | 7 | 15 |
+(b) More than one hour includes the 2-hour and 3-hour columns. That gives 3 + 7 = 10 students.
+(c) In the 3-hour column, the group counts are 1, 2 and 4. Upper secondary has the most, with 4.
+[PNEnd] END PANEL CH06-PAGE048-PANEL01

@@ -1,0 +1,58 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 136
+[PNRunning] CH06-PAGE136 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-08   Time to leave / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned story material; only the quoted continuing elements, with current changes and reveal timing preserved.
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Visible Tez and Tara in assigned story or companion material; current staff action governs.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned story material; only the quoted continuing elements, with current changes and reveal timing preserved.
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Any assigned Pip delivery; one message per trip.
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE136-PANEL01
+[PNMeta] SOURCE: Data Analysis
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE136-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE136-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE136-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Data Analysis
+### Averages of data
+[Teachingbullet] •	Mean: an equal share of the total. Add all the values and divide by the number of values.
+[Calculation] Mean = sum of all the values ÷ number of values
+[Teachingbullet] •	Mode: the value that appears most often. It has the highest frequency.
+[Teachingbullet] •	Median: put the values in order, from smallest to largest (ascending) or largest to smallest (descending). The median is the middle value. If there are two middle values, find their mean.
+[PNEnd] END PANEL CH06-PAGE136-PANEL01
+[PNRunning] CH06-PAGE136-PANEL02
+[PNMeta] SOURCE: Spread of data
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE136-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE136-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE136-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Spread of data
+The range is the gap between the smallest value (the minimum) and the largest value (the maximum).
+[Calculation] Range = maximum value − minimum value
+For 2, 2, 3, 9, the mode is 2, the median is (2 + 3) ÷ 2 = 2.5, the mean is 16 ÷ 4 = 4 and the range is 9 − 2 = 7. The large value, 9, makes the mean higher than the median.
+[PNEnd] END PANEL CH06-PAGE136-PANEL02
+[PNRunning] CH06-PAGE136-PANEL03
+[PNMeta] SOURCE: COMPANION INSET   /   R06   /   non-printing direction
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE136-PANEL03 / Reading and production
+[PNMeta] SOURCE: CH06-08   Time to leave / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE136-PANEL03 / CH06-08   Time to leave / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE136-PANEL03 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] COMPANION INSET   /   R06   /   non-printing direction
+[Illustrationdirection] Navya’s pencil pauses over her own practice page. She slides one finger back to the first line and smiles at the reader. Use the safe inner shelf and a sliver of the open Gate at the margin. Tail to Navya.
+[Productioncue] PRINT COMPANION SPEECH   /   Navya
+[Readertext] The numbers add up. Good. Now, what did they actually ask me?
+[PNEnd] END PANEL CH06-PAGE136-PANEL03

@@ -1,0 +1,63 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 147
+[PNRunning] CH06-PAGE147 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T077  Leaf frequencies
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T077: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 7(a) worked answer. Lengths 8–14 cm with frequencies 4,7,8,11,8,1,1, summing to 40.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Length (cm) | 8 | 9 | 10 | 11 | 12 | 13 | 14
+Row 1 · Number of leaves | 4 | 7 | 8 | 11 | 8 | 1 | 1
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T075  Measured lengths in cm
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T075: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 7, unsorted question data. Four rows of ten readings, read left to right. Each cell represents one different leaf. Preserve the array order, without frequencies.
+
+Exact raw array. Four rows of ten readings, with no column headings. Read across each row.
+Row 1 · 8 | 10 | 12 | 14 | 9 | 11 | 11 | 12 | 10 | 9
+Row 2 · 11 | 12 | 12 | 11 | 10 | 8 | 9 | 10 | 11 | 11
+Row 3 · 12 | 10 | 9 | 9 | 8 | 11 | 12 | 11 | 10 | 8
+Row 4 · 11 | 12 | 10 | 13 | 10 | 11 | 11 | 9 | 9 | 12
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T076  Record your counts
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T076: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 7(a), question table. One blank frequency below each length 8–14. Keep the cells empty for the learner.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Length (cm) | 8 | 9 | 10 | 11 | 12 | 13 | 14
+Row 1 · Number of leaves | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T077  Leaf frequencies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE147-PANEL01
+[PNMeta] SOURCE: Leaf frequencies   CH06-T077
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE147-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE147-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE147-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T077  Leaf frequencies  |  APPLIES TO: CH06-PAGE147-PANEL01 / CH06-T077 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 7(a) worked answer. Lengths 8–14 cm with frequencies 4,7,8,11,8,1,1, summing to 40.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Length (cm) | 8 | 9 | 10 | 11 | 12 | 13 | 14
+Row 1 · Number of leaves | 4 | 7 | 8 | 11 | 8 | 1 | 1
+[PNMeta] SOURCE: CH06-T075  Measured lengths in cm  |  APPLIES TO: CH06-PAGE147-PANEL01 / CH06-T075 — source reference only; no additional assigned figure/table
+[PNContext] Revision 7, unsorted question data. Four rows of ten readings, read left to right. Each cell represents one different leaf. Preserve the array order, without frequencies.
+
+Exact raw array. Four rows of ten readings, with no column headings. Read across each row.
+Row 1 · 8 | 10 | 12 | 14 | 9 | 11 | 11 | 12 | 10 | 9
+Row 2 · 11 | 12 | 12 | 11 | 10 | 8 | 9 | 10 | 11 | 11
+Row 3 · 12 | 10 | 9 | 9 | 8 | 11 | 12 | 11 | 10 | 8
+Row 4 · 11 | 12 | 10 | 13 | 10 | 11 | 11 | 9 | 9 | 12
+[PNMeta] SOURCE: CH06-T077  Leaf frequencies  |  APPLIES TO: CH06-PAGE147-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+(a) Tick off each reading as you count it. The first 8 appears in row 1, and three more appear later. Count the other lengths in the same way, then add the frequencies to check that you counted all 40.
+[Visualcaption] Leaf frequencies   CH06-T077
+| Length (cm) | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| Number of leaves | 4 | 7 | 8 | 11 | 8 | 1 | 1 |
+(b) The 4 leaves of 8 cm and the 7 leaves of 9 cm are too short. That leaves 40 − (4 + 7) = 29 leaves that can be used. A leaf that is exactly 10 cm long can be used too.
+(c) We can use 29 out of the 40 leaves. To write this as a percentage, calculate 29 ÷ 40 × 100% = 72.5%.
+[PNEnd] END PANEL CH06-PAGE147-PANEL01

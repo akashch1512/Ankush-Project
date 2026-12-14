@@ -1,0 +1,59 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 140
+[PNRunning] CH06-PAGE140 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F050  Even numbers from 2 to 20 sorted by divisibility by 4
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F050: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 4(a) worked answer. Label the oval Divisible by 4; show 4,8,12,16,20 inside and 2,6,10,14,18 outside. All ten must fit in the enclosing rectangle.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T070  Carroll diagram for part (a)
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T070: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 4(a) worked answer. Preserve five entries in each column. The universe contains even integers from 2 through 20.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Divisible by 4 | Not divisible by 4
+Row 1 · 4 | 2
+Row 2 · 8 | 6
+Row 3 · 12 | 10
+Row 4 · 16 | 14
+Row 5 · 20 | 18
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F050  Even numbers from 2 to 20 sorted by divisibility by 4
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE140-PANEL01
+[PNMeta] SOURCE: Question 4  Classify the even numbers
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE140-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE140-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE140-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F050  Even numbers from 2 to 20 sorted by divisibility by 4  |  APPLIES TO: CH06-PAGE140-PANEL01 / CH06-F050 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 4(a) worked answer. Label the oval Divisible by 4; show 4,8,12,16,20 inside and 2,6,10,14,18 outside. All ten must fit in the enclosing rectangle.
+[PNMeta] SOURCE: CH06-T070  Carroll diagram for part (a)  |  APPLIES TO: CH06-PAGE140-PANEL01 / CH06-T070 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 4(a) worked answer. Preserve five entries in each column. The universe contains even integers from 2 through 20.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Divisible by 4 | Not divisible by 4
+Row 1 · 4 | 2
+Row 2 · 8 | 6
+Row 3 · 12 | 10
+Row 4 · 16 | 14
+Row 5 · 20 | 18
+[PNMeta] SOURCE: CH06-F050  Even numbers from 2 to 20 sorted by divisibility by 4  |  APPLIES TO: CH06-PAGE140-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 4  Classify the even numbers
+[Question] Use all the even numbers from 2 to 20, including both ends. For each rule, make a Venn diagram and a Carroll diagram.
+(a) Divisible by 4.
+(b) Divisible by 8.
+[Answer] Check your method
+(a) Count in fours from 4 up to 20. Those five numbers go inside the circle. The other five even numbers stay inside the rectangle but outside the circle. In the Carroll diagram, the same two groups get a column each.
+[Visualcaption] Even numbers from 2 to 20 sorted by divisibility by 4   CH06-F050
+[Visualcaption] Carroll diagram for part (a)   CH06-T070
+| Divisible by 4 | Not divisible by 4 |
+| 4 | 2 |
+| 8 | 6 |
+| 12 | 10 |
+| 16 | 14 |
+| 20 | 18 |
+[PNEnd] END PANEL CH06-PAGE140-PANEL01

@@ -1,0 +1,650 @@
+[Eyebrow] CHAPTER 06   /   VERSION 03
+[Title] Location image register
+[Intro] The Clown Who Did Not Bow
+[Brief] Plan for 28 new files   2 manual scenic masters, 1 manual spatial map and 25 automated backgrounds. This assumes the three missing earlier views need creating and the four adaptations and one crop succeed.
+### How the 42 sublocation IDs are used
+| Assignment | IDs | Count |
+| New backgrounds | S04–S08, S11, S24–S31, S33–S39, S42. S11 and S39 are shared surfaces. | 22 |
+| Check earlier artwork | S01, S03, S09. Budget for all three until matching art is confirmed. | 3 |
+| Reuse/adapt first | S02, S10, S21, S32. Create only when the parent view cannot carry the required framing or detail. | 4 |
+| Crop first | S23. Test the M02 latch at final panel size. | 1 |
+| Reuse existing artwork | S22. Load the approved walkway. | 1 |
+| Panel props and reframing | S12–S20 use S11. S40–S41 use S39. | 11 |
+[Info] The 22 definite automated backgrounds and three manual files give a minimum of 25. All eight fallbacks together would bring the maximum to 33. A shared warning-card face is a page prop. Count only separately generated backgrounds. Reuse, crops and page lettering are handled at assembly.
+### Master locations and production order
+| Area | Production assignment |
+| Report Court | Reuse the arcade, pale message table, roof speaker, chest and travelling handcart. |
+| Moon Square | Reuse the established square. Use the completed Chapter 04 seating and clear visitor route for the Chapter 06 crowd. |
+| Covered Return Walk | Reuse the roofed passage. The outward and returning cameras face opposite ends of the same walkway. |
+| Old Blue Gate exterior | Reuse the Chapter 01 street face and its wider waiting-lane view for the escape and reopening. |
+| MAP01 · Gate and approaches | Draw manually first. Set the public and equipment thresholds, cart, shelf, swing clearance and routes in plan. |
+| M01 · Old Blue Gate interior | Create manually from the map and earlier Gate and cart artwork. Approve the shelf, supported guide, leaf and both cart positions. |
+| M02 · Equipment passage | Create manually after M01. Establish the timber passage and the fittings on the inner face of the separate equipment exit. |
+[Info] Approve MAP01, then M01 and M02. Follow the checked detail references in the production order on page 3.
+[Eyebrow] REFERENCE FILES
+# Existing artwork
+[Intro] Use these four masters for the setting. Each manuscript panel supplies the current action and equipment state.
+|  | Report court arcade.png Use the pale table, overhead speaker, Tower stair behind-left, equipment doorway behind-right and chest at the Tower end. The cart is at table-right. Match the approved travelling handcart: two large wheels, two small castors, two decks, and the same handle and brake. |
+|  | Moon Square’s raised bench and screen.webp Use the screen, architecture, scale and bench construction. Original thirty plus two rows of six (3 + 3) and two rows of ten (3 + 3 + 4). All benches are lowered and the guides remain installed. Use the cleared route from Chapter 04. |
+|  | Moonlit Covered Walkway to Entry Court(3).png Facing Entry Court, the continuous boundary wall runs on the right. The open fair-facing colonnade runs on the left beneath the same timber roof. |
+|  | Old blue gate, frontal night view.png Outside at night, the inset public door, damaged-leaf pier, separate equipment exit and planter are to the viewer’s left. The bench is on the right. |
+### Travelling handcart and stationary tool cart
+[Info] Use the continuous brass handle with its blue wrapped grip above the large spoked wheels. The brake sits beside one large wheel. Two small castors support the opposite end. The one spare travels on the upper deck. Leave the lower deck empty. The separate low tool cart stays by the Gate shelf and receives the wedge, then the bent bracket.
+### Supporting view and maps
+[Compact] CH01_M02_D01_Old_Blue_Gate_Exterior_Waiting_Lane_Mumbai_waiting_lane_wide.png   Wider street staging and room for the waiting groups.
+[Compact] CH01-SPATIAL-AUTHORITY-MAP-FINAL.png   Gate arrival, street furniture and the Entry Court boundary.
+[Compact] CH04_MAP01_Spatial_Authority_Map_V02.png   Square, seating, outer walking lane and Return Walk junction.
+[Compact] CH05_MAP01_Spatial_Map_Extension_V03.png   Report Court, cart bay and the Chapter 05 handoff.
+### Earlier artwork to check
+[Info] Only the briefs for CH05_S08_Report_Court_warning_card_spread.png and CH04_S15_Return_Walk_junction.png were verified. Check the Chapter 05 closing wide for S01, the warning-card spread for S03 and the Chapter 04 junction for S09. Create each missing or unsuitable view. Subtract one job for each approved reuse. Add an S23 insert only if the M02 crop fails at final panel size.
+### Appearance shared by every scenic image
+[Info] Paint a 4:3 landscape in the established semi-realistic, dimensional graphic-novel style. Use blue timber, aged brass, pale stone and amber lamps against cool indigo night. Place the exact entry title in a slim ivory band above the scene. Reserve the margins for the specified callouts.
+[Info] Match the approved palette, dimensional painterly treatment and lighting. Do not increase saturation, orange glow or bloom. Preserve depth, material texture and readable contact shadows.
+[Eyebrow] AUTOMATED PRODUCTION   /   DEPENDENCIES
+# Instructions for batch image production
+[Brief] Attach the approved masters, spatial map and each required detail. Check scale, orientation, proportions, contact points and clearance before starting a dependent view. Use the approved design with the current panel’s state. When reusing artwork, record the actual file or checked composite under the assigned ID. Later jobs must load that approved source.
+| Approve first | Then use it for |
+| MAP01 → M01 → M02 | Set all swings, stops, routes and the stone edge on MAP01. Check M01 against both exterior views, then approve M02 from inside the timber passage. |
+| Court and junction | Check S01, S03 and S09 against finished earlier art. Use the approved Court doorway for S02. Use the checked S01 composition for S10. Retain the selected source under its lookup ID. |
+| S06 → S07 | Use S06 for the connection, cable and socket in S07. Attach S07 in S10 if the disconnected speaker is visible. |
+| S04 → S21 | Keep cart geometry and turning space. Change the brake, lamp and card positions for departure. |
+| S29 → S30, S34–S36 | Check the guide, seat, bolt positions and support contact. Use S29 in all four views. For S36, also check S35 and carry its installed replacement and seated bolts forward. |
+| S31 → S32 | Attach S31 and the approved glove sheet. Keep the checked S32 composite under its ID so later views can use the same contact, even when no new background was required. |
+| S32 → later handle views | Attach S32 in S33–S36 and S38. From PAGE088-PANEL02 onward attach it wherever the handle appears, including any sightline through the open Gate. Keep the cuff caught at the same bend. |
+| S38 → S39 | Use S38 for the secured-open Gate and M01 for the shelf construction. Reuse the approved S39 surface for S40 and S41. |
+| S11 → S12–S20 | Use the shared Court tabletop. Add each countable arrangement or piece of writing only for its assigned panel. |
+### Checked prop references
+[Info] Glove   Use Open-cuff tan costume glove detail.png from CHANDRUSH CHARACTERS.zip. The centre detail on Veer’s approved disguise sheet fixes the tan colour, texture, scale and stitched open cuff.
+[Info] Warning card   Before the first readable view, approve one face named CH06_Warning_Card_Face. Preserve any approved print flaw and line breaks. If these are new, start line two with SEND. Tilt the first R in ROOF and put a small black dot beside its foot. Reuse the face on every copy in S03, S15, S16 and all other readable warnings.
+[File] PAVILION ROOF FALLING. SEND THE SPARE BRACKET.
+### Assemble the current panel
+[Info] Use Camera for framing. Copy the applicable Page application and exact manuscript panel instruction into the panel prompt. The current panel takes precedence over a reusable reference’s baseline state. Keep scenic plates free of characters and animals. Add figures, movable props, exact lettering and diagrams to their proper physical surfaces during page assembly. Remove production labels from published panels.
+[Info] If an input is missing, name the file, hold that view and continue ready jobs. Use the listed fallback when earlier artwork cannot supply a view. After a correction, recheck every dependent image.
+[Eyebrow] MANUAL PRODUCTION   /   MAP01
+# Spatial map
+## MAP01   Old Blue Gate and its approaches
+[File] Output   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Required references   CH01-SPATIAL-AUTHORITY-MAP-FINAL.png   •   CH04_MAP01_Spatial_Authority_Map_V02.png   •   CH05_MAP01_Spatial_Map_Extension_V03.png   •   Report court arcade.png   •   Moonlit Covered Walkway to Entry Court(3).png   •   Old blue gate, frontal night view.png   •   CH01_M02_D01_Old_Blue_Gate_Exterior_Waiting_Lane_Mumbai_waiting_lane_wide.png
+[Info] Panel use   Approve both plans before M01 and M02. Keep the resulting hinge sides, swept areas, stops and working positions in every Gate view.
+[Brief] Camera   Make a 4:3 plan with two linked views and a scale break along Return Walk. From Moon Square, the Report Court table sits under the Tower arcade, public stair behind-left and Report Court equipment doorway behind-right. Join Return Walk to open paving beside the arcade and the outer lane. Heading to Entry Court, the colonnade is on the left and the boundary wall on the right.
+[Brief] Plan   Enlarge the Gate. Looking out from Entry Court, the damaged right leaf contains the inset public door. The guide is at its foot beside the pale pier. The timber passage leads to the separate equipment exit farther right, beyond that pier. Place an opposing street camera. From the street the damaged leaf, separate equipment exit and planter are on the left. The bench is on the right.
+[Brief] Callouts and staging   Use “inset public door” and “separate equipment exit”. Label the distant arcade opening “Report Court equipment doorway”. Distinguish swing arcs, camera arrows and the two walking routes. Trace the escape as far as the first lane corner.
+### Gate plan and clearance checks
+| Mark on the plan | Fixed relationship to show before master approval |
+| Main leaves | Keep the outer-jamb hinges. Draw two separate quarter-circle sweeps out towards the street, one from each pier. Show each leaf caught at 90° beside its own jamb. Keep the centre open and preserve the planter, bench and clear waiting space outside both arcs. |
+| Separate equipment exit | Place its hinge on the jamb nearest the public Gate, street-right or passage-left. Its latch is opposite. Swing it out onto its own street apron, clear of the planter, public leaves and escape line. Mark the clear outside pull-back position. |
+| STONE EDGE | Lead to the exposed court-side corner of the damaged leaf’s pale pier. Veer pulls the loose crescent from the upper deck towards this corner. Preserve room for the Carrying Helper to catch the part before impact. |
+| Braked handcart | Park on the court side of the pier with small castors towards the work area. Large wheels and push handle face the passage. Trace a continuous bypass behind the handle into the timber passage. Keep the guide accessible. |
+| Shelf and low cart | Place the pale writing shelf and stationary tool cart outside all arcs, the public exit lane and the bypass. Keep Ira’s gap sightline, Navya’s lighting position and Ahana’s view of the passage mouth clear. |
+| Routes | Show the visitor path from the outer lane past Report Court into the Walk. At the Gate distinguish public egress between secured leaves from the route around the handcart, through the timber passage and out to the street corner. |
+[Info] The exterior references show the doors closed. Use these swing directions and secured positions as the Chapter 06 staging plan. Check the hinge hardware and clearances against the approved architecture before signing off MAP01. Carry the approved plan into every later angle.
+[Eyebrow] MANUAL PRODUCTION   /   M01–M02
+# Gate interior masters
+## M01   Old Blue Gate · inner shelf and door guide
+[File] Output   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png
+[Compact] Required references   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Old blue gate, frontal night view.png   •   CH01_M02_D01_Old_Blue_Gate_Exterior_Waiting_Lane_Mumbai_waiting_lane_wide.png   •   Report court arcade.png
+[Info] Panel use   PAGE084-PANEL01. Crop the listing leaf for PAGE083-PANEL02 while the cart approaches. Park it only at the next beat.
+[Brief] Camera   From Entry Court, look out in a wide three-quarter view. Match both blue leaves, brass fittings and pale piers to the street master. The damaged right leaf contains the inset public door. Show the guide, writing shelf, both carts and the timber passage mouth farther right. Both main leaves swing streetwards from their outer jambs as set in MAP01.
+[Brief] Visible state   Both leaves are shut. The listing right leaf and inset public door are jammed, with a narrow voice gap. The support bears the load beside the bent bolted bracket and black wedge. Brake the Report Court handcart near the court-side corner of the right pier. Its single wrapped push handle and two large wheels face the passage. Two small castors face the work area. One plate-sized crescent rests on the upper deck, holes visible, curve towards the passage. The lower deck is empty.
+[Brief] Callouts and staging   Match STONE EDGE on MAP01. Keep a route behind the handle and a safe lighting position beside the joint. The pale shelf with the Gate Helper’s register and the stationary low tool cart stand clear of all sweeps and the exit lane.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## M02   Equipment passage · inside the separate equipment exit
+[File] Output   CH06_M02_Equipment_Passage_Inside_Outer_Exit.png
+[Compact] Required references   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   Old blue gate, frontal night view.png
+[Info] Panel use   Use the secured state for the S23 crop at PAGE093-PANEL01. Keep the same fixings through the escape and reopening.
+[Brief] Camera   Stand inside the timber passage, facing the street. Frame the whole separate equipment exit, jambs, approach and threshold. Show the passage-left hinge on the Gate side and the passage-right fastening nearly face-on. Preserve enough detail to crop the hasp, staple, shackle and keyhole at print size.
+[Brief] Visible state   The heavy blue leaf is closed. A heavy padlock holds the inside hasp over its staple. Keep the fixed service-ticket plate beside the latch jamb and clear of the moving leaf. The keyhole is reachable. The leaf opens away from this camera into its own clear street-side arc. Match the separate equipment exit beyond the pale pier in the street master.
+[Brief] Callouts and staging   Keep the paved approach clear. The street appears only while this door is open. Hold the same hinge, latch and plate positions when the door is shut again with its hasp free.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] PAGE PRODUCTION   /   SCENE LOOKUP
+# Which image goes in this panel?
+[Info] Find the page, then the panel number and image ID. A slash pairs the main view with supporting detail or an alternate angle. Use the primary ID for the setting. EXT is the closed street-facing Gate reference pictured on page 2. Teaching-only panels use the manuscript figures.
+| Page | Panel → image | Page | Panel → image |
+| 001 | 01 → S01  ·  02–03 → S02  ·  04 → S01/S03  ·  05 → S01 | 088 | 01 → S31  ·  02 → S32 |
+| 002 | 01 → S02  ·  02 → S04  ·  03 → S05 | 089 | 01 → S32  ·  02–03 → S33 |
+| 003 | 01 → S03  ·  02–03 → S01/S05  ·  04 → S01 | 090 | 01–04 → S33 |
+| 004 | 01–02 → S04  ·  03 → S01 | 091 | 01–02 → S33 |
+| 005 | 01 → S01  ·  02 → S06  ·  03 → S07  ·  04–05 → S08 | 092 | 01 → S33 |
+| 006 | 01 → S09  ·  02–03 → S10 | 093 | 01 → M02/S23  ·  02 → S24  ·  03 → S25 |
+| 007 | 01–03 → S11 | 094 | 01 → S33  ·  02 → S32 |
+| 008 | 01–02 → S11 | 095 | 01–03 → S33 |
+| 015 | 03 → S05 | 096 | 01 → S34  ·  02–03 → S35  ·  04 → S36  ·  05 → S37 |
+| 028 | 01–02 → S12  ·  03 → S13  ·  04 → S14  ·  05 → S12/S14 | 097 | 01 → S26  ·  02–03 → S27 |
+| 029 | 01 → S08  ·  02 → S10 | 098 | 01–03 → S38 |
+| 030 | 01 → S15  ·  02 → S16  ·  03 → S10  ·  04 → S17 | 099 | 01–05 → S38 |
+| 034 | 02 → S11 | 100 | 01 → S38/S39  ·  02 → S39 |
+| 056 | 01–03 → S17 | 101 | 01–02 → S39 |
+| 057 | 01 → S18  ·  02 → S10/S18  ·  03 → S05  ·  04 → S10/S18 | 117 | 02 → S38 |
+| 065 | 03 → S05 | 128 | 01–02 → S39  ·  03 → S39/S38  ·  04–05 → S39 |
+| 081 | 01 → S19/S18  ·  02 → S20/S18  ·  03 → S08/S20  ·  04 → S09 | 129 | 01–03 → S40 |
+| 082 | 01–03 → S04  ·  04 → S21 | 130 | 01 → S40  ·  02 → S42 |
+| 083 | 01 → S22  ·  02 → M01 | 136 | 03 → S39 |
+| 084 | 01 → M01  ·  02 → M01/EXT | 157 | 01 → S38  ·  02 → S41  ·  03 → S38 |
+| 085 | 01 → S29  ·  02 → S30  ·  03 → S31 | 158 | 01 → S38  ·  02 → S41 |
+| 086 | 01–02 → S31 | 159 | 01 → S38  ·  02 → S28 |
+| 087 | 01 → S31 |  |  |
+[Eyebrow] AUTOMATED PRODUCTION   /   IMAGE INDEX
+# Sublocation image index
+[Intro] S01–S21. Select an ID for the brief. Load the listed parent for each adaptation, prop or crop. Each brief names the fallback file if a new view is needed.
+| ID | Production status | Output or background to load |
+| S01 | Check earlier artwork | CH06_S01_Court_Missing_Note.png |
+| S02 | Reuse/adapt first | Report court arcade.png |
+| S03 | Check earlier artwork | CH06_S03_Court_Warning_Array.png |
+| S04 | New background | CH06_S04_Court_Cart_and_Return_Walk.png |
+| S05 | New background | CH06_S05_Court_View_to_Seating.png |
+| S06 | New background | CH06_S06_Court_Loudspeaker.png |
+| S07 | New background | CH06_S07_Court_Loudspeaker_Disconnected.png |
+| S08 | New background | CH06_S08_Square_Seats_to_Court.png |
+| S09 | Check earlier artwork | CH06_S09_Square_Return_Walk_Arrival.png |
+| S10 | Reuse/adapt first | CH06_S01_Court_Missing_Note.png |
+| S11 | New shared background | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S12 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S13 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S14 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S15 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S16 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S17 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S18 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S19 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S20 | Panel prop / reframe | CH06_S11_Court_Notebook_and_Food_Message.png |
+| S21 | Reuse/adapt first | CH06_S04_Court_Cart_and_Return_Walk.png |
+[Eyebrow] AUTOMATED PRODUCTION   /   IMAGE INDEX
+# Sublocation image index
+[Intro] S22–S42. Select an ID for the brief. Load the listed parent for each adaptation, prop or crop. Each brief names the fallback file if a new view is needed.
+| ID | Production status | Output or background to load |
+| S22 | Reuse existing artwork | Moonlit Covered Walkway to Entry Court(3).png |
+| S23 | Crop M02 | CH06_M02_Equipment_Passage_Inside_Outer_Exit.png |
+| S24 | New background | CH06_S24_Equipment_Exit_Shut_With_Hasp_Released.png |
+| S25 | New background | CH06_S25_Exterior_Equipment_Exit_To_Mumbai_Lane_Corner.png |
+| S26 | New background | CH06_S26_Exterior_First_Public_Leaf_Opening.png |
+| S27 | New background | CH06_S27_Exterior_Gate_Both_Leaves_Secured_Open.png |
+| S28 | New background | CH06_S28_Return_Walk_Towards_Moon_Square.png |
+| S29 | New background | CH06_S29_Gate_Guide_Wedge_Seated.png |
+| S30 | New background | CH06_S30_Gate_Guide_Wedge_Removed.png |
+| S31 | New background | CH06_S31_Gate_Handcart_Spare_Passage.png |
+| S32 | Reuse/adapt first | CH06_S31_Gate_Handcart_Spare_Passage.png |
+| S33 | New background | CH06_S33_Gate_Shelf_Cart_Escape_Route.png |
+| S34 | New background | CH06_S34_Gate_Guide_Supported_Bracket_Seat_Clear.png |
+| S35 | New background | CH06_S35_Gate_Replacement_Bolted_Support_Loaded.png |
+| S36 | New background | CH06_S36_Gate_Repaired_Leaf_Support_Withdrawn.png |
+| S37 | New background | CH06_S37_Gate_First_Opening_From_Entry_Court.png |
+| S38 | New background | CH06_S38_Open_Gate_Inner_Shelf_And_Public_Lane.png |
+| S39 | New shared background | CH06_S39_Open_Gate_Writing_Shelf_Reading_Surface.png |
+| S40 | Panel prop / reframe | CH06_S39_Open_Gate_Writing_Shelf_Reading_Surface.png |
+| S41 | Panel prop / reframe | CH06_S39_Open_Gate_Writing_Shelf_Reading_Surface.png |
+| S42 | New background | CH06_S42_Open_Gate_Fair_Side_Gathering_Area.png |
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S01   Report Court · The missing note
+[Info] Production status   Check earlier artwork — create if unavailable
+[File] Output if needed   CH06_S01_Court_Missing_Note.png
+[Compact] Required references   Report court arcade.png   •   Moon Square’s raised bench and screen.webp   •   CH05_MAP01_Spatial_Map_Extension_V03.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Card face for assembly   Use the checked CH06_Warning_Card_Face on every readable copy. Keep the same line breaks and mark. “PAVILION ROOF FALLING. SEND THE SPARE BRACKET.”
+[Info] Panel use   PAGE001-PANEL01 and 04–05, PAGE003-PANEL02–04, PAGE004-PANEL03 and PAGE005-PANEL01.
+[Brief] Camera   Wide 4:3 oblique from Moon Square towards the pale table beneath the indigo arcade roof. Include the public Tower stair behind-left, the dark Report Court equipment doorway behind-right and the brass speaker grille above the table. Frame the near-left table corner, the stretch between the cart and doorway, and enough floor for Tez beside Ahana.
+[Brief] Visible state   At the Tower end the chest stands open and empty. Its one dinner-plate-sized crescent bracket, bolt holes intact, lies on the upper deck of the braked travelling handcart at table-right. The lower deck is empty. Twenty-five hand-sized red cards lie face up in five rows of five in the central area. The near-left corner is bare where the Gate note lay. The work lamp stands upright at far-left. The fixed loudspeaker hangs from the beam over the table. Its added lead is connected.
+[Brief] Callouts and staging   GUARD POSITION — lead to paving between the handcart and the equipment doorway.
+[Info] Page application   Reuse a verified Chapter 05 closing frame if it gives this square-facing wide composition and the stated handoff. CH05_S08_Report_Court_warning_card_spread.png is the overhead detail. Remove the stolen note if using that spread. For a missing or unsuitable closing wide, build the S01 frame from Report court arcade.png. PAGE001-PANEL04 isolates the bare near-left corner, and PANEL05 the gap between cart and door. PAGE003-PANEL02–04 use working-height reaction crops. On PAGE004-PANEL03 show Ahana looking towards the passage, Tez crouching beside her and Tara raising her staff. Keep the grille visible for the balloon tail. PAGE005-PANEL01 repeats the recorded words from that grille with identical lettering, line breaks and spacing. The speaker detail comes at PAGE005-PANEL02.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S02   Report Court · View into the equipment doorway
+[Info] Production status   Reuse/adapt first. Generate separately only if framing or resolution requires it.
+[File] Adapt from   Report court arcade.png
+[Compact] Fallback filename   CH06_S02_Court_Equipment_Doorway.png
+[Compact] Required references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE001-PANEL02–03; PAGE002-PANEL01.
+[Brief] Camera   Crop or reframe the rear-right doorway in Report court arcade.png from Ahana’s side of the table. Keep its nearest pillar, jamb, threshold and a sliver of the cart bay. Remove the reference caption and leader. Match the unoccupied dark passage in the panel. Create a separate angle only if the crop loses the threshold or escort’s standing space, or leaves the eyeline unclear.
+[Brief] Visible state   Leave the return route empty through this jamb. Keep the public Tower stair behind-left. The separate equipment exit is at the Old Blue Gate.
+[Brief] Callouts and staging   ESCORT POST — point to arcade paving beside the equipment jamb.
+[Info] Page application   Medium for the escort returning alone in PAGE001-PANEL02. For PANEL03 move forward along the same eyeline into the empty dark opening. At PAGE002-PANEL01 use the jamb for the escort resuming its watch.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## S03   Report Court · Twenty-five red warnings
+[Info] Production status   Check earlier artwork — create if unavailable
+[File] Output if needed   CH06_S03_Court_Warning_Array.png
+[Compact] Required references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Card face for assembly   Use the checked CH06_Warning_Card_Face on every readable copy. Keep the same line breaks and mark. “PAVILION ROOF FALLING. SEND THE SPARE BRACKET.”
+[Info] Panel use   PAGE003-PANEL01; table inserts at PAGE001-PANEL01, 04.
+[Brief] Camera   High oblique view of the pale table from its near edge. Include all five rows, open space near-left and the work lamp beyond at far-left. Leave a slim border of tabletop around the cards.
+[Brief] Visible state   Place 25 hand-sized red cards face up in five straight rows of five. Separate all edges. Preserve the empty near-left corner where the Gate note lay. Leave each face clear for printing at page assembly. The printed blemish is too small to distinguish in this view.
+[Info] Page application   If a finished CH05_S08_Report_Court_warning_card_spread.png is suitable, remove the stolen note and retain the spread. Before any readable panel, approve one CH06_Warning_Card_Face prop. Apply that identical face to all 25 during assembly and reuse it in S15 and S16. Keep space for a hand tracking the rows at PAGE003-PANEL01. PAGE001-PANEL04 isolates the bare corner.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S04   Report Court · The guarded handcart and route to Return Walk
+[Info] Production status   New background
+[File] Output   CH06_S04_Court_Cart_and_Return_Walk.png
+[Compact] Required references   Report court arcade.png   •   Moonlit Covered Walkway to Entry Court(3).png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE002-PANEL02; PAGE004-PANEL01–02; PAGE082-PANEL01–03.
+[Brief] Camera   Look from the working side of the pale table towards its right end and the rear-right equipment doorway. Keep enough field around the cart for S21 to show the turn onto Return Walk. Include the lamp position, empty open chest, full push handle, brake and both decks.
+[Brief] Visible state   Two large wheels sit beneath the brass push handle with its blue grip. Two small castors sit opposite. Set the wheel-side brake. The single crescent lies on its upper deck. The lower deck is empty. Keep clear paving between cart and doorway. Add movable papers, lamp and staff for the assigned beat.
+[Brief] Callouts and staging   BRACKET GUARD — lead to the open floor immediately beside the loaded cart.
+[Info] Page application   At PAGE002-PANEL02 the Carrying Helper leaves with tools alone. The spare stays here. At PAGE004-PANEL01–02 Pip returns with an empty clip. Tara rests her staff against the cart while she attaches a fresh summons, then retrieves it as Pip leaves. In these early views the lamp stands at the far-left and the warnings are in five rows of five. At PAGE082-PANEL01–03 the lamp is still in that position, the 25 cards are stacked and the chart is with the presenting escort in the square. Pip brings one Pavilion report: “Roof supports firm. A painted stage panel fell against another panel. Keep the hall closed. No spare bracket needed.” The Carrying Helper reports separately. Tara assigns the spare only after both findings.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## S05   Report Court · Looking out to the far seats
+[Info] Production status   New background
+[File] Output   CH06_S05_Court_View_to_Seating.png
+[Compact] Required references   Report court arcade.png   •   Moon Square’s raised bench and screen.webp   •   CH04_MAP01_Spatial_Authority_Map_V02.png
+[Info] Panel use   PAGE002-PANEL03; PAGE003-PANEL02–03; PAGE057-PANEL03; companion PAGE015-PANEL03 and PAGE065-PANEL03.
+[Brief] Camera   4:3 reverse view from under the Report Court roof, between its indigo pillars, looking across Moon Square from the Tower side. Frame one pillar base and pale paving near camera, the low stage, occupied seating footprints and an unobstructed view to the farthest row. Match the square’s actual axes when seen from this side.
+[Brief] Visible state   Use the completed Chapter 04 seating layout: original 30 left of stage, two six-place rows by the board and two ten-place rows beside the screen, as seen from Parade Arch. Seats stand level, guides remain installed, the screen rope is secured back and the outer walking lane is clear. The Pavilion remains closed. Keep the seats empty on the background plate for the later guest layer.
+[Info] Page application   Opening occupancy is 60 in the square and Ira and Kabir at the Gate. PAGE057-PANEL03: follow Ahana’s look from the table to the farthest occupied benches. S08 supplies the opposing bench-height angle for the later display. Companion PAGE015-PANEL03 crops paving at the foot of the pillar for Tez; PAGE065-PANEL03 isolates the pillar and one distant bench for Ahana. Keep the survey answer or pictogram outside both insets.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S06   Report Court · Fixed loudspeaker and added connection
+[Info] Production status   New background
+[File] Output   CH06_S06_Court_Loudspeaker.png
+[Compact] Required references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE005-PANEL02, when Tara identifies the source of the repeated voice.
+[Brief] Camera   4:3 upward three-quarter view from the table, beneath its actual brass horn on the arcade beam. Retain the original bracket and grille profile. Include the reachable lower end of the added connection in the same bay. Leave the seated square or passage in soft depth as the angle permits.
+[Brief] Visible state   The loudspeaker remains fixed in its Chapter 05 position. At playback its added connection is fully seated at a reachable contact. Preserve the horn, wire, contact and original mounting positions through the second playback and the subsequent removal. The mouth of the horn remains clear for the balloon tail.
+[Brief] Callouts and staging   SPEAKER CONTACT — point beside the removable connection.
+[Info] Page application   Frame Tara looking up to the grille on the second playback. Keep the added connection seated through her recognition. S01 supplies the wider first playback on PAGE004-PANEL03 and its repeat on PAGE005-PANEL01. At PAGE005-PANEL03 use S07 for the withdrawal by Tara’s left hand.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## S07   Report Court · Loudspeaker after the added plug is pulled
+[Info] Production status   New background
+[File] Output   CH06_S07_Court_Loudspeaker_Disconnected.png
+[Compact] Required references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Required checked details   S06   CH06_S06_Court_Loudspeaker.png — speaker connection, lead and socket
+[Info] Panel use   First use PAGE005-PANEL03. Retain this state whenever the speaker next enters frame.
+[Brief] Camera   4:3 upward oblique close view from beside the message table. Match the beam-mounted brass horn, grille and lamp bracket of the Report Court master. Show both the reachable socket and the freed end of the added lead against the same solid support.
+[Brief] Visible state   Keep S06’s horn, cable run, bracket and socket fixed. The added plug is now free. Let it hang naturally from its existing lead beside the support, visibly clear of the socket. Keep the mounted loudspeaker silent from this point.
+[Brief] Callouts and staging   DISCONNECTED CONTACT — point beside the clear air gap between the plug and socket.
+[Info] Page application   For the instant of withdrawal in PAGE005-PANEL03, place the freed end in Tara’s left hand on the character layer. Use the supported hanging position for subsequent unoccupied views.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S08   Moon Square · Reverse from the seated groups to the arcade
+[Info] Production status   New background
+[File] Output   CH06_S08_Square_Seats_to_Court.png
+[Compact] Required references   Moon Square’s raised bench and screen.webp   •   Report court arcade.png   •   CH04_MAP01_Spatial_Authority_Map_V02.png
+[Info] Panel use   PAGE005-PANEL04–05; PAGE029-PANEL01; PAGE081-PANEL03.
+[Brief] Camera   4:3 bench-height counterview from the seated side towards Report Court at the Tower foot. Use the end of an installed folding-bench row as the near anchor. Sight past it along the open aisle to the Court pillars and the working position under the arcade. Reserve a clear foreground for group and escort placement.
+[Brief] Visible state   All four new rows and their ribbon guides remain installed. Seat surfaces are level and the fixed outer lane is open. Order from the Parade Arch is Tower and Report Court left, Games Lane right, Pavilion ahead. The occupied-seating layer is added per panel. Before the chart presentation leave the display area empty.
+[Brief] Callouts and staging   PRESENTATION POSITION — point to clear floor facing the waiting rows, maintaining the back-row sightline.
+[Info] Page application   PAGE005-PANEL04 separate square-side reaction after playback; PANEL05 show Ahana’s wave from the arcade in view of those seats. PAGE029-PANEL01: use an aisle-side medium along a row for escorts surveying selected guests at their seats; Ira and Kabir are now at the Court. PAGE081-PANEL03 repeat back-row sightline with the single completed pictogram held facing the groups; use the same sheet as S20, long Gate row recognisable from the back.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S09   Moon Square · Return Walk junction at the Court
+[Info] Production status   Check earlier artwork — create if unavailable
+[File] Output if needed   CH06_S09_Square_Return_Walk_Arrival.png
+[Compact] Required references   Moon Square’s raised bench and screen.webp   •   Report court arcade.png   •   Moonlit Covered Walkway to Entry Court(3).png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE006-PANEL01; PAGE081-PANEL04.
+[Brief] Camera   4:3 medium oblique at the Moon Square end of Covered Return Walk by Report Court, including one junction pillar and an unbroken step-free route between the square-side seating and the table. Show the real sheltered passage behind the arrival patch. Facing Entry Court along the passage, the solid boundary wall is on the right, open fair-facing colonnade on the left.
+[Brief] Visible state   Keep a clear child-height meeting position outside the outer walking lane at the edge of Moon Square. The screen rope is secured back, all seating is stationary and the closed Pavilion stays distant. Let the covered route run onto the existing paving without a new bend or gateway.
+[Brief] Callouts and staging   MEETING POSITION — point to clear paving between the end of the seated area and Return Walk.
+[Info] Page application   Check finished CH04_S15_Return_Walk_junction.png if available. Use it when the junction pillar, clear meeting space between the square-side seats and table, and continuous covered approach are visible. If only the brief is available or this area is cropped out, create this junction from the listed references. PAGE006-PANEL01 frames the Girl in Green catching Ira’s sleeve. Ira and Kabir arrive with their Gate escort, and Kabir’s notebook is closed. In PAGE081-PANEL04 a different escort carries the kitchen update down Return Walk. The presenting escort keeps the pictogram in Moon Square.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S10   Report Court · Notebook arrival at the cleared table
+[Info] Production status   Reuse/adapt first. Generate separately only if framing or resolution requires it.
+[File] Adapt from   CH06_S01_Court_Missing_Note.png
+[Compact] Fallback filename   CH06_S10_Court_Stacked_Warnings.png
+[Compact] Required references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Required checked details   S07   CH06_S07_Court_Loudspeaker_Disconnected.png — disconnected speaker, if visible
+[Info] Panel use   PAGE006-PANEL02–03, PAGE029-PANEL02, PAGE030-PANEL03–04 and PAGE057-PANEL02 and 04.
+[Brief] Camera   Reframe the checked S01 Court wide from the near-left corner towards the cart. Include Navya’s chair, Ahana’s working space, the table edge and enough tabletop for the loose sheet and notebook. Keep the face and paper in the same composition on PAGE057-PANEL04. A separate working-height view is needed only if those relationships or the paper detail are lost.
+[Brief] Visible state   Stack the same 25 warnings beside the clear writing area. Leave the near-left Gate-note patch bare. Keep the chest empty, the spare on the braked cart’s upper deck, the lower deck empty and the lamp far-left. Use S07’s disconnected lead wherever the speaker is visible.
+[Info] Page application   PAGE006-PANEL02 shows Ira looking at the spare and Kabir arriving with his closed notebook. In PANEL03 the notebook opens, the near chair is drawn out and the Food Helper slip stays separate. At PAGE029-PANEL02 named replies start returning beside Kabir’s notes, Tara’s register and the bowl. At PAGE030-PANEL03–04 the chair moves closer and the sample summary is still unwritten. PAGE057-PANEL02 widens to Kabir holding his bound notebook, Ira following the rows, Vihaan clearing room and Ahana looking towards the seats. PAGE057-PANEL04 returns from the far benches to Ahana and one completely blank loose sheet, prominent in front of her. Kabir holds his completed bound two-way table beside it (S18). Ahana’s loose sheet receives its first pictogram rows on PAGE081-PANEL01.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## S11   Report Court · Shared tabletop and Kabir’s first notebook insert
+[Info] Production status   New shared background
+[File] Output   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Required references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   Shared table surface for S11–S20. S11 provides the panel setup for PAGE007-PANEL01–03, PAGE008-PANEL01–02 and companion PAGE034-PANEL02.
+[Brief] Camera   Create one 4:3 clean tabletop view from just above its near edge on the square side. Include a narrow band of the familiar brass rim and enough pale surface for a bowl, two books or one full pictogram sheet. Match the tabletop grain, scale and illumination in Report court arcade.png. Allow a high oblique view over a reader’s shoulder and a near-square-on paper insert during page production.
+[Brief] Visible state   The base image contains the pale tabletop and its fixed edge. Task light falls from the established far-left lamp position. Keep the portable lamp, notebooks, slips, bowl, warning cards, writing and hands on the individual panel layers. Use this same surface throughout S12–S20.
+[Info] Page application   PAGE007-PANEL01 shows “FOOD STREET” in Kabir’s open notebook. PANEL02 shifts focus along the very same entry to “Waited at the Blue Gate. Door kept catching.” PANEL03 reveals the separate Food Helper slip, “Food ready. Trolley waiting at the Gate.” PAGE008-PANEL01 shows the earlier place names and “WAITING” entries. PANEL02 turns to a clean page before the survey. PAGE034-PANEL02 gives Kabir a separate unlettered practice sheet at the same table edge.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S12   Report Court · Guest register and 62 sampling slips
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE028-PANEL01–02, 05.
+[Brief] Camera   4:3 close overhead-oblique of the guest register, Kabir’s separate notebook and a small clear preparation area on the Court’s pale tabletop. Keep the register on one side and the notebook on the other, with adjacent space for the bowl of slips. Preserve the far-left work lamp and the near-left empty note patch outside the work area.
+[Brief] Panel arrangement   Tara’s guest register is open to its existing admissions data. Copy 62 distinct eligible names to 62 equal slips, one per registered guest including Ira and Kabir. Keep all three volunteers out of the draw. No invented readable names. The Gate Helper’s evening register stays at the Gate. The warnings remain stacked away from the slips.
+[Info] Page application   Apply the register, notebook, bowl and slips locally to the S11 table. At PAGE028-PANEL01 only Tara’s register opens. PANEL02 shows copying in progress. At PANEL05 forty selected names and their admission groups are copied into Kabir’s notebook. Twenty-two folded slips remain undrawn in the bowl. Kabir writes only in his own book.
+## S13   Report Court · Folded-name draw
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE028-PANEL03, folding and mixing before the first withdrawal.
+[Brief] Camera   4:3 high oblique from the square-side table edge, close on one bowl, with room immediately beside it to lay down slips. Keep Tara’s original register and Kabir’s notebook at the edges of this same pale work surface. Frame the bowl mouth and the separate set-aside area together.
+[Brief] Panel arrangement   For PAGE028-PANEL03 the same 62 equal name slips are folded and mixed in this one bowl, with none set aside yet. The warnings are in a separate stack. Folded slips conceal names. Maintain the same paper, fold, bowl and scale in both stages.
+[Info] Page application   Place the paper and bowl on the S11 table. Reserve clear tabletop alongside the bowl for later withdrawals. The first withdrawal is on PAGE028-PANEL04.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S14   Report Court · Forty drawn slips and 22 undrawn
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   First use PAGE028-PANEL04, at the end of the draw. Carry forward into PAGE028-PANEL05.
+[Brief] Camera   4:3 close overhead of one bowl on the pale table and the immediately adjacent set-aside area. Include the rims of Tara’s open register and Kabir’s separate notebook as anchors. Light the folds from the same far-left work lamp.
+[Brief] Panel arrangement   Exactly 40 equal folded slips lie outside the bowl, each set aside once. Fan them in four short groups of ten with their edges individually distinguishable. The other 22 folded slips remain inside the same bowl. Separate their visible tips as space allows while keeping them below its rim. All 62 slips came from the same guest register. Keep the folds concealing the names. The anonymous red warnings remain a separate stack.
+[Info] Page application   As the last slip is being set down, show 39 on the S11 table, one in the escort’s hand and 22 in the bowl. Once it is set down the split is 40 outside and 22 inside. At PAGE028-PANEL05 Tara’s register supplies the recorded admission group for each of those 40 selected names.
+## S15   Report Court · Matching print flaw on the warning cards
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Card face for assembly   Use the checked CH06_Warning_Card_Face on every readable copy. Keep the same line breaks and mark. “PAVILION ROOF FALLING. SEND THE SPARE BRACKET.”
+[Info] Panel use   PAGE030-PANEL01, first legible comparison of two copies.
+[Brief] Camera   4:3 near-vertical close-up of hand-sized red cards on the same pale message table. Allow a finger-width gutter between the cards so the repeated mark can be compared without a leader obscuring the letters. Keep a slim band of wood visible for scale.
+[Brief] Panel arrangement   Show two matching faces and 23 cards left in the stack. Apply the checked CH06_Warning_Card_Face to both. The line breaks and printing blemish coincide exactly. Preserve an approved mark. If no mark exists yet, tilt the first R in ROOF and put a small black dot beside its foot.
+[Info] Page application   On the S11 table, show the two cards side by side in Ahana’s comparison. Make both blemishes readable at panel size for the first time. Add the hands and the checked printing at assembly.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S16   Report Court · The same printing flaw on three cards
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Card face for assembly   Use the checked CH06_Warning_Card_Face on every readable copy. Keep the same line breaks and mark. “PAVILION ROOF FALLING. SEND THE SPARE BRACKET.”
+[Info] Panel use   First use PAGE030-PANEL02, before Ahana’s recognition.
+[Brief] Camera   4:3 silent near-overhead insert at the same pale table, tilted only enough to show the real card edges. Frame three complete hand-sized warning faces side by side. Let light from the far-left work lamp fall across the same printed corner of all three.
+[Brief] Panel arrangement   Bring a third matching face alongside the first two. The other 22 stay stacked outside or at the edge of the crop. Apply the same CH06_Warning_Card_Face to all three. Make the identical print flaw legible at the same position on each face.
+[Info] Page application   Use the S11 surface. Keep this silent comparison free of callouts, highlighting and additional text. Preserve the exact wording, line breaks, scale and orientation of the print in S15.
+## S17   Report Court · Forty personal records checked against older notes
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE030-PANEL04; PAGE056-PANEL01–03.
+[Brief] Camera   4:3 over Kabir’s shoulder, looking down the near edge of the same pale message table. His open notebook is central. Reserve a separate neighbouring patch for earlier notes and a fresh visitor reply, and room for a checklist to be brought alongside. The angle lets a finger trace from one name to the matching record.
+[Brief] Panel arrangement   At PAGE056-PANEL01 the handwritten notebook records one row per selected visitor, with first earlier delay, cause and admission group. Keep intended destination in its own note. For the Food Street example the first delay is “Gate” and the intended destination is “Food Street”. Keep loose named replies apart from the 25 stacked red warnings; only 40 distinct visitors may be counted.
+[Info] Page application   Use S11 with the reader’s shoulder added at the near edge. At PAGE030-PANEL04 named replies are still arriving. At PAGE056-PANEL02 place the older “group by the planter” note beside the newer orange-cap-group reply with the same names. Leave names beyond reading size unless supplied. In PANEL03 add details to the existing rows and check each against the list of 40. The two-way summary first appears on PAGE057-PANEL01.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S18   Report Court · Completed two-way table in Kabir’s notebook
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE057-PANEL01. Use the bound-notebook detail with S10 on PAGE057-PANEL02. Bound-notebook detail within S10 on PAGE057-PANEL04 and beside the loose chart on PAGE081-PANEL01–03.
+[Brief] Camera   4:3 square-on desk insert. A clean page remains visibly bound into Kabir’s notebook on the pale Court tabletop. Frame the gutter, all four columns and totals row, with room for a finger to track the Gate figures. Personal records remain on earlier pages.
+[Brief] Panel arrangement   Copy these entries into Kabir’s bound notebook, keeping the sentence case.
+| First earlier delay | First admission group | Second admission group | Total |
+| Gate | 24 | 6 | 30 |
+| Pavilion rope | 2 | 4 | 6 |
+| No earlier delay | 2 | 2 | 4 |
+| Total | 28 | 12 | 40 |
+[Info] Page application   Use S11 as the underlying tabletop. On PAGE057-PANEL01 the completed table fills the notebook insert. PANEL02 uses the wider S10 framing, with Kabir holding it open while Vihaan clears room for a fresh sheet. On PAGE057-PANEL04 use the working-height S10 scene, with Ahana and the blank loose sheet prominent and this notebook beside her. Keep the full-admission totals of 40 and 22 off the sample table. Kabir retains the notebook after the pictogram leaves.
+## S19   Report Court · Pictogram rows before the key
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE081-PANEL01.
+[Brief] Camera   4:3 overhead close view of one loose sheet on the actual message table. Keep the separate bound notebook beside it. Frame the whole loose sheet. Leave a title space across its top, three left-hand row labels, a symbol area wide enough for fifteen in one row, a distinct right-hand totals column and a separate key area.
+[Brief] Panel arrangement   On the loose sheet show the row labels “Gate”, “Pavilion rope” and “No earlier delay”. Beside them draw 15, 3 and 2 identical small person symbols respectively, each complete and equally spaced. There are 20 symbols in the three rows. The title, printed visitor counts and key are still blank. Use the same sheet size and positions for the completed display.
+[Info] Page application   Use the S11 tabletop. Kabir’s bound summary stays on the adjacent notebook page. Ahana works on a separate loose sheet, which was completely blank at PAGE057-PANEL04. On PAGE081-PANEL01 the row labels and symbols appear for the first time.
+[Eyebrow] LOCATION BRIEFS   /   REPORT COURT AND MOON SQUARE
+## S20   Report Court · Completed pictogram for the waiting groups
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S11_Court_Notebook_and_Food_Message.png
+[Compact] Setting references   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE081-PANEL02–03.
+[Brief] Camera   4:3 straight overhead or nearly straight-on reproduction of the separate loose sheet on Report Court’s pale worktable, all four edges visible. Preserve room for a copy of this exact sheet to be placed into the escort’s raised hands later. Keep the example symbol well apart from the data rows.
+[Brief] Panel arrangement   Title: “EARLIER DELAYS REPORTED BY FORTY VISITORS”. Left labels: “Gate”, “Pavilion rope”, “No earlier delay”. Draw exactly 15, 3 and 2 equal person symbols across the respective rows. In a right-hand column headed “Visitors” write 30, 6 and 4. In its own key area show one example symbol and the words “1 person symbol = 2 visitors”. Count the 20 data symbols separately from the one key symbol.
+[Info] Page application   Prepare one completed loose-sheet graphic on the S11 table for PAGE081-PANEL02. On PAGE081-PANEL03 place that same sheet in the presenting escort’s hands in the S08 view from the benches, with the long Gate row recognisable from the back. Leave Kabir’s notebook at the table. A different escort carries the kitchen message in PAGE081-PANEL04.
+## S21   Report Court · Bracket cart ready to leave
+[Info] Production status   Reuse/adapt first. Generate separately only if framing or resolution requires it.
+[File] Adapt from   CH06_S04_Court_Cart_and_Return_Walk.png
+[Compact] Fallback filename   CH06_S21_Court_Bracket_Dispatch.png
+[Compact] Required references   Report court arcade.png   •   Moonlit Covered Walkway to Entry Court(3).png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE082-PANEL04; match to PAGE083-PANEL01.
+[Brief] Camera   Adapt the checked S04 view at push-handle height. Preserve the cart’s open working side, both decks, brake and clear turning space onto Return Walk. Include the far-left lamp position, a pillar and the open empty chest. Generate a wider frame only if the brake or the turning clearance cannot be seen clearly.
+[Brief] Visible state   Release the same wheel-side brake. Keep one spare flat on the upper deck and the lower deck empty. The handcart is ready to turn. The lamp’s spot is clear after pickup. The 25 warnings remain stacked and the near-left Gate-note patch is bare. The pictogram stays with the escort in the square.
+[Brief] Callouts and staging   DEPARTURE ROUTE — follow the clear paving from the cart bay into the mouth of Return Walk.
+[Info] Page application   PAGE082-PANEL01–03 use S04 with the brake set and the portable work lamp still on the table. At PAGE082-PANEL04 place the same lamp in Navya’s hands as she lifts it from the far-left corner. Kabir takes his closed notebook. Tara puts the report into her register, returns it to her sash and takes her staff. At PAGE083-PANEL01 S22 carries the movement into the walk with the same loaded handcart and Navya carrying the lamp.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   COVERED RETURN WALK AND THE EXTERIOR GATE
+## S22   Covered Return Walk · from Moon Square towards Entry Court
+[Info] Production status   Reuse existing artwork
+[File] Background file   Moonlit Covered Walkway to Entry Court(3).png
+[Compact] Additional references   CH04_MAP01_Spatial_Authority_Map_V02.png   •   Report court arcade.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   CH06-PAGE083-PANEL01. The group leaves the Report Court table at CH06-PAGE082-PANEL04 and reaches the Gate interior in CH06-PAGE083-PANEL02.
+[Brief] Camera   Use Moonlit Covered Walkway to Entry Court(3).png in its existing direction, looking along the covered walk from Moon Square towards Entry Court. Retain the roof, open fair-facing colonnade on the left, continuous outer wall on the right, fixed lamps and clear pale paving. Frame enough floor for the handcart and party.
+[Brief] Panel arrangement   Keep the existing walkway open from foreground to depth. Match both decks, both large wheels and small castors, the continuous push handle and the brake in Report court arcade.png.
+[Brief] Callouts and staging   CART TO ENTRY COURT — from the lower margin to the unobstructed paving immediately ahead of the wheels.
+[Info] Page application   At PAGE083-PANEL01 add the travelling handcart seen from behind, blue-wrapped push handle and two large wheels nearest the camera, two small castors ahead. The brake is released. One crescent lies on the upper deck and the lower deck is empty. The Carrying Helper pushes. Tara leads, Navya carries the lamp and Kabir has his closed notebook. Pip accompanies them. The stationary low tool cart stays at the Gate.
+## S23   Separate equipment exit · padlocked hasp from the passage side
+[Info] Production status   Crop M02
+[File] Background file   CH06_M02_Equipment_Passage_Inside_Outer_Exit.png
+[Compact] Fallback filename   CH06_S23_Equipment_Exit_Locked_Hasp_Keyhole.png — use only if the crop test fails.
+[Compact] Required references   CH06_M02_Equipment_Passage_Inside_Outer_Exit.png   •   Old blue gate, frontal night view.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   CH06-PAGE093-PANEL01. Veer reaches the timber passage after CH06-PAGE092-PANEL01.
+[Brief] Camera   Crop the approved M02 on its passage-side latch. At final panel size the shackle through the staple, the hasp and the keyhole must be distinct, with room to see Veer’s small brass key entering. Keep a strip of blue timber and the edge of the fixed service-ticket plate. If that detail is lost in the crop, make a matching close insert from M02 at keyhole height.
+[Brief] Panel arrangement   The separate equipment exit is shut. Its hasp lies over the staple, secured by the heavy padlock’s closed shackle. The keyhole faces the passage. Keep the separate service-ticket plate visible beside the jamb.
+[Brief] Callouts and staging   PADLOCK KEYHOLE — short margin leader ending beside the key opening.
+[Info] Page application   On the story panel, add Veer’s hand bringing his small brass key to this lock. The padlock must release before Veer opens the leaf and steps into the street.
+[Eyebrow] LOCATION BRIEFS   /   COVERED RETURN WALK AND THE EXTERIOR GATE
+## S24   Separate equipment exit · shut with the inner hasp released
+[Info] Production status   New background
+[File] Output   CH06_S24_Equipment_Exit_Shut_With_Hasp_Released.png
+[Compact] Required references   CH06_M02_Equipment_Passage_Inside_Outer_Exit.png   •   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   Old blue gate, frontal night view.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   CH06-PAGE093-PANEL02. CH06-PAGE092-PANEL01 establishes the approach from behind the handcart. S23 supplies the secured keyhole insert for CH06-PAGE093-PANEL01.
+[Brief] Camera   Inside the timber passage, face the separate equipment exit from the approaching escort’s side. Show the passage-right hasp, latch jamb and ticket plate with the blue leaf, timber wall and threshold. Preserve M02’s passage-left hinge.
+[Brief] Visible state   The outer leaf has swung shut behind Veer. Its padlock is clear of the staple, and its hasp is free to lift. The fixed ticket plate stays beside the jamb. Keep the latch side and the paving within reach of the escort clear. The main Gate and its inset public door are still jammed in their separate opening.
+[Brief] Callouts and staging   FREE HASP — short leader to the released fastening on the passage side.
+[Info] Page application   Veer pulls the leaf shut from the street. His key goes with him. The escort can swing the unlocked leaf out towards the street on the same passage-left hinge.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   COVERED RETURN WALK AND THE EXTERIOR GATE
+## S25   Old Blue Gate · separate equipment exit to the Mumbai lane corner
+[Info] Production status   New background
+[File] Output   CH06_S25_Exterior_Equipment_Exit_To_Mumbai_Lane_Corner.png
+[Compact] Required references   Old blue gate, frontal night view.png   •   CH01_M02_D01_Old_Blue_Gate_Exterior_Waiting_Lane_Mumbai_waiting_lane_wide.png   •   CH06_M02_Equipment_Passage_Inside_Outer_Exit.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   CH06-PAGE093-PANEL03. CH06-PAGE084-PANEL02 permits an earlier exterior reaction, using the existing frontal Gate view with its jammed public leaf and separate equipment exit closed.
+[Brief] Camera   Outside in the waiting lane, take an oblique wide view from the street. Include the separate equipment exit, the public Gate and the first paved corner where a figure can disappear. Facing in from the street, the damaged leaf with the inset public door and its neighbouring pier are on the left. The separate equipment exit lies farther left beyond that pier. Preserve the planter on the left and the bench on the right.
+[Brief] Visible state   The escort has reopened the separate equipment exit out onto its own apron, hinged on street-right. Leave a clear route to the first street corner. The public leaves and inset public door remain jammed shut. Keep waiting children clear of the separate swing and leave space for Veer to disappear round the corner.
+[Brief] Callouts and staging   LANE CORNER — margin leader to the paved turn just before it disappears behind the street frontage.
+[Info] Page application   PAGE093-PANEL03 shows Veer turning the corner. The escort returns to guard the passage mouth in PAGE094-PANEL01. For the optional reaction at PAGE084-PANEL02 use the existing street view with the separate equipment exit shut.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   COVERED RETURN WALK AND THE EXTERIOR GATE
+## S26   Old Blue Gate · first repaired leaf opening to the street
+[Info] Production status   New background
+[File] Output   CH06_S26_Exterior_First_Public_Leaf_Opening.png
+[Compact] Required references   Old blue gate, frontal night view.png   •   CH01_M02_D01_Old_Blue_Gate_Exterior_Waiting_Lane_Mumbai_waiting_lane_wide.png   •   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] If the handle is visible   Attach the approved S32 glove composite and match the cuff and grip bend.
+[Info] Panel use   CH06-PAGE097-PANEL01, immediately after the inside view of the widening gap at CH06-PAGE096-PANEL05.
+[Brief] Camera   Stand in the exterior waiting lane facing Entry Court. Frame both pale piers, the planter on the left, the bench on the right and the space to either side where waiting children can step back. Match the frontal Gate axis and preserve both hinge positions for the later fully open view.
+[Brief] Visible state   The repaired street-left leaf, containing the inset public door, swings towards the street camera about its outer jamb. The other main leaf is still closed. Keep the inside and outside approach clear and the waiting positions beyond both swing arcs. The inset public door is free in its own frame. The removed support stays off the route.
+[Brief] Callouts and staging   STAND-BACK AREA — place the leader on the waiting-side paving clear of the first leaf.
+[Info] Page application   Add the exterior children stepping farther to the sides. Those inside wait until the other leaf is open and both catches are secured in CH06-PAGE097-PANEL02–03.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   COVERED RETURN WALK AND THE EXTERIOR GATE
+## S27   Old Blue Gate · both public leaves secured open
+[Info] Production status   New background
+[File] Output   CH06_S27_Exterior_Gate_Both_Leaves_Secured_Open.png
+[Compact] Required references   Old blue gate, frontal night view.png   •   CH01_M02_D01_Old_Blue_Gate_Exterior_Waiting_Lane_Mumbai_waiting_lane_wide.png   •   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] If the handle is visible   Attach the approved S32 glove composite and match the cuff and grip bend.
+[Info] Panel use   CH06-PAGE097-PANEL02–03. S26 covers the first street-side movement in CH06-PAGE097-PANEL01. CH06-PAGE098-PANEL01 and CH06-PAGE099-PANEL05 look through this threshold from the inner shelf.
+[Brief] Camera   In the exterior waiting lane, look straight towards Entry Court at a height that shows both thresholds and the full width of the passage. Preserve the frontal Gate’s crown, pale piers, brasswork, planter on the left, bench on the right and separate equipment exit beyond the left pier. Carry the same night lighting through the opening to the court paving.
+[Brief] Visible state   Both public leaves are secured on their own street-side stops, a quarter-turn open beside their outer jambs. The inset public door moves freely in its parent leaf. Keep the walking lane between them clear and the outside groups to the sides, beyond the sweeps. The separate equipment exit remains guarded. Keep the withdrawn support clear of the lane.
+[Brief] Callouts and staging   PUBLIC EXIT — arrow towards the camera on the clear paving between the secured leaves.
+[Info] Page application   For CH06-PAGE097-PANEL02 add Tara and the Carrying Helper securing the leaves. The first friends leave after both catches hold. They walk towards the exterior camera in CH06-PAGE097-PANEL03.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## S28   Covered Return Walk · from Entry Court towards Moon Square
+[Info] Production status   New background
+[File] Output   CH06_S28_Return_Walk_Towards_Moon_Square.png
+[Compact] Required references   Moonlit Covered Walkway to Entry Court(3).png   •   CH04_MAP01_Spatial_Authority_Map_V02.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   CH06-PAGE159-PANEL02, after the party leaves the inner shelf in CH06-PAGE159-PANEL01.
+[Brief] Camera   Stand on the Entry Court side of the same roofed walk, looking along the route back towards Moon Square. The solid boundary wall is now on the left and the open fair-facing colonnade is on the right. Reverse the viewpoint in space, retaining the same timber posts, lamp positions, paving and roof construction. Frame the open side and receding posts with clear space ahead of the walkers.
+[Brief] Visible state   The walking lane is clear. The warm lamps are still lit under the roof. The repaired Gate, shelf, handcart and stored support are behind the camera. The posts carry the eye towards the square; the turn to Games Lane and the Pavilion remain beyond this view.
+[Brief] Callouts and staging   TOWARDS MOON SQUARE — short leader following the clear floor into the depth of the covered walk.
+[Info] Page application   Tara leads Ahana, Vihaan, Navya and Tez back towards the square. Navya carries the work lamp. Ira and Kabir stay at the Gate with the escorts. Reserve space ahead of Ahana for her final balloon.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE JAMMED GATE
+## S29   Old Blue Gate · Black wedge at the bent guide
+[Info] Production status   New background
+[File] Output   CH06_S29_Gate_Guide_Wedge_Seated.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Info] Panel use   PAGE085-PANEL01. For the preceding call at the gate, use M01 directly at PAGE083-PANEL02 and PAGE084-PANEL01–02.
+[Brief] Camera   From the safe court side, frame the low guide, its bracket seat, seated fasteners, wedge, temporary support and the base of the right pale pier. Include the foot of the damaged main leaf and a strip of the inset public door. Keep guide edges and support contacts sharp enough to match after each part moves.
+[Brief] Visible state   One small black wedge is still jammed beside the bent metal bracket, which remains bolted to the guide. The temporary support bears the weight of the listing leaf. The public leaf and its inset public door are squeezed shut. A narrow fixed gap admits a line of light. Let the court-side work light pick out the wedge edge and the bracket bolts.
+[Brief] Callouts and staging   WEDGE CONTACT — a short side leader ends beside the exposed edge of the black wedge. Keep the support and fastenings legible.
+[Info] Page application   At PAGE085-PANEL01 Navya holds the lamp and Tara indicates the wedge. Leave room on the court side for both actions. Keep the handcart and its sound spare outside this close crop.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## S30   Old Blue Gate · Wedge removed, bent bracket still bolted
+[Info] Production status   New background
+[File] Output   CH06_S30_Gate_Guide_Wedge_Removed.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Report court arcade.png
+[Compact] Required checked details   S29   CH06_S29_Gate_Guide_Wedge_Seated.png — guide, bracket seat and support
+[Info] Panel use   PAGE085-PANEL02. Carries into PAGE085-PANEL03 through PAGE095-PANEL03 wherever the damaged joint or tool cart is visible.
+[Brief] Camera   4:3 low oblique from the court side of the same pier. Retain the guide flange and the underside of the listing right leaf. Frame the low tool cart at the inner writing shelf in the next plane, keeping the working side of the joint accessible.
+[Brief] Visible state   The wedge has cleared its seat. The original bent bracket remains bolted, the lifting support bears the listing leaf and the inset public door is pinched shut. Keep the stationary low tool cart by the shelf and its top clear for the extracted wedge. If visible, show the separate travelling handcart from Report court arcade.png braked beside the joint. The wedge and the sound spare are panel props.
+[Brief] Callouts and staging   BENT BRACKET — end the leader beside the distorted bracket, clear of its bolts and the newly exposed wedge seat.
+[Info] Page application   On PAGE085-PANEL02 the Carrying Helper extracts the one wedge into its grip and places it on the stationary low tool cart. Keep the wedge in just one place at a time. The bent original stays bolted and supported. The one spare lies loose on the upper deck of the braked travelling handcart. Leave its lower deck empty.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE JAMMED GATE
+## S31   Old Blue Gate · The spare between the passage and the stone edge
+[Info] Production status   New background
+[File] Output   CH06_S31_Gate_Handcart_Spare_Passage.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_M02_Equipment_Passage_Inside_Outer_Exit.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Report court arcade.png
+[Info] Panel use   PAGE085-PANEL03; PAGE086-PANEL01–02; PAGE087-PANEL01; PAGE088-PANEL01.
+[Brief] Camera   From Ahana’s protected court-side eyeline, frame the upper deck and wrapped push handle against STONE EDGE, the exposed inner corner of the damaged leaf’s pale pier. Include the timber passage mouth and clear paving behind the handle. Keep the passage-side bend of the handle sharp enough for S32.
+[Brief] Visible state   The braked two-deck travelling handcart has its large-wheel end towards the passage and its castors towards the work area. Both decks and the grip are clear on the reusable plate. The support bears the jammed leaf. The bent bracket remains bolted and the wedge lies on the stationary tool cart.
+[Brief] Callouts and staging   CUFF CONTACT — mark the passage-side bend where the blue cross-grip meets the brass upright. Keep the gap to STONE EDGE legible.
+[Info] Page application   PAGE085-PANEL03 through PAGE086-PANEL02 place the only spare flat on the upper deck, holes visible and curve towards the passage. At PAGE087-PANEL01 Veer lifts it with both gloved hands towards STONE EDGE. Both decks are now empty. PAGE088-PANEL01 catches it short of impact. The cart rocks in place. The cuff snags while the glove is still worn.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE JAMMED GATE
+## S32   Old Blue Gate · Empty glove on the handcart handle
+[Info] Production status   Reuse/adapt first. Generate separately only if framing or resolution requires it.
+[File] Adapt from   CH06_S31_Gate_Handcart_Spare_Passage.png
+[Compact] Fallback filename   CH06_S32_Gate_Cart_Handle_Empty_Glove.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Report court arcade.png
+[Compact] Required checked details   Open-cuff tan costume glove detail.png — Veer’s tan open cuff and glove
+[Info] Panel use   PAGE088-PANEL02; PAGE089-PANEL01; PAGE094-PANEL02.
+[Brief] Camera   Crop the approved S31 cart along Ahana’s eyeline, with the handle in front, a sliver of the empty upper deck and STONE EDGE behind. Leave room beyond the cuff for the hands gripping the same crescent. Create a tighter insert only if the attachment or opposing grips cannot read at print size.
+[Brief] Visible state   Hang one empty tan glove by its open cuff at S31’s passage-side grip bend. Match the approved stitched rim, texture and scale. Its fingers hang flat and limp. The cart stays braked, both decks empty. The original bracket is still bent and bolted. Record the checked S32 crop with the glove in place for all later views.
+[Info] Page application   PAGE088-PANEL02 shows bare and carved fingers on opposite edges of the same spare. Keep the face out of this first silent view. PAGE089-PANEL01 moves to the eyes and broken face paint beneath the hat. At PAGE094-PANEL02 return to the empty fingers. Veer is already outside and the helper has the spare.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE JAMMED GATE
+## S33   Old Blue Gate · Shelf, braked cart and equipment-passage mouth
+[Info] Production status   New background
+[File] Output   CH06_S33_Gate_Shelf_Cart_Escape_Route.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_M02_Equipment_Passage_Inside_Outer_Exit.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Report court arcade.png
+[Compact] Required glove reference   Approved S32 crop or composite. Match the cuff position, empty tan glove and hang on the passage-side grip bend.
+[Info] Panel use   PAGE089-PANEL02–03; PAGE090-PANEL01–04; PAGE091-PANEL01–02; PAGE092-PANEL01; PAGE094-PANEL01–02; PAGE095-PANEL01–03.
+[Brief] Camera   4:3 medium-wide reverse from the public-door end of the pale writing shelf, looking diagonally across the court. Keep its base and the handcart handle in view, with the timber passage mouth beyond the pier. Show the open strip from the shelf’s passage end around the handle to the mouth. Preserve clear floor for Tara to stand between the suspect and the children.
+[Brief] Visible state   The damaged public leaf and its inset public door stay jammed. The lifting support bears the leaf and the bent original remains bolted at the guide. The wedge rests on the stationary low tool cart. The travelling handcart from Report court arcade.png stays braked, both decks empty and the S32 glove at its checked grip bend. The Gate Helper’s register stays on the shelf. Keep the floor at the shelf base clear in this reusable background. Add Kabir’s notebook and the sole sound spare only in their assigned positions when in frame.
+[Brief] Callouts and staging   ESCORT ROUTE — trace the clear court paving from the shelf’s passage end past the cart handle to the timber mouth. Keep the route to the public leaf distinct.
+[Info] Page application   PAGE089-PANEL02 shows Kabir still holding his notebook and both Veer and the Carrying Helper gripping the same spare. The notebook lands at the shelf base in PANEL03, clear of the door sweep, and stays there until PAGE100-PANEL01. At PAGE090-PANEL01 the Carrying Helper first gains sole possession and shields the spare. Veer removes his hat in PANEL02. In PAGE092-PANEL01 the escort runs from the shelf. It guards the passage mouth on returning at PAGE094-PANEL01. The separate equipment exit’s hasp remains free. At PAGE095-PANEL02 Tara rests her staff against the shelf to fold the note. She retrieves it and sends Pip with the note in PANEL03.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S34   Inner Gate pier · bent bracket removed
+[Info] Production status   New background
+[File] Output   CH06_S34_Gate_Guide_Supported_Bracket_Seat_Clear.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Report court arcade.png
+[Compact] Required checked details   S29   CH06_S29_Gate_Guide_Wedge_Seated.png — exposed seat, guide and support geometry
+[Compact] Required glove reference   Approved S32 crop or composite. Match the cuff position, empty tan glove and hang on the passage-side grip bend.
+[Info] Panel use   PAGE096-PANEL01. Transition from the Carrying Helper holding the saved spare after the confrontation.
+[Brief] Camera   Low three-quarter view inside Entry Court looking out. Keep the inset public door’s lower rail, the screen-right stone pier, its metal guide and the loaded support foot in one plane of focus. The stationary low tool cart is by the pale writing shelf. The travelling handcart is braked beside the joint. Keep the hard doorway edge and the route behind the handcart handle in their established positions.
+[Brief] Visible state   The temporary support still bears the shut leaf. Show the empty bracket seat and the matching exposed bolt positions on the guide, immediately after unbolting. The bent original lies on the low tool cart beside the extracted black wedge. Leave the seat clear for the one sound, dinner-plate-sized crescent held by the Carrying Helper during panel production. The braked handcart is empty of parts, with the S32 cuff still caught at the grip bend. Light the joint from Navya’s safe side. Both main leaves are shut.
+[Brief] Callouts and staging   BRACKET SEAT — leader to the exposed seating face beside the guide. SUPPORT CONTACT — leader to the loaded support directly under the leaf.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S35   Inner Gate pier · spare bolted in, support bearing
+[Info] Production status   New background
+[File] Output   CH06_S35_Gate_Replacement_Bolted_Support_Loaded.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Report court arcade.png
+[Compact] Required checked details   S29   CH06_S29_Gate_Guide_Wedge_Seated.png — guide, bracket seat and support
+[Compact] Required glove reference   Approved S32 crop or composite. Match the cuff position, empty tan glove and hang on the passage-side grip bend.
+[Info] Panel use   PAGE096-PANEL02–03. The bolt check precedes the signal to clear the swing.
+[Brief] Camera   From the safe court side, face the guide at the foot of the right leaf containing the inset public door. Frame the seated bolts closely enough for Tara to inspect them. Include the temporary support’s upper contact and room to widen onto clear paving outside the door sweep.
+[Brief] Visible state   One intact crescent fills the original bracket seat in the fixed guide, its holes aligned and bolts seated. The main leaf is still shut. The temporary support stays firmly in contact beneath it. The old bent bracket and black wedge rest together on the stationary low tool cart beside the writing shelf. Both decks of the braked travelling handcart are empty. The S32 glove hangs from its grip bend. Navya’s light reaches the joint from the court side. Leave the two bolt-checking and signalling actions for their respective panels.
+[Brief] Callouts and staging   SEATED BOLTS — leader beside the installed crescent’s fastening line. CLEAR OF SWING — leader to safe court-side paving.
+[Info] Page application   PAGE096-PANEL02 uses the close bolt check. PAGE096-PANEL03 widens for the clearance signal with both leaf and support still in this position.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S36   Inner Gate pier · lifting support withdrawn
+[Info] Production status   New background
+[File] Output   CH06_S36_Gate_Repaired_Leaf_Support_Withdrawn.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Report court arcade.png
+[Compact] Required checked details   S29   CH06_S29_Gate_Guide_Wedge_Seated.png — guide and support geometry   •   S35   CH06_S35_Gate_Replacement_Bolted_Support_Loaded.png — replacement and seated bolts
+[Compact] Required glove reference   Approved S32 crop or composite. Match the cuff position, empty tan glove and hang on the passage-side grip bend.
+[Info] Panel use   PAGE096-PANEL04. The repaired joint carries the leaf before it first moves.
+[Brief] Camera   Low from the Entry Court side of the right public leaf and its pier. Include the whole lower guide, the paving immediately underneath and the edge of the public walkway. Frame enough fixed paving to show where the helper places the withdrawn support clear of the swing.
+[Brief] Visible state   The leaf remains closed and the sound crescent is bolted to its guide. Show clear space directly beneath the supported point. The released lifting support rests fully on fixed paving outside the walkway and both door sweeps. The bent bracket and black wedge are on the stationary tool cart at the shelf. Keep the separately braked handcart by the pier, the S32 glove at the grip bend and the public threshold empty.
+[Brief] Callouts and staging   REPAIRED JOINT — leader beside the bolted crescent. SUPPORT SET DOWN — leader beside the support on the safe paving.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+## S37   Old Blue Gate · first strip of light
+[Info] Production status   New background
+[File] Output   CH06_S37_Gate_First_Opening_From_Entry_Court.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Old blue gate, frontal night view.png
+[Compact] If the handle is visible   Attach the approved S32 glove composite and match the cuff and grip bend.
+[Info] Panel use   PAGE096-PANEL05. The first movement is seen from inside. PAGE097-PANEL01–03 continue from the street-side reference.
+[Brief] Camera   Stay inside facing out at the same gap through which Ira called. Show the narrow edge of outside light against the dark blue leaf, its fixed pier, and enough of the second leaf to establish that it is still closed. The inset public door remains physically inside the repaired right leaf. The street appears only through the narrow opening.
+[Brief] Visible state   The repaired leaf just begins its outward swing towards the street. Keep the first thin line of light at the same gap where Ira called. The crescent is bolted in place, the support is fully off the joint on safe paving and the other main leaf stays shut. Leave the threshold empty.
+[Brief] Callouts and staging   FIRST LIGHT — short leader beside the opening, leaving the luminous strip unobscured.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S38   Old Blue Gate · open leaves from the inner writing shelf
+[Info] Production status   New background
+[File] Output   CH06_S38_Open_Gate_Inner_Shelf_And_Public_Lane.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Old blue gate, frontal night view.png   •   Report court arcade.png
+[Compact] Required glove reference   Approved S32 crop or composite. Match the cuff position, empty tan glove and hang on the passage-side grip bend.
+[Info] Panel use   PAGE098-PANEL01–PAGE100-PANEL02; PAGE117-PANEL02 (Ira); PAGE128-PANEL03; PAGE157-PANEL01 and 03; PAGE158-PANEL01; PAGE159-PANEL01.
+[Brief] Camera   At child eye height beside the public-door end of the pale shelf, face diagonally out of Entry Court. Reserve space for two children facing each other and a clear sightline through the public opening. The repaired right leaf contains the inset public door. Beyond its pier the timber passage leads to the separate equipment exit. Keep the gathering space to the side and the threshold clear. The street bench stays outside.
+[Brief] Visible state   Both public leaves are secured at the street-side stops in MAP01. The inset public door moves freely within the repaired leaf, with the sound crescent bolted at its guide. The stationary low tool cart holds the bent original and black wedge. The travelling handcart from Report court arcade.png stays braked, both decks empty and the S32 glove at the grip bend. Keep the shelf, its base and the support’s off-lane resting place clear on the reusable background. Books, lamp, papers, staff and withdrawn support are added for the assigned moment.
+[Brief] Callouts and staging   IRA’S SIGHTLINE — from safe floor at the public-door end of the shelf through the public opening. FRIENDS LEAVE — along the clear public lane towards the street.
+[Info] Page application   PAGE098–099 stages the conversation beside the shelf. The Gate Helper’s register is on it, Kabir’s notebook is on the paving beneath, and the withdrawn support is outside the lane. PAGE099-PANEL05 looks through the public opening at Ira’s eye level. In PAGE100-PANEL01 Kabir picks up the notebook and Navya sets the lamp at the shelf edge. By PANEL02 the Gate Helper has opened its register. PAGE117-PANEL02 frames Ira at the clear shelf end. PAGE128-PANEL03 includes passing friends beyond Kabir’s page.
+[Info] Panel cue   PAGE157-PANEL01 and 03 and PAGE158-PANEL01 stay at the Gate for Pip’s deliveries.
+[Info] Panel cue   PAGE159-PANEL01 shows the Carrying Helper stowing the support, Navya taking the lamp and Tara retrieving her staff with the Pavilion note in hand. The helper’s plan copy and evening register stay at the shelf.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S39   Old Blue Gate · shared writing shelf and notebook insert
+[Info] Production status   New shared background
+[File] Output   CH06_S39_Open_Gate_Writing_Shelf_Reading_Surface.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] Required checked details   S38   CH06_S38_Open_Gate_Inner_Shelf_And_Public_Lane.png — open leaves, secured positions and sightline
+[Compact] If the handle is visible   Attach the approved S32 glove composite and match the cuff and grip bend.
+[Info] Panel use   Shared Gate writing-shelf background for S39–S41. S39 serves PAGE100-PANEL01–PAGE101-PANEL02, PAGE128-PANEL01–05 and companion PAGE136-PANEL03.
+[Brief] Camera   From the public-door end of the pale inner shelf, look across the clear writing surface from the readers’ side. Include its near edge, a sliver of the secured open Gate and space for two books or papers side by side. Frame generously enough to take a tighter upright-reading crop and to place a held message in the foreground.
+[Brief] Visible state   Use M01 for the shelf construction and S38 for the secured-open Gate, viewing side and light. Retain the near shelf edge, working depth and a narrow view through the opening. Leave the shelf empty. Apply the lamp, books, hands and papers for the current panel. Distinguish the Gate Helper’s evening register from Tara’s guest register.
+[Brief] Callouts and staging   WRITING POSITION — leader from the margin to space at the public-door end of the shelf.
+[Info] Page application   PAGE100-PANEL01 shows Kabir lifting his notebook and Navya setting the lamp at the shelf edge. The Gate Helper opens its evening register by PANEL02.
+[Info] Panel cue   PAGE101-PANEL01 reads five earlier groups of ten in the Gate Helper’s book.
+[Info] Panel cue   PAGE101-PANEL02 letters Kabir’s notebook only: “TIME FOR 10 CHILDREN (SECONDS)” / “8, 8, 9, 10, 25”. The times measure crossing an open doorway, in seconds. Keep these same two lines across the teaching interval.
+[Info] Panel cue   PAGE128-PANEL01 appends “Total: 60 s” / “Mean: 60 ÷ 5 = 12 s”. PANEL02 appends “300 ÷ 10 = 30 groups” / “30 × 12 s = 360 s = 6 min”. PANEL03 keeps this page visible. PANEL04 appends “Median: 9 s” / “Mode: 8 s” / “Range: 25 − 8 = 17 s”. PANEL05 retains the page for Ira’s finger beside 25. The shoelace incident belongs to the earlier crossing. PAGE136-PANEL03 crops the same safe shelf and a sliver of open Gate behind Navya with her own practice page. Keep teaching graphics and speech for page production.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S40   Inner Gate shelf · departure instruction and helper’s copy
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S39_Open_Gate_Writing_Shelf_Reading_Surface.png
+[Compact] Setting references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] If the handle is visible   Attach the approved S32 glove composite and match the cuff and grip bend.
+[Info] Panel use   PAGE129-PANEL01–03; PAGE130-PANEL01.
+[Brief] Camera   Use the S39 shelf with a high, nearly square-on crop over its clear near half. Keep the court-side shelf edge at the foot of the frame. Reserve the centre for Tara’s loose sheet and space beside it for the Gate Helper’s copy. The open evening register and work lamp can identify the rear edge. Reframe the surface during page production using M01 for its construction.
+[Brief] Panel arrangement   At PAGE129-PANEL01 lay one separate sheet flat near the shelf edge, then add only the first three lines of the plan. Tara’s staff rests within reach. The Gate Helper’s evening register sits beside Kabir’s notebook, which retains its five times and completed calculations. The work lamp is at the shelf edge and both main leaves remain secured open. The second sheet for the helper’s copy enters at its assigned beat.
+[Info] Page application   PAGE129-PANEL01 starts Tara’s separate plan with “Walking estimate: 6 min” / “Allow for pauses: +5 min” / “Children leave: 11 min”. PANEL02 adds “Caravan: 3 min” / “Time in hand: 1 min” / “Start departure by 15 min remaining”. These six lines form a standing instruction. PAGE129-PANEL03 sends the separate departure group list to the escorts. Kabir keeps his survey notebook. The 40-name selection is a different record, and the original plan stays at the shelf for copying. In PAGE130-PANEL01 Kabir finishes an identical six-line copy for the Gate Helper beside its evening register. The copy stays there through the final handoff.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S41   Inner Gate shelf · the two messages
+[Info] Production status   Panel prop / reframe
+[File] Background file   CH06_S39_Open_Gate_Writing_Shelf_Reading_Surface.png
+[Compact] Setting references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png
+[Compact] If the handle is visible   Attach the approved S32 glove composite and match the cuff and grip bend.
+[Info] Panel use   PAGE157-PANEL02 and PAGE158-PANEL02. Use S38 for the wider arrivals, relief and departure.
+[Brief] Camera   Reframe the S39 shelf during page production from just behind Ahana’s listening position. Match its edge and the strip of blue Gate timber in the open S38 view. In the panel, Tara holds one unfolded message where its lower edge rests against the shelf. Keep the face of the sheet readable from its first line to its signature. The lamp remains at the shelf edge.
+[Brief] Panel arrangement   Use the same clear shelf background for both deliveries. Place only the current message in the reading position, supported by Tara’s hand and the shelf edge. The Gate Helper’s copy stays beside the evening register, beyond the tight crop. Tara folds and retains the Pavilion note before Pip’s separate Games Lane trip.
+[Info] Page application   PAGE157-PANEL02: show one opened sheet supported by Tara’s hand and the shelf edge. Letter the Pavilion helper’s words once, on the paper: “I can see our clown through the high window. He’s frightened, but unhurt. When he knocks, I knock back. I’m staying here.
+A fallen panel is blocking his door on the hall side. We’ll have to lift it from there.
+— Repair Helper, Grand Pavilion”. Tara folds and keeps this first note in PANEL03.
+[Info] Panel cue   PAGE158-PANEL02: Pip has returned from a second trip with one fresh note. Tara retains the first. On the new sheet, letter “I saw Veer carrying a silver equipment drawing before he put on the disguise. A piece is still caught under my counter.
+— Game Helper, Games Lane”. Both reports are read at the Gate. The clown, high window, fallen panel, games counter and silver fragment are all offscreen. The departure instruction stays behind when the group leaves.
+[Eyebrow] LOCATION BRIEFS   /   ENTRY COURT · THE REPAIR AND OPEN GATE
+## S42   Open Gate · fair-side gathering space and clear exit
+[Info] Production status   New background
+[File] Output   CH06_S42_Open_Gate_Fair_Side_Gathering_Area.png
+[Compact] Required references   CH06_M01_Old_Blue_Gate_Inner_Shelf_and_Door_Guide.png   •   CH06_MAP01_Old_Blue_Gate_and_Approaches.png   •   Old blue gate, frontal night view.png
+[Compact] If the handle is visible   Attach the approved S32 glove composite and match the cuff and grip bend.
+[Info] Panel use   PAGE130-PANEL02. Wide reverse of the writing-shelf action, looking from the fair-side gathering area across the public traffic line.
+[Brief] Camera   Stand on clear Entry Court paving beyond the shelf conversation, and look diagonally towards the secured public opening. Show the unoccupied fair-side gathering floor in the near third, a separate continuous strip of walking space beside it, and the full public threshold beyond. Use the pale shelf end, stone pier and open Gate leaf as orientation anchors. The timber passage beyond the pier leads to the separate equipment exit.
+[Brief] Visible state   Both main leaves are wide and held on their catches. The repaired inset public door works within its parent leaf. The single crescent is installed and the lifting support is parked on paving outside the walkway. Give escorts space for friends to find one another at the edge of the court while a whole group can go straight through without crossing the waiting area. The helper’s plan copy and evening register remain at the inner shelf. Show the two clear movement areas empty for later figures. Street furniture stays on the lane side of the Gate.
+[Brief] Callouts and staging   FRIENDS GATHER — leader to open fair-side paving clear of the route. DEPARTING FRIENDS — leader along uninterrupted public paving through the secured leaves.
+[Compact] Art direction   4:3 empty plate, painterly 2.5D. Match the existing light and colour. Keep contact shadows clear and the title in an ivory band above the scene.
+[Eyebrow] PAGE PRODUCTION
+# Teaching and companion panels
+[Intro] The 159-page panel script assigns 121 story panels, 170 teaching panels and five companion insets. All five companions can use the backgrounds assigned in this register.
+| Companion panel | Use this crop and place the companion at page assembly |
+| PAGE015-PANEL03 | Tez at the base of the Report Court pillar. Use the floor and pillar foot, with space for his silhouette and balloon. |
+| PAGE034-PANEL02 | Kabir at the Report Court table edge. Give him a separate, unlettered practice sheet. Keep the warning cards and visitor evidence distinct. |
+| PAGE065-PANEL03 | Ahana beside the Report Court pillar, with the far Moon Square bench visible beyond her. Use the court-to-square sightline. |
+| PAGE117-PANEL02 | Ira at the clear end of the inner Gate shelf. Her elbow can rest there, with the secured open Gate behind her and the walking lane clear. |
+| PAGE136-PANEL03 | Navya at the inner shelf. Frame her own practice page, a strip of pale shelf edge and a sliver of the open Gate. |
+### Moving between a lesson and the story
+Use the manuscript’s teaching figures, question material and revision pages for the 170 teaching panels. PAGE008-PANEL03 begins the first lesson after two story panels. Preserve the equipment and paper state across a lesson break. On returning to the fair, advance a paper, prop or mechanism only at its named story beat.
+### The Chapter 07 handoff
+Both public leaves are secured open. The repaired crescent stays in the guide. The Gate Helper retains the plan copy and evening register at the shelf. Ira and Kabir stay with the escorts. The Carrying Helper stows the temporary support and Navya takes the lamp. Tara takes her staff and keeps the Pavilion note. The final camera faces Moon Square along Return Walk. The next stops are Games Lane and the Pavilion.
+[Info] The departure instruction reads “Start departure by 15 min remaining”. The final time caption gives about 110 minutes remaining. Keep the plan on its sheet and the time in its caption.
+### Manuscripts and panel addresses
+[Compact] Story and staging follow CH06-INTEGRATED-MANUSCRIPT-V03(2).docx. Page and panel addresses follow CH06-PANELIZED-MANUSCRIPT-V01.docx. A page–panel number in a brief identifies the pictured instant.

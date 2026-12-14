@@ -1,0 +1,68 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 041
+[PNRunning] CH06-PAGE041 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T023  Fruit and vegetables · replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T023: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Likes vegetables | Likes fruit
+Row 1 · Rohan | Yes | Yes
+Row 2 · Arjun | No | Yes
+Row 3 · Rudra | No | No
+Row 4 · Sameer | Yes | No
+Row 5 · Anita | No | Yes
+Row 6 · Diya | Yes | No
+Row 7 · Neel | Yes | Yes
+Row 8 · Maya | No | Yes
+Row 9 · Sneha | Yes | No
+Row 10 · Eshan | No | Yes
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T023  Fruit and vegetables · replies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE041-PANEL01
+[PNMeta] SOURCE: Example 3 · What if someone likes both?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE041-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE041-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE041-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T023  Fruit and vegetables · replies  |  APPLIES TO: CH06-PAGE041-PANEL01 / CH06-T023 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Likes vegetables | Likes fruit
+Row 1 · Rohan | Yes | Yes
+Row 2 · Arjun | No | Yes
+Row 3 · Rudra | No | No
+Row 4 · Sameer | Yes | No
+Row 5 · Anita | No | Yes
+Row 6 · Diya | Yes | No
+Row 7 · Neel | Yes | Yes
+Row 8 · Maya | No | Yes
+Row 9 · Sneha | Yes | No
+Row 10 · Eshan | No | Yes
+[PNMeta] SOURCE: CH06-T023  Fruit and vegetables · replies  |  APPLIES TO: CH06-PAGE041-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 3 · What if someone likes both?
+[Question] Ten students answered two questions about vegetables and fruit. Sort their names using a Venn diagram and a Carroll diagram. Then show their numbers in a two-way frequency table.
+[Visualcaption] Fruit and vegetables · replies   CH06-T023
+| Name | Likes vegetables | Likes fruit |
+| Rohan | Yes | Yes |
+| Arjun | No | Yes |
+| Rudra | No | No |
+| Sameer | Yes | No |
+| Anita | No | Yes |
+| Diya | Yes | No |
+| Neel | Yes | Yes |
+| Maya | No | Yes |
+| Sneha | Yes | No |
+| Eshan | No | Yes |
+[Answer] Worked answer
+Draw two loops in one rectangle. Label the left loop V for vegetables and the right loop F for fruit. Let the loops overlap.
+Rohan said yes to both questions. Write his name once in the shared middle part, called the overlap. His name now belongs to both groups.
+Sameer said yes only to vegetables, so his name goes in the left loop, outside the overlap. Rudra said no to both questions. Put his name outside both loops, but still inside the rectangle.
+[PNEnd] END PANEL CH06-PAGE041-PANEL01

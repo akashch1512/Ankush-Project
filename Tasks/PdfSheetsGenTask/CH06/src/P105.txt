@@ -1,0 +1,86 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 105
+[PNRunning] CH06-PAGE105 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T050  Worked table · Counting children and families
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T050: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution table. Keep the five value, frequency and product triples (0,7,0), (1,9,9), (2,8,16), (3,4,12), (4,2,8). Align each product with its factors. Label the last row as 30 families and 45 children.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Children per family, x | Families, f | Children counted, f × x
+Row 1 · 0 | 7 | 7 × 0 = 0
+Row 2 · 1 | 9 | 9 × 1 = 9
+Row 3 · 2 | 8 | 8 × 2 = 16
+Row 4 · 3 | 4 | 4 × 3 = 12
+Row 5 · 4 | 2 | 2 × 4 = 8
+Row 6 · Total | 30 families | 45 children
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T049  Children in the families surveyed
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T049: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question table. Pair children in a family with number of families in this order: 0 → 7, 1 → 9, 2 → 8, 3 → 4, 4 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Children in a family | 0 | 1 | 2 | 3 | 4
+Row 1 · Number of families | 7 | 9 | 8 | 4 | 2
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T050  Worked table · Counting children and families
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE105-PANEL01
+[PNMeta] SOURCE: Worked table · Counting children and families   CH06-T050
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE105-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE105-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE105-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T050  Worked table · Counting children and families  |  APPLIES TO: CH06-PAGE105-PANEL01 / CH06-T050 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution table. Keep the five value, frequency and product triples (0,7,0), (1,9,9), (2,8,16), (3,4,12), (4,2,8). Align each product with its factors. Label the last row as 30 families and 45 children.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Children per family, x | Families, f | Children counted, f × x
+Row 1 · 0 | 7 | 7 × 0 = 0
+Row 2 · 1 | 9 | 9 × 1 = 9
+Row 3 · 2 | 8 | 8 × 2 = 16
+Row 4 · 3 | 4 | 4 × 3 = 12
+Row 5 · 4 | 2 | 2 × 4 = 8
+Row 6 · Total | 30 families | 45 children
+[PNMeta] SOURCE: CH06-T049  Children in the families surveyed  |  APPLIES TO: CH06-PAGE105-PANEL01 / CH06-T049 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair children in a family with number of families in this order: 0 → 7, 1 → 9, 2 → 8, 3 → 4, 4 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Children in a family | 0 | 1 | 2 | 3 | 4
+Row 1 · Number of families | 7 | 9 | 8 | 4 | 2
+[PNMeta] SOURCE: CH06-T050  Worked table · Counting children and families  |  APPLIES TO: CH06-PAGE105-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+We can also show the working in a table. Here, x means the number of children in one family. The frequency, f, tells us how many families have that number of children. Multiply f by x to find the total number of children in each row.
+[Visualcaption] Worked table · Counting children and families   CH06-T050
+| Children per family, x | Families, f | Children counted, f × x |
+| 0 | 7 | 7 × 0 = 0 |
+| 1 | 9 | 9 × 1 = 9 |
+| 2 | 8 | 8 × 2 = 16 |
+| 3 | 4 | 4 × 3 = 12 |
+| 4 | 2 | 2 × 4 = 8 |
+| Total | 30 families | 45 children |
+[PNEnd] END PANEL CH06-PAGE105-PANEL01
+[PNRunning] CH06-PAGE105-PANEL02
+[PNMeta] SOURCE: Example 6 · How many children per family?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE105-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE105-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE105-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T049  Children in the families surveyed  |  APPLIES TO: CH06-PAGE105-PANEL02 / CH06-T049 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair children in a family with number of families in this order: 0 → 7, 1 → 9, 2 → 8, 3 → 4, 4 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Children in a family | 0 | 1 | 2 | 3 | 4
+Row 1 · Number of families | 7 | 9 | 8 | 4 | 2
+[PNMeta] SOURCE: CH06-T049  Children in the families surveyed  |  APPLIES TO: CH06-PAGE105-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+A spreadsheet can help with a long list of numbers. Each small box is called a cell. A cell’s name gives its column and row. For example, A2 means column A, row 2. Let’s use the family data.
+[Teachingstep] 1.	In column A, enter 0, 1, 2, 3, 4 in cells A2 to A6. Put one number in each cell. These are the numbers of children in a family.
+[Teachingstep] 2.	In column B, enter 7, 9, 8, 4, 2 in cells B2 to B6. These are the numbers of families.
+[Teachingstep] 3.	In cell C2, type =A2*B2. The * sign means multiply. This formula multiplies the two numbers in the same row.
+[Teachingstep] 4.	Copy cell C2. Select cells C3 to C6 and paste. The spreadsheet changes the row numbers in each copied formula. Column C now gives the total number of children in each group of families.
+[Teachingstep] 5.	In an empty cell, type =SUM(C2:C6)/SUM(B2:B6). SUM(C2:C6) adds the values in cells C2 to C6: 45 children. SUM(B2:B6) adds the values in cells B2 to B6: 30 families. The / sign means divide. The formula gives 45 ÷ 30 = 1.5 children per family.
+[PNEnd] END PANEL CH06-PAGE105-PANEL02

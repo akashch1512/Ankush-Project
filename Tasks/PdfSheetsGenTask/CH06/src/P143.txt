@@ -1,0 +1,96 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 143
+[PNRunning] CH06-PAGE143 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T074  The two classes together
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T074: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 5(a) worked answer. Five flavour rows in question order, totals 8,13,22,16,21. Bottom row 40,40,80.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Class A | Class B | Total
+Row 1 · Strawberry | 3 | 5 | 8
+Row 2 · Coffee | 9 | 4 | 13
+Row 3 · Chocolate | 12 | 10 | 22
+Row 4 · Pistachio | 6 | 10 | 16
+Row 5 · Vanilla | 10 | 11 | 21
+Row 6 · Total | 40 | 40 | 80
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T072  Favourite ice cream in Class A
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T072: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 5, question frequency table for Class A. Preserve five flavours in the stated order and counts 3, 9, 12, 6, 10. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 3
+Row 2 · Coffee | 9
+Row 3 · Chocolate | 12
+Row 4 · Pistachio | 6
+Row 5 · Vanilla | 10
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T073  Favourite ice cream in Class B
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T073: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 5, question frequency table for Class B. Preserve five flavours in the stated order and counts 5, 4, 10, 10, 11. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 5
+Row 2 · Coffee | 4
+Row 3 · Chocolate | 10
+Row 4 · Pistachio | 10
+Row 5 · Vanilla | 11
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T074  The two classes together
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE143-PANEL01
+[PNMeta] SOURCE: The two classes together   CH06-T074
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE143-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE143-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE143-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T074  The two classes together  |  APPLIES TO: CH06-PAGE143-PANEL01 / CH06-T074 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 5(a) worked answer. Five flavour rows in question order, totals 8,13,22,16,21. Bottom row 40,40,80.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Class A | Class B | Total
+Row 1 · Strawberry | 3 | 5 | 8
+Row 2 · Coffee | 9 | 4 | 13
+Row 3 · Chocolate | 12 | 10 | 22
+Row 4 · Pistachio | 6 | 10 | 16
+Row 5 · Vanilla | 10 | 11 | 21
+Row 6 · Total | 40 | 40 | 80
+[PNMeta] SOURCE: CH06-T072  Favourite ice cream in Class A  |  APPLIES TO: CH06-PAGE143-PANEL01 / CH06-T072 — source reference only; no additional assigned figure/table
+[PNContext] Revision 5, question frequency table for Class A. Preserve five flavours in the stated order and counts 3, 9, 12, 6, 10. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 3
+Row 2 · Coffee | 9
+Row 3 · Chocolate | 12
+Row 4 · Pistachio | 6
+Row 5 · Vanilla | 10
+[PNMeta] SOURCE: CH06-T073  Favourite ice cream in Class B  |  APPLIES TO: CH06-PAGE143-PANEL01 / CH06-T073 — source reference only; no additional assigned figure/table
+[PNContext] Revision 5, question frequency table for Class B. Preserve five flavours in the stated order and counts 5, 4, 10, 10, 11. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 5
+Row 2 · Coffee | 4
+Row 3 · Chocolate | 10
+Row 4 · Pistachio | 10
+Row 5 · Vanilla | 11
+[PNMeta] SOURCE: CH06-T074  The two classes together  |  APPLIES TO: CH06-PAGE143-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+(a) Put both classes on the same row for each flavour. For strawberry, 3 students in A and 5 in B make a row total of 8. Read across to add each of the other flavours.
+[Visualcaption] The two classes together   CH06-T074
+| Flavour | Class A | Class B | Total |
+| Strawberry | 3 | 5 | 8 |
+| Coffee | 9 | 4 | 13 |
+| Chocolate | 12 | 10 | 22 |
+| Pistachio | 6 | 10 | 16 |
+| Vanilla | 10 | 11 | 21 |
+| Total | 40 | 40 | 80 |
+(b)(i) On the coffee row, 9 + 4 = 13 students.
+(ii) Down the total column, 8 + 13 + 22 + 16 + 21 = 80 students. The class sizes give the same answer, 40 + 40 = 80.
+[PNEnd] END PANEL CH06-PAGE143-PANEL01

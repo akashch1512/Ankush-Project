@@ -1,0 +1,86 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 077
+[PNRunning] CH06-PAGE077 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T047  Favourite hobbies
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-T047: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Keep the five source frequencies and total. Leave out worked angles and square counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Hobby | Number of students
+Row 1 · Jogging | 12
+Row 2 · Swimming | 9
+Row 3 · Cycling | 8
+Row 4 · Singing | 5
+Row 5 · Reading | 6
+Row 6 · Total | 40
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F034  Worked answer (a) · Hobbies
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F034: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer pie chart. Clockwise from noon: jogging 108°, swimming 81°, cycling 72°, singing 45°, reading 54°. Label the sectors with keyed letters, actual angles and a complete hobby key.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T047  Favourite hobbies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE077-PANEL01
+[PNMeta] SOURCE: 4  Hobbies in a class
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE077-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE077-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE077-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T047  Favourite hobbies  |  APPLIES TO: CH06-PAGE077-PANEL01 / CH06-T047 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Keep the five source frequencies and total. Leave out worked angles and square counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Hobby | Number of students
+Row 1 · Jogging | 12
+Row 2 · Swimming | 9
+Row 3 · Cycling | 8
+Row 4 · Singing | 5
+Row 5 · Reading | 6
+Row 6 · Total | 40
+[PNMeta] SOURCE: CH06-T047  Favourite hobbies  |  APPLIES TO: CH06-PAGE077-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 4  Hobbies in a class
+[Question] Forty students each chose a hobby. Show the results using
+(a) a pie chart
+(b) a waffle diagram with 120 squares.
+Compare the advantages and disadvantages of the two diagrams.
+[Visualcaption] Favourite hobbies   CH06-T047
+| Hobby | Number of students |
+| Jogging | 12 |
+| Swimming | 9 |
+| Cycling | 8 |
+| Singing | 5 |
+| Reading | 6 |
+| Total | 40 |
+[PNEnd] END PANEL CH06-PAGE077-PANEL01
+[PNRunning] CH06-PAGE077-PANEL02
+[PNMeta] SOURCE: Worked answer (a) · Hobbies   CH06-F034
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE077-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE077-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE077-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F034  Worked answer (a) · Hobbies  |  APPLIES TO: CH06-PAGE077-PANEL02 / CH06-F034 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer pie chart. Clockwise from noon: jogging 108°, swimming 81°, cycling 72°, singing 45°, reading 54°. Label the sectors with keyed letters, actual angles and a complete hobby key.
+[PNMeta] SOURCE: CH06-T047  Favourite hobbies  |  APPLIES TO: CH06-PAGE077-PANEL02 / CH06-T047 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Keep the five source frequencies and total. Leave out worked angles and square counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Hobby | Number of students
+Row 1 · Jogging | 12
+Row 2 · Swimming | 9
+Row 3 · Cycling | 8
+Row 4 · Singing | 5
+Row 5 · Reading | 6
+Row 6 · Total | 40
+[PNMeta] SOURCE: CH06-F034  Worked answer (a) · Hobbies  |  APPLIES TO: CH06-PAGE077-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) One student’s sector has an angle of 360° ÷ 40 = 9°.
+[Calculation] Jogging: 12 × 9° = 108°.   Swimming: 9 × 9° = 81°.
+Cycling: 8 × 9° = 72°.   Singing: 5 × 9° = 45°.   Reading: 6 × 9° = 54°.
+[Visualcaption] Worked answer (a) · Hobbies   CH06-F034
+[PNEnd] END PANEL CH06-PAGE077-PANEL02

@@ -1,0 +1,34 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 133
+[PNRunning] CH06-PAGE133 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F044  Compound bar chart of favourite subjects
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F044: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Key Ideas, teaching recap. Six vertical stacked bars. In English, Computer Applications, Mathematics, Science, Geography and History order, boys = 4,12,6,2,2,1 and girls = 4,0,2,1,4,4. Students axis 0–14. Legend and pattern distinguish the upper group.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F045  Dual bar chart of birth months
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F045: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Key Ideas, teaching recap. January to December paired bars. Boys = 1,1,2,2,1,2,1,2,6,2,6,1. Girls = 0,1,1,2,1,3,2,0,2,0,1,1. Display a shared baseline, integer ticks 0–6 and a two-entry key.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F044  Compound bar chart of favourite subjects
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE133-PANEL01
+[PNMeta] SOURCE: Data Representation
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE133-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE133-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE133-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F044  Compound bar chart of favourite subjects  |  APPLIES TO: CH06-PAGE133-PANEL01 / CH06-F044 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Key Ideas, teaching recap. Six vertical stacked bars. In English, Computer Applications, Mathematics, Science, Geography and History order, boys = 4,12,6,2,2,1 and girls = 4,0,2,1,4,4. Students axis 0–14. Legend and pattern distinguish the upper group.
+[PNMeta] SOURCE: CH06-F045  Dual bar chart of birth months  |  APPLIES TO: CH06-PAGE133-PANEL01 / CH06-F045 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Key Ideas, teaching recap. January to December paired bars. Boys = 1,1,2,2,1,2,1,2,6,2,6,1. Girls = 0,1,1,2,1,3,2,0,2,0,1,1. Display a shared baseline, integer ticks 0–6 and a two-entry key.
+[PNMeta] SOURCE: CH06-F044  Compound bar chart of favourite subjects  |  APPLIES TO: CH06-PAGE133-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Data Representation
+### Compound bar charts and dual bar charts
+A compound bar chart shows a total and its parts. A dual bar chart puts two groups side by side, with both bars starting at zero. Try reading the charts below. In the compound chart, the whole English bar reaches 8 students. In the dual chart, June’s two bars show 2 boys and 3 girls.
+[Visualcaption] Compound bar chart of favourite subjects   CH06-F044
+[Visualcaption] Dual bar chart of birth months   CH06-F045
+[PNEnd] END PANEL CH06-PAGE133-PANEL01

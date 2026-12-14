@@ -1,0 +1,34 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 064
+[PNRunning] CH06-PAGE064 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F021  Favourite subjects in another class
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F021: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question graphic. From top: English, Computer Applications, Mathematics, Science, Geography, History. Unhatched blue boys lengths 2,8,4,10,0,6 followed by hatched green girls lengths 9,2,4,6,3,2. Horizontal scale Number of students 0–18 with unit grid and even labels; vertical Subject. No answer markers.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F021  Favourite subjects in another class
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE064-PANEL01
+[PNMeta] SOURCE: Example 4 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE064-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE064-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE064-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F021  Favourite subjects in another class  |  APPLIES TO: CH06-PAGE064-PANEL01 / CH06-F021 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question graphic. From top: English, Computer Applications, Mathematics, Science, Geography, History. Unhatched blue boys lengths 2,8,4,10,0,6 followed by hatched green girls lengths 9,2,4,6,3,2. Horizontal scale Number of students 0–18 with unit grid and even labels; vertical Subject. No answer markers.
+[PNMeta] SOURCE: CH06-F021  Favourite subjects in another class  |  APPLIES TO: CH06-PAGE064-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 4 · Now you try
+[Question] Another class chose its favourite subjects. Use its horizontal chart.
+(a) Which subject is the most popular?
+(b) Which is the least popular?
+(c) Which subject is the most popular among the boys?
+[Visualcaption] Favourite subjects in another class   CH06-F021
+[Answer] Worked answer
+(a) Science has 16 students altogether. It has the longest whole bar.
+(b) Geography has only 3 students. It has the shortest whole bar.
+(c) Look at the plain blue parts, which show the boys. Science’s blue part starts at zero and reaches 10, farther than any other blue part. Science is the most popular subject among the boys.
+[PNEnd] END PANEL CH06-PAGE064-PANEL01

@@ -1,0 +1,29 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 155
+[PNRunning] CH06-PAGE155 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F059  Donations by club members
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F059: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 11, given frequency bar chart. Dollar amounts 15,20,25,30,35,40,45 on the horizontal axis as equally spaced categories. Corresponding frequencies 2,6,6,3,4,1,2. Vertical scale 0–7 in ones. No calculated summaries on the chart.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F059  Donations by club members
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE155-PANEL01
+[PNMeta] SOURCE: Question 11  Donations to the Helping Hand Club
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE155-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE155-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE155-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F059  Donations by club members  |  APPLIES TO: CH06-PAGE155-PANEL01 / CH06-F059 — source reference only; no additional assigned figure/table
+[PNContext] Revision 11, given frequency bar chart. Dollar amounts 15,20,25,30,35,40,45 on the horizontal axis as equally spaced categories. Corresponding frequencies 2,6,6,3,4,1,2. Vertical scale 0–7 in ones. No calculated summaries on the chart.
+[PNMeta] SOURCE: CH06-F059  Donations by club members  |  APPLIES TO: CH06-PAGE155-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(c) Two students gave the smallest donation, $15, and two gave the largest, $45. If we remove one of these donations, another donation of the same amount remains. The smallest and largest donations stay $15 and $45, so the range stays the same.
+(d) The new range must be $30 + $5 = $35.
+If the new donation is the smallest, the greatest donation stays $45. The new donation must be $45 − $35 = $10.
+If the new donation is the greatest, the smallest donation stays $15. The new donation must be $15 + $35 = $50.
+A donation between $15 and $45 would leave the smallest and largest values unchanged. So $10 and $50 are the only possibilities.
+[PNEnd] END PANEL CH06-PAGE155-PANEL01

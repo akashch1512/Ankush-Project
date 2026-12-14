@@ -1,0 +1,82 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 103
+[PNRunning] CH06-PAGE103 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F063  Worked model · The mean as an equal share
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-F063: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Worked teaching model. Show two aligned bar charts with identical vertical scale 0–1.9 m, ticks 0, 0.5, 1.0, 1.5 and no break. The first has seven original heights in table order: 1.68, 1.58, 1.55, 1.55, 1.50, 1.58, 1.55 m. The second has seven equal model bars at 1.57 m. Label positions 1–7, Height (m), Student and Model bar. Both totals are 10.99 m; display 10.99 m ÷ 7 = 1.57 m. Upper bars navy, lower teal. State that the lower bars model equal sharing and that actual student heights do not change. The learner should see that the total stays fixed when divided into seven equal shares. Place after the worked answer, never in the unsolved question.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T048  Heights of seven students
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T048: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. List each student once in source order with their height in metres. Preserve both decimal places, including 1.50. Keep values unmarked.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Student | Height (m)
+Row 1 · Jay | 1.68
+Row 2 · Ganesh | 1.58
+Row 3 · Rita | 1.55
+Row 4 · Sanjay | 1.55
+Row 5 · Kavya | 1.50
+Row 6 · Pranav | 1.58
+Row 7 · Rishab | 1.55
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F063  Worked model · The mean as an equal share
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE103-PANEL01
+[PNMeta] SOURCE: Recall · The mean
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE103-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE103-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE103-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T048  Heights of seven students  |  APPLIES TO: CH06-PAGE103-PANEL01 / CH06-T048 — source reference only; no additional assigned figure/table
+[PNContext] Question data. List each student once in source order with their height in metres. Preserve both decimal places, including 1.50. Keep values unmarked.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Student | Height (m)
+Row 1 · Jay | 1.68
+Row 2 · Ganesh | 1.58
+Row 3 · Rita | 1.55
+Row 4 · Sanjay | 1.55
+Row 5 · Kavya | 1.50
+Row 6 · Pranav | 1.58
+Row 7 · Rishab | 1.55
+[PNMeta] SOURCE: CH06-T048  Heights of seven students  |  APPLIES TO: CH06-PAGE103-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Recall · The mean
+Imagine sharing the total height equally among the seven students. Each equal share would be the mean height. This idea works with other measurements too.
+[Calculation] Mean = sum of all the values ÷ number of values
+[Question] How would you find the mean height of your own class? Try the method first with the seven students in the table.
+[PNEnd] END PANEL CH06-PAGE103-PANEL01
+[PNRunning] CH06-PAGE103-PANEL02
+[PNMeta] SOURCE: Worked model · The mean as an equal share   CH06-F063
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE103-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE103-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE103-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F063  Worked model · The mean as an equal share  |  APPLIES TO: CH06-PAGE103-PANEL02 / CH06-F063 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Worked teaching model. Show two aligned bar charts with identical vertical scale 0–1.9 m, ticks 0, 0.5, 1.0, 1.5 and no break. The first has seven original heights in table order: 1.68, 1.58, 1.55, 1.55, 1.50, 1.58, 1.55 m. The second has seven equal model bars at 1.57 m. Label positions 1–7, Height (m), Student and Model bar. Both totals are 10.99 m; display 10.99 m ÷ 7 = 1.57 m. Upper bars navy, lower teal. State that the lower bars model equal sharing and that actual student heights do not change. The learner should see that the total stays fixed when divided into seven equal shares. Place after the worked answer, never in the unsolved question.
+[PNMeta] SOURCE: CH06-T048  Heights of seven students  |  APPLIES TO: CH06-PAGE103-PANEL02 / CH06-T048 — source reference only; no additional assigned figure/table
+[PNContext] Question data. List each student once in source order with their height in metres. Preserve both decimal places, including 1.50. Keep values unmarked.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Student | Height (m)
+Row 1 · Jay | 1.68
+Row 2 · Ganesh | 1.58
+Row 3 · Rita | 1.55
+Row 4 · Sanjay | 1.55
+Row 5 · Kavya | 1.50
+Row 6 · Pranav | 1.58
+Row 7 · Rishab | 1.55
+[PNMeta] SOURCE: CH06-F063  Worked model · The mean as an equal share  |  APPLIES TO: CH06-PAGE103-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+Measure each student in the same unit. Add the heights, then divide by the number of students you actually measured. Here we have seven measurements in metres.
+[Calculation] 1.68 + 1.58 + 1.55 + 1.55 + 1.50 + 1.58 + 1.55 = 10.99 m
+[Calculation] Mean height = 10.99 ÷ 7 = 1.57 m.
+The mean, 1.57 m, is between the shortest height, 1.50 m, and the tallest height, 1.68 m. That is a useful check. The mean can be 1.57 m even if no student in the group has that exact height.
+Compare the two rows below. The model shares the same total among seven equal bars. It helps us see what the mean represents.
+[Visualcaption] Worked model · The mean as an equal share   CH06-F063
+[PNEnd] END PANEL CH06-PAGE103-PANEL02

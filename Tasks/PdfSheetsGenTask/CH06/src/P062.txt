@@ -1,0 +1,35 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 062
+[PNRunning] CH06-PAGE062 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F019  The same birthdays shown in pairs
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F019: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching graphic. Side-by-side monthly bars, boys first/blue and girls second/hatched green. Boys January–December: 1,1,2,2,1,2,1,2,6,2,6,1. Girls: 0,1,1,2,1,3,2,0,2,0,1,1. Label Month and Number of students with scale 0–6 in ones. Keep the empty space for zero-value bars.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F018  Birth months split into boys and girls
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F018: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Teaching graphic. January through December, bottom blue boys segments 1,1,2,2,1,2,1,2,6,2,6,1; upper hatched green girls segments 0,1,1,2,1,3,2,0,2,0,1,1. Vertical Number of students from 0 to 9 in ones; horizontal Month. Include both legend entries.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F019  The same birthdays shown in pairs
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE062-PANEL01
+[PNMeta] SOURCE: The same birthdays shown in pairs   CH06-F019
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE062-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE062-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE062-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F019  The same birthdays shown in pairs  |  APPLIES TO: CH06-PAGE062-PANEL01 / CH06-F019 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching graphic. Side-by-side monthly bars, boys first/blue and girls second/hatched green. Boys January–December: 1,1,2,2,1,2,1,2,6,2,6,1. Girls: 0,1,1,2,1,3,2,0,2,0,1,1. Label Month and Number of students with scale 0–6 in ones. Keep the empty space for zero-value bars.
+[PNMeta] SOURCE: CH06-F018  Birth months split into boys and girls  |  APPLIES TO: CH06-PAGE062-PANEL01 / CH06-F018 — source reference only; no additional assigned figure/table
+[PNContext] Teaching graphic. January through December, bottom blue boys segments 1,1,2,2,1,2,1,2,6,2,6,1; upper hatched green girls segments 0,1,1,2,1,3,2,0,2,0,1,1. Vertical Number of students from 0 to 9 in ones; horizontal Month. Include both legend entries.
+[PNMeta] SOURCE: CH06-F019  The same birthdays shown in pairs  |  APPLIES TO: CH06-PAGE062-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+You could also set those two bars next to each other, starting them both at zero. This makes a dual bar chart. June’s pair now shows 2 boys beside 3 girls.
+[Visualcaption] The same birthdays shown in pairs   CH06-F019
+[Question] Look back at the compound bar chart and the dual bar chart. What are the advantages and disadvantages of each? Which makes monthly totals easier to compare? Which makes boys and girls easier to compare? What takes more work in each chart?
+[Answer] One way to compare them
+A compound bar chart shows the total straight away. That is an advantage. June’s whole bar reaches 5. But to find the number of girls, you must subtract 2 from 5. That extra step is a disadvantage.
+In a dual bar chart, both bars start at zero. This makes the boys’ and girls’ numbers easy to compare. But the total is not shown by one bar. For June, you need to add 2 + 3 = 5.
+[PNEnd] END PANEL CH06-PAGE062-PANEL01

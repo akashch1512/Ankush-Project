@@ -1,0 +1,65 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 055
+[PNRunning] CH06-PAGE055 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T044  Completed travel table
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T044: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Missing entries in reading order are 16, 17, 24 and 54. School-year totals 46 and 54 sum to 100.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Transport | Year 7 | Year 8 | Total
+Row 1 · Walk | 16 | 12 | 28
+Row 2 · Bicycle | 3 | 17 | 20
+Row 3 · Car | 18 | 5 | 23
+Row 4 · Taxi | 4 | 1 | 5
+Row 5 · Bus | 5 | 19 | 24
+Row 6 · Total | 46 | 54 | 100
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T043  Travel to school · four missing numbers
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T043: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question table. Place an unfilled circle in four cells: Year 7/walk, Year 8/bicycle, bus total and Year 8 total. Keep all other counts visible.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Transport | Year 7 | Year 8 | Total
+Row 1 · Walk | ○ | 12 | 28
+Row 2 · Bicycle | 3 | ○ | 20
+Row 3 · Car | 18 | 5 | 23
+Row 4 · Taxi | 4 | 1 | 5
+Row 5 · Bus | 5 | 19 | ○
+Row 6 · Total | 46 | ○ | 100
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T044  Completed travel table
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE055-PANEL01
+[PNMeta] SOURCE: Completed travel table   CH06-T044
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE055-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE055-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE055-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T044  Completed travel table  |  APPLIES TO: CH06-PAGE055-PANEL01 / CH06-T044 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Missing entries in reading order are 16, 17, 24 and 54. School-year totals 46 and 54 sum to 100.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Transport | Year 7 | Year 8 | Total
+Row 1 · Walk | 16 | 12 | 28
+Row 2 · Bicycle | 3 | 17 | 20
+Row 3 · Car | 18 | 5 | 23
+Row 4 · Taxi | 4 | 1 | 5
+Row 5 · Bus | 5 | 19 | 24
+Row 6 · Total | 46 | 54 | 100
+[PNMeta] SOURCE: CH06-T044  Completed travel table  |  APPLIES TO: CH06-PAGE055-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Visualcaption] Completed travel table   CH06-T044
+| Transport | Year 7 | Year 8 | Total |
+| Walk | 16 | 12 | 28 |
+| Bicycle | 3 | 17 | 20 |
+| Car | 18 | 5 | 23 |
+| Taxi | 4 | 1 | 5 |
+| Bus | 5 | 19 | 24 |
+| Total | 46 | 54 | 100 |
+(b) Walking has the highest total, 28 students.
+(c) Bus is most common in Year 8, with 19 students. In Year 7, only 5 of 46 take the bus, compared with 18 who come by car and 16 who walk.
+(d) Taxi is least common, with 5 students. One possible reason is that taking a taxi every day costs a lot. The table tells you how many took taxis. You would need to ask the students to find out their reasons.
+[PNEnd] END PANEL CH06-PAGE055-PANEL01

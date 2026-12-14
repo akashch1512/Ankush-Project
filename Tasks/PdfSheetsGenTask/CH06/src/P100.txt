@@ -1,0 +1,56 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 100
+[PNRunning] CH06-PAGE100 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-08   Time to leave — Visible Tez and Tara in assigned story or companion material; current staff action governs.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-08   Time to leave — Any assigned Pip delivery; one message per trip.
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[GNContextLabel] Carried forward from: CH06-07   A way home / ART DIRECTION   /   A safe way home
+[GNContextText] Tara and the Wooden Carrying Helper secure both leaves fully open; the inset door moves freely in its own frame. Keep the removed support clear of the walkway.
+[GNContextLabel] Carried forward from: CH06-07   A way home / ART DIRECTION   /   At the inner shelf
+[GNContextText] Veer is outside the fair and Pip is away at the Pavilion.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE100-PANEL01
+[PNMeta] SOURCE: From the same side of the shelf as in scene 07, Kabir picks up his notebook from the paving. The Wooden Gate Helper opens its evening register where it already lies on the shelf. Tara stands on the shelf side with Ahana, Vihaan, Navya, Ira and Tez. Navya sets the work lamp on the shelf edge to light the writing. At the open Gate, the Wooden Carrying Helper checks that the catches still hold both leaves fully open. Show just the people who are here. A separate local escort guards the equipment exit. The route out stays clear.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE100-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE100-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE100-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE100-PANEL01 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE100-PANEL01 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   Earlier crossings  |  APPLIES TO: CH06-PAGE100-PANEL01 / CH06-08   Time to leave / ART DIRECTION   /   Earlier crossings
+[PNContext] From the same side of the shelf as in scene 07, Kabir picks up his notebook from the paving. The Wooden Gate Helper opens its evening register where it already lies on the shelf. Tara stands on the shelf side with Ahana, Vihaan, Navya, Ira and Tez. Navya sets the work lamp on the shelf edge to light the writing. At the open Gate, the Wooden Carrying Helper checks that the catches still hold both leaves fully open. Show just the people who are here. A separate local escort guards the equipment exit. The route out stays clear.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# CH06-08   Time to leave
+[Productioncue] SETTING AND VIEW   /   non-printing
+[Illustrationdirection] Stay on the Entry Court side of the open Blue Gate. The pale writing shelf and the open leaves are in the same location. Keep the clear walking lane beside the shelf and the equipment passage separate. The repaired joint holds, the lifting support is out, and the fair is still in its night lighting.
+[Productioncue] ART DIRECTION   /   Earlier crossings
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE100-PANEL01; CH06-PAGE100-PANEL02
+[Illustrationdirection] From the same side of the shelf as in scene 07, Kabir picks up his notebook from the paving. The Wooden Gate Helper opens its evening register where it already lies on the shelf. Tara stands on the shelf side with Ahana, Vihaan, Navya, Ira and Tez. Navya sets the work lamp on the shelf edge to light the writing. At the open Gate, the Wooden Carrying Helper checks that the catches still hold both leaves fully open. Show just the people who are here. A separate local escort guards the equipment exit. The route out stays clear.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] Three hundred invitations went out tonight, including the trio’s. Some guests are already walking home. Tara has to plan for everyone who might stay.
+[PNEnd] END PANEL CH06-PAGE100-PANEL01
+[PNRunning] CH06-PAGE100-PANEL02
+[PNMeta] SOURCE: The Wooden Gate Helper opens its evening register where it already lies on the shelf.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE100-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE100-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE100-PANEL02 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-08   Time to leave / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE100-PANEL02 / CH06-08   Time to leave / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE100-PANEL02 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE100-PANEL02 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   Earlier crossings  |  APPLIES TO: CH06-PAGE100-PANEL02 / open register / shelf group / work lamp / Gate catches / guarded exit — established state only
+[PNContext] The Wooden Gate Helper opens its evening register where it already lies on the shelf. Tara stands on the shelf side with Ahana, Vihaan, Navya, Ira and Tez. Navya sets the work lamp on the shelf edge to light the writing. At the open Gate, the Wooden Carrying Helper checks that the catches still hold both leaves fully open. Show just the people who are here. A separate local escort guards the equipment exit. The route out stays clear.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] SPEECH BUBBLE TEXT   /   Ahana
+[Readertext] When we tell the last children it’s time to go, how long will they need?
+[Productioncue] SPEECH BUBBLE TEXT   /   Tara
+[Readertext] Once they’re out, we still need three minutes to fold the fair and get the caravan onto the Moon Path. I want a whole minute to spare before it narrows to four metres.
+[PNEnd] END PANEL CH06-PAGE100-PANEL02

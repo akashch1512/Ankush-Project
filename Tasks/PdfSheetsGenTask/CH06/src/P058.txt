@@ -1,0 +1,52 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 058
+[PNRunning] CH06-PAGE058 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F013  A class chooses its favourite drinks
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F013: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question pictogram. Four rows in order: hot drink 6 whole smiling faces, soft drink 3, fruit juice 5, water 1 whole and one left half-face. Key: one full face represents 2 students. All whole faces equal in size; leave the half face visible. No computed counts in the figure.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F013  A class chooses its favourite drinks
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE058-PANEL01
+[PNMeta] SOURCE: TEACHING   /   T6.3   /   friendly narrator
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE058-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE058-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE058-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] TEACHING   /   T6.3   /   friendly narrator
+# 6.3  Presenting Data
+Imagine you have a page full of survey answers. Can you quickly find the favourite choice? A diagram can make the answers easier to compare. Here you’ll learn to draw diagrams and read the information they show.
+Here are eight ways to present data.
+[Teachingstep] 1.	Pictograms
+[Teachingstep] 2.	Bar charts (simple, dual and compound)
+[Teachingstep] 3.	Waffle diagrams
+[Teachingstep] 4.	Pie charts
+[Teachingstep] 5.	Frequency diagrams
+[Teachingstep] 6.	Line graphs
+[Teachingstep] 7.	Scatter graphs
+[Teachingstep] 8.	Other infographics
+[PNEnd] END PANEL CH06-PAGE058-PANEL01
+[PNRunning] CH06-PAGE058-PANEL02
+[PNMeta] SOURCE: Infographics
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE058-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE058-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE058-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F013  A class chooses its favourite drinks  |  APPLIES TO: CH06-PAGE058-PANEL02 / CH06-F013 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question pictogram. Four rows in order: hot drink 6 whole smiling faces, soft drink 3, fruit juice 5, water 1 whole and one left half-face. Key: one full face represents 2 students. All whole faces equal in size; leave the half face visible. No computed counts in the figure.
+[PNMeta] SOURCE: CH06-F013  A class chooses its favourite drinks  |  APPLIES TO: CH06-PAGE058-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Infographics
+An infographic uses pictures or diagrams to show information. A pictogram is one kind of infographic. It uses little pictures, called icons, to stand for amounts.
+Always include a key, also called a legend, to show how much one icon stands for. Read the key first when you use a pictogram.
+[Question] Read the key in this class survey. Which drink is the favourite? Which is the least popular? What does half a face stand for?
+[Visualcaption] A class chooses its favourite drinks   CH06-F013
+[Answer] Check your thinking
+A whole face stands for 2 students, so half a face stands for 1 student. The water row shows 2 + 1 = 3 students. Six whole faces for hot drinks mean 6 × 2 = 12 students. Soft drinks have 3 × 2 = 6 and fruit juice has 5 × 2 = 10. Hot drinks are the most popular choice. Plain water is the least popular.
+[PNEnd] END PANEL CH06-PAGE058-PANEL02

@@ -1,0 +1,66 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 141
+[PNRunning] CH06-PAGE141 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F051  Even numbers from 2 to 20 sorted by divisibility by 8
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F051: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 4(b) worked answer. Label the oval Divisible by 8. Inside: 8,16. Outside: 2,4,6,10,12,14,18,20. Retain the same rectangular universe.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T071  Carroll diagram for part (b)
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T071: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 4(b) worked answer. The two entries on the left and eight on the right account for all ten even integers exactly once.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Divisible by 8 | Not divisible by 8
+Row 1 · 8 | 2
+Row 2 · 16 | 4
+Row 3 · [blank] | 6
+Row 4 · [blank] | 10
+Row 5 · [blank] | 12
+Row 6 · [blank] | 14
+Row 7 · [blank] | 18
+Row 8 · [blank] | 20
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F050  Even numbers from 2 to 20 sorted by divisibility by 4
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F050: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 4(a) worked answer. Label the oval Divisible by 4; show 4,8,12,16,20 inside and 2,6,10,14,18 outside. All ten must fit in the enclosing rectangle.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F051  Even numbers from 2 to 20 sorted by divisibility by 8
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE141-PANEL01
+[PNMeta] SOURCE: Even numbers from 2 to 20 sorted by divisibility by 8   CH06-F051
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE141-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE141-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE141-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F051  Even numbers from 2 to 20 sorted by divisibility by 8  |  APPLIES TO: CH06-PAGE141-PANEL01 / CH06-F051 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 4(b) worked answer. Label the oval Divisible by 8. Inside: 8,16. Outside: 2,4,6,10,12,14,18,20. Retain the same rectangular universe.
+[PNMeta] SOURCE: CH06-T071  Carroll diagram for part (b)  |  APPLIES TO: CH06-PAGE141-PANEL01 / CH06-T071 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 4(b) worked answer. The two entries on the left and eight on the right account for all ten even integers exactly once.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Divisible by 8 | Not divisible by 8
+Row 1 · 8 | 2
+Row 2 · 16 | 4
+Row 3 · [blank] | 6
+Row 4 · [blank] | 10
+Row 5 · [blank] | 12
+Row 6 · [blank] | 14
+Row 7 · [blank] | 18
+Row 8 · [blank] | 20
+[PNMeta] SOURCE: CH06-F051  Even numbers from 2 to 20 sorted by divisibility by 8  |  APPLIES TO: CH06-PAGE141-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(b) Start again with all ten numbers. Counting in eights gives 8, 16, then 24, which lies beyond 20. Only 8 and 16 belong inside the second circle.
+[Visualcaption] Even numbers from 2 to 20 sorted by divisibility by 8   CH06-F051
+[Visualcaption] Carroll diagram for part (b)   CH06-T071
+| Divisible by 8 | Not divisible by 8 |
+| 8 | 2 |
+| 16 | 4 |
+|  | 6 |
+|  | 10 |
+|  | 12 |
+|  | 14 |
+|  | 18 |
+|  | 20 |
+[PNEnd] END PANEL CH06-PAGE141-PANEL01

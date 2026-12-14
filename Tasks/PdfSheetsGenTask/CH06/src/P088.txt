@@ -1,0 +1,59 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 088
+[PNRunning] CH06-PAGE088 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   Interception at the cart
+[GNContextText] Vihaan is within reach of her arm, Ira and Kabir are by the shelf, and Navya lights the joint from the protected court side. Keep the Wooden Carrying Helper beside the cart; Pip waits clear of the action. His face is still in disguise.
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   The grab
+[GNContextText] At Ahana’s warning Tara turns. Veer lifts the spare from the handcart with both gloved hands and pulls it towards the stone doorway edge. Tara calls out while it is still in his grasp. Return to the previous view of the spare as his gloves close on it. Show its lower edge angling towards the stone.
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal
+[GNContextText] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE088-PANEL01
+[PNMeta] SOURCE: After Tara calls, the Wooden Carrying Helper catches the spare short of the stone.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE088-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE088-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE088-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE088-PANEL01 / CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE088-PANEL01 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE088-PANEL01 / removed wedge / low tool cart / still-jammed Gate — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE088-PANEL01 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   Interception at the cart  |  APPLIES TO: CH06-PAGE088-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   Interception at the cart
+[PNContext] Vihaan is within reach of her arm, Ira and Kabir are by the shelf, and Navya lights the joint from the protected court side. Keep the Wooden Carrying Helper beside the cart; Pip waits clear of the action.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The reveal  |  APPLIES TO: CH06-PAGE088-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   The reveal
+[PNContext] After Tara calls, the Wooden Carrying Helper catches the spare short of the stone. In the tug the braked cart rocks in place. Veer’s glove cuff snags on the cart handle as he jerks back. Show that snag while his hand is still covered. Keep his hat on until after she names him.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   The reveal
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE088-PANEL01; CH06-PAGE088-PANEL02
+[Illustrationdirection] After Tara calls, the Wooden Carrying Helper catches the spare short of the stone. In the tug the braked cart rocks in place. Veer’s glove cuff snags on the cart handle as he jerks back. Show that snag while his hand is still covered. In the next close view the glove remains hanging empty and his exposed hand is gripping the metal. Ahana sees his hand, then the broken streak of paint and his eyes. Keep his hat on until after she names him.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] The Carrying Helper catches the bracket just short of the stone. The cart rocks. A glove cuff catches on the handle.
+[PNEnd] END PANEL CH06-PAGE088-PANEL01
+[PNRunning] CH06-PAGE088-PANEL02
+[PNMeta] SOURCE: Stay with Ahana’s sightline. The empty glove hangs limp from the cart handle. Just beyond it, bare human fingers and the Carrying Helper’s carved fingers grip opposite edges of the same crescent. Give the reader this image in silence, before they see the painted face.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE088-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE088-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE088-PANEL02 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE088-PANEL02 / CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE088-PANEL02 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE088-PANEL02 / removed wedge / low tool cart / still-jammed Gate — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE088-PANEL02 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   Interception at the cart  |  APPLIES TO: CH06-PAGE088-PANEL02 / CH06-06   The hand on the bracket / ART DIRECTION   /   Interception at the cart
+[PNContext] Vihaan is within reach of her arm, Ira and Kabir are by the shelf, and Navya lights the joint from the protected court side. Keep the Wooden Carrying Helper beside the cart; Pip waits clear of the action.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The reveal  |  APPLIES TO: CH06-PAGE088-PANEL02 / Keep his hat on until after she names him.
+[PNContext] Keep his hat on until after she names him.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   The empty glove
+[Illustrationdirection] Stay with Ahana’s sightline. The empty glove hangs limp from the cart handle. Just beyond it, bare human fingers and the Carrying Helper’s carved fingers grip opposite edges of the same crescent. Give the reader this image in silence, before they see the painted face.
+[PNEnd] END PANEL CH06-PAGE088-PANEL02

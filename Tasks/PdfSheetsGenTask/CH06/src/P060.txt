@@ -1,0 +1,47 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 060
+[PNRunning] CH06-PAGE060 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F016  Birth months shown with vertical bars
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F016: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching graphic. January to December in order; heights 1, 2, 3, 4, 2, 5, 3, 2, 8, 2, 7, 2. Horizontal axis Month; vertical Number of students, numbered 0 to 9 in ones.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F017  The same birth months shown with horizontal bars
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F017: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching graphic. Horizontal values 0–9 in ones; December at top and January at bottom. Month totals, January–December: 1, 2, 3, 4, 2, 5, 3, 2, 8, 2, 7, 2. Horizontal axis Number of students, vertical Month.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F016  Birth months shown with vertical bars
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE060-PANEL01
+[PNMeta] SOURCE: Compound and dual bar charts
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE060-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE060-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE060-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F016  Birth months shown with vertical bars  |  APPLIES TO: CH06-PAGE060-PANEL01 / CH06-F016 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching graphic. January to December in order; heights 1, 2, 3, 4, 2, 5, 3, 2, 8, 2, 7, 2. Horizontal axis Month; vertical Number of students, numbered 0 to 9 in ones.
+[PNMeta] SOURCE: CH06-F016  Birth months shown with vertical bars  |  APPLIES TO: CH06-PAGE060-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Compound and dual bar charts
+### Recall · How many birthdays?
+Each bar below stands for one month. Read its height from the zero line. September reaches 8, so eight students were born in September.
+[Visualcaption] Birth months shown with vertical bars   CH06-F016
+[PNEnd] END PANEL CH06-PAGE060-PANEL01
+[PNRunning] CH06-PAGE060-PANEL02
+[PNMeta] SOURCE: The same birth months shown with horizontal bars   CH06-F017
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE060-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE060-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE060-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F017  The same birth months shown with horizontal bars  |  APPLIES TO: CH06-PAGE060-PANEL02 / CH06-F017 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching graphic. Horizontal values 0–9 in ones; December at top and January at bottom. Month totals, January–December: 1, 2, 3, 4, 2, 5, 3, 2, 8, 2, 7, 2. Horizontal axis Number of students, vertical Month.
+[PNMeta] SOURCE: CH06-F016  Birth months shown with vertical bars  |  APPLIES TO: CH06-PAGE060-PANEL02 / CH06-F016 — source reference only; no additional assigned figure/table
+[PNContext] Teaching graphic. January to December in order; heights 1, 2, 3, 4, 2, 5, 3, 2, 8, 2, 7, 2. Horizontal axis Month; vertical Number of students, numbered 0 to 9 in ones.
+[PNMeta] SOURCE: CH06-F017  The same birth months shown with horizontal bars  |  APPLIES TO: CH06-PAGE060-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Turn the arrangement sideways and you can read exactly the same information. In the next chart, start at September and follow the bar to the right. It still reaches 8.
+[Visualcaption] The same birth months shown with horizontal bars   CH06-F017
+[PNEnd] END PANEL CH06-PAGE060-PANEL02

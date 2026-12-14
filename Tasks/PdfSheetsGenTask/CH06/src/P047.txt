@@ -1,0 +1,71 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 047
+[PNRunning] CH06-PAGE047 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T033  Daily TV time · 15 replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T033: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question records. Three rows of five pairs. Keep the hours first and the school group second.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (1, P) | (3, L) | (3, L) | (3, U) | (2, U)
+Row 2 · 2 | (3, P) | (3, U) | (3, U) | (1, L) | (1, P)
+Row 3 · 3 | (1, P) | (2, P) | (3, U) | (2, U) | (1, U)
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T034  Your two-way table · hours of TV
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T034: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question template. Keep all 16 numerical cells empty, including totals.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | 1 hour | 2 hours | 3 hours | Total
+Row 1 · Primary (P) | [blank] | [blank] | [blank] | [blank]
+Row 2 · Lower secondary (L) | [blank] | [blank] | [blank] | [blank]
+Row 3 · Upper secondary (U) | [blank] | [blank] | [blank] | [blank]
+Row 4 · Total | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T033  Daily TV time · 15 replies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE047-PANEL01
+[PNMeta] SOURCE: 3 · Television time
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE047-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE047-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE047-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T033  Daily TV time · 15 replies  |  APPLIES TO: CH06-PAGE047-PANEL01 / CH06-T033 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question records. Three rows of five pairs. Keep the hours first and the school group second.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (1, P) | (3, L) | (3, L) | (3, U) | (2, U)
+Row 2 · 2 | (3, P) | (3, U) | (3, U) | (1, L) | (1, P)
+Row 3 · 3 | (1, P) | (2, P) | (3, U) | (2, U) | (1, U)
+[PNMeta] SOURCE: CH06-T034  Your two-way table · hours of TV  |  APPLIES TO: CH06-PAGE047-PANEL01 / CH06-T034 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question template. Keep all 16 numerical cells empty, including totals.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | 1 hour | 2 hours | 3 hours | Total
+Row 1 · Primary (P) | [blank] | [blank] | [blank] | [blank]
+Row 2 · Lower secondary (L) | [blank] | [blank] | [blank] | [blank]
+Row 3 · Upper secondary (U) | [blank] | [blank] | [blank] | [blank]
+Row 4 · Total | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T033  Daily TV time · 15 replies  |  APPLIES TO: CH06-PAGE047-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 3 · Television time
+[Question] Fifteen students reported how many hours of TV they watch each day. P means primary, L lower secondary and U upper secondary. In (3, L), for example, the 3 is the number of hours.
+(a) Sort the replies in a copy of the empty table.
+(b) How many watch for more than one hour each day?
+(c) Which group has the most students watching for three hours a day?
+[Visualcaption] Daily TV time · 15 replies   CH06-T033
+| Row | 1 | 2 | 3 | 4 | 5 |
+| 1 | (1, P) | (3, L) | (3, L) | (3, U) | (2, U) |
+| 2 | (3, P) | (3, U) | (3, U) | (1, L) | (1, P) |
+| 3 | (1, P) | (2, P) | (3, U) | (2, U) | (1, U) |
+[Visualcaption] Your two-way table · hours of TV   CH06-T034
+| Group | 1 hour | 2 hours | 3 hours | Total |
+| Primary (P) |  |  |  |  |
+| Lower secondary (L) |  |  |  |  |
+| Upper secondary (U) |  |  |  |  |
+| Total |  |  |  |  |
+[PNEnd] END PANEL CH06-PAGE047-PANEL01

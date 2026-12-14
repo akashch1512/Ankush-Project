@@ -1,0 +1,85 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 038
+[PNRunning] CH06-PAGE038 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F009  Stop after three replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-F009: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Intermediate solution strip. Left to right: (Sec, C), (Pri, W), (Sec, B), (Pri, W). Cross off the first three only. Label the fourth entry “next reply”. The three crossed entries correspond to three strokes in the table below.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T019  After the first three replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T019: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Intermediate solution. Exactly three tally strokes: primary/walk, secondary/bus and secondary/car. Keep every number and total cell blank at this stage.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [draw tally: 1] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Motorbike | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Bus | [blank] | [blank] | [draw tally: 1] | [blank] | [blank]
+Row 4 · Car | [blank] | [blank] | [draw tally: 1] | [blank] | [blank]
+Row 5 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T017  Travel survey · read across each row
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T017: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. Twenty pairs kept in reading order. The four rows of five are a reflow of the original list. A pair is one response.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (Sec, C) | (Pri, W) | (Sec, B) | (Pri, W) | (Sec, M)
+Row 2 · 2 | (Sec, B) | (Pri, B) | (Pri, W) | (Pri, C) | (Pri, B)
+Row 3 · 3 | (Sec, W) | (Pri, W) | (Sec, M) | (Sec, C) | (Sec, C)
+Row 4 · 4 | (Pri, B) | (Sec, B) | (Sec, M) | (Sec, C) | (Pri, W)
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T018  Start with an empty frame
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T018: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Worked demonstration, start. All four travel modes and the totals row are labelled, with empty tally and count cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Motorbike | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Bus | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 4 · Car | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 5 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F009  Stop after three replies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE038-PANEL01
+[PNMeta] SOURCE: Stop after three replies   CH06-F009
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE038-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE038-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE038-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F009  Stop after three replies  |  APPLIES TO: CH06-PAGE038-PANEL01 / CH06-F009 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Intermediate solution strip. Left to right: (Sec, C), (Pri, W), (Sec, B), (Pri, W). Cross off the first three only. Label the fourth entry “next reply”. The three crossed entries correspond to three strokes in the table below.
+[PNMeta] SOURCE: CH06-T019  After the first three replies  |  APPLIES TO: CH06-PAGE038-PANEL01 / CH06-T019 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Intermediate solution. Exactly three tally strokes: primary/walk, secondary/bus and secondary/car. Keep every number and total cell blank at this stage.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [draw tally: 1] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Motorbike | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Bus | [blank] | [blank] | [draw tally: 1] | [blank] | [blank]
+Row 4 · Car | [blank] | [blank] | [draw tally: 1] | [blank] | [blank]
+Row 5 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T017  Travel survey · read across each row  |  APPLIES TO: CH06-PAGE038-PANEL01 / CH06-T017 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Twenty pairs kept in reading order. The four rows of five are a reflow of the original list. A pair is one response.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (Sec, C) | (Pri, W) | (Sec, B) | (Pri, W) | (Sec, M)
+Row 2 · 2 | (Sec, B) | (Pri, B) | (Pri, W) | (Pri, C) | (Pri, B)
+Row 3 · 3 | (Sec, W) | (Pri, W) | (Sec, M) | (Sec, C) | (Sec, C)
+Row 4 · 4 | (Pri, B) | (Sec, B) | (Sec, M) | (Sec, C) | (Pri, W)
+[PNMeta] SOURCE: CH06-F009  Stop after three replies  |  APPLIES TO: CH06-PAGE038-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Read the first pair, (Sec, C). It belongs in the Car row under Secondary. Make one mark there and cross off that pair.
+The next pair, (Pri, W), adds one primary walker. The third, (Sec, B), adds one secondary bus passenger. Stop after these three replies. Here is what your tally columns should show.
+[Visualcaption] Stop after three replies   CH06-F009
+[Visualcaption] After the first three replies   CH06-T019
+| Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total |
+| Walk |  |  |  |  |  |
+| Motorbike |  |  |  |  |  |
+| Bus |  |  |  |  |  |
+| Car |  |  |  |  |  |
+| Total |  |  |  |  |  |
+[PNEnd] END PANEL CH06-PAGE038-PANEL01

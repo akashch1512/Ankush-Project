@@ -1,0 +1,55 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 137
+[PNRunning] CH06-PAGE137 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T068  Samar’s counts
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T068: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 1 question data. Five rows, pages 1–5. Counts are 0,0,1,2,1, including the two zeros.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Page | Difficult words
+Row 1 · 1 | 0
+Row 2 · 2 | 0
+Row 3 · 3 | 1
+Row 4 · 4 | 2
+Row 5 · 5 | 1
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T068  Samar’s counts
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE137-PANEL01
+[PNMeta] SOURCE: Chapter 6 Revision
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE137-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE137-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE137-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T068  Samar’s counts  |  APPLIES TO: CH06-PAGE137-PANEL01 / CH06-T068 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 1 question data. Five rows, pages 1–5. Counts are 0,0,1,2,1, including the two zeros.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Page | Difficult words
+Row 1 · 1 | 0
+Row 2 · 2 | 0
+Row 3 · 3 | 1
+Row 4 · 4 | 2
+Row 5 · 5 | 1
+[PNMeta] SOURCE: CH06-T068  Samar’s counts  |  APPLIES TO: CH06-PAGE137-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# Chapter 6 Revision
+Keep a sheet of paper handy. Stop at each “Check your method”, try the question, then uncover the working. For a graph, compare the scale and the key as well as the bars or squares.
+## Question 1  Five pages of a book
+[Question] Samar counted the words he found difficult on the first five pages of a 200-page book.
+[Visualcaption] Samar’s counts   CH06-T068
+| Page | Difficult words |
+| 1 | 0 |
+| 2 | 0 |
+| 3 | 1 |
+| 4 | 2 |
+| 5 | 1 |
+[Question] There were few difficult words on these pages, so he decided the whole book was easy to read. Do you agree? Explain.
+[Answer] Check your method
+We cannot be sure yet. The first five pages may not be a representative sample: they may not give a fair picture of the whole book. They might be an introduction, with a new and harder subject starting on page 6. The other 195 pages could be quite different.
+I would choose pages from different parts of the book and count the difficult words on those too. One way is to write all the page numbers on slips, mix them and draw some without looking.
+[PNEnd] END PANEL CH06-PAGE137-PANEL01

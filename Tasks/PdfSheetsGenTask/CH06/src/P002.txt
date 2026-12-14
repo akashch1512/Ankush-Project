@@ -1,0 +1,75 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 002
+[PNRunning] CH06-PAGE002 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-01   The missing note — Visible Tez and Tara in assigned story or companion material; current staff action governs.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-01   The missing note — Any assigned Pip delivery; one message per trip.
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[GNContextText] Ahana stands at the near-left corner beside the bare patch where the Gate Helper’s note lay. Navya and Vihaan are beside the red cards.
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[GNContextText] Tara’s register is closed in her sash. Keep the cards in their existing five rows of five in the central area.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE002-PANEL01
+[PNMeta] SOURCE: The returning Wooden Escort Helper goes back to guard the same equipment doorway.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE002-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE002-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE002-PANEL01 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE002-PANEL01 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE002-PANEL01 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE002-PANEL01 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE002-PANEL01 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Inspection begins  |  APPLIES TO: CH06-PAGE002-PANEL01 / CH06-01   The missing note / ART DIRECTION   /   Inspection begins
+[PNContext] The returning Wooden Escort Helper goes back to guard the same equipment doorway. Tara stays beside the cart. The Wooden Repair Helper is inspecting the Pavilion, off camera. Ira and Kabir are still at the inner Gate with their escort.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   Inspection begins
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE002-PANEL01; CH06-PAGE002-PANEL02; CH06-PAGE002-PANEL03
+[Illustrationdirection] The returning Wooden Escort Helper goes back to guard the same equipment doorway. In the next beat, the Wooden Carrying Helper leaves the spare on the braked cart and takes its tools along Return Walk to support the Gate. Tara stays beside the cart. Looking out from the arcade, show the waiting groups and their Wooden Seating Helpers in Moon Square. The Wooden Repair Helper is inspecting the Pavilion, off camera. Ira and Kabir are still at the inner Gate with their escort.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[PNEnd] END PANEL CH06-PAGE002-PANEL01
+[PNRunning] CH06-PAGE002-PANEL02
+[PNMeta] SOURCE: In the next beat, the Wooden Carrying Helper leaves the spare on the braked cart and takes its tools along Return Walk to support the Gate.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE002-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE002-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE002-PANEL02 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE002-PANEL02 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE002-PANEL02 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE002-PANEL02 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE002-PANEL02 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Inspection begins  |  APPLIES TO: CH06-PAGE002-PANEL02 / CH06-01   The missing note / ART DIRECTION   /   Inspection begins
+[PNContext] In the next beat, the Wooden Carrying Helper leaves the spare on the braked cart and takes its tools along Return Walk to support the Gate. Tara stays beside the cart. The Wooden Repair Helper is inspecting the Pavilion, off camera. Ira and Kabir are still at the inner Gate with their escort.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] Tara posts the escort at the equipment door. The Carrying Helper takes its tools to the Gate. The Repair Helper is already checking the Pavilion. The last spare stays with Tara.
+[PNEnd] END PANEL CH06-PAGE002-PANEL02
+[PNRunning] CH06-PAGE002-PANEL03
+[PNMeta] SOURCE: Looking out from the arcade, show the waiting groups and their Wooden Seating Helpers in Moon Square.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE002-PANEL03 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE002-PANEL03 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE002-PANEL03 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE002-PANEL03 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE002-PANEL03 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE002-PANEL03 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE002-PANEL03 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Inspection begins  |  APPLIES TO: CH06-PAGE002-PANEL03 / CH06-01   The missing note / ART DIRECTION   /   Inspection begins
+[PNContext] Tara stays beside the cart. Looking out from the arcade, show the waiting groups and their Wooden Seating Helpers in Moon Square. The Wooden Repair Helper is inspecting the Pavilion, off camera. Ira and Kabir are still at the inner Gate with their escort.
+[PNMeta] SOURCE FIELD: CAPTION TEXT  |  OWNER: CH06-PAGE002-PANEL03
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Readertext] Sixty guests wait in Moon Square. Ira and Kabir are at the Gate. All sixty-two are inside a fair with no way out. Tara asks the seating helpers to stay with the waiting children and tell them what the crews are doing.
+[Readertext] The Gate Helper asked for that bracket. Every red card asks for the very same part.
+[PNEnd] END PANEL CH06-PAGE002-PANEL03

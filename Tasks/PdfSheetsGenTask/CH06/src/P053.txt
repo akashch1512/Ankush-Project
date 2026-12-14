@@ -1,0 +1,132 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 053
+[PNRunning] CH06-PAGE053 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F012  (a) Venn diagram · walking and music
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-F012: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Two overlapping labelled ovals, W · Walks left and M · Listens to music right. Left only: Anita, Naina. Overlap: Hriday, Kunal. Right only: Sameer, Esha, Kamala, Neel. Outside both but inside the rectangle: Tarun, Dhruv.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T041  (a) Carroll diagram · walking and music
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T041: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Four groups of 2, 4, 2 and 2 names in the displayed row and column order.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Walks | Does not walk
+Row 1 · Listens to music | Hriday, Kunal | Sameer, Esha, Kamala, Neel
+Row 2 · Does not listen to music | Anita, Naina | Tarun, Dhruv
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T042  (b) Two-way table · walking and music
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T042: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Keep preceding Carroll headings. Four frequencies 2, 4, 2, 2. Grand total 10.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Walks | Does not walk | Total
+Row 1 · Listens to music | 2 | 4 | 6
+Row 2 · Does not listen to music | 2 | 2 | 4
+Row 3 · Total | 4 | 6 | 10
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T040  Walking and music · replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T040: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Walks to school | Listens to music
+Row 1 · Anita | Yes | No
+Row 2 · Hriday | Yes | Yes
+Row 3 · Tarun | No | No
+Row 4 · Sameer | No | Yes
+Row 5 · Esha | No | Yes
+Row 6 · Kamala | No | Yes
+Row 7 · Naina | Yes | No
+Row 8 · Neel | No | Yes
+Row 9 · Kunal | Yes | Yes
+Row 10 · Dhruv | No | No
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F012  (a) Venn diagram · walking and music
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE053-PANEL01
+[PNMeta] SOURCE: (a) Venn diagram · walking and music   CH06-F012
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE053-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE053-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE053-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F012  (a) Venn diagram · walking and music  |  APPLIES TO: CH06-PAGE053-PANEL01 / CH06-F012 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Two overlapping labelled ovals, W · Walks left and M · Listens to music right. Left only: Anita, Naina. Overlap: Hriday, Kunal. Right only: Sameer, Esha, Kamala, Neel. Outside both but inside the rectangle: Tarun, Dhruv.
+[PNMeta] SOURCE: CH06-T041  (a) Carroll diagram · walking and music  |  APPLIES TO: CH06-PAGE053-PANEL01 / CH06-T041 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Four groups of 2, 4, 2 and 2 names in the displayed row and column order.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Walks | Does not walk
+Row 1 · Listens to music | Hriday, Kunal | Sameer, Esha, Kamala, Neel
+Row 2 · Does not listen to music | Anita, Naina | Tarun, Dhruv
+[PNMeta] SOURCE: CH06-T040  Walking and music · replies  |  APPLIES TO: CH06-PAGE053-PANEL01 / CH06-T040 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Walks to school | Listens to music
+Row 1 · Anita | Yes | No
+Row 2 · Hriday | Yes | Yes
+Row 3 · Tarun | No | No
+Row 4 · Sameer | No | Yes
+Row 5 · Esha | No | Yes
+Row 6 · Kamala | No | Yes
+Row 7 · Naina | Yes | No
+Row 8 · Neel | No | Yes
+Row 9 · Kunal | Yes | Yes
+Row 10 · Dhruv | No | No
+[PNMeta] SOURCE: CH06-F012  (a) Venn diagram · walking and music  |  APPLIES TO: CH06-PAGE053-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) Hriday and Kunal both walk and listen to music, so they share the overlap. Anita and Naina walk only. Tarun and Dhruv answered no twice. Read the remaining names to fill the music-only part.
+[Visualcaption] (a) Venn diagram · walking and music   CH06-F012
+[Visualcaption] (a) Carroll diagram · walking and music   CH06-T041
+|  | Walks | Does not walk |
+| Listens to music | Hriday, Kunal | Sameer, Esha, Kamala, Neel |
+| Does not listen to music | Anita, Naina | Tarun, Dhruv |
+[PNEnd] END PANEL CH06-PAGE053-PANEL01
+[PNRunning] CH06-PAGE053-PANEL02
+[PNMeta] SOURCE: (b) Two-way table · walking and music   CH06-T042
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE053-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE053-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE053-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T042  (b) Two-way table · walking and music  |  APPLIES TO: CH06-PAGE053-PANEL02 / CH06-T042 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Keep preceding Carroll headings. Four frequencies 2, 4, 2, 2. Grand total 10.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Walks | Does not walk | Total
+Row 1 · Listens to music | 2 | 4 | 6
+Row 2 · Does not listen to music | 2 | 2 | 4
+Row 3 · Total | 4 | 6 | 10
+[PNMeta] SOURCE: CH06-T040  Walking and music · replies  |  APPLIES TO: CH06-PAGE053-PANEL02 / CH06-T040 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Walks to school | Listens to music
+Row 1 · Anita | Yes | No
+Row 2 · Hriday | Yes | Yes
+Row 3 · Tarun | No | No
+Row 4 · Sameer | No | Yes
+Row 5 · Esha | No | Yes
+Row 6 · Kamala | No | Yes
+Row 7 · Naina | Yes | No
+Row 8 · Neel | No | Yes
+Row 9 · Kunal | Yes | Yes
+Row 10 · Dhruv | No | No
+[PNMeta] SOURCE: CH06-T041  (a) Carroll diagram · walking and music  |  APPLIES TO: CH06-PAGE053-PANEL02 / CH06-T041 — source reference only; no additional assigned figure/table
+[PNContext] Solution. Four groups of 2, 4, 2 and 2 names in the displayed row and column order.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Walks | Does not walk
+Row 1 · Listens to music | Hriday, Kunal | Sameer, Esha, Kamala, Neel
+Row 2 · Does not listen to music | Anita, Naina | Tarun, Dhruv
+[PNMeta] SOURCE: CH06-T042  (b) Two-way table · walking and music  |  APPLIES TO: CH06-PAGE053-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(b) Replace each group of names with the number of names in it. There are 2 + 4 = 6 music listeners in the first row.
+[Visualcaption] (b) Two-way table · walking and music   CH06-T042
+|  | Walks | Does not walk | Total |
+| Listens to music | 2 | 4 | 6 |
+| Does not listen to music | 2 | 2 | 4 |
+| Total | 4 | 6 | 10 |
+[PNEnd] END PANEL CH06-PAGE053-PANEL02

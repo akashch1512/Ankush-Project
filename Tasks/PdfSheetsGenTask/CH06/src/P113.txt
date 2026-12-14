@@ -1,0 +1,63 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 113
+[PNRunning] CH06-PAGE113 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T058  Scores of 20 students
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T058: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair score with students in this order: 0 → 0, 1 → 1, 2 → 0, 3 → 0, 4 → 7, 5 → 8, 6 → 3, 7 → 1. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7
+Row 1 · Students | 0 | 1 | 0 | 0 | 7 | 8 | 3 | 1
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T058  Scores of 20 students
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE113-PANEL01
+[PNMeta] SOURCE: Example 9 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE113-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE113-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE113-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T058  Scores of 20 students  |  APPLIES TO: CH06-PAGE113-PANEL01 / CH06-T058 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair score with students in this order: 0 → 0, 1 → 1, 2 → 0, 3 → 0, 4 → 7, 5 → 8, 6 → 3, 7 → 1. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7
+Row 1 · Students | 0 | 1 | 0 | 0 | 7 | 8 | 3 | 1
+[PNMeta] SOURCE: CH06-T058  Scores of 20 students  |  APPLIES TO: CH06-PAGE113-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 9 · Now you try
+[Question] The table shows the test scores of 20 students.
+(a) Find the mean, median and mode. Does the mean describe a typical score well? Explain.
+(b) Two scores were left out. One student scored 0 and another scored 7. Calculate the new mean and median. What do you notice?
+[Visualcaption] Scores of 20 students   CH06-T058
+| Score | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| Students | 0 | 1 | 0 | 0 | 7 | 8 | 3 | 1 |
+[Answer] Worked answer
+[Calculation] (a) Total score = (1 × 1) + (7 × 4) + (8 × 5) + (3 × 6) + (1 × 7) = 1 + 28 + 40 + 18 + 7 = 94.
+[Calculation] Mean = 94 ÷ 20 = 4.7.
+Eight students scored below 5. The eight students who scored 5 take places 9 to 16. Both middle places, 10 and 11, hold a 5, so the median is 5. The mode is 5 too, with eight students.
+One possible view is that 5 gives a better idea of a typical score. Twelve of the 20 students scored at least 5, and the single score of 1 pulls the mean down to 4.7.
+[PNEnd] END PANEL CH06-PAGE113-PANEL01
+[PNRunning] CH06-PAGE113-PANEL02
+[PNMeta] SOURCE: Example 9 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE113-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE113-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE113-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T058  Scores of 20 students  |  APPLIES TO: CH06-PAGE113-PANEL02 / CH06-T058 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair score with students in this order: 0 → 0, 1 → 1, 2 → 0, 3 → 0, 4 → 7, 5 → 8, 6 → 3, 7 → 1. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7
+Row 1 · Students | 0 | 1 | 0 | 0 | 7 | 8 | 3 | 1
+[PNMeta] SOURCE: CH06-T058  Scores of 20 students  |  APPLIES TO: CH06-PAGE113-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Calculation] (b) New mean = (94 + 0 + 7) ÷ 22 = 101 ÷ 22 ≈ 4.59.
+The extra score of 0 goes at the start of the ordered list. The students who scored 5 now fill positions 10 to 17. Both middle values, in positions 11 and 12, are 5. So the new median is still 5.
+The two added scores have a mean of (0 + 7) ÷ 2 = 3.5. This is below the old mean of 4.7, so adding them lowers the overall mean a little.
+[PNEnd] END PANEL CH06-PAGE113-PANEL02

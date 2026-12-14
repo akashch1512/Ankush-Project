@@ -1,0 +1,88 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 146
+[PNRunning] CH06-PAGE146 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F054  Where to measure a leaf
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F054: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 7 question reference. A single broad leaf blade, with a fine stem below; use dotted guides and a two-ended dimension arrow joining levels of the blade base and tip. Label Length. Do not give a numerical length.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T075  Measured lengths in cm
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T075: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 7, unsorted question data. Four rows of ten readings, read left to right. Each cell represents one different leaf. Preserve the array order, without frequencies.
+
+Exact raw array. Four rows of ten readings, with no column headings. Read across each row.
+Row 1 · 8 | 10 | 12 | 14 | 9 | 11 | 11 | 12 | 10 | 9
+Row 2 · 11 | 12 | 12 | 11 | 10 | 8 | 9 | 10 | 11 | 11
+Row 3 · 12 | 10 | 9 | 9 | 8 | 11 | 12 | 11 | 10 | 8
+Row 4 · 11 | 12 | 10 | 13 | 10 | 11 | 11 | 9 | 9 | 12
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T076  Record your counts
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T076: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 7(a), question table. One blank frequency below each length 8–14. Keep the cells empty for the learner.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Length (cm) | 8 | 9 | 10 | 11 | 12 | 13 | 14
+Row 1 · Number of leaves | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F054  Where to measure a leaf
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE146-PANEL01
+[PNMeta] SOURCE: Question 7  Lengths of 40 leaves
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE146-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE146-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE146-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F054  Where to measure a leaf  |  APPLIES TO: CH06-PAGE146-PANEL01 / CH06-F054 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 7 question reference. A single broad leaf blade, with a fine stem below; use dotted guides and a two-ended dimension arrow joining levels of the blade base and tip. Label Length. Do not give a numerical length.
+[PNMeta] SOURCE: CH06-T075  Measured lengths in cm  |  APPLIES TO: CH06-PAGE146-PANEL01 / CH06-T075 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 7, unsorted question data. Four rows of ten readings, read left to right. Each cell represents one different leaf. Preserve the array order, without frequencies.
+
+Exact raw array. Four rows of ten readings, with no column headings. Read across each row.
+Row 1 · 8 | 10 | 12 | 14 | 9 | 11 | 11 | 12 | 10 | 9
+Row 2 · 11 | 12 | 12 | 11 | 10 | 8 | 9 | 10 | 11 | 11
+Row 3 · 12 | 10 | 9 | 9 | 8 | 11 | 12 | 11 | 10 | 8
+Row 4 · 11 | 12 | 10 | 13 | 10 | 11 | 11 | 9 | 9 | 12
+[PNMeta] SOURCE: CH06-F054  Where to measure a leaf  |  APPLIES TO: CH06-PAGE146-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 7  Lengths of 40 leaves
+[Question] A biology student measured 40 leaves from one tree. The numbers are lengths in centimetres, measured from the base of each leaf blade to its tip. Read across each row, then move to the next row.
+[Visualcaption] Where to measure a leaf   CH06-F054
+[Visualcaption] Measured lengths in cm   CH06-T075
+| 8 | 10 | 12 | 14 | 9 | 11 | 11 | 12 | 10 | 9 |
+| 11 | 12 | 12 | 11 | 10 | 8 | 9 | 10 | 11 | 11 |
+| 12 | 10 | 9 | 9 | 8 | 11 | 12 | 11 | 10 | 8 |
+| 11 | 12 | 10 | 13 | 10 | 11 | 11 | 9 | 9 | 12 |
+[PNEnd] END PANEL CH06-PAGE146-PANEL01
+[PNRunning] CH06-PAGE146-PANEL02
+[PNMeta] SOURCE: Record your counts   CH06-T076
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE146-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE146-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE146-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T076  Record your counts  |  APPLIES TO: CH06-PAGE146-PANEL02 / CH06-T076 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 7(a), question table. One blank frequency below each length 8–14. Keep the cells empty for the learner.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Length (cm) | 8 | 9 | 10 | 11 | 12 | 13 | 14
+Row 1 · Number of leaves | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T075  Measured lengths in cm  |  APPLIES TO: CH06-PAGE146-PANEL02 / CH06-T075 — source reference only; no additional assigned figure/table
+[PNContext] Revision 7, unsorted question data. Four rows of ten readings, read left to right. Each cell represents one different leaf. Preserve the array order, without frequencies.
+
+Exact raw array. Four rows of ten readings, with no column headings. Read across each row.
+Row 1 · 8 | 10 | 12 | 14 | 9 | 11 | 11 | 12 | 10 | 9
+Row 2 · 11 | 12 | 12 | 11 | 10 | 8 | 9 | 10 | 11 | 11
+Row 3 · 12 | 10 | 9 | 9 | 8 | 11 | 12 | 11 | 10 | 8
+Row 4 · 11 | 12 | 10 | 13 | 10 | 11 | 11 | 9 | 9 | 12
+[PNMeta] SOURCE: CH06-F054  Where to measure a leaf  |  APPLIES TO: CH06-PAGE146-PANEL02 / CH06-F054 — source reference only; no additional assigned figure/table
+[PNContext] Revision 7 question reference. A single broad leaf blade, with a fine stem below; use dotted guides and a two-ended dimension arrow joining levels of the blade base and tip. Label Length. Do not give a numerical length.
+[PNMeta] SOURCE: CH06-T076  Record your counts  |  APPLIES TO: CH06-PAGE146-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] (a) Copy and complete the table.
+(b) Leaves shorter than 10 cm cannot be used for an experiment. How many can be used?
+(c) What percentage of the leaves are at least 10 cm long?
+[Visualcaption] Record your counts   CH06-T076
+| Length (cm) | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| Number of leaves |  |  |  |  |  |  |  |
+[PNEnd] END PANEL CH06-PAGE146-PANEL02

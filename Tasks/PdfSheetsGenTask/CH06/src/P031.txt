@@ -1,0 +1,93 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 031
+[PNRunning] CH06-PAGE031 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T009  The 40 replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T009: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Show five rows of eight replies in the printed order, reading across. The left heading and entry numbers are guides, not replies.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+Row 1 · 1 | H | W | W | F | H | S | W | F
+Row 2 · 2 | F | H | S | H | F | F | H | S
+Row 3 · 3 | F | F | S | S | W | S | W | H
+Row 4 · 4 | F | S | H | F | S | S | W | S
+Row 5 · 5 | S | H | F | W | F | H | H | S
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T010  Frequency table · favourite drink
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T010: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Worked display. Draw four vertical strokes crossed diagonally for each group of five. Tallies represent 10, 11, 7 and 12. Keep each tally alongside its figure.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Drink | Tally | Number of students
+Row 1 · Hot drink (H) | [draw tally: 10] | 10
+Row 2 · Fruit juice (F) | [draw tally: 11] | 11
+Row 3 · Water (W) | [draw tally: 7] | 7
+Row 4 · Soft drink (S) | [draw tally: 12] | 12
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T009  The 40 replies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE031-PANEL01
+[PNMeta] SOURCE: TEACHING   /   T6.2   /   friendly narrator
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE031-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE031-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE031-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T009  The 40 replies  |  APPLIES TO: CH06-PAGE031-PANEL01 / CH06-T009 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Show five rows of eight replies in the printed order, reading across. The left heading and entry numbers are guides, not replies.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+Row 1 · 1 | H | W | W | F | H | S | W | F
+Row 2 · 2 | F | H | S | H | F | F | H | S
+Row 3 · 3 | F | F | S | S | W | S | W | H
+Row 4 · 4 | F | S | H | F | S | S | W | S
+Row 5 · 5 | S | H | F | W | F | H | H | S
+[PNMeta] SOURCE: CH06-T009  The 40 replies  |  APPLIES TO: CH06-PAGE031-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] TEACHING   /   T6.2   /   friendly narrator
+# 6.2  Tabulating Data
+### What you’ll learn
+[Teachingbullet] •	Sort data into two-way tables.
+A list lets you read one answer at a time. A table can tell you how many students gave the same answer. Soon you’ll sort answers by two things at once, such as school group and way of travelling. Then you can ask, “How many primary students walked to school?”
+## Recall · Counting with tallies
+[Question] Forty students each chose a favourite drink. H means hot drink, F means fruit juice, W means water and S means soft drink. Which drink is most popular? Try recording one mark for each reply.
+[Visualcaption] The 40 replies   CH06-T009
+| Row | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 1 | H | W | W | F | H | S | W | F |
+| 2 | F | H | S | H | F | F | H | S |
+| 3 | F | F | S | S | W | S | W | H |
+| 4 | F | S | H | F | S | S | W | S |
+| 5 | S | H | F | W | F | H | H | S |
+[PNEnd] END PANEL CH06-PAGE031-PANEL01
+[PNRunning] CH06-PAGE031-PANEL02
+[PNMeta] SOURCE: Frequency table · favourite drink   CH06-T010
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE031-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE031-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE031-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T010  Frequency table · favourite drink  |  APPLIES TO: CH06-PAGE031-PANEL02 / CH06-T010 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Worked display. Draw four vertical strokes crossed diagonally for each group of five. Tallies represent 10, 11, 7 and 12. Keep each tally alongside its figure.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Drink | Tally | Number of students
+Row 1 · Hot drink (H) | [draw tally: 10] | 10
+Row 2 · Fruit juice (F) | [draw tally: 11] | 11
+Row 3 · Water (W) | [draw tally: 7] | 7
+Row 4 · Soft drink (S) | [draw tally: 12] | 12
+[PNMeta] SOURCE: CH06-T010  Frequency table · favourite drink  |  APPLIES TO: CH06-PAGE031-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your count
+Start at the top left. H goes in the hot-drink row. Make one mark in that row, then cross that H off your list. The next two entries are both W, so put two marks in the water row.
+Each time you reach five in one row, draw the fifth stroke across the other four. These groups of five let you count the marks more quickly.
+[Visualcaption] Frequency table · favourite drink   CH06-T010
+| Drink | Tally | Number of students |
+| Hot drink (H) |  | 10 |
+| Fruit juice (F) |  | 11 |
+| Water (W) |  | 7 |
+| Soft drink (S) |  | 12 |
+The frequency is how often something appears. Here it counts students. Soft drink has the highest frequency, 12. As a check, 10 + 11 + 7 + 12 = 40, exactly the number of replies.
+[PNEnd] END PANEL CH06-PAGE031-PANEL02

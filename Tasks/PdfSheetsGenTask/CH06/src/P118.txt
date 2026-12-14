@@ -1,0 +1,87 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 118
+[PNRunning] CH06-PAGE118 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T060  Correct answers in the test
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T060: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair correct answers with students in this order: 5 → 12, 6 → 14, 7 → 9, 8 → 12, 9 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Correct answers | 5 | 6 | 7 | 8 | 9
+Row 1 · Students | 12 | 14 | 9 | 12 | 2
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T061  Worksheets completed
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T061: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair worksheets with students in this order: 4 → 3, 5 → 8, 6 → 0, 7 → 5, 8 → 0, 9 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Worksheets | 4 | 5 | 6 | 7 | 8 | 9
+Row 1 · Students | 3 | 8 | 0 | 5 | 0 | 2
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T060  Correct answers in the test
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE118-PANEL01
+[PNMeta] SOURCE: Spread
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE118-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE118-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE118-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Spread
+### Recall · The range
+An average helps us describe the centre of a data set. We also want to know how far apart the values are. This is called spread, or dispersion. One way to measure spread is the range. We find it using the greatest value, called the maximum, and the least value, called the minimum.
+[Calculation] Range = maximum value − minimum value
+[Question] Find the range of 25, 16, 39, 47 and 51.
+[Answer] Worked answer
+[Calculation] The greatest value is 51 and the least is 16. Range = 51 − 16 = 35.
+[PNEnd] END PANEL CH06-PAGE118-PANEL01
+[PNRunning] CH06-PAGE118-PANEL02
+[PNMeta] SOURCE: Example 11 · Range from a frequency table
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE118-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE118-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE118-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T060  Correct answers in the test  |  APPLIES TO: CH06-PAGE118-PANEL02 / CH06-T060 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair correct answers with students in this order: 5 → 12, 6 → 14, 7 → 9, 8 → 12, 9 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Correct answers | 5 | 6 | 7 | 8 | 9
+Row 1 · Students | 12 | 14 | 9 | 12 | 2
+[PNMeta] SOURCE: CH06-T060  Correct answers in the test  |  APPLIES TO: CH06-PAGE118-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 11 · Range from a frequency table
+[Question] The table shows how many questions students answered correctly in a multiple-choice test. Find the range of their scores.
+[Visualcaption] Correct answers in the test   CH06-T060
+| Correct answers | 5 | 6 | 7 | 8 | 9 |
+| Students | 12 | 14 | 9 | 12 | 2 |
+[Answer] Worked answer
+Read the row headed “Correct answers”. The minimum score is 5 and the maximum score is 9. These are numbers of correct answers. The frequency row tells us how many students got each score; we do not subtract those frequencies to find the range.
+[Calculation] Range = 9 − 5 = 4 correct answers.
+[PNEnd] END PANEL CH06-PAGE118-PANEL02
+[PNRunning] CH06-PAGE118-PANEL03
+[PNMeta] SOURCE: Example 11 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE118-PANEL03 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE118-PANEL03 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE118-PANEL03 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T061  Worksheets completed  |  APPLIES TO: CH06-PAGE118-PANEL03 / CH06-T061 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair worksheets with students in this order: 4 → 3, 5 → 8, 6 → 0, 7 → 5, 8 → 0, 9 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Worksheets | 4 | 5 | 6 | 7 | 8 | 9
+Row 1 · Students | 3 | 8 | 0 | 5 | 0 | 2
+[PNMeta] SOURCE: CH06-T061  Worksheets completed  |  APPLIES TO: CH06-PAGE118-PANEL03 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 11 · Now you try
+[Question] Find the range of the numbers of worksheets completed by these students.
+[Visualcaption] Worksheets completed   CH06-T061
+| Worksheets | 4 | 5 | 6 | 7 | 8 | 9 |
+| Students | 3 | 8 | 0 | 5 | 0 | 2 |
+[Answer] Worked answer
+Three students completed 4 worksheets and two completed 9. So the smallest recorded number is 4 and the greatest is 9. Nobody completed 6 or 8 worksheets, but the smallest and greatest values are still 4 and 9.
+[Calculation] Range = 9 − 4 = 5 worksheets.
+[PNEnd] END PANEL CH06-PAGE118-PANEL03

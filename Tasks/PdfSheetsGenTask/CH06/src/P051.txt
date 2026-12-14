@@ -1,0 +1,66 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 051
+[PNRunning] CH06-PAGE051 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T039  Shoe size · numbers of students
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T039: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Show all eight sizes from 34 through 41 and every zero. Group totals 16 and 14; grand total 30.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | Total
+Row 1 · Boys | 0 | 0 | 3 | 4 | 2 | 1 | 3 | 3 | 16
+Row 2 · Girls | 3 | 4 | 2 | 3 | 0 | 1 | 1 | 0 | 14
+Row 3 · Total | 3 | 4 | 5 | 7 | 2 | 2 | 4 | 3 | 30
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T038  Shoe survey · read each size and group together
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T038: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. Thirty size/group pairs in five rows of six. B and G identify the group. Keep each pair intact.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5 | 6
+Row 1 · 1 | (35, G) | (34, G) | (36, G) | (38, B) | (39, B) | (34, G)
+Row 2 · 2 | (36, B) | (37, B) | (37, B) | (41, B) | (40, G) | (36, G)
+Row 3 · 3 | (38, B) | (41, B) | (37, G) | (35, G) | (36, B) | (40, B)
+Row 4 · 4 | (40, B) | (35, G) | (37, B) | (37, B) | (40, B) | (41, B)
+Row 5 · 5 | (36, B) | (37, G) | (35, G) | (37, G) | (39, G) | (34, G)
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T039  Shoe size · numbers of students
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE051-PANEL01
+[PNMeta] SOURCE: Shoe size · numbers of students   CH06-T039
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE051-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE051-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE051-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T039  Shoe size · numbers of students  |  APPLIES TO: CH06-PAGE051-PANEL01 / CH06-T039 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Show all eight sizes from 34 through 41 and every zero. Group totals 16 and 14; grand total 30.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | Total
+Row 1 · Boys | 0 | 0 | 3 | 4 | 2 | 1 | 3 | 3 | 16
+Row 2 · Girls | 3 | 4 | 2 | 3 | 0 | 1 | 1 | 0 | 14
+Row 3 · Total | 3 | 4 | 5 | 7 | 2 | 2 | 4 | 3 | 30
+[PNMeta] SOURCE: CH06-T038  Shoe survey · read each size and group together  |  APPLIES TO: CH06-PAGE051-PANEL01 / CH06-T038 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Thirty size/group pairs in five rows of six. B and G identify the group. Keep each pair intact.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5 | 6
+Row 1 · 1 | (35, G) | (34, G) | (36, G) | (38, B) | (39, B) | (34, G)
+Row 2 · 2 | (36, B) | (37, B) | (37, B) | (41, B) | (40, G) | (36, G)
+Row 3 · 3 | (38, B) | (41, B) | (37, G) | (35, G) | (36, B) | (40, B)
+Row 4 · 4 | (40, B) | (35, G) | (37, B) | (37, B) | (40, B) | (41, B)
+Row 5 · 5 | (36, B) | (37, G) | (35, G) | (37, G) | (39, G) | (34, G)
+[PNMeta] SOURCE: CH06-T039  Shoe size · numbers of students  |  APPLIES TO: CH06-PAGE051-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) For each pair, choose a row from its letter and a column from its size. For instance, each (37, B) adds one to the boys’ size-37 count. Four pairs have that label.
+[Visualcaption] Shoe size · numbers of students   CH06-T039
+| Group | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | Total |
+| Boys | 0 | 0 | 3 | 4 | 2 | 1 | 3 | 3 | 16 |
+| Girls | 3 | 4 | 2 | 3 | 0 | 1 | 1 | 0 | 14 |
+| Total | 3 | 4 | 5 | 7 | 2 | 2 | 4 | 3 | 30 |
+(b) Size 37, worn by 4 boys.
+(c) In this sample, the boys tend to wear larger sizes. For example, 9 of the 16 boys wear sizes 38–41, compared with 2 of the 14 girls. But some sizes occur in both groups. Knowing whether someone is a boy or a girl does not tell you their exact shoe size.
+[PNEnd] END PANEL CH06-PAGE051-PANEL01

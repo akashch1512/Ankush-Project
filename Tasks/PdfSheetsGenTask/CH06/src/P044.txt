@@ -1,0 +1,125 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 044
+[PNRunning] CH06-PAGE044 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F011  Venn diagram · lunch and walking
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-F011: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Two overlapping labelled ovals, L · Brings lunch left and W · Walks right. Left only: Dhruv, Anika, Devi. Overlap: Abhay. Right only: Harsh, Mihir. Outside both but inside the rectangle: Jai, Yash.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T027  Carroll diagram · lunch and walking
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T027: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Match each walking row and lunch column to the names. Keep Jai and Yash in the double-no cell.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Brings own lunch | Does not bring own lunch
+Row 1 · Walks | Abhay | Harsh, Mihir
+Row 2 · Does not walk | Dhruv, Anika, Devi | Jai, Yash
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T028  Two-way table · lunch and walking
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T028: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Use the same orientation as the preceding Carroll diagram. Frequencies 1, 2, 3, 2; grand total 8.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Brings own lunch | Does not bring own lunch | Total
+Row 1 · Walks | 1 | 2 | 3
+Row 2 · Does not walk | 3 | 2 | 5
+Row 3 · Total | 4 | 4 | 8
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T026  Eight students · lunch and walking
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T026: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Brings own lunch | Walks to school
+Row 1 · Abhay | Yes | Yes
+Row 2 · Dhruv | Yes | No
+Row 3 · Jai | No | No
+Row 4 · Harsh | No | Yes
+Row 5 · Anika | Yes | No
+Row 6 · Devi | Yes | No
+Row 7 · Mihir | No | Yes
+Row 8 · Yash | No | No
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F011  Venn diagram · lunch and walking
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE044-PANEL01
+[PNMeta] SOURCE: Venn diagram · lunch and walking   CH06-F011
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE044-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE044-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE044-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F011  Venn diagram · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL01 / CH06-F011 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Two overlapping labelled ovals, L · Brings lunch left and W · Walks right. Left only: Dhruv, Anika, Devi. Overlap: Abhay. Right only: Harsh, Mihir. Outside both but inside the rectangle: Jai, Yash.
+[PNMeta] SOURCE: CH06-T027  Carroll diagram · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL01 / CH06-T027 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Match each walking row and lunch column to the names. Keep Jai and Yash in the double-no cell.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Brings own lunch | Does not bring own lunch
+Row 1 · Walks | Abhay | Harsh, Mihir
+Row 2 · Does not walk | Dhruv, Anika, Devi | Jai, Yash
+[PNMeta] SOURCE: CH06-T026  Eight students · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL01 / CH06-T026 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Brings own lunch | Walks to school
+Row 1 · Abhay | Yes | Yes
+Row 2 · Dhruv | Yes | No
+Row 3 · Jai | No | No
+Row 4 · Harsh | No | Yes
+Row 5 · Anika | Yes | No
+Row 6 · Devi | Yes | No
+Row 7 · Mihir | No | Yes
+Row 8 · Yash | No | No
+[PNMeta] SOURCE: CH06-F011  Venn diagram · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+[Visualcaption] Venn diagram · lunch and walking   CH06-F011
+[Visualcaption] Carroll diagram · lunch and walking   CH06-T027
+|  | Brings own lunch | Does not bring own lunch |
+| Walks | Abhay | Harsh, Mihir |
+| Does not walk | Dhruv, Anika, Devi | Jai, Yash |
+[PNEnd] END PANEL CH06-PAGE044-PANEL01
+[PNRunning] CH06-PAGE044-PANEL02
+[PNMeta] SOURCE: Two-way table · lunch and walking   CH06-T028
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE044-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE044-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE044-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T028  Two-way table · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL02 / CH06-T028 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Use the same orientation as the preceding Carroll diagram. Frequencies 1, 2, 3, 2; grand total 8.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Brings own lunch | Does not bring own lunch | Total
+Row 1 · Walks | 1 | 2 | 3
+Row 2 · Does not walk | 3 | 2 | 5
+Row 3 · Total | 4 | 4 | 8
+[PNMeta] SOURCE: CH06-T026  Eight students · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL02 / CH06-T026 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Brings own lunch | Walks to school
+Row 1 · Abhay | Yes | Yes
+Row 2 · Dhruv | Yes | No
+Row 3 · Jai | No | No
+Row 4 · Harsh | No | Yes
+Row 5 · Anika | Yes | No
+Row 6 · Devi | Yes | No
+Row 7 · Mihir | No | Yes
+Row 8 · Yash | No | No
+[PNMeta] SOURCE: CH06-T027  Carroll diagram · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL02 / CH06-T027 — source reference only; no additional assigned figure/table
+[PNContext] Solution. Match each walking row and lunch column to the names. Keep Jai and Yash in the double-no cell.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · [blank] | Brings own lunch | Does not bring own lunch
+Row 1 · Walks | Abhay | Harsh, Mihir
+Row 2 · Does not walk | Dhruv, Anika, Devi | Jai, Yash
+[PNMeta] SOURCE: CH06-T028  Two-way table · lunch and walking  |  APPLIES TO: CH06-PAGE044-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Visualcaption] Two-way table · lunch and walking   CH06-T028
+|  | Brings own lunch | Does not bring own lunch | Total |
+| Walks | 1 | 2 | 3 |
+| Does not walk | 3 | 2 | 5 |
+| Total | 4 | 4 | 8 |
+Abhay is the only person in the overlap. All three walkers appear in the first row. One brings lunch and 2 do not. Together, the boxes include all 8 students.
+[PNEnd] END PANEL CH06-PAGE044-PANEL02

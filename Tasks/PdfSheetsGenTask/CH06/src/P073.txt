@@ -1,0 +1,52 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 073
+[PNRunning] CH06-PAGE073 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F030  Enrolment by year group
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F030: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question compound bar chart. Year 5 through Year 9: boys 15,20,5,10,5 in solid blue; girls 10,2,12,6,5 in hatched green stacked on top. Totals 25,22,17,16,10. Vertical axis Number of foreign students, 0–30, unit grid, labelled every five. Key only; do not write answers on chart.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F030  Enrolment by year group
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE073-PANEL01
+[PNMeta] SOURCE: 2  Foreign students in each year group
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE073-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE073-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE073-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F030  Enrolment by year group  |  APPLIES TO: CH06-PAGE073-PANEL01 / CH06-F030 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question compound bar chart. Year 5 through Year 9: boys 15,20,5,10,5 in solid blue; girls 10,2,12,6,5 in hatched green stacked on top. Totals 25,22,17,16,10. Vertical axis Number of foreign students, 0–30, unit grid, labelled every five. Key only; do not write answers on chart.
+[PNMeta] SOURCE: CH06-F030  Enrolment by year group  |  APPLIES TO: CH06-PAGE073-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 2  Foreign students in each year group
+[Question] This compound chart shows how many foreign students are in each year group at a school.
+[Visualcaption] Enrolment by year group   CH06-F030
+[Question] (a) Which year group has the most boys from abroad? How many foreign students are in that year group altogether?
+(b) What is the difference between the total numbers of foreign students in Year 6 and Year 9?
+(c) Draw a dual bar chart for the same data.
+(d) Describe a situation where you would choose a dual bar chart over a compound chart.
+[PNEnd] END PANEL CH06-PAGE073-PANEL01
+[PNRunning] CH06-PAGE073-PANEL02
+[PNMeta] SOURCE: 2  Foreign students in each year group
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE073-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE073-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE073-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F030  Enrolment by year group  |  APPLIES TO: CH06-PAGE073-PANEL02 / CH06-F030 — source reference only; no additional assigned figure/table
+[PNContext] Question compound bar chart. Year 5 through Year 9: boys 15,20,5,10,5 in solid blue; girls 10,2,12,6,5 in hatched green stacked on top. Totals 25,22,17,16,10. Vertical axis Number of foreign students, 0–30, unit grid, labelled every five. Key only; do not write answers on chart.
+[PNMeta] SOURCE: CH06-F030  Enrolment by year group  |  APPLIES TO: CH06-PAGE073-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) Read the plain blue parts first. Year 6 reaches 20 boys, the most. There are also 2 girls, so Year 6 has 20 + 2 = 22 foreign students altogether.
+(b) Compare the whole bars. Year 6 has 22 students and Year 9 has 10, a difference of 22 − 10 = 12 students.
+(c) Read the boys’ numbers from the blue parts. To find the number of girls, subtract the boys’ number from the total for that year group.
+Year 5: 25 − 15 = 10 girls.
+Year 6: 22 − 20 = 2 girls.
+Year 7: 17 − 5 = 12 girls.
+Year 8: 16 − 10 = 6 girls.
+Year 9: 10 − 5 = 5 girls.
+[PNEnd] END PANEL CH06-PAGE073-PANEL02

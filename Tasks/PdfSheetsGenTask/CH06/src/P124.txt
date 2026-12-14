@@ -1,0 +1,42 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 124
+[PNRunning] CH06-PAGE124 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T064  Goals per match
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T064: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair goals with matches in this order: 0 → 6, 1 → 5, 2 → 7, 3 → 3. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Goals | 0 | 1 | 2 | 3
+Row 1 · Matches | 6 | 5 | 7 | 3
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T064  Goals per match
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE124-PANEL01
+[PNMeta] SOURCE: 5 · Goals in football matches
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE124-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE124-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE124-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T064  Goals per match  |  APPLIES TO: CH06-PAGE124-PANEL01 / CH06-T064 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair goals with matches in this order: 0 → 6, 1 → 5, 2 → 7, 3 → 3. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Goals | 0 | 1 | 2 | 3
+Row 1 · Matches | 6 | 5 | 7 | 3
+[PNMeta] SOURCE: CH06-T064  Goals per match  |  APPLIES TO: CH06-PAGE124-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 5 · Goals in football matches
+[Question] The table gives the goals scored in 21 matches. Find the mean, median, mode and range. Which measure would you choose to represent the data? Give a reason.
+[Visualcaption] Goals per match   CH06-T064
+| Goals | 0 | 1 | 2 | 3 |
+| Matches | 6 | 5 | 7 | 3 |
+[Answer] Worked answer
+[Calculation] Total goals = (6 × 0) + (5 × 1) + (7 × 2) + (3 × 3) = 28. Mean = 28 ÷ 21 = 1⅓, or about 1.3 goals per match.
+Put the matches in order from fewest goals to most goals. The first 6 matches have 0 goals, and the next 5 have 1 goal. The middle match is in position 11 and has 1 goal. So the median is 1 goal.
+Seven matches had 2 goals. This is the most common result, so the mode is 2 goals. The range is 3 − 0 = 3 goals.
+One possible choice is the mean. It uses all 28 goals and all 21 matches to describe the number of goals per match. If I wanted to give the most common number of goals in one match, I would choose the mode instead.
+[PNEnd] END PANEL CH06-PAGE124-PANEL01

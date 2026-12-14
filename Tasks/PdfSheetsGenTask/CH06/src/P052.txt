@@ -1,0 +1,66 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 052
+[PNRunning] CH06-PAGE052 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T040  Walking and music · replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T040: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Walks to school | Listens to music
+Row 1 · Anita | Yes | No
+Row 2 · Hriday | Yes | Yes
+Row 3 · Tarun | No | No
+Row 4 · Sameer | No | Yes
+Row 5 · Esha | No | Yes
+Row 6 · Kamala | No | Yes
+Row 7 · Naina | Yes | No
+Row 8 · Neel | No | Yes
+Row 9 · Kunal | Yes | Yes
+Row 10 · Dhruv | No | No
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T040  Walking and music · replies
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE052-PANEL01
+[PNMeta] SOURCE: 6 · Walking and music
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE052-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE052-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE052-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T040  Walking and music · replies  |  APPLIES TO: CH06-PAGE052-PANEL01 / CH06-T040 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Keep each name and both Yes/No responses on one row, in the order shown. No derived counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Name | Walks to school | Listens to music
+Row 1 · Anita | Yes | No
+Row 2 · Hriday | Yes | Yes
+Row 3 · Tarun | No | No
+Row 4 · Sameer | No | Yes
+Row 5 · Esha | No | Yes
+Row 6 · Kamala | No | Yes
+Row 7 · Naina | Yes | No
+Row 8 · Neel | No | Yes
+Row 9 · Kunal | Yes | Yes
+Row 10 · Dhruv | No | No
+[PNMeta] SOURCE: CH06-T040  Walking and music · replies  |  APPLIES TO: CH06-PAGE052-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 6 · Walking and music
+[Question] Ten students answered two questions.
+(a) Sort their names using a Venn diagram and a Carroll diagram.
+(b) Use the same answers to make a two-way table.
+[Visualcaption] Walking and music · replies   CH06-T040
+| Name | Walks to school | Listens to music |
+| Anita | Yes | No |
+| Hriday | Yes | Yes |
+| Tarun | No | No |
+| Sameer | No | Yes |
+| Esha | No | Yes |
+| Kamala | No | Yes |
+| Naina | Yes | No |
+| Neel | No | Yes |
+| Kunal | Yes | Yes |
+| Dhruv | No | No |
+[PNEnd] END PANEL CH06-PAGE052-PANEL01

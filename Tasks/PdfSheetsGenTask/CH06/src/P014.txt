@@ -1,0 +1,44 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 014
+[PNRunning] CH06-PAGE014 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T001  Record your two pages
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-T001: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question record. Three lengths, two pages, six empty count cells. Keep labels and writing space.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Word length | Children’s storybook | Teenager’s storybook
+Row 1 · 3 letters | [blank] | [blank]
+Row 2 · 4 letters | [blank] | [blank]
+Row 3 · 5 letters | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T001  Record your two pages
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE014-PANEL01
+[PNMeta] SOURCE: Knowledge-Building Task · How long are the words on a page?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE014-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE014-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE014-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T001  Record your two pages  |  APPLIES TO: CH06-PAGE014-PANEL01 / CH06-T001 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question record. Three lengths, two pages, six empty count cells. Keep labels and writing space.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Word length | Children’s storybook | Teenager’s storybook
+Row 1 · 3 letters | [blank] | [blank]
+Row 2 · 4 letters | [blank] | [blank]
+Row 3 · 5 letters | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T001  Record your two pages  |  APPLIES TO: CH06-PAGE014-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Knowledge-Building Task · How long are the words on a page?
+[Question] Choose one page from a children’s storybook and one from a teenager’s storybook. For each page, count the words with 3 letters, 4 letters and 5 letters. Count a word again if it appears again. Use the same counting rule on both pages.
+[Visualcaption] Record your two pages   CH06-T001
+| Word length | Children’s storybook | Teenager’s storybook |
+| 3 letters |  |  |
+| 4 letters |  |  |
+| 5 letters |  |  |
+[Question] Choose a different page in each book and repeat your count. Will the counts have to match your first results? How could you estimate the average number of words of each length on a page?
+[PNEnd] END PANEL CH06-PAGE014-PANEL01

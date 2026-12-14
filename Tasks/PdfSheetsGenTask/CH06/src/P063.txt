@@ -1,0 +1,33 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 063
+[PNRunning] CH06-PAGE063 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F020  Favourite subjects in one class
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F020: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question graphic. Vertical stacked bars for English, Computer Applications, Mathematics, Science, Geography, History. Boys (unhatched blue) 4,12,6,2,2,1. Girls (hatched green) 4,0,2,1,4,4. Scale 0–14 with unit grid and labelled two-unit intervals. Show both keys. Do not add answer markers.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F020  Favourite subjects in one class
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE063-PANEL01
+[PNMeta] SOURCE: Example 4 · Favourite subjects
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE063-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE063-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE063-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F020  Favourite subjects in one class  |  APPLIES TO: CH06-PAGE063-PANEL01 / CH06-F020 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question graphic. Vertical stacked bars for English, Computer Applications, Mathematics, Science, Geography, History. Boys (unhatched blue) 4,12,6,2,2,1. Girls (hatched green) 4,0,2,1,4,4. Scale 0–14 with unit grid and labelled two-unit intervals. Show both keys. Do not add answer markers.
+[PNMeta] SOURCE: CH06-F020  Favourite subjects in one class  |  APPLIES TO: CH06-PAGE063-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 4 · Favourite subjects
+[Question] This compound bar chart shows a class’s favourite subjects.
+(a) Which subject is the most popular?
+(b) Which is the least popular?
+(c) Which is the least popular among the girls?
+[Visualcaption] Favourite subjects in one class   CH06-F020
+[Answer] Worked answer
+(a) Use the tops of the whole bars. Computer Applications reaches 12 students, the highest total. (b) Science reaches 3 students, the lowest total.
+(c) Now look only at the striped sections. Computer Applications has no striped section at all, so 0 girls chose it. It is the least popular subject among the girls in this class.
+[PNEnd] END PANEL CH06-PAGE063-PANEL01

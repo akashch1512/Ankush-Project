@@ -1,0 +1,42 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 071
+[PNRunning] CH06-PAGE071 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F028  Worked answer (b) · Journeys to school
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F028: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer grid. Ten rows, eighteen columns. Walking 45 pink W, bus 60 blue B, car 36 green C, taxi 9 yellow T, bicycle 30 orange Y. Label the key in full; include exactly nine taxi cells.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T046  Journeys to school
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-T046: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question table. One row of frequencies: walk 15, bus 20, car 12, taxi 3, bicycle 10, total 60. Keep space for clear headings and supply no answers here.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Mode of transport | Walk | Bus | Car | Taxi | Bicycle | Total
+Row 1 · Frequency | 15 | 20 | 12 | 3 | 10 | 60
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F028  Worked answer (b) · Journeys to school
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE071-PANEL01
+[PNMeta] SOURCE: Worked answer (b) · Journeys to school   CH06-F028
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE071-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE071-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE071-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F028  Worked answer (b) · Journeys to school  |  APPLIES TO: CH06-PAGE071-PANEL01 / CH06-F028 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer grid. Ten rows, eighteen columns. Walking 45 pink W, bus 60 blue B, car 36 green C, taxi 9 yellow T, bicycle 30 orange Y. Label the key in full; include exactly nine taxi cells.
+[PNMeta] SOURCE: CH06-T046  Journeys to school  |  APPLIES TO: CH06-PAGE071-PANEL01 / CH06-T046 — source reference only; no additional assigned figure/table
+[PNContext] Question table. One row of frequencies: walk 15, bus 20, car 12, taxi 3, bicycle 10, total 60. Keep space for clear headings and supply no answers here.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Mode of transport | Walk | Bus | Car | Taxi | Bicycle | Total
+Row 1 · Frequency | 15 | 20 | 12 | 3 | 10 | 60
+[PNMeta] SOURCE: CH06-F028  Worked answer (b) · Journeys to school  |  APPLIES TO: CH06-PAGE071-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(b) This time each student needs 180 ÷ 60 = 3 squares. A 10-by-18 grid will fit all 180.
+[Calculation] Walk: 15 × 3 = 45 squares.   Bus: 20 × 3 = 60.
+Car: 12 × 3 = 36.   Taxi: 3 × 3 = 9.   Bicycle: 10 × 3 = 30.
+Check: 45 + 60 + 36 + 9 + 30 = 180 squares.
+[Visualcaption] Worked answer (b) · Journeys to school   CH06-F028
+[PNEnd] END PANEL CH06-PAGE071-PANEL01

@@ -1,0 +1,98 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 045
+[PNRunning] CH06-PAGE045 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T029  Newspaper survey · complete the totals
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T029: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Reproduce all given inner frequencies. Leave the rightmost totals and the entire bottom totals row unfilled.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Age group | News Times | Dabaoguan | Berita Terkini | Others | Total
+Row 1 · Teenagers | 32 | 12 | 10 | 5 | [blank]
+Row 2 · Working adults | 40 | 23 | 25 | 6 | [blank]
+Row 3 · Retirees | 23 | 40 | 16 | 12 | [blank]
+Row 4 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T030  Completed newspaper survey
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T030: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Keep four newspaper categories in source order; age totals 59, 94, 91; newspaper totals 95, 75, 51, 23; grand total 244.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Age group | News Times | Dabaoguan | Berita Terkini | Others | Total
+Row 1 · Teenagers | 32 | 12 | 10 | 5 | 59
+Row 2 · Working adults | 40 | 23 | 25 | 6 | 94
+Row 3 · Retirees | 23 | 40 | 16 | 12 | 91
+Row 4 · Total | 95 | 75 | 51 | 23 | 244
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T029  Newspaper survey · complete the totals
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE045-PANEL01
+[PNMeta] SOURCE: Practice 6B
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE045-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE045-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE045-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T029  Newspaper survey · complete the totals  |  APPLIES TO: CH06-PAGE045-PANEL01 / CH06-T029 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Reproduce all given inner frequencies. Leave the rightmost totals and the entire bottom totals row unfilled.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Age group | News Times | Dabaoguan | Berita Terkini | Others | Total
+Row 1 · Teenagers | 32 | 12 | 10 | 5 | [blank]
+Row 2 · Working adults | 40 | 23 | 25 | 6 | [blank]
+Row 3 · Retirees | 23 | 40 | 16 | 12 | [blank]
+Row 4 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T029  Newspaper survey · complete the totals  |  APPLIES TO: CH06-PAGE045-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Practice 6B
+### 1 · Newspaper readers
+[Question] People on a street named the newspaper they read most often.
+(a) Complete the two-way table.
+(b) Which paper is most popular with all the people interviewed?
+(c) Which is most popular with the retirees?
+[Visualcaption] Newspaper survey · complete the totals   CH06-T029
+| Age group | News Times | Dabaoguan | Berita Terkini | Others | Total |
+| Teenagers | 32 | 12 | 10 | 5 |  |
+| Working adults | 40 | 23 | 25 | 6 |  |
+| Retirees | 23 | 40 | 16 | 12 |  |
+| Total |  |  |  |  |  |
+[PNEnd] END PANEL CH06-PAGE045-PANEL01
+[PNRunning] CH06-PAGE045-PANEL02
+[PNMeta] SOURCE: Completed newspaper survey   CH06-T030
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE045-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE045-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE045-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T030  Completed newspaper survey  |  APPLIES TO: CH06-PAGE045-PANEL02 / CH06-T030 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Keep four newspaper categories in source order; age totals 59, 94, 91; newspaper totals 95, 75, 51, 23; grand total 244.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Age group | News Times | Dabaoguan | Berita Terkini | Others | Total
+Row 1 · Teenagers | 32 | 12 | 10 | 5 | 59
+Row 2 · Working adults | 40 | 23 | 25 | 6 | 94
+Row 3 · Retirees | 23 | 40 | 16 | 12 | 91
+Row 4 · Total | 95 | 75 | 51 | 23 | 244
+[PNMeta] SOURCE: CH06-T029  Newspaper survey · complete the totals  |  APPLIES TO: CH06-PAGE045-PANEL02 / CH06-T029 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Reproduce all given inner frequencies. Leave the rightmost totals and the entire bottom totals row unfilled.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Age group | News Times | Dabaoguan | Berita Terkini | Others | Total
+Row 1 · Teenagers | 32 | 12 | 10 | 5 | [blank]
+Row 2 · Working adults | 40 | 23 | 25 | 6 | [blank]
+Row 3 · Retirees | 23 | 40 | 16 | 12 | [blank]
+Row 4 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T030  Completed newspaper survey  |  APPLIES TO: CH06-PAGE045-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) Across the first row, 32 + 12 + 10 + 5 = 59 teenagers. Down the News Times column, 32 + 40 + 23 = 95 readers. Using that same addition across and down gives the table below.
+[Visualcaption] Completed newspaper survey   CH06-T030
+| Age group | News Times | Dabaoguan | Berita Terkini | Others | Total |
+| Teenagers | 32 | 12 | 10 | 5 | 59 |
+| Working adults | 40 | 23 | 25 | 6 | 94 |
+| Retirees | 23 | 40 | 16 | 12 | 91 |
+| Total | 95 | 75 | 51 | 23 | 244 |
+(b) Compare the totals for each newspaper. News Times has the most readers, with 95.
+(c) For retirees, read only the retirees’ row. The highest number in that row is 40 for Dabaoguan.
+[PNEnd] END PANEL CH06-PAGE045-PANEL02

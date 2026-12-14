@@ -1,0 +1,44 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 010
+[PNRunning] CH06-PAGE010 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F060  Three main types of data
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F060: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Added teaching summary. Three top-level cards, left to right: 1. Categorical — a name or group, Blue House badge; 2. Ordinal — a position or rank, podium labelled 2nd, 1st, 3rd; 3. Numerical — an amount, also called quantitative. Only the numerical card contains two nested boxes: Discrete, count calls 0, 1, 2, …; Continuous, measure time 12.4 s. The podium depicts ranks, not measurement differences. Use teal labels, a blue house and labelled boxes; colour must not be the only distinction. The learner should see three main types, with two subtypes inside numerical data.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F060  Three main types of data
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE010-PANEL01
+[PNMeta] SOURCE: 3. Numerical data
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE010-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE010-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE010-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 3. Numerical data
+A runner’s time, a person’s mass in kilograms and a person’s height in metres are all measurements. The number of phone calls an office receives in a day is a count.
+Counts and measurements are numerical data, also called quantitative data. The numbers tell you amounts. Numerical data have two types: discrete and continuous.
+#### (a) Discrete data
+If a test has five questions, the number you get completely right can be 0, 1, 2, 3, 4 or 5. You cannot get exactly 2½ questions completely right. These possible counts are separate values. This is discrete data.
+The number of phone calls is discrete too. Its possible values are the whole-number counts 0, 1, 2, 3 and so on. This list can go on without end. So discrete data can have infinitely many possible values.
+[PNEnd] END PANEL CH06-PAGE010-PANEL01
+[PNRunning] CH06-PAGE010-PANEL02
+[PNMeta] SOURCE: (b) Continuous data
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE010-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE010-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE010-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F060  Three main types of data  |  APPLIES TO: CH06-PAGE010-PANEL02 / CH06-F060 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Added teaching summary. Three top-level cards, left to right: 1. Categorical — a name or group, Blue House badge; 2. Ordinal — a position or rank, podium labelled 2nd, 1st, 3rd; 3. Numerical — an amount, also called quantitative. Only the numerical card contains two nested boxes: Discrete, count calls 0, 1, 2, …; Continuous, measure time 12.4 s. The podium depicts ranks, not measurement differences. Use teal labels, a blue house and labelled boxes; colour must not be the only distinction. The learner should see three main types, with two subtypes inside numerical data.
+[PNMeta] SOURCE: CH06-F060  Three main types of data  |  APPLIES TO: CH06-PAGE010-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+#### (b) Continuous data
+A student’s height might be 1.42 m, 1.425 m or a value between them. Between any two heights, another height is possible. Height and mass are continuous data.
+You might round a height to the nearest centimetre when you write it down. This does not change the type of data: height is still continuous.
+Use this picture to check the groups. There are three main types. Discrete and continuous both belong inside numerical data.
+[Visualcaption] Three main types of data   CH06-F060
+[PNEnd] END PANEL CH06-PAGE010-PANEL02

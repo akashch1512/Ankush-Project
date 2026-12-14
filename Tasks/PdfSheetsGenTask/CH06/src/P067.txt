@@ -1,0 +1,59 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 067
+[PNRunning] CH06-PAGE067 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T045  Favourite fruit
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-T045: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Display all five fruit counts and the total in this order. Keep the table free of angles and solved grid counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Number of students
+Row 1 · Apple | 45
+Row 2 · Orange | 24
+Row 3 · Watermelon | 21
+Row 4 · Grape | 15
+Row 5 · Papaya | 15
+Row 6 · Total | 120
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T045  Favourite fruit
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE067-PANEL01
+[PNMeta] SOURCE: Example 5 · Two pictures of a fruit survey
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE067-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE067-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE067-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T045  Favourite fruit  |  APPLIES TO: CH06-PAGE067-PANEL01 / CH06-T045 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Display all five fruit counts and the total in this order. Keep the table free of angles and solved grid counts.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Number of students
+Row 1 · Apple | 45
+Row 2 · Orange | 24
+Row 3 · Watermelon | 21
+Row 4 · Grape | 15
+Row 5 · Papaya | 15
+Row 6 · Total | 120
+[PNMeta] SOURCE: CH06-T045  Favourite fruit  |  APPLIES TO: CH06-PAGE067-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 5 · Two pictures of a fruit survey
+[Question] A group of 120 students each chose their favourite fruit. Use the table to draw
+(a) a pie chart
+(b) a waffle diagram with 120 squares.
+[Visualcaption] Favourite fruit   CH06-T045
+| Fruit | Number of students |
+| Apple | 45 |
+| Orange | 24 |
+| Watermelon | 21 |
+| Grape | 15 |
+| Papaya | 15 |
+| Total | 120 |
+[Answer] Worked answer
+(a) A whole circle stands for all 120 students. That gives 360° ÷ 120 = 3° per student. Multiply each fruit’s count by 3° to find the angle for its sector.
+[Calculation] Apple: 45 × 3° = 135°.   Orange: 24 × 3° = 72°.
+Watermelon: 21 × 3° = 63°.   Grape: 15 × 3° = 45°.
+Papaya: 15 × 3° = 45°.   Check: 135° + 72° + 63° + 45° + 45° = 360°.
+[PNEnd] END PANEL CH06-PAGE067-PANEL01

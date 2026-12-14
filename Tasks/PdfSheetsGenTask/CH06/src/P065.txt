@@ -1,0 +1,74 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 065
+[PNRunning] CH06-PAGE065 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned story material; only the quoted continuing elements, with current changes and reveal timing preserved.
+[GNContextLabel] Carried forward from: CH06-04   Which repair needs the spare? / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned story material; only the quoted continuing elements, with current changes and reveal timing preserved.
+[GNContextText] Report Court and the seated groups just beyond it. Hold the cart at table-right beside the sheltered table. The action continues on the same fair night.
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Visible Tez and Tara in assigned story or companion material; current staff action governs.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned story material; only the quoted continuing elements, with current changes and reveal timing preserved.
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Any assigned Pip delivery; one message per trip.
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F062  A waffle · notice its square pockets
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F062: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Supporting teaching picture, not survey data. Show one recognisable plain golden rectangular waffle with clearly visible square pockets on a clean white background. This generated food illustration explains the name waffle diagram. The pocket count is not a mathematical quantity and need not match the separate 120-cell data grid CH06-F022. No toppings or decoration should conceal the pockets. Use this supporting picture once at the first waffle-diagram lesson.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F022  A favourite-colour survey
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F022: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching graphic. Make a grid 12 columns by 10 rows, with that width and height labelled. The first 2 full columns are blue (B), the next 7 yellow (Y), the last 3 red (R). Put the three colours and letters in the key. Every square equal; preserve the colour names.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F062  A waffle · notice its square pockets
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE065-PANEL01
+[PNMeta] SOURCE: Waffle diagrams
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE065-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE065-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE065-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F062  A waffle · notice its square pockets  |  APPLIES TO: CH06-PAGE065-PANEL01 / CH06-F062 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Supporting teaching picture, not survey data. Show one recognisable plain golden rectangular waffle with clearly visible square pockets on a clean white background. This generated food illustration explains the name waffle diagram. The pocket count is not a mathematical quantity and need not match the separate 120-cell data grid CH06-F022. No toppings or decoration should conceal the pockets. Use this supporting picture once at the first waffle-diagram lesson.
+[PNMeta] SOURCE: CH06-F062  A waffle · notice its square pockets  |  APPLIES TO: CH06-PAGE065-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Waffle diagrams
+Look at the waffle in the picture. Its little square pockets form a grid. A waffle diagram uses a grid of equal squares to represent data. Give each category its own colour or mark. The more squares a category fills, the larger its share.
+[Visualcaption] A waffle · notice its square pockets   CH06-F062
+[PNEnd] END PANEL CH06-PAGE065-PANEL01
+[PNRunning] CH06-PAGE065-PANEL02
+[PNMeta] SOURCE: A favourite-colour survey   CH06-F022
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE065-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE065-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE065-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F022  A favourite-colour survey  |  APPLIES TO: CH06-PAGE065-PANEL02 / CH06-F022 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching graphic. Make a grid 12 columns by 10 rows, with that width and height labelled. The first 2 full columns are blue (B), the next 7 yellow (Y), the last 3 red (R). Put the three colours and letters in the key. Every square equal; preserve the colour names.
+[PNMeta] SOURCE: CH06-F022  A favourite-colour survey  |  APPLIES TO: CH06-PAGE065-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Visualcaption] A favourite-colour survey   CH06-F022
+Count the grid first. It has 12 × 10 = 120 squares. Suppose these squares stand for 240 students. One square then stands for 240 ÷ 120 = 2 students.
+Now check the blue strip. Its 2 columns hold 2 × 10 = 20 squares. Each square stands for 2 students, so 20 × 2 = 40 students like blue.
+[Calculation] Blue: 2 of 12 columns → (2/12) × 240 = 40 students.
+Yellow: 7 of 12 columns → (7/12) × 240 = 140 students.
+Red: 3 of 12 columns → (3/12) × 240 = 60 students.
+That gives 40 + 140 + 60 = 240 students, the full survey.
+[PNEnd] END PANEL CH06-PAGE065-PANEL02
+[PNRunning] CH06-PAGE065-PANEL03
+[PNMeta] SOURCE: COMPANION INSET   /   T6.3   /   non-printing direction
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE065-PANEL03 / Reading and production
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE065-PANEL03 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNContext] Report Court, at the foot of the Clock Tower. The indigo-roofed arcade opens towards the waiting groups in Moon Square. The action continues on the same fair night.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] COMPANION INSET   /   T6.3   /   non-printing direction
+[Illustrationdirection] Ahana looks up thoughtfully towards the far Moon Square benches from the Report Court arcade. Use the pillar and one distant bench as a vignette. Tail to Ahana.
+[Productioncue] PRINT COMPANION SPEECH   /   Ahana
+[Readertext] Same answers, different pictures. I wonder which one I could read from the back row?
+[PNEnd] END PANEL CH06-PAGE065-PANEL03

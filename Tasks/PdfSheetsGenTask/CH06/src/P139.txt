@@ -1,0 +1,93 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 139
+[PNRunning] CH06-PAGE139 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F049  Which numbers belong in the circle?
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F049: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 3(a), unsolved question. Inside the unlabelled circle place 3,6,9,12. Outside it, inside the rectangle, place 1,2,4,5,7,8,10,11. Give no category name or divisibility cues.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T069  A second way to sort the numbers
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T069: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 3(b), question. A contains 1,2,5,10. In Not A retain 3,4,6,7,8,9 and restore 11 and 12 so the universe matches the question. Keep A unnamed.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · A | Not A
+Row 1 · 1 | 3
+Row 2 · 2 | 4
+Row 3 · 5 | 6
+Row 4 · 10 | 7
+Row 5 · [blank] | 8
+Row 6 · [blank] | 9
+Row 7 · [blank] | 11
+Row 8 · [blank] | 12
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F049  Which numbers belong in the circle?
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE139-PANEL01
+[PNMeta] SOURCE: Question 3  Name the sorting rule
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE139-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE139-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE139-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F049  Which numbers belong in the circle?  |  APPLIES TO: CH06-PAGE139-PANEL01 / CH06-F049 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 3(a), unsolved question. Inside the unlabelled circle place 3,6,9,12. Outside it, inside the rectangle, place 1,2,4,5,7,8,10,11. Give no category name or divisibility cues.
+[PNMeta] SOURCE: CH06-T069  A second way to sort the numbers  |  APPLIES TO: CH06-PAGE139-PANEL01 / CH06-T069 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 3(b), question. A contains 1,2,5,10. In Not A retain 3,4,6,7,8,9 and restore 11 and 12 so the universe matches the question. Keep A unnamed.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · A | Not A
+Row 1 · 1 | 3
+Row 2 · 2 | 4
+Row 3 · 5 | 6
+Row 4 · 10 | 7
+Row 5 · [blank] | 8
+Row 6 · [blank] | 9
+Row 7 · [blank] | 11
+Row 8 · [blank] | 12
+[PNMeta] SOURCE: CH06-F049  Which numbers belong in the circle?  |  APPLIES TO: CH06-PAGE139-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 3  Name the sorting rule
+[Question] The numbers from 1 to 12 have been sorted in two different ways. (a) What rule could describe the numbers inside the circle?
+[Visualcaption] Which numbers belong in the circle?   CH06-F049
+[Question] (b) Look at the Carroll diagram. Which rule could the letter A stand for?
+[Visualcaption] A second way to sort the numbers   CH06-T069
+| A | Not A |
+| 1 | 3 |
+| 2 | 4 |
+| 5 | 6 |
+| 10 | 7 |
+|  | 8 |
+|  | 9 |
+|  | 11 |
+|  | 12 |
+[PNEnd] END PANEL CH06-PAGE139-PANEL01
+[PNRunning] CH06-PAGE139-PANEL02
+[PNMeta] SOURCE: Question 3  Name the sorting rule
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE139-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE139-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE139-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F049  Which numbers belong in the circle?  |  APPLIES TO: CH06-PAGE139-PANEL02 / CH06-F049 — source reference only; no additional assigned figure/table
+[PNContext] Revision 3(a), unsolved question. Inside the unlabelled circle place 3,6,9,12. Outside it, inside the rectangle, place 1,2,4,5,7,8,10,11. Give no category name or divisibility cues.
+[PNMeta] SOURCE: CH06-T069  A second way to sort the numbers  |  APPLIES TO: CH06-PAGE139-PANEL02 / CH06-T069 — source reference only; no additional assigned figure/table
+[PNContext] Revision 3(b), question. A contains 1,2,5,10. In Not A retain 3,4,6,7,8,9 and restore 11 and 12 so the universe matches the question. Keep A unnamed.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · A | Not A
+Row 1 · 1 | 3
+Row 2 · 2 | 4
+Row 3 · 5 | 6
+Row 4 · 10 | 7
+Row 5 · [blank] | 8
+Row 6 · [blank] | 9
+Row 7 · [blank] | 11
+Row 8 · [blank] | 12
+[PNMeta] SOURCE: CH06-F049  Which numbers belong in the circle?  |  APPLIES TO: CH06-PAGE139-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+(a) You can count in threes to reach 3, 6, 9 and 12. They are the multiples of 3 in this set.
+(b) Try dividing 10 by each number in A. The divisions 10 ÷ 1, 10 ÷ 2, 10 ÷ 5 and 10 ÷ 10 all give whole numbers. A can stand for “factor of 10”.
+[PNEnd] END PANEL CH06-PAGE139-PANEL02

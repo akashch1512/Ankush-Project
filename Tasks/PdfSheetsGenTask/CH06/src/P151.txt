@@ -1,0 +1,88 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 151
+[PNRunning] CH06-PAGE151 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T078  From angles to squares
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T078: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 9(b) worked angle conversion. All six sectors account for the full circle and all 180 squares.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Country or group | Angle | Squares
+Row 1 · China | 90° | 90 ÷ 2 = 45
+Row 2 · Malaysia | 80° | 80 ÷ 2 = 40
+Row 3 · Thailand | 70° | 70 ÷ 2 = 35
+Row 4 · Australia | 40° | 40 ÷ 2 = 20
+Row 5 · United Kingdom | 40° | 40 ÷ 2 = 20
+Row 6 · Other countries | 40° | 40 ÷ 2 = 20
+Row 7 · Total | 360° | 180
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F058  One square represents one tourist
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F058: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 9(b) worked answer. Draw 18 columns by 10 rows of equal squares, filled down the columns from the left. China 45, Malaysia 40, Thailand 35, Australia 20, United Kingdom 20 and Other countries 20. Use the matching legend and explicit boundaries.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F057  Countries of origin of the 180 tourists
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F057: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 9, given question pie. Construction angles clockwise from the top: China 90°, United Kingdom 40°, Other countries 40°, Australia 40°, Thailand 70°, Malaysia 80°. In the visible question, show a right-angle mark only for China; leave the Other countries angle unlabelled; print the other four angles. Do not give frequencies. Country names must match the numbered, coloured sectors.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T078  From angles to squares
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE151-PANEL01
+[PNMeta] SOURCE: From angles to squares   CH06-T078
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE151-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE151-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE151-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T078  From angles to squares  |  APPLIES TO: CH06-PAGE151-PANEL01 / CH06-T078 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 9(b) worked angle conversion. All six sectors account for the full circle and all 180 squares.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Country or group | Angle | Squares
+Row 1 · China | 90° | 90 ÷ 2 = 45
+Row 2 · Malaysia | 80° | 80 ÷ 2 = 40
+Row 3 · Thailand | 70° | 70 ÷ 2 = 35
+Row 4 · Australia | 40° | 40 ÷ 2 = 20
+Row 5 · United Kingdom | 40° | 40 ÷ 2 = 20
+Row 6 · Other countries | 40° | 40 ÷ 2 = 20
+Row 7 · Total | 360° | 180
+[PNMeta] SOURCE: CH06-F057  Countries of origin of the 180 tourists  |  APPLIES TO: CH06-PAGE151-PANEL01 / CH06-F057 — source reference only; no additional assigned figure/table
+[PNContext] Revision 9, given question pie. Construction angles clockwise from the top: China 90°, United Kingdom 40°, Other countries 40°, Australia 40°, Thailand 70°, Malaysia 80°. In the visible question, show a right-angle mark only for China; leave the Other countries angle unlabelled; print the other four angles. Do not give frequencies. Country names must match the numbered, coloured sectors.
+[PNMeta] SOURCE: CH06-T078  From angles to squares  |  APPLIES TO: CH06-PAGE151-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Visualcaption] From angles to squares   CH06-T078
+| Country or group | Angle | Squares |
+| China | 90° | 90 ÷ 2 = 45 |
+| Malaysia | 80° | 80 ÷ 2 = 40 |
+| Thailand | 70° | 70 ÷ 2 = 35 |
+| Australia | 40° | 40 ÷ 2 = 20 |
+| United Kingdom | 40° | 40 ÷ 2 = 20 |
+| Other countries | 40° | 40 ÷ 2 = 20 |
+| Total | 360° | 180 |
+[PNEnd] END PANEL CH06-PAGE151-PANEL01
+[PNRunning] CH06-PAGE151-PANEL02
+[PNMeta] SOURCE: One square represents one tourist   CH06-F058
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE151-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE151-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE151-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F058  One square represents one tourist  |  APPLIES TO: CH06-PAGE151-PANEL02 / CH06-F058 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 9(b) worked answer. Draw 18 columns by 10 rows of equal squares, filled down the columns from the left. China 45, Malaysia 40, Thailand 35, Australia 20, United Kingdom 20 and Other countries 20. Use the matching legend and explicit boundaries.
+[PNMeta] SOURCE: CH06-F057  Countries of origin of the 180 tourists  |  APPLIES TO: CH06-PAGE151-PANEL02 / CH06-F057 — source reference only; no additional assigned figure/table
+[PNContext] Revision 9, given question pie. Construction angles clockwise from the top: China 90°, United Kingdom 40°, Other countries 40°, Australia 40°, Thailand 70°, Malaysia 80°. In the visible question, show a right-angle mark only for China; leave the Other countries angle unlabelled; print the other four angles. Do not give frequencies. Country names must match the numbered, coloured sectors.
+[PNMeta] SOURCE: CH06-T078  From angles to squares  |  APPLIES TO: CH06-PAGE151-PANEL02 / CH06-T078 — source reference only; no additional assigned figure/table
+[PNContext] Revision 9(b) worked angle conversion. All six sectors account for the full circle and all 180 squares.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Country or group | Angle | Squares
+Row 1 · China | 90° | 90 ÷ 2 = 45
+Row 2 · Malaysia | 80° | 80 ÷ 2 = 40
+Row 3 · Thailand | 70° | 70 ÷ 2 = 35
+Row 4 · Australia | 40° | 40 ÷ 2 = 20
+Row 5 · United Kingdom | 40° | 40 ÷ 2 = 20
+Row 6 · Other countries | 40° | 40 ÷ 2 = 20
+Row 7 · Total | 360° | 180
+[PNMeta] SOURCE: CH06-F058  One square represents one tourist  |  APPLIES TO: CH06-PAGE151-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Visualcaption] One square represents one tourist   CH06-F058
+[PNEnd] END PANEL CH06-PAGE151-PANEL02

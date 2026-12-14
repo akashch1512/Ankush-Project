@@ -1,0 +1,47 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 144
+[PNRunning] CH06-PAGE144 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F052  Shoppers and their waiting times
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F052: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 6, given horizontal compound bar chart. At times 5,6,7,8,9,10 min the female/male counts are 15/20,20/30,40/30,15/25,25/5,15/5. Female segment starts at zero. Horizontal shopper axis 0–70, major ticks 5, minor 1. Keep the key visible.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F052  Shoppers and their waiting times
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE144-PANEL01
+[PNMeta] SOURCE: Question 6  Waiting for the shuttle bus
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE144-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE144-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE144-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F052  Shoppers and their waiting times  |  APPLIES TO: CH06-PAGE144-PANEL01 / CH06-F052 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 6, given horizontal compound bar chart. At times 5,6,7,8,9,10 min the female/male counts are 15/20,20/30,40/30,15/25,25/5,15/5. Female segment starts at zero. Horizontal shopper axis 0–70, major ticks 5, minor 1. Keep the key visible.
+[PNMeta] SOURCE: CH06-F052  Shoppers and their waiting times  |  APPLIES TO: CH06-PAGE144-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 6  Waiting for the shuttle bus
+[Question] At lunchtime on one day, all the shoppers waiting for the free shuttle bus to Wonderful World City said how long they had waited. Use the compound bar chart.
+[Visualcaption] Shoppers and their waiting times   CH06-F052
+[Question] (a) How many shoppers were there altogether?
+(b) How many female shoppers waited less than 8 minutes?
+(c) What percentage waited 5 minutes? Give your answer to 1 decimal place.
+(d) Draw a dual bar chart of the same data.
+[PNEnd] END PANEL CH06-PAGE144-PANEL01
+[PNRunning] CH06-PAGE144-PANEL02
+[PNMeta] SOURCE: Question 6  Waiting for the shuttle bus
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE144-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE144-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE144-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F052  Shoppers and their waiting times  |  APPLIES TO: CH06-PAGE144-PANEL02 / CH06-F052 — source reference only; no additional assigned figure/table
+[PNContext] Revision 6, given horizontal compound bar chart. At times 5,6,7,8,9,10 min the female/male counts are 15/20,20/30,40/30,15/25,25/5,15/5. Female segment starts at zero. Horizontal shopper axis 0–70, major ticks 5, minor 1. Keep the key visible.
+[PNMeta] SOURCE: CH06-F052  Shoppers and their waiting times  |  APPLIES TO: CH06-PAGE144-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+(a) Read the far end of each bar. From 5 minutes to 10 minutes the totals are 35, 50, 70, 40, 30 and 20. Add them to get 245 shoppers.
+(b) Less than 8 minutes includes the 5-, 6- and 7-minute rows. The female sections give 15 + 20 + 40 = 75 female shoppers.
+(c) The whole 5-minute bar represents 35 people. Their share is 35 ÷ 245 × 100% ≈ 14.3%.
+[PNEnd] END PANEL CH06-PAGE144-PANEL02

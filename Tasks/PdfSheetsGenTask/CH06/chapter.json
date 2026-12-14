@@ -1,0 +1,616 @@
+{
+ "chapter": "CH06",
+ "prepared": "2026-12-14T07:48:36",
+ "reference_dir": "Reference/Chap6",
+ "sources": {
+  "manuscript": "Reference/Chap6/CH06-PANELIZED-MANUSCRIPT-V03.docx",
+  "register": "Reference/Chap6/CH06-LOCATION-IMAGE-REGISTER-V03.docx",
+  "sha": {
+   "manuscript": "76e587dd0617",
+   "register": "492780df27d9"
+  },
+  "versions": {
+   "manuscript": 3,
+   "register": 3
+  },
+  "images": [
+   "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+   "Reference/Chap6/Moon Square’s raised bench and screen.png",
+   "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png",
+   "Reference/Chap6/Old blue gate, frontal night view.png",
+   "Reference/Chap6/Report court arcade.png",
+   "Reference/Chap6/Secured equipment passage door hardware.png"
+  ],
+  "other_docs": []
+ },
+ "files": {
+  "manuscript_txt": "PdfSheetsGenTask/CH06/manuscript.txt",
+  "register_txt": "PdfSheetsGenTask/CH06/register.txt",
+  "src": "PdfSheetsGenTask/CH06/src/",
+  "survey": "PdfSheetsGenTask/CH06/survey.txt",
+  "index": "PdfSheetsGenTask/CH06/index.json",
+  "mathscan": "PdfSheetsGenTask/CH06/mathscan.txt",
+  "pages": "PdfSheetsGenTask/CH06/pages.json",
+  "review": "PdfSheetsGenTask/CH06/review.json",
+  "artifacts": "PdfSheetsGenTask/CH06/artifacts.json"
+ },
+ "workspaces": {
+  "backgrounds": "BagroundGenTask/ch06/",
+  "plates": "BagroundGenTask/ch06/out/plates/",
+  "panels": "FInalChangesTask/CH06/",
+  "library": "FInalChangesTask/library/",
+  "output": "Output/CH06/"
+ },
+ "pages": {
+  "count": 159,
+  "first": "P001",
+  "last": "P159",
+  "kinds": {
+   "story": 90,
+   "text-heavy": 5,
+   "teaching": 64
+  },
+  "index_sha": {
+   "P001": "a32cecbd98",
+   "P002": "e74e03b329",
+   "P003": "51398360e8",
+   "P004": "79eb4db684",
+   "P005": "ea0481fb2c",
+   "P006": "c996d4dff5",
+   "P007": "07d1d49cb6",
+   "P008": "b058b044aa",
+   "P009": "66202264f1",
+   "P010": "e25a33a6ca",
+   "P011": "95bab0ae56",
+   "P012": "73c50c3cbb",
+   "P013": "71b538d6e9",
+   "P014": "8df3373009",
+   "P015": "70079fd4a5",
+   "P016": "006ee7da10",
+   "P017": "681b6d1a38",
+   "P018": "e559b32c12",
+   "P019": "9fae3acee5",
+   "P020": "8078653437",
+   "P021": "73644ec572",
+   "P022": "909a7bfe3b",
+   "P023": "1202804826",
+   "P024": "22eaced1b5",
+   "P025": "ad92a3135f",
+   "P026": "a842962f3e",
+   "P027": "fde674ec13",
+   "P028": "b88fbdf539",
+   "P029": "8f4a7f6373",
+   "P030": "ee4b0bc9d4",
+   "P031": "a44b41730a",
+   "P032": "8e97a22002",
+   "P033": "6728b58b95",
+   "P034": "9191abb69b",
+   "P035": "8cbd6cae31",
+   "P036": "7314c781ab",
+   "P037": "516afc3222",
+   "P038": "0964c32eae",
+   "P039": "6b85154d1b",
+   "P040": "d411de304a",
+   "P041": "547f2f5650",
+   "P042": "f12c45f27d",
+   "P043": "16237d6008",
+   "P044": "c4adc559cf",
+   "P045": "536a4a80c0",
+   "P046": "46dc49564b",
+   "P047": "16da679786",
+   "P048": "c40dd18bda",
+   "P049": "d32aeff8ba",
+   "P050": "17f00f2cca",
+   "P051": "70d452c9f5",
+   "P052": "ae1ecb984e",
+   "P053": "5474b2c33d",
+   "P054": "3679a3c073",
+   "P055": "260a444e80",
+   "P056": "6b9115bace",
+   "P057": "f074d89a7a",
+   "P058": "b1baf15a0b",
+   "P059": "5c63751115",
+   "P060": "fd4849d626",
+   "P061": "191c202610",
+   "P062": "452f38a886",
+   "P063": "31288510c5",
+   "P064": "8c51eb66fe",
+   "P065": "895d220c18",
+   "P066": "9e297c4a2d",
+   "P067": "68c2d471f8",
+   "P068": "1cffe9c29f",
+   "P069": "464b2b5466",
+   "P070": "12854d4aba",
+   "P071": "339f572515",
+   "P072": "d6d33100f9",
+   "P073": "2b15187ebc",
+   "P074": "a330178d55",
+   "P075": "b7ca6cfaee",
+   "P076": "2f2cbcc247",
+   "P077": "20a475b873",
+   "P078": "7063de8cbc",
+   "P079": "26d2f92021",
+   "P080": "917db0f9f4",
+   "P081": "93d8dd032c",
+   "P082": "7a6c9b955f",
+   "P083": "7410d027af",
+   "P084": "e8144c252c",
+   "P085": "0260fa63a3",
+   "P086": "81d62d3429",
+   "P087": "a7ec12b4a3",
+   "P088": "91f412056b",
+   "P089": "abe666cd0c",
+   "P090": "543fdde6ff",
+   "P091": "71d1aa54c6",
+   "P092": "dae6673d7f",
+   "P093": "82eaf0d0b2",
+   "P094": "6412cf8ed1",
+   "P095": "271e644c8c",
+   "P096": "af82025cac",
+   "P097": "c16c69f53b",
+   "P098": "173709bb8e",
+   "P099": "91f176ecdc",
+   "P100": "9c6beb525e",
+   "P101": "0eae7277c2",
+   "P102": "5768fc9bfa",
+   "P103": "f0d27ec799",
+   "P104": "00e9b2999c",
+   "P105": "c6cb6e7937",
+   "P106": "fb20d2b9e1",
+   "P107": "273b452630",
+   "P108": "3c911e8d3e",
+   "P109": "246f10a08d",
+   "P110": "72920ee174",
+   "P111": "a3bab1912a",
+   "P112": "5fc555679a",
+   "P113": "c6163a24f3",
+   "P114": "002ea5caf5",
+   "P115": "071f05f6d2",
+   "P116": "a5efaa64b8",
+   "P117": "6d6a137248",
+   "P118": "fc5fb74144",
+   "P119": "1cb9bef27f",
+   "P120": "17ee59fbda",
+   "P121": "5341f66892",
+   "P122": "e70be850e7",
+   "P123": "6486b05767",
+   "P124": "2b5a195492",
+   "P125": "050e48074a",
+   "P126": "375332c6b3",
+   "P127": "8bb2896514",
+   "P128": "f2aeafffca",
+   "P129": "a45aaaa530",
+   "P130": "63eab9be4e",
+   "P131": "c4490178cc",
+   "P132": "6e5f5360f7",
+   "P133": "198e936bf5",
+   "P134": "8970263167",
+   "P135": "2622d53810",
+   "P136": "ee142a66ba",
+   "P137": "149769811c",
+   "P138": "9d12834bfb",
+   "P139": "7519797f11",
+   "P140": "81ac0b2182",
+   "P141": "f9b835cc36",
+   "P142": "4daca45357",
+   "P143": "5aa1256176",
+   "P144": "cc80769825",
+   "P145": "634e011e99",
+   "P146": "7d10eb0a88",
+   "P147": "c67b54075b",
+   "P148": "25a7eb9445",
+   "P149": "0e6538c571",
+   "P150": "ef6117573e",
+   "P151": "27a9617c24",
+   "P152": "3e447fd4ff",
+   "P153": "b28b66dbf0",
+   "P154": "b0d87714e1",
+   "P155": "c1ffde31b0",
+   "P156": "b2dda8284f",
+   "P157": "a4bb921ed3",
+   "P158": "a488934c3f",
+   "P159": "c531d8387b"
+  }
+ },
+ "register": {
+  "masters": [
+   {
+    "name": "Report court arcade.png",
+    "identity": "Use the pale table, overhead speaker, Tower stair behind-left, equipment doorway behind-right and chest at the Tower end. The cart is at table-right. Match the approved travelling handcart: two large wheels, two small castors, two decks, and the same handle and brake.",
+    "image": "Reference/Chap6/Report court arcade.png"
+   },
+   {
+    "name": "Moon Square’s raised bench and screen.webp",
+    "identity": "Use the screen, architecture, scale and bench construction. Original thirty plus two rows of six (3 + 3) and two rows of ten (3 + 3 + 4). All benches are lowered and the guides remain installed. Use the cleared route from Chapter 04.",
+    "image": "Reference/Chap6/Moon Square’s raised bench and screen.png"
+   },
+   {
+    "name": "Moonlit Covered Walkway to Entry Court(3).png",
+    "identity": "Facing Entry Court, the continuous boundary wall runs on the right. The open fair-facing colonnade runs on the left beneath the same timber roof.",
+    "image": "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+   },
+   {
+    "name": "Old blue gate, frontal night view.png",
+    "identity": "Outside at night, the inset public door, damaged-leaf pier, separate equipment exit and planter are to the viewer’s left. The bench is on the right.",
+    "image": "Reference/Chap6/Old blue gate, frontal night view.png"
+   }
+  ],
+  "records": [
+   {
+    "id": "S42",
+    "title": "Open Gate · fair-side gathering space and clear exit",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S41",
+    "title": "Inner Gate shelf · the two messages",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S40",
+    "title": "Inner Gate shelf · departure instruction and helper’s copy",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S39",
+    "title": "Old Blue Gate · shared writing shelf and notebook insert",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S38",
+    "title": "Old Blue Gate · open leaves from the inner writing shelf",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S37",
+    "title": "Old Blue Gate · first strip of light",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S36",
+    "title": "Inner Gate pier · lifting support withdrawn",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S35",
+    "title": "Inner Gate pier · spare bolted in, support bearing",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S34",
+    "title": "Inner Gate pier · bent bracket removed",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S33",
+    "title": "Old Blue Gate · Shelf, braked cart and equipment-passage mouth",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S32",
+    "title": "Old Blue Gate · Empty glove on the handcart handle",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S31",
+    "title": "Old Blue Gate · The spare between the passage and the stone edge",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S30",
+    "title": "Old Blue Gate · Wedge removed, bent bracket still bolted",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S29",
+    "title": "Old Blue Gate · Black wedge at the bent guide",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S28",
+    "title": "Covered Return Walk · from Entry Court towards Moon Square",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S27",
+    "title": "Old Blue Gate · both public leaves secured open",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S26",
+    "title": "Old Blue Gate · first repaired leaf opening to the street",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S25",
+    "title": "Old Blue Gate · separate equipment exit to the Mumbai lane corner",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S24",
+    "title": "Separate equipment exit · shut with the inner hasp released",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S23",
+    "title": "Separate equipment exit · padlocked hasp from the passage side",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S22",
+    "title": "Covered Return Walk · from Moon Square towards Entry Court",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S21",
+    "title": "Report Court · Bracket cart ready to leave",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S20",
+    "title": "Report Court · Completed pictogram for the waiting groups",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S19",
+    "title": "Report Court · Pictogram rows before the key",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S18",
+    "title": "Report Court · Completed two-way table in Kabir’s notebook",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S17",
+    "title": "Report Court · Forty personal records checked against older notes",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S16",
+    "title": "Report Court · The same printing flaw on three cards",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S15",
+    "title": "Report Court · Matching print flaw on the warning cards",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S14",
+    "title": "Report Court · Forty drawn slips and 22 undrawn",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S13",
+    "title": "Report Court · Folded-name draw",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S12",
+    "title": "Report Court · Guest register and 62 sampling slips",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S11",
+    "title": "Report Court · Shared tabletop and Kabir’s first notebook insert",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S10",
+    "title": "Report Court · Notebook arrival at the cleared table",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S09",
+    "title": "Moon Square · Return Walk junction at the Court",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S08",
+    "title": "Moon Square · Reverse from the seated groups to the arcade",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S07",
+    "title": "Report Court · Loudspeaker after the added plug is pulled",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S06",
+    "title": "Report Court · Fixed loudspeaker and added connection",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S05",
+    "title": "Report Court · Looking out to the far seats",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S04",
+    "title": "Report Court · The guarded handcart and route to Return Walk",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S03",
+    "title": "Report Court · Twenty-five red warnings",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S02",
+    "title": "Report Court · View into the equipment doorway",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S01",
+    "title": "Report Court · The missing note",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "M02",
+    "title": "Equipment passage · inside the separate equipment exit",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "M01",
+    "title": "Old Blue Gate · inner shelf and door guide",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "MAP01",
+    "title": "Old Blue Gate and its approaches",
+    "master": "",
+    "filename": null,
+    "plate": null
+   }
+  ]
+ },
+ "locations": {},
+ "cast": {
+  "Ahana": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+   "pages": 39,
+   "speaks": 0
+  },
+  "Ira’S Refined Four-View": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Lanky": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Lanky Character Sheet with Split Checked Trousers.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Navya": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+   "pages": 35,
+   "speaks": 0
+  },
+  "Tara": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+   "pages": 44,
+   "speaks": 0
+  },
+  "Tez": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+   "pages": 38,
+   "speaks": 0
+  },
+  "Vihaan": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+   "pages": 34,
+   "speaks": 0
+  }
+ },
+ "status": {
+  "sources": "ok",
+  "register": "ok",
+  "plates": "0/45 approved → bg-artist",
+  "masters": "ok",
+  "locations": "ok",
+  "characters": "ok",
+  "maths": "ok",
+  "agent_review": "ok"
+ },
+ "resolved": {
+  "locations": "no manuscript location ids; panel to record map is the register's 'Which image goes in this panel?' table (page, panel -> S/M id); master reads it per page",
+  "characters": "sheets: Ahana Navya Tara Tez Vihaan Ira Lanky Pip; helpers/Girl in Green background (wooden helpers sheet); Kabir and Veer have no sheet by name: asked author",
+  "maths": "0 deliberate, 1 artefact (P144 35/245 x100% = 14.3% holds), errors: none",
+  "agent_review": "setup done; parser patched for V03 formats; author questions open (Kabir, Veer sheets)"
+ },
+ "changes": null,
+ "notes": [
+  "locations: no manuscript location ids; panel to record map is the register's 'Which image goes in this panel?' table (page, panel -> S/M id); master reads it per page",
+  "characters: sheets: Ahana Navya Tara Tez Vihaan Ira Lanky Pip; helpers/Girl in Green background (wooden helpers sheet); Kabir and Veer have no sheet by name: asked author",
+  "maths: 0 deliberate, 1 artefact (P144 35/245 x100% = 14.3% holds), errors: none"
+ ]
+}

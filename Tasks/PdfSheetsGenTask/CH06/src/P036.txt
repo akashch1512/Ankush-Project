@@ -1,0 +1,88 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 036
+[PNRunning] CH06-PAGE036 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T016  Favourite school canteen stall · numbers of students
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T016: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Worked two-way table. Seven stall rows, class columns, row totals and a final totals row. Keep 11 at the end of the first row, 35 and 26 beneath the two classes, and 61 at bottom right.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Stall | Class A | Class B | Total
+Row 1 · Stall 1 | 8 | 3 | 11
+Row 2 · Stall 2 | 8 | 2 | 10
+Row 3 · Stall 3 | 6 | 10 | 16
+Row 4 · Stall 4 | 4 | 5 | 9
+Row 5 · Stall 5 | 4 | 2 | 6
+Row 6 · Stall 6 | 2 | 1 | 3
+Row 7 · Stall 7 | 3 | 3 | 6
+Row 8 · Total | 35 | 26 | 61
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T015  Votes in the two classes · one × is one vote
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T015: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Given lists placed alongside each other. Class A has 8, 8, 6, 4, 4, 2, 3 crosses. Class B has 3, 2, 10, 5, 2, 1, 3. Use one cross per vote and provide the key.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Favourite stall | Class A votes | Class B votes
+Row 1 · Stall 1 | × × × × × × × × | × × ×
+Row 2 · Stall 2 | × × × × × × × × | × ×
+Row 3 · Stall 3 | × × × × × × | × × × × × × × × × ×
+Row 4 · Stall 4 | × × × × | × × × × ×
+Row 5 · Stall 5 | × × × × | × ×
+Row 6 · Stall 6 | × × | ×
+Row 7 · Stall 7 | × × × | × × ×
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T016  Favourite school canteen stall · numbers of students
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE036-PANEL01
+[PNMeta] SOURCE: Favourite school canteen stall · numbers of students   CH06-T016
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE036-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE036-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE036-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T016  Favourite school canteen stall · numbers of students  |  APPLIES TO: CH06-PAGE036-PANEL01 / CH06-T016 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Worked two-way table. Seven stall rows, class columns, row totals and a final totals row. Keep 11 at the end of the first row, 35 and 26 beneath the two classes, and 61 at bottom right.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Stall | Class A | Class B | Total
+Row 1 · Stall 1 | 8 | 3 | 11
+Row 2 · Stall 2 | 8 | 2 | 10
+Row 3 · Stall 3 | 6 | 10 | 16
+Row 4 · Stall 4 | 4 | 5 | 9
+Row 5 · Stall 5 | 4 | 2 | 6
+Row 6 · Stall 6 | 2 | 1 | 3
+Row 7 · Stall 7 | 3 | 3 | 6
+Row 8 · Total | 35 | 26 | 61
+[PNMeta] SOURCE: CH06-T015  Votes in the two classes · one × is one vote  |  APPLIES TO: CH06-PAGE036-PANEL01 / CH06-T015 — source reference only; no additional assigned figure/table
+[PNContext] Given lists placed alongside each other. Class A has 8, 8, 6, 4, 4, 2, 3 crosses. Class B has 3, 2, 10, 5, 2, 1, 3. Use one cross per vote and provide the key.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Favourite stall | Class A votes | Class B votes
+Row 1 · Stall 1 | × × × × × × × × | × × ×
+Row 2 · Stall 2 | × × × × × × × × | × ×
+Row 3 · Stall 3 | × × × × × × | × × × × × × × × × ×
+Row 4 · Stall 4 | × × × × | × × × × ×
+Row 5 · Stall 5 | × × × × | × ×
+Row 6 · Stall 6 | × × | ×
+Row 7 · Stall 7 | × × × | × × ×
+[PNMeta] SOURCE: CH06-T016  Favourite school canteen stall · numbers of students  |  APPLIES TO: CH06-PAGE036-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Put the stall names down the left as rows and the classes across the top as columns. Each number now tells you two things: the stall chosen and the student’s class. This is a two-way table, also called a two-way frequency table.
+[Visualcaption] Favourite school canteen stall · numbers of students   CH06-T016
+| Stall | Class A | Class B | Total |
+| Stall 1 | 8 | 3 | 11 |
+| Stall 2 | 8 | 2 | 10 |
+| Stall 3 | 6 | 10 | 16 |
+| Stall 4 | 4 | 5 | 9 |
+| Stall 5 | 4 | 2 | 6 |
+| Stall 6 | 2 | 1 | 3 |
+| Stall 7 | 3 | 3 | 6 |
+| Total | 35 | 26 | 61 |
+Read the table in these five ways:
+[Teachingbullet] •	Class A has 35 students. Read the total at the bottom of its column.
+[Teachingbullet] •	Class B has 26 students. Read the total at the bottom of that column.
+[Teachingbullet] •	Stall 1 is liked by 8 + 3 = 11 students. Add across its row.
+[Teachingbullet] •	Stall 3 is the most popular across both classes. Its total, 6 + 10 = 16, is greater than every other stall total.
+[Teachingbullet] •	There are 35 + 26 = 61 students altogether. This is the grand total.
+[PNEnd] END PANEL CH06-PAGE036-PANEL01

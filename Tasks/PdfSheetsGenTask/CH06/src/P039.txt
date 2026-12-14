@@ -1,0 +1,79 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 039
+[PNRunning] CH06-PAGE039 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T020  Travel to school · completed two-way table
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T020: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Completed solution. Tally marks agree with each count. Primary frequencies 5, 0, 3, 1; secondary frequencies 1, 3, 3, 4. Show a blank zero tally but a printed 0 frequency. Row totals 6, 3, 6, 5 and grand total 20.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [draw tally: 5] | 5 | [draw tally: 1] | 1 | 6
+Row 2 · Motorbike | [blank] | 0 | [draw tally: 3] | 3 | 3
+Row 3 · Bus | [draw tally: 3] | 3 | [draw tally: 3] | 3 | 6
+Row 4 · Car | [draw tally: 1] | 1 | [draw tally: 4] | 4 | 5
+Row 5 · Total | [blank] | 9 | [blank] | 11 | 20
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T017  Travel survey · read across each row
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T017: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question data. Twenty pairs kept in reading order. The four rows of five are a reflow of the original list. A pair is one response.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (Sec, C) | (Pri, W) | (Sec, B) | (Pri, W) | (Sec, M)
+Row 2 · 2 | (Sec, B) | (Pri, B) | (Pri, W) | (Pri, C) | (Pri, B)
+Row 3 · 3 | (Sec, W) | (Pri, W) | (Sec, M) | (Sec, C) | (Sec, C)
+Row 4 · 4 | (Pri, B) | (Sec, B) | (Sec, M) | (Sec, C) | (Pri, W)
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T019  After the first three replies
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T019: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Intermediate solution. Exactly three tally strokes: primary/walk, secondary/bus and secondary/car. Keep every number and total cell blank at this stage.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [draw tally: 1] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Motorbike | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Bus | [blank] | [blank] | [draw tally: 1] | [blank] | [blank]
+Row 4 · Car | [blank] | [blank] | [draw tally: 1] | [blank] | [blank]
+Row 5 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T020  Travel to school · completed two-way table
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE039-PANEL01
+[PNMeta] SOURCE: Travel to school · completed two-way table   CH06-T020
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE039-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE039-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE039-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T020  Travel to school · completed two-way table  |  APPLIES TO: CH06-PAGE039-PANEL01 / CH06-T020 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Completed solution. Tally marks agree with each count. Primary frequencies 5, 0, 3, 1; secondary frequencies 1, 3, 3, 4. Show a blank zero tally but a printed 0 frequency. Row totals 6, 3, 6, 5 and grand total 20.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [draw tally: 5] | 5 | [draw tally: 1] | 1 | 6
+Row 2 · Motorbike | [blank] | 0 | [draw tally: 3] | 3 | 3
+Row 3 · Bus | [draw tally: 3] | 3 | [draw tally: 3] | 3 | 6
+Row 4 · Car | [draw tally: 1] | 1 | [draw tally: 4] | 4 | 5
+Row 5 · Total | [blank] | 9 | [blank] | 11 | 20
+[PNMeta] SOURCE: CH06-T017  Travel survey · read across each row  |  APPLIES TO: CH06-PAGE039-PANEL01 / CH06-T017 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Twenty pairs kept in reading order. The four rows of five are a reflow of the original list. A pair is one response.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (Sec, C) | (Pri, W) | (Sec, B) | (Pri, W) | (Sec, M)
+Row 2 · 2 | (Sec, B) | (Pri, B) | (Pri, W) | (Pri, C) | (Pri, B)
+Row 3 · 3 | (Sec, W) | (Pri, W) | (Sec, M) | (Sec, C) | (Sec, C)
+Row 4 · 4 | (Pri, B) | (Sec, B) | (Sec, M) | (Sec, C) | (Pri, W)
+[PNMeta] SOURCE: CH06-T020  Travel to school · completed two-way table  |  APPLIES TO: CH06-PAGE039-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Carry on from the fourth pair, (Pri, W). When you reach the end, count each set of tally marks and write its frequency beside it.
+[Visualcaption] Travel to school · completed two-way table   CH06-T020
+| Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total |
+| Walk |  | 5 |  | 1 | 6 |
+| Motorbike |  | 0 |  | 3 | 3 |
+| Bus |  | 3 |  | 3 | 6 |
+| Car |  | 1 |  | 4 | 5 |
+| Total |  | 9 |  | 11 | 20 |
+Notice the zero in the primary motorbike row. Nobody in that group gave that answer. Add the school totals to check you used every pair. 9 + 11 = 20.
+[PNEnd] END PANEL CH06-PAGE039-PANEL01

@@ -1,0 +1,85 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 026
+[PNRunning] CH06-PAGE026 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T008  (b) Carroll diagram · divisibility by 5
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-T008: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Divisible by 5 | Not divisible by 5
+Row 1 · 10 | 1
+Row 2 · 15 | 2
+Row 3 · 35 | 3
+Row 4 · 60 | 8
+Row 5 · [blank] | 9
+Row 6 · [blank] | 12
+Row 7 · [blank] | 13
+Row 8 · [blank] | 14
+Row 9 · [blank] | 32
+Row 10 · [blank] | 33
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F007  (c) Venn diagram · with 145 added
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F007: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution Venn. Label the oval Divisible by 3. Inside: 3   9   12   15   33   60. Below it, inside the outer rectangle: 1   2   8   10   13   14   32   35   145. Keep every entry clear of its boundary.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F006  (a) Venn diagram · divisibility by 3
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F006: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Solution Venn. Label the oval Divisible by 3. Inside: 3   9   12   15   33   60. Below it, inside the outer rectangle: 1   2   8   10   13   14   32   35. Keep every entry clear of its boundary.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T008  (b) Carroll diagram · divisibility by 5
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE026-PANEL01
+[PNMeta] SOURCE: (b) Carroll diagram · divisibility by 5   CH06-T008
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE026-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE026-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE026-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T008  (b) Carroll diagram · divisibility by 5  |  APPLIES TO: CH06-PAGE026-PANEL01 / CH06-T008 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Divisible by 5 | Not divisible by 5
+Row 1 · 10 | 1
+Row 2 · 15 | 2
+Row 3 · 35 | 3
+Row 4 · 60 | 8
+Row 5 · [blank] | 9
+Row 6 · [blank] | 12
+Row 7 · [blank] | 13
+Row 8 · [blank] | 14
+Row 9 · [blank] | 32
+Row 10 · [blank] | 33
+[PNMeta] SOURCE: CH06-T008  (b) Carroll diagram · divisibility by 5  |  APPLIES TO: CH06-PAGE026-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(b) A whole number ending in 0 or 5 is divisible by 5. Look down the first column and check those last digits.
+[Visualcaption] (b) Carroll diagram · divisibility by 5   CH06-T008
+| Divisible by 5 | Not divisible by 5 |
+| 10 | 1 |
+| 15 | 2 |
+| 35 | 3 |
+| 60 | 8 |
+|  | 9 |
+|  | 12 |
+|  | 13 |
+|  | 14 |
+|  | 32 |
+|  | 33 |
+[PNEnd] END PANEL CH06-PAGE026-PANEL01
+[PNRunning] CH06-PAGE026-PANEL02
+[PNMeta] SOURCE: (c) Venn diagram · with 145 added   CH06-F007
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE026-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE026-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE026-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F007  (c) Venn diagram · with 145 added  |  APPLIES TO: CH06-PAGE026-PANEL02 / CH06-F007 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution Venn. Label the oval Divisible by 3. Inside: 3   9   12   15   33   60. Below it, inside the outer rectangle: 1   2   8   10   13   14   32   35   145. Keep every entry clear of its boundary.
+[PNMeta] SOURCE: CH06-F006  (a) Venn diagram · divisibility by 3  |  APPLIES TO: CH06-PAGE026-PANEL02 / CH06-F006 — source reference only; no additional assigned figure/table
+[PNContext] Solution Venn. Label the oval Divisible by 3. Inside: 3   9   12   15   33   60. Below it, inside the outer rectangle: 1   2   8   10   13   14   32   35. Keep every entry clear of its boundary.
+[PNMeta] SOURCE: CH06-F007  (c) Venn diagram · with 145 added  |  APPLIES TO: CH06-PAGE026-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(c) Go back to the rule for 3. The digits of 145 add to 1 + 4 + 5 = 10, so 145 goes outside the oval.
+[Visualcaption] (c) Venn diagram · with 145 added   CH06-F007
+[PNEnd] END PANEL CH06-PAGE026-PANEL02

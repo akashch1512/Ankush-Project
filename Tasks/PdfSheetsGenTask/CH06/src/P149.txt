@@ -1,0 +1,32 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 149
+[PNRunning] CH06-PAGE149 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F056  Late arrivals as a compound bar chart
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F056: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 8 (c) worked answer. In Monday to Friday order, boys are 30, 32, 40, 28, 36 and girls are 26, 28, 10, 25, 26. Stack the boys first, girls above, using the same key as the question. The five totals are 56, 60, 50, 53, 62. The vertical axis counts latecomers from zero to 65, with small intervals of one.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F055  Latecomers from Monday to Friday
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F055: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 8, given dual bar chart. Boys 30,32,40,28,36 and girls 26,28,10,25,26 Monday to Friday. Each pair begins at zero. Vertical axis 0–45, major ticks 5, minor ticks 1.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F056  Late arrivals as a compound bar chart
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE149-PANEL01
+[PNMeta] SOURCE: Late arrivals as a compound bar chart   CH06-F056
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE149-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE149-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE149-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F056  Late arrivals as a compound bar chart  |  APPLIES TO: CH06-PAGE149-PANEL01 / CH06-F056 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 8 (c) worked answer. In Monday to Friday order, boys are 30, 32, 40, 28, 36 and girls are 26, 28, 10, 25, 26. Stack the boys first, girls above, using the same key as the question. The five totals are 56, 60, 50, 53, 62. The vertical axis counts latecomers from zero to 65, with small intervals of one.
+[PNMeta] SOURCE: CH06-F055  Latecomers from Monday to Friday  |  APPLIES TO: CH06-PAGE149-PANEL01 / CH06-F055 — source reference only; no additional assigned figure/table
+[PNContext] Revision 8, given dual bar chart. Boys 30,32,40,28,36 and girls 26,28,10,25,26 Monday to Friday. Each pair begins at zero. Vertical axis 0–45, major ticks 5, minor ticks 1.
+[PNMeta] SOURCE: CH06-F056  Late arrivals as a compound bar chart  |  APPLIES TO: CH06-PAGE149-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(c) Stack each day’s two groups above the same day label. Friday’s lower section reaches 36. Add 26 above it so that the stack ends at 62.
+[Visualcaption] Late arrivals as a compound bar chart   CH06-F056
+(d) One example is a shop comparing sales of two colours of school bag each month. Both bars start at zero, so you can see which colour sold better and by how many bags.
+[PNEnd] END PANEL CH06-PAGE149-PANEL01

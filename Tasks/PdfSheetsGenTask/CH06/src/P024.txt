@@ -1,0 +1,63 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 024
+[PNRunning] CH06-PAGE024 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F005  (a) Venn diagram · odd numbers
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F005: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution Venn. Label the oval Odd number. Inside: −3   −1   1   3   5   7. Below it, inside the outer rectangle: −2   0   2   4   6. Keep every entry clear of its boundary.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T007  (b) Carroll diagram · odd numbers
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-T007: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Odd number | Not odd
+Row 1 · −3 | −2
+Row 2 · −1 | 0
+Row 3 · 1 | 2
+Row 4 · 3 | 4
+Row 5 · 5 | 6
+Row 6 · 7 | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F005  (a) Venn diagram · odd numbers
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE024-PANEL01
+[PNMeta] SOURCE: 5 · Odd numbers
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE024-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE024-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE024-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F005  (a) Venn diagram · odd numbers  |  APPLIES TO: CH06-PAGE024-PANEL01 / CH06-F005 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution Venn. Label the oval Odd number. Inside: −3   −1   1   3   5   7. Below it, inside the outer rectangle: −2   0   2   4   6. Keep every entry clear of its boundary.
+[PNMeta] SOURCE: CH06-T007  (b) Carroll diagram · odd numbers  |  APPLIES TO: CH06-PAGE024-PANEL01 / CH06-T007 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Odd number | Not odd
+Row 1 · −3 | −2
+Row 2 · −1 | 0
+Row 3 · 1 | 2
+Row 4 · 3 | 4
+Row 5 · 5 | 6
+Row 6 · 7 | [blank]
+[PNMeta] SOURCE: CH06-F005  (a) Venn diagram · odd numbers  |  APPLIES TO: CH06-PAGE024-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 5 · Odd numbers
+[Question] Use {−3, −2, −1, 0, 1, 2, 3, 4, 5, 6, 7}. Sort the numbers by “Odd number”.
+(a) Use a Venn diagram.
+(b) Use a Carroll diagram.
+(c) What else could you call the “Not odd” category?
+[Answer] Worked answer
+[Visualcaption] (a) Venn diagram · odd numbers   CH06-F005
+[Visualcaption] (b) Carroll diagram · odd numbers   CH06-T007
+| Odd number | Not odd |
+| −3 | −2 |
+| −1 | 0 |
+| 1 | 2 |
+| 3 | 4 |
+| 5 | 6 |
+| 7 |  |
+(c) They are the even integers in the list. Zero belongs here too, because 0 = 2 × 0. Check the count. 6 odd + 5 even = 11 integers.
+[PNEnd] END PANEL CH06-PAGE024-PANEL01

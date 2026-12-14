@@ -1,0 +1,49 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 070
+[PNRunning] CH06-PAGE070 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T046  Journeys to school
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-T046: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. One row of frequencies: walk 15, bus 20, car 12, taxi 3, bicycle 10, total 60. Keep space for clear headings and supply no answers here.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Mode of transport | Walk | Bus | Car | Taxi | Bicycle | Total
+Row 1 · Frequency | 15 | 20 | 12 | 3 | 10 | 60
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F027  Worked answer (a) · Journeys to school
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F027: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Worked-answer pie. From the upward radius, go counterclockwise through Walk 90° (pink), Bus 120° (blue), Car 72° (green), Taxi 18° (yellow), Bicycle 60° (orange). Show full names and exact angles directly; use one neat leader for Taxi 18°. Keep the circle flat and sectors exact, totalling 360°. No perspective or exploded slices. Match the category colours to CH06-F028; no letter-code legend is needed.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T046  Journeys to school
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE070-PANEL01
+[PNMeta] SOURCE: Example 5 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE070-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE070-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE070-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T046  Journeys to school  |  APPLIES TO: CH06-PAGE070-PANEL01 / CH06-T046 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. One row of frequencies: walk 15, bus 20, car 12, taxi 3, bicycle 10, total 60. Keep space for clear headings and supply no answers here.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Mode of transport | Walk | Bus | Car | Taxi | Bicycle | Total
+Row 1 · Frequency | 15 | 20 | 12 | 3 | 10 | 60
+[PNMeta] SOURCE: CH06-F027  Worked answer (a) · Journeys to school  |  APPLIES TO: CH06-PAGE070-PANEL01 / CH06-F027 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Worked-answer pie. From the upward radius, go counterclockwise through Walk 90° (pink), Bus 120° (blue), Car 72° (green), Taxi 18° (yellow), Bicycle 60° (orange). Show full names and exact angles directly; use one neat leader for Taxi 18°. Keep the circle flat and sectors exact, totalling 360°. No perspective or exploded slices. Match the category colours to CH06-F028; no letter-code legend is needed.
+[PNMeta] SOURCE: CH06-T046  Journeys to school  |  APPLIES TO: CH06-PAGE070-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 5 · Now you try
+[Question] The frequency table shows how 60 students travel to school. Show these results using
+(a) a pie chart
+(b) a waffle diagram with 180 squares.
+[Visualcaption] Journeys to school   CH06-T046
+| Mode of transport | Walk | Bus | Car | Taxi | Bicycle | Total |
+| Frequency | 15 | 20 | 12 | 3 | 10 | 60 |
+[Answer] Worked answer
+(a) Share 360° between 60 students. One student gets 360° ÷ 60 = 6°.
+[Calculation] Walk: 15 × 6° = 90°.   Bus: 20 × 6° = 120°.
+Car: 12 × 6° = 72°.   Taxi: 3 × 6° = 18°.   Bicycle: 10 × 6° = 60°.
+[Visualcaption] Worked answer (a) · Journeys to school   CH06-F027
+[PNEnd] END PANEL CH06-PAGE070-PANEL01

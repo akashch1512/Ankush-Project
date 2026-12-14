@@ -1,0 +1,46 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 079
+[PNRunning] CH06-PAGE079 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F036  Fruit preferences in a survey
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F036: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question grid. Exactly 18 columns by 10 rows. First 7 columns strawberry (70); next 4 full columns orange plus top 5 cells of column 12 (45); bottom 5 of column 12 and next 3 full columns mango (35); final 3 columns papaya (30). Show pink strawberry S, orange O, yellow mango M, grey papaya P with full key. Do not label the cell totals, percentage, angle or number of students.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F036  Fruit preferences in a survey
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE079-PANEL01
+[PNMeta] SOURCE: 5  Fruit preferences
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE079-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE079-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE079-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F036  Fruit preferences in a survey  |  APPLIES TO: CH06-PAGE079-PANEL01 / CH06-F036 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question grid. Exactly 18 columns by 10 rows. First 7 columns strawberry (70); next 4 full columns orange plus top 5 cells of column 12 (45); bottom 5 of column 12 and next 3 full columns mango (35); final 3 columns papaya (30). Show pink strawberry S, orange O, yellow mango M, grey papaya P with full key. Do not label the cell totals, percentage, angle or number of students.
+[PNMeta] SOURCE: CH06-F036  Fruit preferences in a survey  |  APPLIES TO: CH06-PAGE079-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 5  Fruit preferences
+[Question] Use this waffle diagram to answer the questions. It shows the proportion of students who prefer each fruit. Each equal square represents the same share of the survey.
+[Visualcaption] Fruit preferences in a survey   CH06-F036
+[Question] (a) What fraction of the students like orange?
+(b) What percentage like strawberry? Give your answer to 1 decimal place.
+(c) Show these preferences in a pie chart.
+(d) Why can’t we give the number of students who like a particular fruit?
+[PNEnd] END PANEL CH06-PAGE079-PANEL01
+[PNRunning] CH06-PAGE079-PANEL02
+[PNMeta] SOURCE: 5  Fruit preferences
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE079-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE079-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE079-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F036  Fruit preferences in a survey  |  APPLIES TO: CH06-PAGE079-PANEL02 / CH06-F036 — source reference only; no additional assigned figure/table
+[PNContext] Question grid. Exactly 18 columns by 10 rows. First 7 columns strawberry (70); next 4 full columns orange plus top 5 cells of column 12 (45); bottom 5 of column 12 and next 3 full columns mango (35); final 3 columns papaya (30). Show pink strawberry S, orange O, yellow mango M, grey papaya P with full key. Do not label the cell totals, percentage, angle or number of students.
+[PNMeta] SOURCE: CH06-F036  Fruit preferences in a survey  |  APPLIES TO: CH06-PAGE079-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) There are 18 × 10 = 180 squares. Orange covers 4 full columns and 5 extra squares, or 4 × 10 + 5 = 45 squares. Its share is 45/180 = 1/4.
+(b) Strawberry fills 7 × 10 = 70 squares. Its percentage is (70/180) × 100% = 38.888…%. The second digit after the decimal point is 8. So we round the first decimal digit up. To one decimal place, the answer is 38.9%.
+[PNEnd] END PANEL CH06-PAGE079-PANEL02

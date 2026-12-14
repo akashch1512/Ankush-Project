@@ -1,0 +1,81 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 109
+[PNRunning] CH06-PAGE109 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T054  Cupcakes baked
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T054: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair cupcakes with students in this order: 5 → 2, 6 → 3, 7 → 1, 8 → 3, 9 → 2, 10 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Cupcakes | 5 | 6 | 7 | 8 | 9 | 10
+Row 1 · Students | 2 | 3 | 1 | 3 | 2 | 2
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T055  Worked table · Which group contains the seventh student?
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T055: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution table. Align each cupcake count with its frequency and positions from 1 to 13. Positions 7–9 correspond to 8 cupcakes. Use adjacent labels to identify the seventh position.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Cupcakes | 5 | 6 | 7 | 8 | 9 | 10
+Row 1 · Students | 2 | 3 | 1 | 3 | 2 | 2
+Row 2 · Places in order | 1–2 | 3–5 | 6 | 7–9 | 10–11 | 12–13
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T054  Cupcakes baked
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE109-PANEL01
+[PNMeta] SOURCE: Example 8 · Cupcakes in a baking class
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE109-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE109-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE109-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T054  Cupcakes baked  |  APPLIES TO: CH06-PAGE109-PANEL01 / CH06-T054 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair cupcakes with students in this order: 5 → 2, 6 → 3, 7 → 1, 8 → 3, 9 → 2, 10 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Cupcakes | 5 | 6 | 7 | 8 | 9 | 10
+Row 1 · Students | 2 | 3 | 1 | 3 | 2 | 2
+[PNMeta] SOURCE: CH06-T054  Cupcakes baked  |  APPLIES TO: CH06-PAGE109-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 8 · Cupcakes in a baking class
+[Question] The table records how many cupcakes each student baked.
+(a) How many students were in the class?
+(b) Find the median number of cupcakes.
+[Visualcaption] Cupcakes baked   CH06-T054
+| Cupcakes | 5 | 6 | 7 | 8 | 9 | 10 |
+| Students | 2 | 3 | 1 | 3 | 2 | 2 |
+[Answer] Worked answer
+[Calculation] (a) 2 + 3 + 1 + 3 + 2 + 2 = 13 students.
+(b) Method 1. Write one number for each student, from the smallest number of cupcakes to the largest. There are 13 numbers. The seventh number is in the middle, with six numbers on each side.
+[Calculation] 5, 5, 6, 6, 6, 7, 8, 8, 8, 9, 9, 10, 10
+The seventh value is 8. The median is 8 cupcakes.
+[PNEnd] END PANEL CH06-PAGE109-PANEL01
+[PNRunning] CH06-PAGE109-PANEL02
+[PNMeta] SOURCE: Worked table · Which group contains the seventh student?   CH06-T055
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE109-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE109-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE109-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T055  Worked table · Which group contains the seventh student?  |  APPLIES TO: CH06-PAGE109-PANEL02 / CH06-T055 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution table. Align each cupcake count with its frequency and positions from 1 to 13. Positions 7–9 correspond to 8 cupcakes. Use adjacent labels to identify the seventh position.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Cupcakes | 5 | 6 | 7 | 8 | 9 | 10
+Row 1 · Students | 2 | 3 | 1 | 3 | 2 | 2
+Row 2 · Places in order | 1–2 | 3–5 | 6 | 7–9 | 10–11 | 12–13
+[PNMeta] SOURCE: CH06-T054  Cupcakes baked  |  APPLIES TO: CH06-PAGE109-PANEL02 / CH06-T054 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair cupcakes with students in this order: 5 → 2, 6 → 3, 7 → 1, 8 → 3, 9 → 2, 10 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Cupcakes | 5 | 6 | 7 | 8 | 9 | 10
+Row 1 · Students | 2 | 3 | 1 | 3 | 2 | 2
+[PNMeta] SOURCE: CH06-T055  Worked table · Which group contains the seventh student?  |  APPLIES TO: CH06-PAGE109-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Method 2. Use the frequency table to count the positions without writing every number. Two students baked 5 cupcakes, the next three baked 6, and one baked 7. So the first 2 + 3 + 1 = 6 positions are filled.
+[Visualcaption] Worked table · Which group contains the seventh student?   CH06-T055
+| Cupcakes | 5 | 6 | 7 | 8 | 9 | 10 |
+| Students | 2 | 3 | 1 | 3 | 2 | 2 |
+| Places in order | 1–2 | 3–5 | 6 | 7–9 | 10–11 | 12–13 |
+The next three students baked 8. They take places 7, 8 and 9. That gives the same median of 8 cupcakes.
+[PNEnd] END PANEL CH06-PAGE109-PANEL02

@@ -1,0 +1,100 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 033
+[PNRunning] CH06-PAGE033 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T012  Your birthday frequency table · January to June
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T012: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table, first half of one year. Leave the 18 frequency cells blank. The total row is the monthly total.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | Jan | Feb | Mar | Apr | May | Jun
+Row 1 · Boys | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Girls | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Total | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T013  Your birthday frequency table · July to December
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T013: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table continued. Leave frequency and year-total cells blank. Year-total column uses all twelve months from both halves.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | Jul | Aug | Sep | Oct | Nov | Dec | Year total
+Row 1 · Boys | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Girls | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Total | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T011  Spreadsheet for recording your classmates
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T011: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question spreadsheet template. Twelve month rows, January to December, and four initially blank entry cells per row. Allow extra columns as needed.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Month | Entry 1 | Entry 2 | Entry 3 | Entry 4
+Row 1 · Jan | [blank] | [blank] | [blank] | [blank]
+Row 2 · Feb | [blank] | [blank] | [blank] | [blank]
+Row 3 · Mar | [blank] | [blank] | [blank] | [blank]
+Row 4 · Apr | [blank] | [blank] | [blank] | [blank]
+Row 5 · May | [blank] | [blank] | [blank] | [blank]
+Row 6 · Jun | [blank] | [blank] | [blank] | [blank]
+Row 7 · Jul | [blank] | [blank] | [blank] | [blank]
+Row 8 · Aug | [blank] | [blank] | [blank] | [blank]
+Row 9 · Sep | [blank] | [blank] | [blank] | [blank]
+Row 10 · Oct | [blank] | [blank] | [blank] | [blank]
+Row 11 · Nov | [blank] | [blank] | [blank] | [blank]
+Row 12 · Dec | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T012  Your birthday frequency table · January to June
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE033-PANEL01
+[PNMeta] SOURCE: Your birthday frequency table · January to June   CH06-T012
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE033-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE033-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE033-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T012  Your birthday frequency table · January to June  |  APPLIES TO: CH06-PAGE033-PANEL01 / CH06-T012 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table, first half of one year. Leave the 18 frequency cells blank. The total row is the monthly total.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | Jan | Feb | Mar | Apr | May | Jun
+Row 1 · Boys | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Girls | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Total | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T013  Your birthday frequency table · July to December  |  APPLIES TO: CH06-PAGE033-PANEL01 / CH06-T013 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table continued. Leave frequency and year-total cells blank. Year-total column uses all twelve months from both halves.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Group | Jul | Aug | Sep | Oct | Nov | Dec | Year total
+Row 1 · Boys | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Girls | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Total | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T011  Spreadsheet for recording your classmates  |  APPLIES TO: CH06-PAGE033-PANEL01 / CH06-T011 — source reference only; no additional assigned figure/table
+[PNContext] Question spreadsheet template. Twelve month rows, January to December, and four initially blank entry cells per row. Allow extra columns as needed.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Month | Entry 1 | Entry 2 | Entry 3 | Entry 4
+Row 1 · Jan | [blank] | [blank] | [blank] | [blank]
+Row 2 · Feb | [blank] | [blank] | [blank] | [blank]
+Row 3 · Mar | [blank] | [blank] | [blank] | [blank]
+Row 4 · Apr | [blank] | [blank] | [blank] | [blank]
+Row 5 · May | [blank] | [blank] | [blank] | [blank]
+Row 6 · Jun | [blank] | [blank] | [blank] | [blank]
+Row 7 · Jul | [blank] | [blank] | [blank] | [blank]
+Row 8 · Aug | [blank] | [blank] | [blank] | [blank]
+Row 9 · Sep | [blank] | [blank] | [blank] | [blank]
+Row 10 · Oct | [blank] | [blank] | [blank] | [blank]
+Row 11 · Nov | [blank] | [blank] | [blank] | [blank]
+Row 12 · Dec | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T012  Your birthday frequency table · January to June  |  APPLIES TO: CH06-PAGE033-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+5. Carry on until you have used every entry once.
+Count the boys and the girls in each month. Enter the frequencies in the following table, shown in two parts so there is room to write.
+[Visualcaption] Your birthday frequency table · January to June   CH06-T012
+| Group | Jan | Feb | Mar | Apr | May | Jun |
+| Boys |  |  |  |  |  |  |
+| Girls |  |  |  |  |  |  |
+| Total |  |  |  |  |  |  |
+[Visualcaption] Your birthday frequency table · July to December   CH06-T013
+| Group | Jul | Aug | Sep | Oct | Nov | Dec | Year total |
+| Boys |  |  |  |  |  |  |  |
+| Girls |  |  |  |  |  |  |  |
+| Total |  |  |  |  |  |  |  |
+[PNEnd] END PANEL CH06-PAGE033-PANEL01

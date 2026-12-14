@@ -1,0 +1,71 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 120
+[PNRunning] CH06-PAGE120 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T063  Science test scores
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T063: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair score with students in this order: 51 → 10, 52 → 4, 53 → 6, 54 → 9, 55 → 10, 56 → 9, 57 → 11, 58 → 9, 59 → 2, 60 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | Students
+Row 1 · 51 | 10
+Row 2 · 52 | 4
+Row 3 · 53 | 6
+Row 4 · 54 | 9
+Row 5 · 55 | 10
+Row 6 · 56 | 9
+Row 7 · 57 | 11
+Row 8 · 58 | 9
+Row 9 · 59 | 2
+Row 10 · 60 | 0
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T063  Science test scores
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE120-PANEL01
+[PNMeta] SOURCE: 2 · Science test
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE120-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE120-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE120-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T063  Science test scores  |  APPLIES TO: CH06-PAGE120-PANEL01 / CH06-T063 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair score with students in this order: 51 → 10, 52 → 4, 53 → 6, 54 → 9, 55 → 10, 56 → 9, 57 → 11, 58 → 9, 59 → 2, 60 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Score | Students
+Row 1 · 51 | 10
+Row 2 · 52 | 4
+Row 3 · 53 | 6
+Row 4 · 54 | 9
+Row 5 · 55 | 10
+Row 6 · 56 | 9
+Row 7 · 57 | 11
+Row 8 · 58 | 9
+Row 9 · 59 | 2
+Row 10 · 60 | 0
+[PNMeta] SOURCE: CH06-T063  Science test scores  |  APPLIES TO: CH06-PAGE120-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 2 · Science test
+[Question] The table gives the scores in a science test.
+(a) Find the mean, mode and median.
+(b) State the range.
+(c) Another student joins the class with a score of 60. How do the mean, mode, median and range change?
+[Visualcaption] Science test scores   CH06-T063
+| Score | Students |
+| 51 | 10 |
+| 52 | 4 |
+| 53 | 6 |
+| 54 | 9 |
+| 55 | 10 |
+| 56 | 9 |
+| 57 | 11 |
+| 58 | 9 |
+| 59 | 2 |
+| 60 | 0 |
+[Answer] Worked answer
+(a) Add the frequencies. 10 + 4 + 6 + 9 + 10 + 9 + 11 + 9 + 2 + 0 = 70 students. To get the total score, multiply each score by its frequency and add.
+[Calculation] (51 × 10) + (52 × 4) + (53 × 6) + (54 × 9) + (55 × 10) + (56 × 9) + (57 × 11) + (58 × 9) + (59 × 2) + (60 × 0) = 3,843.
+[Calculation] Mean = 3,843 ÷ 70 = 54.9 marks.
+[PNEnd] END PANEL CH06-PAGE120-PANEL01

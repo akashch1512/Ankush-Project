@@ -1,0 +1,55 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 035
+[PNRunning] CH06-PAGE035 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T015  Votes in the two classes · one × is one vote
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T015: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Given lists placed alongside each other. Class A has 8, 8, 6, 4, 4, 2, 3 crosses. Class B has 3, 2, 10, 5, 2, 1, 3. Use one cross per vote and provide the key.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Favourite stall | Class A votes | Class B votes
+Row 1 · Stall 1 | × × × × × × × × | × × ×
+Row 2 · Stall 2 | × × × × × × × × | × ×
+Row 3 · Stall 3 | × × × × × × | × × × × × × × × × ×
+Row 4 · Stall 4 | × × × × | × × × × ×
+Row 5 · Stall 5 | × × × × | × ×
+Row 6 · Stall 6 | × × | ×
+Row 7 · Stall 7 | × × × | × × ×
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T015  Votes in the two classes · one × is one vote
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE035-PANEL01
+[PNMeta] SOURCE: Two-way tables
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE035-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE035-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE035-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T015  Votes in the two classes · one × is one vote  |  APPLIES TO: CH06-PAGE035-PANEL01 / CH06-T015 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Given lists placed alongside each other. Class A has 8, 8, 6, 4, 4, 2, 3 crosses. Class B has 3, 2, 10, 5, 2, 1, 3. Use one cross per vote and provide the key.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Favourite stall | Class A votes | Class B votes
+Row 1 · Stall 1 | × × × × × × × × | × × ×
+Row 2 · Stall 2 | × × × × × × × × | × ×
+Row 3 · Stall 3 | × × × × × × | × × × × × × × × × ×
+Row 4 · Stall 4 | × × × × | × × × × ×
+Row 5 · Stall 5 | × × × × | × ×
+Row 6 · Stall 6 | × × | ×
+Row 7 · Stall 7 | × × × | × × ×
+[PNMeta] SOURCE: CH06-T015  Votes in the two classes · one × is one vote  |  APPLIES TO: CH06-PAGE035-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Two-way tables
+Suppose two classes vote for their favourite school canteen stall. Each cross below is one student’s vote. Read the two lists down and count the crosses next to the same stall.
+[Visualcaption] Votes in the two classes · one × is one vote   CH06-T015
+| Favourite stall | Class A votes | Class B votes |
+| Stall 1 | × × × × × × × × | × × × |
+| Stall 2 | × × × × × × × × | × × |
+| Stall 3 | × × × × × × | × × × × × × × × × × |
+| Stall 4 | × × × × | × × × × × |
+| Stall 5 | × × × × | × × |
+| Stall 6 | × × | × |
+| Stall 7 | × × × | × × × |
+[PNEnd] END PANEL CH06-PAGE035-PANEL01

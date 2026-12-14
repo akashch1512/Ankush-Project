@@ -1,0 +1,33 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 076
+[PNRunning] CH06-PAGE076 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F033  Worked answer (c) · Holiday destinations shown in pairs
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F033: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer dual bar chart. Boys and girls in pairs for Malaysia (4,10), Thailand (4,3), Hong Kong (2,5), Indonesia (4,4), Outside Asia (4,1). Vertical Number of students, 0–12, unit grid and even labels. Keep destination categories in this order.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F032  Holiday destinations
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F032: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question bar chart from top: Malaysia, Thailand, Hong Kong, Indonesia, Outside Asia. Blue boys begin at zero with lengths 4,4,2,4,4. Hatched girls lengths 10,3,5,4,1 continue each bar. Horizontal Number of students from 0 to 16, unit grid, even labels. Vertical Destination. No answer labels.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F033  Worked answer (c) · Holiday destinations shown in pairs
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE076-PANEL01
+[PNMeta] SOURCE: Worked answer (c) · Holiday destinations shown in pairs   CH06-F033
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE076-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE076-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE076-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F033  Worked answer (c) · Holiday destinations shown in pairs  |  APPLIES TO: CH06-PAGE076-PANEL01 / CH06-F033 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer dual bar chart. Boys and girls in pairs for Malaysia (4,10), Thailand (4,3), Hong Kong (2,5), Indonesia (4,4), Outside Asia (4,1). Vertical Number of students, 0–12, unit grid and even labels. Keep destination categories in this order.
+[PNMeta] SOURCE: CH06-F032  Holiday destinations  |  APPLIES TO: CH06-PAGE076-PANEL01 / CH06-F032 — source reference only; no additional assigned figure/table
+[PNContext] Question bar chart from top: Malaysia, Thailand, Hong Kong, Indonesia, Outside Asia. Blue boys begin at zero with lengths 4,4,2,4,4. Hatched girls lengths 10,3,5,4,1 continue each bar. Horizontal Number of students from 0 to 16, unit grid, even labels. Vertical Destination. No answer labels.
+[PNMeta] SOURCE: CH06-F033  Worked answer (c) · Holiday destinations shown in pairs  |  APPLIES TO: CH06-PAGE076-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+Draw the boys’ and girls’ bars side by side for each destination. Start both bars at zero.
+[Visualcaption] Worked answer (c) · Holiday destinations shown in pairs   CH06-F033
+(d) One possible answer is a shop’s sales record. The shop sells two brands of washing machine. Draw one compound bar for each of five years. Use one part for each brand. The top of the whole bar shows the year’s total sales. The two parts show how many machines of each brand were sold.
+The five destination totals add to 14 + 7 + 7 + 8 + 5 = 41, but the question says 40 students. The information given does not explain this difference. Use the values shown in the bars to answer these questions.
+[PNEnd] END PANEL CH06-PAGE076-PANEL01

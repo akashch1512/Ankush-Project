@@ -1,0 +1,54 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 154
+[PNRunning] CH06-PAGE154 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F059  Donations by club members
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F059: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 11, given frequency bar chart. Dollar amounts 15,20,25,30,35,40,45 on the horizontal axis as equally spaced categories. Corresponding frequencies 2,6,6,3,4,1,2. Vertical scale 0–7 in ones. No calculated summaries on the chart.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F059  Donations by club members
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE154-PANEL01
+[PNMeta] SOURCE: Question 11  Donations to the Helping Hand Club
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE154-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE154-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE154-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F059  Donations by club members  |  APPLIES TO: CH06-PAGE154-PANEL01 / CH06-F059 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 11, given frequency bar chart. Dollar amounts 15,20,25,30,35,40,45 on the horizontal axis as equally spaced categories. Corresponding frequencies 2,6,6,3,4,1,2. Vertical scale 0–7 in ones. No calculated summaries on the chart.
+[PNMeta] SOURCE: CH06-F059  Donations by club members  |  APPLIES TO: CH06-PAGE154-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 11  Donations to the Helping Hand Club
+[Question] Each club member donated a whole number of dollars. The height of a bar tells you how many students gave that amount.
+[Visualcaption] Donations by club members   CH06-F059
+[Question] (a) How many students belong to the club?
+(b) Find:
+(i) the mean;
+(ii) the mode or modes;
+(iii) the median;
+(iv) the range.
+(c) Explain why removing any one student’s donation leaves the range the same.
+(d) One more student donates. The range goes up by $5. What amounts could that student have given?
+[PNEnd] END PANEL CH06-PAGE154-PANEL01
+[PNRunning] CH06-PAGE154-PANEL02
+[PNMeta] SOURCE: Question 11  Donations to the Helping Hand Club
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE154-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE154-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE154-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F059  Donations by club members  |  APPLIES TO: CH06-PAGE154-PANEL02 / CH06-F059 — source reference only; no additional assigned figure/table
+[PNContext] Revision 11, given frequency bar chart. Dollar amounts 15,20,25,30,35,40,45 on the horizontal axis as equally spaced categories. Corresponding frequencies 2,6,6,3,4,1,2. Vertical scale 0–7 in ones. No calculated summaries on the chart.
+[PNMeta] SOURCE: CH06-F059  Donations by club members  |  APPLIES TO: CH06-PAGE154-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+(a) Add the frequencies. 2 + 6 + 6 + 3 + 4 + 1 + 2 = 24 students.
+[Calculation] (b)(i) Total donated = 2 × $15 + 6 × $20 + 6 × $25 + 3 × $30 + 4 × $35 + 1 × $40 + 2 × $45 = $660.
+Mean = $660 ÷ 24 = $27.50.
+(ii) The two tallest bars both reach 6. The modes are $20 and $25.
+(iii) With 24 donations in order, look at the 12th and 13th. The first 8 are $15 or $20, and positions 9 to 14 are all $25. Both middle values are $25, so the median is $25.
+(iv) The range is $45 − $15 = $30.
+[PNEnd] END PANEL CH06-PAGE154-PANEL02

@@ -1,0 +1,57 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 019
+[PNRunning] CH06-PAGE019 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F004  Venn diagram · positive numbers
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F004: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution Venn. Label the oval Positive number. Inside: 1   2   3   4   5. Below it, inside the outer rectangle: −4   −3   −2   −1   0. Keep every entry clear of its boundary.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T006  Carroll diagram · positive numbers
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-T006: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Positive number | Not positive
+Row 1 · 1 | 0
+Row 2 · 2 | −1
+Row 3 · 3 | −2
+Row 4 · 4 | −3
+Row 5 · 5 | −4
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F004  Venn diagram · positive numbers
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE019-PANEL01
+[PNMeta] SOURCE: Example 1 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE019-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE019-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE019-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F004  Venn diagram · positive numbers  |  APPLIES TO: CH06-PAGE019-PANEL01 / CH06-F004 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution Venn. Label the oval Positive number. Inside: 1   2   3   4   5. Below it, inside the outer rectangle: −4   −3   −2   −1   0. Keep every entry clear of its boundary.
+[PNMeta] SOURCE: CH06-T006  Carroll diagram · positive numbers  |  APPLIES TO: CH06-PAGE019-PANEL01 / CH06-T006 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Completed sorting diagram. Read each labelled column as a list. Retain all entries in their displayed columns. Any shorter column ends in blank cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Positive number | Not positive
+Row 1 · 1 | 0
+Row 2 · 2 | −1
+Row 3 · 3 | −2
+Row 4 · 4 | −3
+Row 5 · 5 | −4
+[PNMeta] SOURCE: CH06-F004  Venn diagram · positive numbers  |  APPLIES TO: CH06-PAGE019-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 1 · Now you try
+[Question] Sort {−4, −3, −2, −1, 0, 1, 2, 3, 4, 5} by “Positive number”. Draw both a Venn diagram and a Carroll diagram. Can you call everything in the other group a negative number? Explain.
+[Answer] Check your method
+[Visualcaption] Venn diagram · positive numbers   CH06-F004
+[Visualcaption] Carroll diagram · positive numbers   CH06-T006
+| Positive number | Not positive |
+| 1 | 0 |
+| 2 | −1 |
+| 3 | −2 |
+| 4 | −3 |
+| 5 | −4 |
+Positive numbers are greater than zero. The four negative numbers go outside the loop, and so does 0. Zero is neither positive nor negative, so “negative” would miss one member of the other group.
+[PNEnd] END PANEL CH06-PAGE019-PANEL01

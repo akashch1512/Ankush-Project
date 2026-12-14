@@ -1,0 +1,147 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 028
+[PNRunning] CH06-PAGE028 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: CH06-02   What did each guest experience? / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[GNContextText] Leave the speaker in place and silent for all later court views.
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[GNContextLabel] Carried forward from: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[GNContextText] The characteristic printing blemish is physically present but too small to distinguish in this shot.
+[GNContextText] Kabir places the notebook and a separate Food Helper message on the table. Kabir opens the notebook and Ahana draws out a chair for Navya.
+[GNContextText] The escort assigned to the Report Court doorway remains on that post.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE028-PANEL01
+[PNMeta] SOURCE: Tara opens her guest register.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE028-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE028-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE028-PANEL01 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE028-PANEL01 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL01 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL01 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   Arrival and reconciliation  |  APPLIES TO: CH06-PAGE028-PANEL01 / red-card stack / clear tabletop / Pip custody — established state only
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE028-PANEL01 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL01 / loudspeaker
+[PNContext] Leave the speaker in place and silent for all later court views.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL01 / Report Court doorway escort
+[PNContext] The escort assigned to the Report Court doorway remains on that post.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL01 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNContext] Tara opens her guest register. Each name can appear only once. Ahana, Vihaan and Navya stand outside the draw as volunteers. The 62 include Ira and Kabir. If selected, either can answer under the arcade. Keep Tara’s original register, Kabir’s notebook and the bowl on the same table.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL01 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] RETURN TO STORY   /   CH06-02
+[Productioncue] ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE028-PANEL01; CH06-PAGE028-PANEL02; CH06-PAGE028-PANEL03; CH06-PAGE028-PANEL04; CH06-PAGE029-PANEL01
+[Illustrationdirection] Tara opens her guest register. Use a close view of Kabir copying the 62 eligible names onto equal slips and a separate view of the escort folding and mixing them in a bowl. An escort from the square draws 40 without looking, setting each aside. At the end there are 40 drawn slips and 22 undrawn. Each name can appear only once. Ahana, Vihaan and Navya stand outside the draw as volunteers. The 62 include Ira and Kabir. If selected, either can answer under the arcade. Show escorts asking other selected guests at their seats. Keep Tara’s original register, Kabir’s notebook and the bowl on the same table.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE028-PANEL05
+[Illustrationdirection] Use the existing admission-group field in Tara’s register as the source. Kabir copies the selected names and their admission groups into his own notebook. He writes only there. Escorts take separate portions of the same 40-name list into the square. The admissions numbered 40 and 22 before sampling. Keep those full-group counts off the later sample table. The Gate Helper’s separate evening register stays at the Gate.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] They agree to ask everyone the same thing. Before the Gate jammed, did anything hold you up on your way to your seat? If you had to wait, where was your first delay? They’ll record “no earlier delay” if the journey was clear. If someone did wait, they’ll ask what happened and whether the child saw it.
+[Productioncue] SPEECH BUBBLE TEXT   /   Tara
+[Readertext] Some children were already seated before the trouble grew worse. Ask across the whole square, not only the people beside our table.
+[PNEnd] END PANEL CH06-PAGE028-PANEL01
+[PNRunning] CH06-PAGE028-PANEL02
+[PNMeta] SOURCE: Use a close view of Kabir copying the 62 eligible names onto equal slips
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE028-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE028-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE028-PANEL02 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE028-PANEL02 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL02 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL02 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   Arrival and reconciliation  |  APPLIES TO: CH06-PAGE028-PANEL02 / red-card stack / clear tabletop / Pip custody — established state only
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE028-PANEL02 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL02 / loudspeaker
+[PNContext] Leave the speaker in place and silent for all later court views.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL02 / Report Court doorway escort
+[PNContext] The escort assigned to the Report Court doorway remains on that post.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL02 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNContext] Use a close view of Kabir copying the 62 eligible names onto equal slips and a separate view of the escort folding and mixing them in a bowl. Each name can appear only once. Ahana, Vihaan and Navya stand outside the draw as volunteers. The 62 include Ira and Kabir. If selected, either can answer under the arcade. Keep Tara’s original register, Kabir’s notebook and the bowl on the same table.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL02 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] Kabir copies the sixty-two names from Tara’s guest register onto equal slips. An escort folds and mixes them in a bowl, then draws forty without looking. Each drawn name is set aside so it cannot be picked again.
+[PNEnd] END PANEL CH06-PAGE028-PANEL02
+[PNRunning] CH06-PAGE028-PANEL03
+[PNMeta] SOURCE: a separate view of the escort folding and mixing them in a bowl.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE028-PANEL03 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE028-PANEL03 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE028-PANEL03 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE028-PANEL03 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL03 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL03 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   Arrival and reconciliation  |  APPLIES TO: CH06-PAGE028-PANEL03 / red-card stack / clear tabletop / Pip custody — established state only
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE028-PANEL03 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL03 / loudspeaker
+[PNContext] Leave the speaker in place and silent for all later court views.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL03 / Report Court doorway escort
+[PNContext] The escort assigned to the Report Court doorway remains on that post.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL03 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNContext] Use a close view of Kabir copying the 62 eligible names onto equal slips and a separate view of the escort folding and mixing them in a bowl. Each name can appear only once. Ahana, Vihaan and Navya stand outside the draw as volunteers. The 62 include Ira and Kabir. If selected, either can answer under the arcade. Keep Tara’s original register, Kabir’s notebook and the bowl on the same table.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL03 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNEnd] END PANEL CH06-PAGE028-PANEL03
+[PNRunning] CH06-PAGE028-PANEL04
+[PNMeta] SOURCE: An escort from the square draws 40 without looking, setting each aside.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE028-PANEL04 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE028-PANEL04 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE028-PANEL04 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE028-PANEL04 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL04 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL04 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   Arrival and reconciliation  |  APPLIES TO: CH06-PAGE028-PANEL04 / red-card stack / clear tabletop / Pip custody — established state only
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE028-PANEL04 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL04 / loudspeaker
+[PNContext] Leave the speaker in place and silent for all later court views.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL04 / Report Court doorway escort
+[PNContext] The escort assigned to the Report Court doorway remains on that post.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL04 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNContext] An escort from the square draws 40 without looking, setting each aside. At the end there are 40 drawn slips and 22 undrawn. Each name can appear only once. Ahana, Vihaan and Navya stand outside the draw as volunteers. The 62 include Ira and Kabir. If selected, either can answer under the arcade. Keep Tara’s original register, Kabir’s notebook and the bowl on the same table.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL04 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNEnd] END PANEL CH06-PAGE028-PANEL04
+[PNRunning] CH06-PAGE028-PANEL05
+[PNMeta] SOURCE: Use the existing admission-group field in Tara’s register as the source.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE028-PANEL05 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE028-PANEL05 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-01   The missing note / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE028-PANEL05 / CH06-01   The missing note / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE:  / CHANDRUSH   /   BOOK MANUSCRIPT   /   CHAPTER 06  |  APPLIES TO: CH06-PAGE028-PANEL05 / Gate Helper’s note
+[PNContext] The missing note stays with the figure.
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL05 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door  |  APPLIES TO: CH06-PAGE028-PANEL05 / CH06-01   The missing note / ART DIRECTION   /   Return from the equipment door
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   Arrival and reconciliation  |  APPLIES TO: CH06-PAGE028-PANEL05 / red-card stack / clear tabletop / Pip custody — established state only
+[PNMeta] SOURCE: CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table  |  APPLIES TO: CH06-PAGE028-PANEL05 / CH06-01   The missing note / ART DIRECTION   /   A disagreement at the table
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL05 / loudspeaker
+[PNContext] Leave the speaker in place and silent for all later court views.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   A voice above the table  |  APPLIES TO: CH06-PAGE028-PANEL05 / Report Court doorway escort
+[PNContext] The escort assigned to the Report Court doorway remains on that post.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL05 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNContext] Each name can appear only once. Ahana, Vihaan and Navya stand outside the draw as volunteers. The 62 include Ira and Kabir. If selected, either can answer under the arcade. Keep Tara’s original register, Kabir’s notebook and the bowl on the same table.
+[PNMeta] SOURCE: CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample  |  APPLIES TO: CH06-PAGE028-PANEL05 / CH06-02   What did each guest experience? / ART DIRECTION   /   After T6.1   /   drawing the sample
+[PNContext] Use the existing admission-group field in Tara’s register as the source. Kabir copies the selected names and their admission groups into his own notebook. He writes only there. The admissions numbered 40 and 22 before sampling. Keep those full-group counts off the later sample table. The Gate Helper’s separate evening register stays at the Gate.
+[PNMeta] SOURCE FIELD: CAPTION TEXT  |  OWNER: CH06-PAGE028-PANEL05
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Readertext] Tara’s register also records whether each selected child entered in the first group or the second. Kabir keeps that detail beside the name.
+[Productioncue] SPEECH BUBBLE TEXT   /   Kabir
+[Readertext] Then we can see whether the delay affected only one arrival or both.
+[PNEnd] END PANEL CH06-PAGE028-PANEL05

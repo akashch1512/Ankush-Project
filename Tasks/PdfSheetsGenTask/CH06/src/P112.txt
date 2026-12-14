@@ -1,0 +1,63 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 112
+[PNRunning] CH06-PAGE112 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T057  Shoe sizes of 40 students
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T057: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair shoe size with frequency in this order: 4 → 4, 5 → 9, 6 → 14, 7 → 11, 8 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Shoe size | 4 | 5 | 6 | 7 | 8
+Row 1 · Frequency | 4 | 9 | 14 | 11 | 2
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T057  Shoe sizes of 40 students
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE112-PANEL01
+[PNMeta] SOURCE: Example 9 · Shoe sizes
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE112-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE112-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE112-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T057  Shoe sizes of 40 students  |  APPLIES TO: CH06-PAGE112-PANEL01 / CH06-T057 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair shoe size with frequency in this order: 4 → 4, 5 → 9, 6 → 14, 7 → 11, 8 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Shoe size | 4 | 5 | 6 | 7 | 8
+Row 1 · Frequency | 4 | 9 | 14 | 11 | 2
+[PNMeta] SOURCE: CH06-T057  Shoe sizes of 40 students  |  APPLIES TO: CH06-PAGE112-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 9 · Shoe sizes
+[Question] Here are the shoe sizes of 40 students.
+(a) Find the mean, median and mode. Do all three give a good idea of the group’s shoe size?
+(b) A new student wears size 12. Predict what will happen to the mean and median, then check both with working.
+[Visualcaption] Shoe sizes of 40 students   CH06-T057
+| Shoe size | 4 | 5 | 6 | 7 | 8 |
+| Frequency | 4 | 9 | 14 | 11 | 2 |
+[Answer] Worked answer
+[Calculation] (a) Total of the sizes = (4 × 4) + (9 × 5) + (14 × 6) + (11 × 7) + (2 × 8) = 16 + 45 + 84 + 77 + 16 = 238.
+[Calculation] Mean = 238 ÷ 40 = 5.95.
+The middle positions are 20 and 21. The first 4 + 9 = 13 students wear size 4 or 5. The next 14 wear size 6. So positions 14 to 27 all have size 6, including both middle positions. The median is (6 + 6) ÷ 2 = 6.
+Size 6 has the highest frequency, 14, so the mode is also 6. All three averages describe the group as wearing about size 6.
+[PNEnd] END PANEL CH06-PAGE112-PANEL01
+[PNRunning] CH06-PAGE112-PANEL02
+[PNMeta] SOURCE: Example 9 · Shoe sizes
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE112-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE112-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE112-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T057  Shoe sizes of 40 students  |  APPLIES TO: CH06-PAGE112-PANEL02 / CH06-T057 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair shoe size with frequency in this order: 4 → 4, 5 → 9, 6 → 14, 7 → 11, 8 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Shoe size | 4 | 5 | 6 | 7 | 8
+Row 1 · Frequency | 4 | 9 | 14 | 11 | 2
+[PNMeta] SOURCE: CH06-T057  Shoe sizes of 40 students  |  APPLIES TO: CH06-PAGE112-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(b) Size 12 is greater than the old mean. Adding this larger size raises the mean.
+[Calculation] New mean = (238 + 12) ÷ 41 = 250 ÷ 41 ≈ 6.10 (to two decimal places).
+With 41 students, there is just one middle place, the 21st. Adding the largest size at the end leaves size 6 in that place. The median is still 6.
+[PNEnd] END PANEL CH06-PAGE112-PANEL02

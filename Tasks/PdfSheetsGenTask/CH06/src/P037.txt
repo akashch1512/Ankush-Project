@@ -1,0 +1,76 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 037
+[PNRunning] CH06-PAGE037 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T017  Travel survey · read across each row
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T017: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Twenty pairs kept in reading order. The four rows of five are a reflow of the original list. A pair is one response.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (Sec, C) | (Pri, W) | (Sec, B) | (Pri, W) | (Sec, M)
+Row 2 · 2 | (Sec, B) | (Pri, B) | (Pri, W) | (Pri, C) | (Pri, B)
+Row 3 · 3 | (Sec, W) | (Pri, W) | (Sec, M) | (Sec, C) | (Sec, C)
+Row 4 · 4 | (Pri, B) | (Sec, B) | (Sec, M) | (Sec, C) | (Pri, W)
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T018  Start with an empty frame
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T018: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Worked demonstration, start. All four travel modes and the totals row are labelled, with empty tally and count cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Motorbike | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Bus | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 4 · Car | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 5 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T017  Travel survey · read across each row
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE037-PANEL01
+[PNMeta] SOURCE: Example 2 · Travel to school
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE037-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE037-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE037-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T017  Travel survey · read across each row  |  APPLIES TO: CH06-PAGE037-PANEL01 / CH06-T017 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Twenty pairs kept in reading order. The four rows of five are a reflow of the original list. A pair is one response.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Row | 1 | 2 | 3 | 4 | 5
+Row 1 · 1 | (Sec, C) | (Pri, W) | (Sec, B) | (Pri, W) | (Sec, M)
+Row 2 · 2 | (Sec, B) | (Pri, B) | (Pri, W) | (Pri, C) | (Pri, B)
+Row 3 · 3 | (Sec, W) | (Pri, W) | (Sec, M) | (Sec, C) | (Sec, C)
+Row 4 · 4 | (Pri, B) | (Sec, B) | (Sec, M) | (Sec, C) | (Pri, W)
+[PNMeta] SOURCE: CH06-T018  Start with an empty frame  |  APPLIES TO: CH06-PAGE037-PANEL01 / CH06-T018 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Worked demonstration, start. All four travel modes and the totals row are labelled, with empty tally and count cells.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Walk | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 2 · Motorbike | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 3 · Bus | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 4 · Car | [blank] | [blank] | [blank] | [blank] | [blank]
+Row 5 · Total | [blank] | [blank] | [blank] | [blank] | [blank]
+[PNMeta] SOURCE: CH06-T017  Travel survey · read across each row  |  APPLIES TO: CH06-PAGE037-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 2 · Travel to school
+[Question] Radha asked students how they travel to school. Sort the 20 replies into a two-way table. In each pair, Pri means primary and Sec means secondary. W means walk, M means motorbike, B means bus and C means car.
+[Visualcaption] Travel survey · read across each row   CH06-T017
+| Row | 1 | 2 | 3 | 4 | 5 |
+| 1 | (Sec, C) | (Pri, W) | (Sec, B) | (Pri, W) | (Sec, M) |
+| 2 | (Sec, B) | (Pri, B) | (Pri, W) | (Pri, C) | (Pri, B) |
+| 3 | (Sec, W) | (Pri, W) | (Sec, M) | (Sec, C) | (Sec, C) |
+| 4 | (Pri, B) | (Sec, B) | (Sec, M) | (Sec, C) | (Pri, W) |
+[Answer] Worked answer
+Draw a row for each way of travelling. Give each school group a tally column and a number column. The empty frame below is where the counts will go.
+[Visualcaption] Start with an empty frame   CH06-T018
+| Travel | Primary tally | Primary count | Secondary tally | Secondary count | Total |
+| Walk |  |  |  |  |  |
+| Motorbike |  |  |  |  |  |
+| Bus |  |  |  |  |  |
+| Car |  |  |  |  |  |
+| Total |  |  |  |  |  |
+[PNEnd] END PANEL CH06-PAGE037-PANEL01

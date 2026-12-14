@@ -1,0 +1,68 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 130
+[PNRunning] CH06-PAGE130 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-08   Time to leave / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-09   A message from the store — Visible Tez and Tara in assigned story or companion material; current staff action governs.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-09   A message from the store — Any assigned Pip delivery; one message per trip.
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: CH06-08   Time to leave / ART DIRECTION   /   Earlier crossings
+[GNContextText] Tara stands on the shelf side with Ahana, Vihaan, Navya, Ira and Tez. Navya sets the work lamp on the shelf edge to light the writing. At the open Gate, the Wooden Carrying Helper checks that the catches still hold both leaves fully open. A separate local escort guards the equipment exit. The route out stays clear.
+[GNContextLabel] Carried forward from: CH06-08   Time to leave / ART DIRECTION   /   The departure group list
+[GNContextText] It is a separate sheet from the 40-name survey selection used at Report Court. Kabir keeps his survey notebook. The Gate Helper’s evening register stays on the shelf. The departure plan stays on the shelf long enough for Kabir to make the Gate Helper’s copy.
+[GNContextLabel] Carried forward from: CH06-08   Time to leave / ART DIRECTION   /   Standing instruction
+[GNContextText] The plan is an instruction for later, never a live clock reading. The guests continue to walk out at their own pace.
+[GNContextLabel] Carried forward from: CH06-07   A way home / ART DIRECTION   /   At the inner shelf
+[GNContextText] Veer is outside the fair and Pip is away at the Pavilion.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE130-PANEL01
+[PNMeta] SOURCE: At the shelf, show Kabir finishing the Gate Helper’s copy of Tara’s departure plan and sliding it to the helper, who keeps it beside the evening register.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE130-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE130-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE130-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-08   Time to leave / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE130-PANEL01 / CH06-08   Time to leave / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE130-PANEL01 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE130-PANEL01 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   Earlier crossings  |  APPLIES TO: CH06-PAGE130-PANEL01 / open register / shelf group / work lamp / Gate catches / guarded exit — established state only
+[PNMeta] SOURCE: CH06-09   A message from the store / ART DIRECTION   /   Before R06   /   arrangements in place  |  APPLIES TO: CH06-PAGE130-PANEL01 / CH06-09   A message from the store / ART DIRECTION   /   Before R06   /   arrangements in place
+[PNContext] At the shelf, show Kabir finishing the Gate Helper’s copy of Tara’s departure plan and sliding it to the helper, who keeps it beside the evening register. A legible copy reads, line by line: ‘Walking estimate: 6 min’, ‘Allow for pauses: +5 min’, ‘Children leave: 11 min’, ‘Caravan: 3 min’, ‘Time in hand: 1 min’, ‘Start departure by 15 min remaining’. Both main leaves are secured open. The crescent bracket is installed on the repaired leaf; the support is on the paving outside the lane.
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   Standing instruction  |  APPLIES TO: CH06-PAGE130-PANEL01 / CH06-08   Time to leave / ART DIRECTION   /   Standing instruction
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   The departure group list  |  APPLIES TO: CH06-PAGE130-PANEL01 / CH06-08   Time to leave / ART DIRECTION   /   The departure group list
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# CH06-09   A message from the store
+[Productioncue] SETTING AND VIEW   /   non-printing
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE130-PANEL01
+[Illustrationdirection] Start inside the Blue Gate at the writing shelf. Near the end, cut to Return Walk heading towards Moon Square. Keep these two views distinct. The Pavilion and Games Lane are beyond the Gate view.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] ART DIRECTION   /   Before R06   /   arrangements in place
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE130-PANEL01; CH06-PAGE130-PANEL02
+[Illustrationdirection] At the shelf, show Kabir finishing the Gate Helper’s copy of Tara’s departure plan and sliding it to the helper, who keeps it beside the evening register. A legible copy reads, line by line: ‘Walking estimate: 6 min’, ‘Allow for pauses: +5 min’, ‘Children leave: 11 min’, ‘Caravan: 3 min’, ‘Time in hand: 1 min’, ‘Start departure by 15 min remaining’. Elsewhere on the fair side, escorts help friends find each other away from the exit lane. A group that wishes to leave can walk straight through. Both main leaves are secured open. The crescent bracket is installed on the repaired leaf; the support is on the paving outside the lane.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[PNEnd] END PANEL CH06-PAGE130-PANEL01
+[PNRunning] CH06-PAGE130-PANEL02
+[PNMeta] SOURCE: Elsewhere on the fair side, escorts help friends find each other away from the exit lane.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE130-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE130-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE130-PANEL02 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-08   Time to leave / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE130-PANEL02 / CH06-08   Time to leave / SETTING AND VIEW   /   non-printing
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE130-PANEL02 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE130-PANEL02 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   Earlier crossings  |  APPLIES TO: CH06-PAGE130-PANEL02 / open register / shelf group / work lamp / Gate catches / guarded exit — established state only
+[PNMeta] SOURCE: CH06-09   A message from the store / ART DIRECTION   /   Before R06   /   arrangements in place  |  APPLIES TO: CH06-PAGE130-PANEL02 / CH06-09   A message from the store / ART DIRECTION   /   Before R06   /   arrangements in place
+[PNContext] A legible copy reads, line by line: ‘Walking estimate: 6 min’, ‘Allow for pauses: +5 min’, ‘Children leave: 11 min’, ‘Caravan: 3 min’, ‘Time in hand: 1 min’, ‘Start departure by 15 min remaining’. Elsewhere on the fair side, escorts help friends find each other away from the exit lane. A group that wishes to leave can walk straight through. Both main leaves are secured open. The crescent bracket is installed on the repaired leaf; the support is on the paving outside the lane.
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   Standing instruction  |  APPLIES TO: CH06-PAGE130-PANEL02 / CH06-08   Time to leave / ART DIRECTION   /   Standing instruction
+[PNMeta] SOURCE: CH06-08   Time to leave / ART DIRECTION   /   The departure group list  |  APPLIES TO: CH06-PAGE130-PANEL02 / CH06-08   Time to leave / ART DIRECTION   /   The departure group list
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] The Gate Helper keeps a copy of the plan. Friends can leave together now or wait together for Tara’s call.
+[Productioncue] PRINT FRIENDLY NARRATOR BRIDGE
+[Readertext] Kabir’s put down his pencil. Pick up yours. Which of these ideas could you use on a fresh set of clues?
+[PNEnd] END PANEL CH06-PAGE130-PANEL02

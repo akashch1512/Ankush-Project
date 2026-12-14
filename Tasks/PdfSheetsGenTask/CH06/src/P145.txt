@@ -1,0 +1,31 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 145
+[PNRunning] CH06-PAGE145 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F053  The waiting times as a dual bar chart
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F053: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 6(d) worked answer. Six paired groups at 5–10 minutes. Plot female counts 15,20,40,15,25,15 and male counts 20,30,30,25,5,5; vertical shopper axis 0–45, small interval 1. Use same legend as the question.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F052  Shoppers and their waiting times
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F052: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Revision 6, given horizontal compound bar chart. At times 5,6,7,8,9,10 min the female/male counts are 15/20,20/30,40/30,15/25,25/5,15/5. Female segment starts at zero. Horizontal shopper axis 0–70, major ticks 5, minor 1. Keep the key visible.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F053  The waiting times as a dual bar chart
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE145-PANEL01
+[PNMeta] SOURCE: The waiting times as a dual bar chart   CH06-F053
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE145-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE145-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE145-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F053  The waiting times as a dual bar chart  |  APPLIES TO: CH06-PAGE145-PANEL01 / CH06-F053 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 6(d) worked answer. Six paired groups at 5–10 minutes. Plot female counts 15,20,40,15,25,15 and male counts 20,30,30,25,5,5; vertical shopper axis 0–45, small interval 1. Use same legend as the question.
+[PNMeta] SOURCE: CH06-F052  Shoppers and their waiting times  |  APPLIES TO: CH06-PAGE145-PANEL01 / CH06-F052 — source reference only; no additional assigned figure/table
+[PNContext] Revision 6, given horizontal compound bar chart. At times 5,6,7,8,9,10 min the female/male counts are 15/20,20/30,40/30,15/25,25/5,15/5. Female segment starts at zero. Horizontal shopper axis 0–70, major ticks 5, minor 1. Keep the key visible.
+[PNMeta] SOURCE: CH06-F053  The waiting times as a dual bar chart  |  APPLIES TO: CH06-PAGE145-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(d) In a compound bar chart, the second section starts where the first section ends. At 7 minutes, the whole bar reaches 70. The female section reaches 40, so there are 70 − 40 = 30 male shoppers. Draw separate bars for 40 female shoppers and 30 male shoppers. Put them side by side and start both at zero. Do this for every waiting time.
+[Visualcaption] The waiting times as a dual bar chart   CH06-F053
+[PNEnd] END PANEL CH06-PAGE145-PANEL01

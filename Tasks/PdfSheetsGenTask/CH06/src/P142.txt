@@ -1,0 +1,81 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 142
+[PNRunning] CH06-PAGE142 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T072  Favourite ice cream in Class A
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T072: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 5, question frequency table for Class A. Preserve five flavours in the stated order and counts 3, 9, 12, 6, 10. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 3
+Row 2 · Coffee | 9
+Row 3 · Chocolate | 12
+Row 4 · Pistachio | 6
+Row 5 · Vanilla | 10
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T073  Favourite ice cream in Class B
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T073: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Revision 5, question frequency table for Class B. Preserve five flavours in the stated order and counts 5, 4, 10, 10, 11. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 5
+Row 2 · Coffee | 4
+Row 3 · Chocolate | 10
+Row 4 · Pistachio | 10
+Row 5 · Vanilla | 11
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T072  Favourite ice cream in Class A
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE142-PANEL01
+[PNMeta] SOURCE: Question 5  Ice cream in two classes
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE142-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE142-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE142-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T072  Favourite ice cream in Class A  |  APPLIES TO: CH06-PAGE142-PANEL01 / CH06-T072 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 5, question frequency table for Class A. Preserve five flavours in the stated order and counts 3, 9, 12, 6, 10. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 3
+Row 2 · Coffee | 9
+Row 3 · Chocolate | 12
+Row 4 · Pistachio | 6
+Row 5 · Vanilla | 10
+[PNMeta] SOURCE: CH06-T073  Favourite ice cream in Class B  |  APPLIES TO: CH06-PAGE142-PANEL01 / CH06-T073 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Revision 5, question frequency table for Class B. Preserve five flavours in the stated order and counts 5, 4, 10, 10, 11. Keep the two source tables separate until the worked answer.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Flavour | Number of students
+Row 1 · Strawberry | 5
+Row 2 · Coffee | 4
+Row 3 · Chocolate | 10
+Row 4 · Pistachio | 10
+Row 5 · Vanilla | 11
+[PNMeta] SOURCE: CH06-T072  Favourite ice cream in Class A  |  APPLIES TO: CH06-PAGE142-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Question 5  Ice cream in two classes
+[Question] Each student in two classes of 40 chose a favourite ice-cream flavour. Here are the two sets of replies.
+[Visualcaption] Favourite ice cream in Class A   CH06-T072
+| Flavour | Number of students |
+| Strawberry | 3 |
+| Coffee | 9 |
+| Chocolate | 12 |
+| Pistachio | 6 |
+| Vanilla | 10 |
+[Visualcaption] Favourite ice cream in Class B   CH06-T073
+| Flavour | Number of students |
+| Strawberry | 5 |
+| Coffee | 4 |
+| Chocolate | 10 |
+| Pistachio | 10 |
+| Vanilla | 11 |
+[Question] (a) Make one two-way table to show the two sets of results.
+(b) Use it to find:
+(i) how many students chose coffee;
+(ii) how many students there were altogether.
+[PNEnd] END PANEL CH06-PAGE142-PANEL01

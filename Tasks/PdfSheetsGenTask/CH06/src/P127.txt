@@ -1,0 +1,96 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 127
+[PNRunning] CH06-PAGE127 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T065  Phones owned by 30 families
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T065: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair mobile phones with families in this order: 1 → 0, 2 → 2, 3 → 5, 4 → 12, 5 → 3, 6 → 3, 7 → 3, 8 → 2, 9 → 0, 10 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Mobile phones | Families
+Row 1 · 1 | 0
+Row 2 · 2 | 2
+Row 3 · 3 | 5
+Row 4 · 4 | 12
+Row 5 · 5 | 3
+Row 6 · 6 | 3
+Row 7 · 7 | 3
+Row 8 · 8 | 2
+Row 9 · 9 | 0
+Row 10 · 10 | 0
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T065  Phones owned by 30 families
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE127-PANEL01
+[PNMeta] SOURCE: 8 · Mobile phones in families
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE127-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE127-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE127-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T065  Phones owned by 30 families  |  APPLIES TO: CH06-PAGE127-PANEL01 / CH06-T065 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair mobile phones with families in this order: 1 → 0, 2 → 2, 3 → 5, 4 → 12, 5 → 3, 6 → 3, 7 → 3, 8 → 2, 9 → 0, 10 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Mobile phones | Families
+Row 1 · 1 | 0
+Row 2 · 2 | 2
+Row 3 · 3 | 5
+Row 4 · 4 | 12
+Row 5 · 5 | 3
+Row 6 · 6 | 3
+Row 7 · 7 | 3
+Row 8 · 8 | 2
+Row 9 · 9 | 0
+Row 10 · 10 | 0
+[PNMeta] SOURCE: CH06-T065  Phones owned by 30 families  |  APPLIES TO: CH06-PAGE127-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 8 · Mobile phones in families
+[Question] (a) The table shows the number of mobile phones owned by each of 30 families. Calculate the mean and median, giving each to one decimal place.
+(b) Add two more families with 9 phones each. Calculate the new mean and median.
+[Visualcaption] Phones owned by 30 families   CH06-T065
+| Mobile phones | Families |
+| 1 | 0 |
+| 2 | 2 |
+| 3 | 5 |
+| 4 | 12 |
+| 5 | 3 |
+| 6 | 3 |
+| 7 | 3 |
+| 8 | 2 |
+| 9 | 0 |
+| 10 | 0 |
+[Answer] Worked answer
+[Calculation] (a) Total phones = (2 × 2) + (3 × 5) + (4 × 12) + (5 × 3) + (6 × 3) + (7 × 3) + (8 × 2) = 4 + 15 + 48 + 15 + 18 + 21 + 16 = 137.
+[Calculation] Mean = 137 ÷ 30 = 4.566… ≈ 4.6 phones per family.
+Seven families have fewer than 4 phones. The next 12 have exactly 4 phones, so places 8–19 hold 4. The middle places are 15 and 16. The median to one decimal place is 4.0 phones.
+[PNEnd] END PANEL CH06-PAGE127-PANEL01
+[PNRunning] CH06-PAGE127-PANEL02
+[PNMeta] SOURCE: 8 · Mobile phones in families
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE127-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE127-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE127-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T065  Phones owned by 30 families  |  APPLIES TO: CH06-PAGE127-PANEL02 / CH06-T065 — source reference only; no additional assigned figure/table
+[PNContext] Question table. Pair mobile phones with families in this order: 1 → 0, 2 → 2, 3 → 5, 4 → 12, 5 → 3, 6 → 3, 7 → 3, 8 → 2, 9 → 0, 10 → 0. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Mobile phones | Families
+Row 1 · 1 | 0
+Row 2 · 2 | 2
+Row 3 · 3 | 5
+Row 4 · 4 | 12
+Row 5 · 5 | 3
+Row 6 · 6 | 3
+Row 7 · 7 | 3
+Row 8 · 8 | 2
+Row 9 · 9 | 0
+Row 10 · 10 | 0
+[PNMeta] SOURCE: CH06-T065  Phones owned by 30 families  |  APPLIES TO: CH06-PAGE127-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Calculation] (b) Phones added = 2 × 9 = 18. New mean = (137 + 18) ÷ 32 = 155 ÷ 32 = 4.84375, or 4.8 phones per family to one decimal place.
+Each extra family has 9 phones, so both go at the end of the ordered list. The 16th and 17th values are still 4. So the new median is 4 phones.
+[PNEnd] END PANEL CH06-PAGE127-PANEL02

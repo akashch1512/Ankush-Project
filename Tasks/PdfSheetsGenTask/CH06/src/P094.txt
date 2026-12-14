@@ -1,0 +1,67 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 094
+[PNRunning] CH06-PAGE094 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-06   The hand on the bracket — Any assigned Pip delivery; one message per trip.
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back
+[GNContextText] Vihaan draws Ahana behind Tara; Navya draws back with the lamp. At the shelf, Ira catches Kabir’s sleeve. His notebook lands on the paving at the base of the shelf, clear of the door. Tez crouches by the children’s shoes.
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal
+[GNContextText] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE094-PANEL01
+[PNMeta] SOURCE: Back on the court side, the Wooden Escort Helper returns from the exit and takes up guard at the passage mouth.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE094-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE094-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE094-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE094-PANEL01 / low tool cart / writing shelf / Gate Helper
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE094-PANEL01 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE094-PANEL01 / removed wedge / low tool cart / still-jammed Gate — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE094-PANEL01 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back  |  APPLIES TO: CH06-PAGE094-PANEL01 / children — established withdrawal/positions only; assigned post-escape actions govern
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove  |  APPLIES TO: CH06-PAGE094-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[PNContext] The empty glove hangs limp from the cart handle.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape  |  APPLIES TO: CH06-PAGE094-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape
+[PNContext] Back on the court side, the Wooden Escort Helper returns from the exit and takes up guard at the passage mouth. Tara lowers her staff and checks the children. The Wooden Carrying Helper keeps the spare. The fallen notebook is still beside the shelf. Pip waits nearby for Tara’s message.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   After the escape
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE094-PANEL01; CH06-PAGE094-PANEL02
+[Illustrationdirection] Back on the court side, the Wooden Escort Helper returns from the exit and takes up guard at the passage mouth. Tara lowers her staff and checks the children. Ahana looks past her at the empty glove on the braked handcart. The Wooden Carrying Helper keeps the spare. The fallen notebook is still beside the shelf. Pip waits nearby for Tara’s message.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] Tara asks the escort to guard the passage, then turns to the children.
+[Productioncue] SPEECH BUBBLE TEXT   /   Tara
+[Readertext] Has anyone been hurt?
+[PNEnd] END PANEL CH06-PAGE094-PANEL01
+[PNRunning] CH06-PAGE094-PANEL02
+[PNMeta] SOURCE: Ahana looks past her at the empty glove on the braked handcart.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE094-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE094-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE094-PANEL02 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE094-PANEL02 / low tool cart / writing shelf / Gate Helper
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE094-PANEL02 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE094-PANEL02 / removed wedge / low tool cart / still-jammed Gate — established state only
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE094-PANEL02 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back  |  APPLIES TO: CH06-PAGE094-PANEL02 / children — established withdrawal/positions only; assigned post-escape actions govern
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove  |  APPLIES TO: CH06-PAGE094-PANEL02 / CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[PNContext] The empty glove hangs limp from the cart handle.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape  |  APPLIES TO: CH06-PAGE094-PANEL02 / CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape
+[PNContext] Back on the court side, the Wooden Escort Helper returns from the exit and takes up guard at the passage mouth. Ahana looks past her at the empty glove on the braked handcart. The Wooden Carrying Helper keeps the spare. The fallen notebook is still beside the shelf. Pip waits nearby for Tara’s message.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] They shake their heads. Ahana keeps looking at the glove. Its fingers hang flat now.
+[Productioncue] SPEECH BUBBLE TEXT   /   Tez
+[Readertext] Our real clown is still trapped in there?
+[Productioncue] CAPTION TEXT
+[Readertext] Ahana remembers waiting for the answering tap. Their friend would have known what it meant.
+[PNEnd] END PANEL CH06-PAGE094-PANEL02

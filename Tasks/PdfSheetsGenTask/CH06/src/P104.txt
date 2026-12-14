@@ -1,0 +1,42 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 104
+[PNRunning] CH06-PAGE104 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T049  Children in the families surveyed
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T049: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair children in a family with number of families in this order: 0 → 7, 1 → 9, 2 → 8, 3 → 4, 4 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Children in a family | 0 | 1 | 2 | 3 | 4
+Row 1 · Number of families | 7 | 9 | 8 | 4 | 2
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T049  Children in the families surveyed
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE104-PANEL01
+[PNMeta] SOURCE: Example 6 · How many children per family?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE104-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE104-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE104-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T049  Children in the families surveyed  |  APPLIES TO: CH06-PAGE104-PANEL01 / CH06-T049 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair children in a family with number of families in this order: 0 → 7, 1 → 9, 2 → 8, 3 → 4, 4 → 2. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Children in a family | 0 | 1 | 2 | 3 | 4
+Row 1 · Number of families | 7 | 9 | 8 | 4 | 2
+[PNMeta] SOURCE: CH06-T049  Children in the families surveyed  |  APPLIES TO: CH06-PAGE104-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 6 · How many children per family?
+[Question] A survey recorded the number of children in each family. Use the frequency table to find the mean number of children per family.
+[Visualcaption] Children in the families surveyed   CH06-T049
+| Children in a family | 0 | 1 | 2 | 3 | 4 |
+| Number of families | 7 | 9 | 8 | 4 | 2 |
+[Answer] Worked answer
+Read one column at a time. Seven families have no children. Nine families have one child each. Eight families have two children each, so those eight families have 8 × 2 = 16 children altogether. Count the children in every column this way.
+[Calculation] Total children = (7 × 0) + (9 × 1) + (8 × 2) + (4 × 3) + (2 × 4) = 0 + 9 + 16 + 12 + 8 = 45.
+[Calculation] Total families = 7 + 9 + 8 + 4 + 2 = 30.
+Mean = 45 ÷ 30 = 1.5 children per family. A family cannot have half a child, but a mean can fall between two whole numbers. Remember to count all seven families with no children when you divide.
+[PNEnd] END PANEL CH06-PAGE104-PANEL01

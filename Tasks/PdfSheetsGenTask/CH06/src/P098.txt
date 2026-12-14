@@ -1,0 +1,79 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 098
+[PNRunning] CH06-PAGE098 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Applies to: CH06-07   A way home — Assigned Gate views; inside/outside geometry only. Current repair state governs.
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-07   A way home — Visible Tez and Tara in assigned story or companion material; current staff action governs.
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Applies to: CH06-07   A way home — Any assigned Pip delivery; one message per trip.
+[GNContextText] Give Pip one folded message per trip, held in its clip.
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[GNContextLabel] Carried forward from: CH06-07   A way home / ART DIRECTION   /   A safe way home
+[GNContextText] Tara and the Wooden Carrying Helper secure both leaves fully open; the inset door moves freely in its own frame. The Wooden Gate Helper directs the flow. Keep the removed support clear of the walkway.
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape
+[GNContextText] Back on the court side, the Wooden Escort Helper returns from the exit and takes up guard at the passage mouth.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE098-PANEL01
+[PNMeta] SOURCE: Return inside.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE098-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE098-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE098-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE098-PANEL01 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape  |  APPLIES TO: CH06-PAGE098-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   At the inner shelf  |  APPLIES TO: CH06-PAGE098-PANEL01 / CH06-07   A way home / ART DIRECTION   /   At the inner shelf
+[PNContext] Return inside. Ira faces Ahana beside the writing shelf, out of the flow. Vihaan and Navya are close, Kabir stays beside his fallen notebook and Tez stays with the children. Ira’s gaze follows one departing group through the opening. Veer is outside the fair and Pip is away at the Pavilion.
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE098-PANEL01 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   At the inner shelf
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE098-PANEL01
+[Illustrationdirection] Return inside. Ira faces Ahana beside the writing shelf, out of the flow. Vihaan and Navya are close, Kabir stays beside his fallen notebook and Tez stays with the children. Tara comes to them from the secured Gate and kneels on Ira’s side. Ira’s gaze follows one departing group through the opening. Veer is outside the fair and Pip is away at the Pavilion.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] ART DIRECTION   /   Ira stays at the shelf
+[Illustrationdirection] Stay with Ira while people begin to leave behind her. Ahana notices that Ira is still watching the opening and comes to stand beside her. Give them space to speak quietly.
+[Productioncue] SPEECH BUBBLE TEXT   /   Ahana
+[Readertext] Are you all right?
+[PNEnd] END PANEL CH06-PAGE098-PANEL01
+[PNRunning] CH06-PAGE098-PANEL02
+[PNMeta] SOURCE: On “Are you all right?”, Ira gives a small nod.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE098-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE098-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE098-PANEL02 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE098-PANEL02 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape  |  APPLIES TO: CH06-PAGE098-PANEL02 / CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   At the inner shelf  |  APPLIES TO: CH06-PAGE098-PANEL02 / CH06-07   A way home / ART DIRECTION   /   At the inner shelf
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE098-PANEL02 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A second answer  |  APPLIES TO: CH06-PAGE098-PANEL02 / On “Are you all right?”, Ira gives a small nod. / Ahana stays beside her.
+[PNContext] On “Are you all right?”, Ira gives a small nod. Ahana stays beside her.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   A second answer
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE098-PANEL02; CH06-PAGE098-PANEL03
+[Illustrationdirection] On “Are you all right?”, Ira gives a small nod. Ahana stays beside her. After a beat Ira shakes her head. Keep both responses, in that order, before “I liked the clown.”
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[PNEnd] END PANEL CH06-PAGE098-PANEL02
+[PNRunning] CH06-PAGE098-PANEL03
+[PNMeta] SOURCE: Ahana stays beside her.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE098-PANEL03 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE098-PANEL03 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE098-PANEL03 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A safe way home  |  APPLIES TO: CH06-PAGE098-PANEL03 / secured leaves / inset door / exit flow / support clearance — established state only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape  |  APPLIES TO: CH06-PAGE098-PANEL03 / CH06-06   The hand on the bracket / ART DIRECTION   /   After the escape
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   At the inner shelf  |  APPLIES TO: CH06-PAGE098-PANEL03 / CH06-07   A way home / ART DIRECTION   /   At the inner shelf
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE098-PANEL03 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-07   A way home / ART DIRECTION   /   A second answer  |  APPLIES TO: CH06-PAGE098-PANEL03 / Ahana stays beside her. / After a beat Ira shakes her head.
+[PNContext] Ahana stays beside her. After a beat Ira shakes her head.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] SPEECH BUBBLE TEXT   /   Ira
+[Readertext] I liked the clown.
+[Productioncue] SPEECH BUBBLE TEXT   /   Ahana
+[Readertext] So do I. The real one.
+[PNEnd] END PANEL CH06-PAGE098-PANEL03

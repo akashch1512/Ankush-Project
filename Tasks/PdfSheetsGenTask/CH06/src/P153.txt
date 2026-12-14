@@ -1,0 +1,79 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 153
+[PNRunning] CH06-PAGE153 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T079  March
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T079: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] March question data for Revision 10. Daily average temperatures 27–33°C. Numbers of days 10, 12, 5, 1, 1, 1, 1. Keep all seven categories and total 31 days.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Temperature (°C) | 27 | 28 | 29 | 30 | 31 | 32 | 33
+Row 1 · Number of days | 10 | 12 | 5 | 1 | 1 | 1 | 1
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T080  May
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T080: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] May question data for Revision 10. Daily average temperatures 27–33°C. Numbers of days 1, 0, 3, 3, 3, 6, 15. Keep all seven categories and total 31 days.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Temperature (°C) | 27 | 28 | 29 | 30 | 31 | 32 | 33
+Row 1 · Number of days | 1 | 0 | 3 | 3 | 3 | 6 | 15
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T079  March
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE153-PANEL01
+[PNMeta] SOURCE: Question 10  Typical temperatures in March and May
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE153-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE153-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE153-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T079  March  |  APPLIES TO: CH06-PAGE153-PANEL01 / CH06-T079 — source reference only; no additional assigned figure/table
+[PNContext] March question data for Revision 10. Daily average temperatures 27–33°C. Numbers of days 10, 12, 5, 1, 1, 1, 1. Keep all seven categories and total 31 days.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Temperature (°C) | 27 | 28 | 29 | 30 | 31 | 32 | 33
+Row 1 · Number of days | 10 | 12 | 5 | 1 | 1 | 1 | 1
+[PNMeta] SOURCE: CH06-T080  May  |  APPLIES TO: CH06-PAGE153-PANEL01 / CH06-T080 — source reference only; no additional assigned figure/table
+[PNContext] May question data for Revision 10. Daily average temperatures 27–33°C. Numbers of days 1, 0, 3, 3, 3, 6, 15. Keep all seven categories and total 31 days.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Temperature (°C) | 27 | 28 | 29 | 30 | 31 | 32 | 33
+Row 1 · Number of days | 1 | 0 | 3 | 3 | 3 | 6 | 15
+[PNMeta] SOURCE: CH06-T079  March  |  APPLIES TO: CH06-PAGE153-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+(a)(i) On ten days in March, the average daily temperature was 27°C. These ten readings add up to 10 × 27. Multiply each temperature by its frequency, then add the results.
+[Calculation] March total = 10 × 27 + 12 × 28 + 5 × 29 + 30 + 31 + 32 + 33 = 877.
+Mean = 877 ÷ 31 ≈ 28.3°C.
+The most frequent temperature is 28°C, recorded on 12 days. So the mode is 28°C.
+Put the 31 temperature readings in order. The middle reading is the 16th. The first 10 are 27°C and the next 12 are 28°C, so the median is 28°C. The range is 33 − 27 = 6°C.
+(a)(ii) Yes, if you want the temperature recorded on the most days in March. The mode was recorded on 12 days, more than any other temperature. It is also close to the mean of 28.3°C.
+[PNEnd] END PANEL CH06-PAGE153-PANEL01
+[PNRunning] CH06-PAGE153-PANEL02
+[PNMeta] SOURCE: Question 10  Typical temperatures in March and May
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE153-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE153-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE153-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T079  March  |  APPLIES TO: CH06-PAGE153-PANEL02 / CH06-T079 — source reference only; no additional assigned figure/table
+[PNContext] March question data for Revision 10. Daily average temperatures 27–33°C. Numbers of days 10, 12, 5, 1, 1, 1, 1. Keep all seven categories and total 31 days.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Temperature (°C) | 27 | 28 | 29 | 30 | 31 | 32 | 33
+Row 1 · Number of days | 10 | 12 | 5 | 1 | 1 | 1 | 1
+[PNMeta] SOURCE: CH06-T080  May  |  APPLIES TO: CH06-PAGE153-PANEL02 / CH06-T080 — source reference only; no additional assigned figure/table
+[PNContext] May question data for Revision 10. Daily average temperatures 27–33°C. Numbers of days 1, 0, 3, 3, 3, 6, 15. Keep all seven categories and total 31 days.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Temperature (°C) | 27 | 28 | 29 | 30 | 31 | 32 | 33
+Row 1 · Number of days | 1 | 0 | 3 | 3 | 3 | 6 | 15
+[PNMeta] SOURCE: CH06-T079  March  |  APPLIES TO: CH06-PAGE153-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Calculation] (b)(i) May total = 1 × 27 + 0 × 28 + 3 × 29 + 3 × 30 + 3 × 31 + 6 × 32 + 15 × 33 = 984.
+Mean = 984 ÷ 31 ≈ 31.7°C.
+The mode is 33°C, recorded on 15 days. Put the temperature readings in order. Ten readings are below 32°C, and the next 6 are 32°C. The 16th reading is therefore 32°C, so the median is 32°C. The range is 33 − 27 = 6°C.
+(b)(ii) One choice is the mode, 33°C, because it occurred on 15 days, more often than any other reading. If you want the middle temperature after putting all 31 readings in order, use the median of 32°C. Say what you want your average to tell you.
+(c) Both months have the same lowest temperature and the same highest temperature, so their ranges are equal. But the mean, mode and median are all higher in May. Only 2 days in March had a temperature of 32°C or 33°C. In May, 6 + 15 = 21 days had one of those temperatures.
+[PNEnd] END PANEL CH06-PAGE153-PANEL02

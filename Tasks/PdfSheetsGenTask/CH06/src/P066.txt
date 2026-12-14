@@ -1,0 +1,57 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 066
+[PNRunning] CH06-PAGE066 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F023  The same favourite colours as sectors
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F023: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching graphic. From the top radius clockwise: yellow 210°, blue 60°, red 90°. Label angles and each sector via matching letter and colour key. Mark the red right angle at the centre. All three angles sum to 360°.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F022  A favourite-colour survey
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F022: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Teaching graphic. Make a grid 12 columns by 10 rows, with that width and height labelled. The first 2 full columns are blue (B), the next 7 yellow (Y), the last 3 red (R). Put the three colours and letters in the key. Every square equal; preserve the colour names.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F023  The same favourite colours as sectors
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE066-PANEL01
+[PNMeta] SOURCE: Pie charts
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE066-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE066-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE066-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F023  The same favourite colours as sectors  |  APPLIES TO: CH06-PAGE066-PANEL01 / CH06-F023 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching graphic. From the top radius clockwise: yellow 210°, blue 60°, red 90°. Label angles and each sector via matching letter and colour key. Mark the red right angle at the centre. All three angles sum to 360°.
+[PNMeta] SOURCE: CH06-F022  A favourite-colour survey  |  APPLIES TO: CH06-PAGE066-PANEL01 / CH06-F022 — source reference only; no additional assigned figure/table
+[PNContext] Teaching graphic. Make a grid 12 columns by 10 rows, with that width and height labelled. The first 2 full columns are blue (B), the next 7 yellow (Y), the last 3 red (R). Put the three colours and letters in the key. Every square equal; preserve the colour names.
+[PNMeta] SOURCE: CH06-F023  The same favourite colours as sectors  |  APPLIES TO: CH06-PAGE066-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Pie charts
+A pie chart uses a circle to show proportions. A proportion is a share of the whole. Each group gets a slice of the circle, called a sector. The angle at the centre shows the size of that group’s share.
+The angles around a point add up to 360°. So the angles of all the sectors must add up to 360°.
+Let’s turn the favourite-colour waffle diagram into a pie chart. Its 120 squares must share those 360°. Each square stands for 360° ÷ 120 = 3° in the pie chart.
+[Calculation] Blue: 20 squares × 3° = 60°.
+Yellow: 70 squares × 3° = 210°.
+Red: 30 squares × 3° = 90°.
+Check: 60° + 210° + 90° = 360°.
+[Visualcaption] The same favourite colours as sectors   CH06-F023
+The yellow sector is larger than a half-circle. If your protractor goes only to 180°, draw the 60° blue sector and the 90° red sector first. The angle left for yellow will be 360° − 60° − 90° = 210°.
+[PNEnd] END PANEL CH06-PAGE066-PANEL01
+[PNRunning] CH06-PAGE066-PANEL02
+[PNMeta] SOURCE: Pie charts
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE066-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE066-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE066-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F022  A favourite-colour survey  |  APPLIES TO: CH06-PAGE066-PANEL02 / CH06-F022 — source reference only; no additional assigned figure/table
+[PNContext] Teaching graphic. Make a grid 12 columns by 10 rows, with that width and height labelled. The first 2 full columns are blue (B), the next 7 yellow (Y), the last 3 red (R). Put the three colours and letters in the key. Every square equal; preserve the colour names.
+[PNMeta] SOURCE: CH06-F022  A favourite-colour survey  |  APPLIES TO: CH06-PAGE066-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+You can describe the very same shares as percentages. The whole grid stands for 100%. Look back at its 12 equal columns.
+[Calculation] Blue: (2/12) × 100% = 16⅔%.
+Yellow: (7/12) × 100% = 58⅓%.
+Red: (3/12) × 100% = 25%.
+A full circle is both 100% and 360°, so each 1% of the circle is 360° ÷ 100 = 3.6°. Each percentage gives the same angle we found by counting squares.
+[Calculation] Blue: 16⅔ × 3.6° = 60°.   Yellow: 58⅓ × 3.6° = 210°.   Red: 25 × 3.6° = 90°.
+[PNEnd] END PANEL CH06-PAGE066-PANEL02

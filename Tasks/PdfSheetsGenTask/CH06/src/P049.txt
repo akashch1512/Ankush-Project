@@ -1,0 +1,122 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 049
+[PNRunning] CH06-PAGE049 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T036  Twenty fruit choices
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T036: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. Ten responses in each year column, unchanged in order. Each row contains different students from the two years.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Year 7 | Year 8
+Row 1 · Apple | Strawberry
+Row 2 · Apple | Strawberry
+Row 3 · Orange | Apricot
+Row 4 · Pear | Apricot
+Row 5 · Strawberry | Apple
+Row 6 · Strawberry | Orange
+Row 7 · Apple | Orange
+Row 8 · Pear | Strawberry
+Row 9 · Orange | Strawberry
+Row 10 · Strawberry | Apple
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T037  Favourite fruit · numbers of students
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T037: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution. Five fruit rows including zero for Year 8 pear and Year 7 apricot. Year totals 10 and 10; grand total 20.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Year 7 | Year 8 | Total
+Row 1 · Apple | 3 | 2 | 5
+Row 2 · Orange | 2 | 2 | 4
+Row 3 · Pear | 2 | 0 | 2
+Row 4 · Strawberry | 3 | 4 | 7
+Row 5 · Apricot | 0 | 2 | 2
+Row 6 · Total | 10 | 10 | 20
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T036  Twenty fruit choices
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE049-PANEL01
+[PNMeta] SOURCE: 4 · Favourite fruit
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE049-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE049-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE049-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T036  Twenty fruit choices  |  APPLIES TO: CH06-PAGE049-PANEL01 / CH06-T036 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. Ten responses in each year column, unchanged in order. Each row contains different students from the two years.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Year 7 | Year 8
+Row 1 · Apple | Strawberry
+Row 2 · Apple | Strawberry
+Row 3 · Orange | Apricot
+Row 4 · Pear | Apricot
+Row 5 · Strawberry | Apple
+Row 6 · Strawberry | Orange
+Row 7 · Apple | Orange
+Row 8 · Pear | Strawberry
+Row 9 · Orange | Strawberry
+Row 10 · Strawberry | Apple
+[PNMeta] SOURCE: CH06-T036  Twenty fruit choices  |  APPLIES TO: CH06-PAGE049-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 4 · Favourite fruit
+[Question] Students in Year 7 and Year 8 each named a favourite fruit. Use their replies to make a two-way table.
+[Visualcaption] Twenty fruit choices   CH06-T036
+| Year 7 | Year 8 |
+| Apple | Strawberry |
+| Apple | Strawberry |
+| Orange | Apricot |
+| Pear | Apricot |
+| Strawberry | Apple |
+| Strawberry | Orange |
+| Apple | Orange |
+| Pear | Strawberry |
+| Orange | Strawberry |
+| Strawberry | Apple |
+[PNEnd] END PANEL CH06-PAGE049-PANEL01
+[PNRunning] CH06-PAGE049-PANEL02
+[PNMeta] SOURCE: Favourite fruit · numbers of students   CH06-T037
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE049-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE049-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE049-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T037  Favourite fruit · numbers of students  |  APPLIES TO: CH06-PAGE049-PANEL02 / CH06-T037 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution. Five fruit rows including zero for Year 8 pear and Year 7 apricot. Year totals 10 and 10; grand total 20.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Fruit | Year 7 | Year 8 | Total
+Row 1 · Apple | 3 | 2 | 5
+Row 2 · Orange | 2 | 2 | 4
+Row 3 · Pear | 2 | 0 | 2
+Row 4 · Strawberry | 3 | 4 | 7
+Row 5 · Apricot | 0 | 2 | 2
+Row 6 · Total | 10 | 10 | 20
+[PNMeta] SOURCE: CH06-T036  Twenty fruit choices  |  APPLIES TO: CH06-PAGE049-PANEL02 / CH06-T036 — source reference only; no additional assigned figure/table
+[PNContext] Question data. Ten responses in each year column, unchanged in order. Each row contains different students from the two years.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Year 7 | Year 8
+Row 1 · Apple | Strawberry
+Row 2 · Apple | Strawberry
+Row 3 · Orange | Apricot
+Row 4 · Pear | Apricot
+Row 5 · Strawberry | Apple
+Row 6 · Strawberry | Orange
+Row 7 · Apple | Orange
+Row 8 · Pear | Strawberry
+Row 9 · Orange | Strawberry
+Row 10 · Strawberry | Apple
+[PNMeta] SOURCE: CH06-T037  Favourite fruit · numbers of students  |  APPLIES TO: CH06-PAGE049-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+Make one row for each different fruit, even if only one year group chose it. For example, there are 2 apricot votes in Year 8 and 0 in Year 7.
+[Visualcaption] Favourite fruit · numbers of students   CH06-T037
+| Fruit | Year 7 | Year 8 | Total |
+| Apple | 3 | 2 | 5 |
+| Orange | 2 | 2 | 4 |
+| Pear | 2 | 0 | 2 |
+| Strawberry | 3 | 4 | 7 |
+| Apricot | 0 | 2 | 2 |
+| Total | 10 | 10 | 20 |
+[PNEnd] END PANEL CH06-PAGE049-PANEL02

@@ -1,0 +1,42 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 013
+[PNRunning] CH06-PAGE013 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F061  A small illustration of choosing a sample
+[GNContextLabel] Applies to: CH06-02   What did each guest experience? / T6.1 — CH06-F061: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Added illustrative model, not the 600-student source survey. The population has 24 people in three labelled groups: Group A has 12 people, Group B has 8 and Group C has 4. Show exactly 12, 8, 4 person icons in the respective population rows and 3, 2, 1 icons in the aligned sample rows. Total sample 6. Label population 24, sample 6 and one quarter from each group. Arrows connect each group to its sample. State that selections within each group are random; the picture shows one possible mix, not proof that every random sample is representative. Use distinct blue, gold, green with A/B/C labels so colour is not the only cue.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F061  A small illustration of choosing a sample
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE013-PANEL01
+[PNMeta] SOURCE: 3. Include people from each group
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE013-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE013-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE013-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F061  A small illustration of choosing a sample  |  APPLIES TO: CH06-PAGE013-PANEL01 / CH06-F061 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Added illustrative model, not the 600-student source survey. The population has 24 people in three labelled groups: Group A has 12 people, Group B has 8 and Group C has 4. Show exactly 12, 8, 4 person icons in the respective population rows and 3, 2, 1 icons in the aligned sample rows. Total sample 6. Label population 24, sample 6 and one quarter from each group. Arrows connect each group to its sample. State that selections within each group are random; the picture shows one possible mix, not proof that every random sample is representative. Use distinct blue, gold, green with A/B/C labels so colour is not the only cue.
+[PNMeta] SOURCE: CH06-F061  A small illustration of choosing a sample  |  APPLIES TO: CH06-PAGE013-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 3. Include people from each group
+You may need students from different age, gender or ethnic groups in your sample. Start by making a list for each group. Then choose names at random from each list.
+Choose about the same fraction of each group. This means you choose more students from a large group than from a small one.
+Here is a small illustration with 24 people. Take one quarter of each group: 3 of 12, 2 of 8 and 1 of 4. Choose the people at random within each group. All three groups have a place in this sample of 6.
+[Visualcaption] A small illustration of choosing a sample   CH06-F061
+[PNEnd] END PANEL CH06-PAGE013-PANEL01
+[PNRunning] CH06-PAGE013-PANEL02
+[PNMeta] SOURCE: 3. Include people from each group
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE013-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE013-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE013-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] You ask five students. All five name BFC as their favourite restaurant. Can you say that BFC is the favourite of all 600 students?
+[Answer] Check your thinking
+BFC came first in this sample of five. The other 595 students could have different favourites. So these five answers are not enough to tell us which restaurant is most popular in the whole school.
+A larger sample, chosen fairly, would give a better estimate. To say that every student chose BFC, you would need every student’s answer.
+[PNEnd] END PANEL CH06-PAGE013-PANEL02

@@ -1,0 +1,29 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 115
+[PNRunning] CH06-PAGE115 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F038  Lengths of 20 leaves
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-F038: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question chart. Lengths 21 through 28 mm at equal intervals; bar heights 3, 0, 2, 5, 4, 3, 1, 2. Leave 22 mm empty. Mark the skipped x-axis interval before 21 mm. Frequency scale 0–6 by ones. Keep a common zero baseline and equal bar widths. Show no averages.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F038  Lengths of 20 leaves
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE115-PANEL01
+[PNMeta] SOURCE: Example 10 · Reading averages from a bar chart
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE115-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE115-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE115-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F038  Lengths of 20 leaves  |  APPLIES TO: CH06-PAGE115-PANEL01 / CH06-F038 — source reference only; no additional assigned figure/table
+[PNContext] Question chart. Lengths 21 through 28 mm at equal intervals; bar heights 3, 0, 2, 5, 4, 3, 1, 2. Leave 22 mm empty. Mark the skipped x-axis interval before 21 mm. Frequency scale 0–6 by ones. Keep a common zero baseline and equal bar widths. Show no averages.
+[PNMeta] SOURCE: CH06-F038  Lengths of 20 leaves  |  APPLIES TO: CH06-PAGE115-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(c) For each bar, multiply its height by the length on the bottom axis. This gives the total length for that bar.
+[Calculation] Total length = (3 × 21) + (0 × 22) + (2 × 23) + (5 × 24) + (4 × 25) + (3 × 26) + (1 × 27) + (2 × 28) = 490 mm.
+[Calculation] Mean = 490 ÷ 20 = 24.5 mm.
+(d) The new 50 mm leaf occurs once. The five leaves at 24 mm still make that the mode. With 21 leaves the middle is the 11th length, which is 25 mm. So the median moves from 24.5 mm to 25 mm.
+[Calculation] New mean = (490 + 50) ÷ 21 = 540 ÷ 21 ≈ 25.7 mm (one decimal place).
+[PNEnd] END PANEL CH06-PAGE115-PANEL01

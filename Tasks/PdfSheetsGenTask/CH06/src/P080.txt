@@ -1,0 +1,35 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 080
+[PNRunning] CH06-PAGE080 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F037  Worked answer (c) · Fruit preferences
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F037: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Answer pie. Strawberry 140° (pink), orange 90° (orange), mango 70° (yellow), papaya 60° (grey), clockwise from noon. Include angle labels and key. Preserve the four categories from the question.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F036  Fruit preferences in a survey
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F036: source data/reference for the continued unit only; no additional printable figure or table.
+[GNContextText] Question grid. Exactly 18 columns by 10 rows. First 7 columns strawberry (70); next 4 full columns orange plus top 5 cells of column 12 (45); bottom 5 of column 12 and next 3 full columns mango (35); final 3 columns papaya (30). Show pink strawberry S, orange O, yellow mango M, grey papaya P with full key. Do not label the cell totals, percentage, angle or number of students.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F037  Worked answer (c) · Fruit preferences
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE080-PANEL01
+[PNMeta] SOURCE: Worked answer (c) · Fruit preferences   CH06-F037
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE080-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE080-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE080-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F037  Worked answer (c) · Fruit preferences  |  APPLIES TO: CH06-PAGE080-PANEL01 / CH06-F037 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Answer pie. Strawberry 140° (pink), orange 90° (orange), mango 70° (yellow), papaya 60° (grey), clockwise from noon. Include angle labels and key. Preserve the four categories from the question.
+[PNMeta] SOURCE: CH06-F036  Fruit preferences in a survey  |  APPLIES TO: CH06-PAGE080-PANEL01 / CH06-F036 — source reference only; no additional assigned figure/table
+[PNContext] Question grid. Exactly 18 columns by 10 rows. First 7 columns strawberry (70); next 4 full columns orange plus top 5 cells of column 12 (45); bottom 5 of column 12 and next 3 full columns mango (35); final 3 columns papaya (30). Show pink strawberry S, orange O, yellow mango M, grey papaya P with full key. Do not label the cell totals, percentage, angle or number of students.
+[PNMeta] SOURCE: CH06-F037  Worked answer (c) · Fruit preferences  |  APPLIES TO: CH06-PAGE080-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(c) Each square stands for 360° ÷ 180 = 2° in the pie chart. Mango has 35 squares and papaya has 30. Use all four counts to find the sector angles.
+[Calculation] Strawberry: 70 × 2° = 140°.   Orange: 45 × 2° = 90°.
+Mango: 35 × 2° = 70°.   Papaya: 30 × 2° = 60°.
+Check: 140° + 90° + 70° + 60° = 360°.
+[Visualcaption] Worked answer (c) · Fruit preferences   CH06-F037
+(d) We know the shares, but we haven’t been told how many students took part. For example, orange is one quarter. That could mean 9 out of 36 students or 45 out of 180. Both surveys could have exactly the shares shown in the picture.
+[PNEnd] END PANEL CH06-PAGE080-PANEL01

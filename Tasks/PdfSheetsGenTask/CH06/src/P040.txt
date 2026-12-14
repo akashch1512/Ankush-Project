@@ -1,0 +1,92 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 040
+[PNRunning] CH06-PAGE040 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T021  Snack survey · 15 replies in each column
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T021: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question raw replies. Thirty school/snack pairs, fifteen in each original column. I = idli, H = halwa, S = samosa. Preserve every original code and its school label, row order and column grouping; do not replace the coded replies with frequencies.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Secondary students | Primary students
+Row 1 · S, S, H, H | I, I, H, I
+Row 2 · S, H, H, I | I, I, H, H
+Row 3 · I, I, H, S | I, H, H, S
+Row 4 · S, H, S | S, I, H
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T022  Favourite snacks · completed two-way table
+[GNContextLabel] Applies to: CH06-03   Forty names / T6.2 — CH06-T022: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Solution two-way tally table. Rows Idli, Halwa, Samosa. Primary counts 7, 6, 2 and secondary counts 3, 6, 6. Row totals 10, 12, 8; column totals 15, 15; grand total 30. Every tally cell must depict its own adjacent count, not the combined row total. Retain blank tally cells in the total row.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Snack | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Idli | [draw tally: 7] | 7 | [draw tally: 3] | 3 | 10
+Row 2 · Halwa | [draw tally: 6] | 6 | [draw tally: 6] | 6 | 12
+Row 3 · Samosa | [draw tally: 2] | 2 | [draw tally: 6] | 6 | 8
+Row 4 · Total | [blank] | 15 | [blank] | 15 | 30
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T021  Snack survey · 15 replies in each column
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE040-PANEL01
+[PNMeta] SOURCE: Example 2 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE040-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE040-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE040-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T021  Snack survey · 15 replies in each column  |  APPLIES TO: CH06-PAGE040-PANEL01 / CH06-T021 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question raw replies. Thirty school/snack pairs, fifteen in each original column. I = idli, H = halwa, S = samosa. Preserve every original code and its school label, row order and column grouping; do not replace the coded replies with frequencies.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Secondary students | Primary students
+Row 1 · S, S, H, H | I, I, H, I
+Row 2 · S, H, H, I | I, I, H, H
+Row 3 · I, I, H, S | I, H, H, S
+Row 4 · S, H, S | S, I, H
+[PNMeta] SOURCE: CH06-T021  Snack survey · 15 replies in each column  |  APPLIES TO: CH06-PAGE040-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 2 · Now you try
+[Question] Thirty students chose a favourite snack. I means idli, H means halwa and S means samosa. Use the two lists to make a two-way table.
+[Visualcaption] Snack survey · 15 replies in each column   CH06-T021
+| Secondary students | Primary students |
+| S, S, H, H | I, I, H, I |
+| S, H, H, I | I, I, H, H |
+| I, I, H, S | I, H, H, S |
+| S, H, S | S, I, H |
+[PNEnd] END PANEL CH06-PAGE040-PANEL01
+[PNRunning] CH06-PAGE040-PANEL02
+[PNMeta] SOURCE: Favourite snacks · completed two-way table   CH06-T022
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE040-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE040-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE040-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T022  Favourite snacks · completed two-way table  |  APPLIES TO: CH06-PAGE040-PANEL02 / CH06-T022 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Solution two-way tally table. Rows Idli, Halwa, Samosa. Primary counts 7, 6, 2 and secondary counts 3, 6, 6. Row totals 10, 12, 8; column totals 15, 15; grand total 30. Every tally cell must depict its own adjacent count, not the combined row total. Retain blank tally cells in the total row.
+
+Cell-by-cell layout. Each [draw tally: n] is artwork: use four upright strokes and a diagonal fifth for each complete group of five, then the remaining upright strokes. [blank] leaves a cell empty.
+Headings · Snack | Primary tally | Primary count | Secondary tally | Secondary count | Total
+Row 1 · Idli | [draw tally: 7] | 7 | [draw tally: 3] | 3 | 10
+Row 2 · Halwa | [draw tally: 6] | 6 | [draw tally: 6] | 6 | 12
+Row 3 · Samosa | [draw tally: 2] | 2 | [draw tally: 6] | 6 | 8
+Row 4 · Total | [blank] | 15 | [blank] | 15 | 30
+[PNMeta] SOURCE: CH06-T021  Snack survey · 15 replies in each column  |  APPLIES TO: CH06-PAGE040-PANEL02 / CH06-T021 — source reference only; no additional assigned figure/table
+[PNContext] Question raw replies. Thirty school/snack pairs, fifteen in each original column. I = idli, H = halwa, S = samosa. Preserve every original code and its school label, row order and column grouping; do not replace the coded replies with frequencies.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Secondary students | Primary students
+Row 1 · S, S, H, H | I, I, H, I
+Row 2 · S, H, H, I | I, I, H, H
+Row 3 · I, I, H, S | I, H, H, S
+Row 4 · S, H, S | S, I, H
+[PNMeta] SOURCE: CH06-T022  Favourite snacks · completed two-way table  |  APPLIES TO: CH06-PAGE040-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Check your method
+[Visualcaption] Favourite snacks · completed two-way table   CH06-T022
+| Snack | Primary tally | Primary count | Secondary tally | Secondary count | Total |
+| Idli |  | 7 |  | 3 | 10 |
+| Halwa |  | 6 |  | 6 | 12 |
+| Samosa |  | 2 |  | 6 | 8 |
+| Total |  | 15 |  | 15 | 30 |
+Follow the school labels as you tally. Seven primary students and three secondary students chose idli, so its row total is 7 + 3 = 10. The row totals give 10 + 12 + 8 = 30.
+[PNEnd] END PANEL CH06-PAGE040-PANEL02

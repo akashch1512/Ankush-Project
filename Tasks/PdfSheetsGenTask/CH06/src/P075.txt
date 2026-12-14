@@ -1,0 +1,52 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 075
+[PNRunning] CH06-PAGE075 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F032  Holiday destinations
+[GNContextLabel] Applies to: CH06-04   Which repair needs the spare? / T6.3 — CH06-F032: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question bar chart from top: Malaysia, Thailand, Hong Kong, Indonesia, Outside Asia. Blue boys begin at zero with lengths 4,4,2,4,4. Hatched girls lengths 10,3,5,4,1 continue each bar. Horizontal Number of students from 0 to 16, unit grid, even labels. Vertical Destination. No answer labels.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F032  Holiday destinations
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE075-PANEL01
+[PNMeta] SOURCE: 3  Holiday destinations
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE075-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE075-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE075-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F032  Holiday destinations  |  APPLIES TO: CH06-PAGE075-PANEL01 / CH06-F032 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question bar chart from top: Malaysia, Thailand, Hong Kong, Indonesia, Outside Asia. Blue boys begin at zero with lengths 4,4,2,4,4. Hatched girls lengths 10,3,5,4,1 continue each bar. Horizontal Number of students from 0 to 16, unit grid, even labels. Vertical Destination. No answer labels.
+[PNMeta] SOURCE: CH06-F032  Holiday destinations  |  APPLIES TO: CH06-PAGE075-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 3  Holiday destinations
+[Question] This survey of 40 students records places visited during the school holidays. Read its horizontal compound bar chart.
+[Visualcaption] Holiday destinations   CH06-F032
+[Question] (a) Which destination has the highest count on the chart?
+(b) What is the difference between the numbers of boys and girls who visited Hong Kong?
+(c) Draw a dual bar chart for these data.
+(d) Give an example where a compound bar chart would be more useful than a dual bar chart.
+[PNEnd] END PANEL CH06-PAGE075-PANEL01
+[PNRunning] CH06-PAGE075-PANEL02
+[PNMeta] SOURCE: 3  Holiday destinations
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE075-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE075-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE075-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F032  Holiday destinations  |  APPLIES TO: CH06-PAGE075-PANEL02 / CH06-F032 — source reference only; no additional assigned figure/table
+[PNContext] Question bar chart from top: Malaysia, Thailand, Hong Kong, Indonesia, Outside Asia. Blue boys begin at zero with lengths 4,4,2,4,4. Hatched girls lengths 10,3,5,4,1 continue each bar. Horizontal Number of students from 0 to 16, unit grid, even labels. Vertical Destination. No answer labels.
+[PNMeta] SOURCE: CH06-F032  Holiday destinations  |  APPLIES TO: CH06-PAGE075-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answer] Worked answer
+(a) Malaysia has the longest bar. It records 14 students, the highest count for any destination.
+(b) For Hong Kong, 2 boys visited and there were 7 visitors in all. That means 7 − 2 = 5 girls. The difference is 5 − 2 = 3 students.
+(c) Separate the two parts of each bar. Find the girls’ number by subtracting the boys’ number from the total.
+Malaysia: 14 − 4 = 10 girls.
+Thailand: 7 − 4 = 3 girls.
+Hong Kong: 7 − 2 = 5 girls.
+Indonesia: 8 − 4 = 4 girls.
+Outside Asia: 5 − 4 = 1 girl.
+[PNEnd] END PANEL CH06-PAGE075-PANEL02

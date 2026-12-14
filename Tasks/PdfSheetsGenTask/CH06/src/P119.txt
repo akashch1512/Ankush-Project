@@ -1,0 +1,48 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 119
+[PNRunning] CH06-PAGE119 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T062  Arcade visits in a month
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T062: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair visits with students in this order: 0 → 11, 1 → 3, 2 → 7, 3 → 6, 4 → 2, 5 → 1. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Visits | 0 | 1 | 2 | 3 | 4 | 5
+Row 1 · Students | 11 | 3 | 7 | 6 | 2 | 1
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T062  Arcade visits in a month
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE119-PANEL01
+[PNMeta] SOURCE: Practice 6D
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE119-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE119-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE119-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T062  Arcade visits in a month  |  APPLIES TO: CH06-PAGE119-PANEL01 / CH06-T062 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair visits with students in this order: 0 → 11, 1 → 3, 2 → 7, 3 → 6, 4 → 2, 5 → 1. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Visits | 0 | 1 | 2 | 3 | 4 | 5
+Row 1 · Students | 11 | 3 | 7 | 6 | 2 | 1
+[PNMeta] SOURCE: CH06-T062  Arcade visits in a month  |  APPLIES TO: CH06-PAGE119-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Practice 6D
+### 1 · Visits to an amusement arcade
+[Question] The table shows how many times the students in one class visited an amusement arcade in a month.
+(a) Calculate the mode, median and mean number of visits per student.
+(b) Find the range.
+(c) Removing one student makes the range smaller. Which student was removed?
+[Visualcaption] Arcade visits in a month   CH06-T062
+| Visits | 0 | 1 | 2 | 3 | 4 | 5 |
+| Students | 11 | 3 | 7 | 6 | 2 | 1 |
+[Answer] Worked answer
+(a) The largest group is the 11 students who made 0 visits. So the mode is 0 visits. There are 11 + 3 + 7 + 6 + 2 + 1 = 30 students.
+Put the numbers of visits in order. Positions 1 to 11 have 0 visits, positions 12 to 14 have 1 visit, and positions 15 to 21 have 2 visits. Both middle values, in positions 15 and 16, are 2. So the median is 2 visits.
+[Calculation] Total visits = (11 × 0) + (3 × 1) + (7 × 2) + (6 × 3) + (2 × 4) + (1 × 5) = 48.
+[Calculation] Mean = 48 ÷ 30 = 1.6 visits per student.
+[Calculation] (b) Range = 5 − 0 = 5 visits.
+(c) Remove the only student with 5 visits. The greatest number of visits is now 4, so the new range is 4 − 0 = 4 visits. Removing one of the 11 students with 0 visits would still leave others with 0.
+[PNEnd] END PANEL CH06-PAGE119-PANEL01

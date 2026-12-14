@@ -132,7 +132,7 @@ def parse_register(path):
                 cur = {"n": int(m.group(1)), "title": m.group(2), "lines": [l]}
                 records[cur["n"]] = cur
             m3 = re.match(r"([A-Z]+\d+(?:-\w+)*)\s{2,}(.*)", h)   # CH04 style: "# M01  Title"
-            if l.startswith("# ") and m3:
+            if re.match(r"#{1,2} ", l) and m3:
                 cur = {"n": 2000 + len(records), "title": m3.group(2), "lines": [l], "id": m3.group(1)}
                 records[cur["n"]] = cur
             m2 = re.match(r"([A-Z]+\d+)\s+[—–-]\s+(.*)", h)   # CH05 style: "# S01 — title"
@@ -152,7 +152,11 @@ def parse_register(path):
         if not l.startswith("|"):
             continue
         cells = [c.strip() for c in l.strip("|").split("|")]
-        if sec == "reference and asset index":                      # CH05 style combined tables
+        if sec == "existing artwork" and cells[0] == "" and len(cells) > 1:   # CH06: blank | "<file>.png description"
+            mm = re.match(r"(.+?\.(?:png|webp|jpg))\s*(.*)", cells[1])
+            if mm:
+                masters.append({"name": mm.group(1), "identity": mm.group(2), "image": None})
+        elif sec == "reference and asset index":                      # CH05 style combined tables
             if cells[0] in ("Reference", "ID"):
                 tbl = cells[0]
             elif tbl == "Reference" and "master" in cells[0].lower():

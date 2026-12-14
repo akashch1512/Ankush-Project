@@ -1,0 +1,34 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 122
+[PNRunning] CH06-PAGE122 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F040  Scores earned in the card game
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-F040: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question chart. Horizontal scores 1–5; separate bars of heights 2, 4, 4, 7 and 5. Vertical frequency starts at 0, with major labels 0, 2, 4, 6, 8 and unit subdivisions. Show no average or range.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F040  Scores earned in the card game
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE122-PANEL01
+[PNMeta] SOURCE: 3 · Card game
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE122-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE122-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE122-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F040  Scores earned in the card game  |  APPLIES TO: CH06-PAGE122-PANEL01 / CH06-F040 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question chart. Horizontal scores 1–5; separate bars of heights 2, 4, 4, 7 and 5. Vertical frequency starts at 0, with major labels 0, 2, 4, 6, 8 and unit subdivisions. Show no average or range.
+[PNMeta] SOURCE: CH06-F040  Scores earned in the card game  |  APPLIES TO: CH06-PAGE122-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 3 · Card game
+[Question] These are the scores in a card game.
+(a) Find the mean, mode and median.
+(b) State the range.
+[Visualcaption] Scores earned in the card game   CH06-F040
+[Answer] Worked answer
+[Calculation] (a) Students = 2 + 4 + 4 + 7 + 5 = 22. Total score = (2 × 1) + (4 × 2) + (4 × 3) + (7 × 4) + (5 × 5) = 75.
+[Calculation] Mean = 75 ÷ 22 ≈ 3.41 points (two decimal places).
+The tallest bar is for a score of 4, so the mode is 4 points. The first three bars give 2 + 4 + 4 = 10 students. The next seven students scored 4. They fill positions 11 to 17, including both middle positions, 11 and 12. So the median is also 4 points.
+[Calculation] (b) Range = 5 − 1 = 4 points.
+[PNEnd] END PANEL CH06-PAGE122-PANEL01

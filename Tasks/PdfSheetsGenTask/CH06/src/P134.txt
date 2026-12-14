@@ -1,0 +1,27 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 134
+[PNRunning] CH06-PAGE134 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F046  Two possible trends in profit over time
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F046: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching comparison. Two small line graphs titled Increasing trend and Decreasing trend. Keep the existing six-point line shapes: increasing with two dips; decreasing with one small rise. Label horizontal axis Year and vertical axis Profit ($). No numbered ticks or invented years: the purpose is overall direction, not exact profit. Use matching scales and teal lines.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F046  Two possible trends in profit over time
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE134-PANEL01
+[PNMeta] SOURCE: Infographics
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE134-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE134-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE134-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F046  Two possible trends in profit over time  |  APPLIES TO: CH06-PAGE134-PANEL01 / CH06-F046 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching comparison. Two small line graphs titled Increasing trend and Decreasing trend. Keep the existing six-point line shapes: increasing with two dips; decreasing with one small rise. Label horizontal axis Year and vertical axis Profit ($). No numbered ticks or invented years: the purpose is overall direction, not exact profit. Use matching scales and teal lines.
+[PNMeta] SOURCE: CH06-F046  Two possible trends in profit over time  |  APPLIES TO: CH06-PAGE134-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Infographics
+Follow each line from left to right. The first goes up overall, although it falls twice along the way. This is an increasing trend. The second goes down overall, although it rises a little along the way. This is a decreasing trend. A trend tells you the overall direction. To read an exact profit here, you would need a numbered profit scale or the value beside the point.
+[Visualcaption] Two possible trends in profit over time   CH06-F046
+[PNEnd] END PANEL CH06-PAGE134-PANEL01

@@ -1,0 +1,44 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 092
+[PNRunning] CH06-PAGE092 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[GNContextText] Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare. Tara stays between him and the children while Ahana speaks.
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back
+[GNContextText] Vihaan draws Ahana behind Tara; Navya draws back with the lamp. At the shelf, Ira catches Kabir’s sleeve. His notebook lands on the paving at the base of the shelf, clear of the door. Tez crouches by the children’s shoes. Their faces are turned towards Veer.
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal
+[GNContextText] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE092-PANEL01
+[PNMeta] SOURCE: The spare is behind the Wooden Carrying Helper. Veer reaches past the cart towards it. Tara blocks his reach with her staff. The Wooden Escort Helper runs from the shelf to intercept him, but Veer reaches the passage first. The Wooden Gate Helper stays with the register. The notebook is on the paving and the empty glove hangs from the cart handle.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE092-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE092-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE092-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE092-PANEL01 / low tool cart / writing shelf / Gate Helper
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE092-PANEL01 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE092-PANEL01 / bracket / main leaf / public door
+[PNContext] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE092-PANEL01 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back  |  APPLIES TO: CH06-PAGE092-PANEL01 / children / notebook — established state only; assigned current beat governs
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove  |  APPLIES TO: CH06-PAGE092-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[PNContext] The empty glove hangs limp from the cart handle.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE092-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[PNContext] The Wooden Carrying Helper gains sole possession of the spare and shields it behind its back. Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare. Tara stays between him and the children while Ahana speaks.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   Escape route  |  APPLIES TO: CH06-PAGE092-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   Escape route
+[PNContext] The spare is behind the Wooden Carrying Helper. Veer reaches past the cart towards it. Tara blocks his reach with her staff. The Wooden Escort Helper runs from the shelf to intercept him, but Veer reaches the passage first. The Wooden Gate Helper stays with the register. The notebook is on the paving and the empty glove hangs from the cart handle.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   Escape route
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE092-PANEL01
+[Illustrationdirection] The spare is behind the Wooden Carrying Helper. Veer reaches past the cart towards it. Tara blocks his reach with her staff. The Wooden Escort Helper runs from the shelf to intercept him, but Veer reaches the passage first. The Wooden Gate Helper stays with the register. The notebook is on the paving and the empty glove hangs from the cart handle.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] Veer reaches past the cart for the bracket. Tara blocks him with her staff, and the Carrying Helper steps forward. The escort at the inner shelf runs to cut him off.
+[PNEnd] END PANEL CH06-PAGE092-PANEL01

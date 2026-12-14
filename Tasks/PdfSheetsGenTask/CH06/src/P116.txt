@@ -1,0 +1,52 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 116
+[PNRunning] CH06-PAGE116 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F039  Attempts needed to pass a driving test
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-F039: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question chart. For attempts 1, 2, 3, 4, 5, 6 draw equal-width bars with frequencies 7, 6, 3, 2, 1, 1 on a zero-based vertical scale labelled 0 to 8. Use one series, identical gaps and no solution markers.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F039  Attempts needed to pass a driving test
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE116-PANEL01
+[PNMeta] SOURCE: Example 10 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE116-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE116-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE116-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F039  Attempts needed to pass a driving test  |  APPLIES TO: CH06-PAGE116-PANEL01 / CH06-F039 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question chart. For attempts 1, 2, 3, 4, 5, 6 draw equal-width bars with frequencies 7, 6, 3, 2, 1, 1 on a zero-based vertical scale labelled 0 to 8. Use one series, identical gaps and no solution markers.
+[PNMeta] SOURCE: CH06-F039  Attempts needed to pass a driving test  |  APPLIES TO: CH06-PAGE116-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 10 · Now you try
+[Question] The chart shows how many attempts 20 people needed to pass a driving test. Find:
+(a) the mode;
+(b) the median;
+(c) the mean.
+Round to the nearest whole attempt where needed.
+(d) One more person needed 10 attempts. Calculate all three averages again. What do you notice?
+[Visualcaption] Attempts needed to pass a driving test   CH06-F039
+[Answer] Worked answer
+(a) Seven people passed at their first attempt, the largest group. The mode is 1 attempt.
+(b) The seven people with one attempt fill places 1–7. The six people with two attempts fill places 8–13. Both the 10th and 11th people needed 2 attempts, so the median is 2 attempts.
+[Calculation] (c) Total attempts = (7 × 1) + (6 × 2) + (3 × 3) + (2 × 4) + (1 × 5) + (1 × 6) = 47.
+[Calculation] Mean = 47 ÷ 20 = 2.35, or 2 attempts to the nearest whole attempt.
+[PNEnd] END PANEL CH06-PAGE116-PANEL01
+[PNRunning] CH06-PAGE116-PANEL02
+[PNMeta] SOURCE: Example 10 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE116-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE116-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE116-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F039  Attempts needed to pass a driving test  |  APPLIES TO: CH06-PAGE116-PANEL02 / CH06-F039 — source reference only; no additional assigned figure/table
+[PNContext] Question chart. For attempts 1, 2, 3, 4, 5, 6 draw equal-width bars with frequencies 7, 6, 3, 2, 1, 1 on a zero-based vertical scale labelled 0 to 8. Use one series, identical gaps and no solution markers.
+[PNMeta] SOURCE: CH06-F039  Attempts needed to pass a driving test  |  APPLIES TO: CH06-PAGE116-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+(d) The new person is the only one with 10 attempts. The mode is still 1 attempt. In the group of 21 the 11th person is in the group with 2 attempts, so the median stays at 2 attempts.
+[Calculation] New mean = (47 + 10) ÷ 21 = 57 ÷ 21 ≈ 2.71, or 3 attempts to the nearest whole attempt.
+One large value has raised the mean. The most frequent value and the value in the middle have stayed the same here.
+[PNEnd] END PANEL CH06-PAGE116-PANEL02

@@ -1,0 +1,85 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 107
+[PNRunning] CH06-PAGE107 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T052  Ribbons bought by customers
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T052: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair length (cm) with customers in this order: 50 → 8, 60 → 5, 70 → 12, 80 → 15, 90 → 14, 100 → 3. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Length (cm) | 50 | 60 | 70 | 80 | 90 | 100
+Row 1 · Customers | 8 | 5 | 12 | 15 | 14 | 3
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T053  Fish tanks sold
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T053: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair capacity (L) with fish tanks in this order: 1 → 5, 1.5 → 7, 2 → 12, 2.5 → 8, 3 → 20, 3.5 → 18. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Capacity (L) | 1 | 1.5 | 2 | 2.5 | 3 | 3.5
+Row 1 · Fish tanks | 5 | 7 | 12 | 8 | 20 | 18
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T052  Ribbons bought by customers
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE107-PANEL01
+[PNMeta] SOURCE: Recall · The mode
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE107-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE107-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE107-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T052  Ribbons bought by customers  |  APPLIES TO: CH06-PAGE107-PANEL01 / CH06-T052 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair length (cm) with customers in this order: 50 → 8, 60 → 5, 70 → 12, 80 → 15, 90 → 14, 100 → 3. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Length (cm) | 50 | 60 | 70 | 80 | 90 | 100
+Row 1 · Customers | 8 | 5 | 12 | 15 | 14 | 3
+[PNMeta] SOURCE: CH06-T052  Ribbons bought by customers  |  APPLIES TO: CH06-PAGE107-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Recall · The mode
+Sometimes you want the most popular choice. The mode is the value that occurs most often. In a frequency table, it is the value with the highest frequency.
+## Example 7 · Ribbon lengths
+[Question] Customers bought ribbons in the lengths shown. What was the mode of the ribbon lengths?
+[Visualcaption] Ribbons bought by customers   CH06-T052
+| Length (cm) | 50 | 60 | 70 | 80 | 90 | 100 |
+| Customers | 8 | 5 | 12 | 15 | 14 | 3 |
+[Answer] Worked answer
+Look along the customer counts. The largest count is 15. Look up from 15 and you find 80 cm. Fifteen people bought that length, so the mode is 80 cm.
+[PNEnd] END PANEL CH06-PAGE107-PANEL01
+[PNRunning] CH06-PAGE107-PANEL02
+[PNMeta] SOURCE: Example 7 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE107-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE107-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE107-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T053  Fish tanks sold  |  APPLIES TO: CH06-PAGE107-PANEL02 / CH06-T053 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair capacity (L) with fish tanks in this order: 1 → 5, 1.5 → 7, 2 → 12, 2.5 → 8, 3 → 20, 3.5 → 18. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Capacity (L) | 1 | 1.5 | 2 | 2.5 | 3 | 3.5
+Row 1 · Fish tanks | 5 | 7 | 12 | 8 | 20 | 18
+[PNMeta] SOURCE: CH06-T053  Fish tanks sold  |  APPLIES TO: CH06-PAGE107-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 7 · Now you try
+[Question] These fish tanks have different capacities. Which capacity is the mode of the tanks sold?
+[Visualcaption] Fish tanks sold   CH06-T053
+| Capacity (L) | 1 | 1.5 | 2 | 2.5 | 3 | 3.5 |
+| Fish tanks | 5 | 7 | 12 | 8 | 20 | 18 |
+[Answer] Worked answer
+The largest count is 20 tanks. Each of those tanks holds 3 litres, so the mode is 3 L.
+[PNEnd] END PANEL CH06-PAGE107-PANEL02
+[PNRunning] CH06-PAGE107-PANEL03
+[PNMeta] SOURCE: Which cap size would you make?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE107-PANEL03 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE107-PANEL03 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE107-PANEL03 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Which cap size would you make?
+A cap maker can make only one size. Aditya, Bhavesh and Jatin each need a 20 cm cap. Pranav needs a 40 cm cap. Which size would fit the most people? Would making the mean size help?
+[Answer] Think it through
+[Calculation] Mean size = (20 + 20 + 20 + 40) ÷ 4 = 100 ÷ 4 = 25 cm.
+A 25 cm cap matches nobody’s size. A 20 cm cap fits three of the four people. The mode answers the cap maker’s question.
+[PNEnd] END PANEL CH06-PAGE107-PANEL03

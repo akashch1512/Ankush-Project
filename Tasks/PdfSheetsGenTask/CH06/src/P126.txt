@@ -1,0 +1,24 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 126
+[PNRunning] CH06-PAGE126 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE126-PANEL01
+[PNMeta] SOURCE: 7 · How small can the range be?
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE126-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE126-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE126-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 7 · How small can the range be?
+[Question] Make a list of six integers. They cannot all be identical. Their mean, mode and median must each be 15. Make their range as small as possible. What is that range?
+[Answer] One possible set, and why the range is the smallest
+For six numbers to have mean 15, their total must be 6 × 15 = 90. Start with six 15s. Lower one to 14 and raise another to 16. The two changes cancel, so the total is still 90.
+[Calculation] 14, 15, 15, 15, 15, 16
+The mean is 90 ÷ 6 = 15. Four 15s give a mode of 15. The third and fourth values are both 15, so their mean, the median, is 15. The range is 16 − 14 = 2.
+Could the range be smaller? A range of 0 would mean that all six numbers are equal, which is not allowed here. To keep the mean at 15 when the numbers are not all 15, we need at least one number below 15 and one above 15. The nearest integers are 14 and 16. Their difference is 2, so 2 is the smallest possible range.
+[PNEnd] END PANEL CH06-PAGE126-PANEL01

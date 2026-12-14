@@ -1,0 +1,34 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 125
+[PNRunning] CH06-PAGE125 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F042  Concerts attended by 20 students
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-F042: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question chart. For 0, 1, 2, 3, 4 concerts draw separate bars with heights 4, 8, 3, 4, 1. Vertical axis number of students, labelled 0 to 10 by twos with unit subdivisions. Leave both zeros identifiable on their respective axes. No solution marks.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F042  Concerts attended by 20 students
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE125-PANEL01
+[PNMeta] SOURCE: 6 · Concerts
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE125-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE125-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE125-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F042  Concerts attended by 20 students  |  APPLIES TO: CH06-PAGE125-PANEL01 / CH06-F042 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question chart. For 0, 1, 2, 3, 4 concerts draw separate bars with heights 4, 8, 3, 4, 1. Vertical axis number of students, labelled 0 to 10 by twos with unit subdivisions. Leave both zeros identifiable on their respective axes. No solution marks.
+[PNMeta] SOURCE: CH06-F042  Concerts attended by 20 students  |  APPLIES TO: CH06-PAGE125-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 6 · Concerts
+[Question] The chart shows the number of concerts 20 students attended. Find:
+(a) the mean;
+(b) the mode;
+(c) the median.
+[Visualcaption] Concerts attended by 20 students   CH06-F042
+[Answer] Worked answer
+[Calculation] (a) Total concert visits = (4 × 0) + (8 × 1) + (3 × 2) + (4 × 3) + (1 × 4) = 30. Mean = 30 ÷ 20 = 1.5 concerts per student.
+(b) Eight students went to 1 concert. This is the largest group, so the mode is 1 concert.
+(c) Four students went to no concerts. The next eight went to one concert, putting 1 in places 5–12. Places 10 and 11 both hold 1, so the median is 1 concert.
+[PNEnd] END PANEL CH06-PAGE125-PANEL01

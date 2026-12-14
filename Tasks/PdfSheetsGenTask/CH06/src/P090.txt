@@ -1,0 +1,118 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 090
+[PNRunning] CH06-PAGE090 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back
+[GNContextText] After Ahana names Veer, Tara steps into the gap with her staff across his reach. Vihaan draws Ahana behind Tara; Navya draws back with the lamp. At the shelf, Ira catches Kabir’s sleeve. His notebook lands on the paving at the base of the shelf, clear of the door. Tez crouches by the children’s shoes. Their faces are turned towards Veer. The Wooden Carrying Helper still has to win the spare.
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[GNContextText] The empty glove hangs limp from the cart handle.
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal
+[GNContextText] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE090-PANEL01
+[PNMeta] SOURCE: The Wooden Carrying Helper gains sole possession of the spare and shields it behind its back.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE090-PANEL01 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE090-PANEL01 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE090-PANEL01 / low tool cart / writing shelf / Gate Helper
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL01 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE090-PANEL01 / bracket / main leaf / public door
+[PNContext] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE090-PANEL01 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back  |  APPLIES TO: CH06-PAGE090-PANEL01 / children / notebook — established state only; assigned current beat governs
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove  |  APPLIES TO: CH06-PAGE090-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[PNContext] The empty glove hangs limp from the cart handle.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE090-PANEL01 / The Wooden Carrying Helper gains sole possession of the spare and shields it behind its back.
+[PNContext] The Wooden Carrying Helper gains sole possession of the spare and shields it behind its back.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   The disguise comes off
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE090-PANEL01; CH06-PAGE090-PANEL02; CH06-PAGE090-PANEL04
+[Illustrationdirection] The Wooden Carrying Helper gains sole possession of the spare and shields it behind its back. Only then does Veer remove the hat. Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare. Tara stays between him and the children while Ahana speaks.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] The helper wrests the bracket away and holds it behind its back.
+[PNEnd] END PANEL CH06-PAGE090-PANEL01
+[PNRunning] CH06-PAGE090-PANEL02
+[PNMeta] SOURCE: Only then does Veer remove the hat.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE090-PANEL02 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE090-PANEL02 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL02 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE090-PANEL02 / low tool cart / writing shelf / Gate Helper
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL02 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE090-PANEL02 / bracket / main leaf / public door
+[PNContext] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE090-PANEL02 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back  |  APPLIES TO: CH06-PAGE090-PANEL02 / children / notebook — established state only; assigned current beat governs
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove  |  APPLIES TO: CH06-PAGE090-PANEL02 / CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[PNContext] The empty glove hangs limp from the cart handle.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE090-PANEL02 / CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[PNContext] Only then does Veer remove the hat. Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare. Tara stays between him and the children while Ahana speaks.
+[PNMeta] SOURCE FIELD: CAPTION TEXT  |  OWNER: CH06-PAGE090-PANEL02
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Readertext] Veer lifts off the hat. The smile stays. It’s paint.
+[Productioncue] SPEECH BUBBLE TEXT   /   Ahana
+[Readertext] You were standing beside us.
+[PNEnd] END PANEL CH06-PAGE090-PANEL02
+[PNRunning] CH06-PAGE090-PANEL03
+[PNMeta] SOURCE: Stay close to Ahana through the gap between her two balloons. Her eyes move from the hat in Veer’s hand to his face. Let a breath pass before “We thought you were our friend.”
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE090-PANEL03 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE090-PANEL03 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL03 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE090-PANEL03 / low tool cart / writing shelf / Gate Helper
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL03 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE090-PANEL03 / bracket / main leaf / public door
+[PNContext] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE090-PANEL03 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back  |  APPLIES TO: CH06-PAGE090-PANEL03 / children / notebook — established state only; assigned current beat governs
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove  |  APPLIES TO: CH06-PAGE090-PANEL03 / CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[PNContext] The empty glove hangs limp from the cart handle.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   Ahana finds the words  |  APPLIES TO: CH06-PAGE090-PANEL03 / CH06-06   The hand on the bracket / ART DIRECTION   /   Ahana finds the words
+[PNContext] Stay close to Ahana through the gap between her two balloons. Her eyes move from the hat in Veer’s hand to his face. Let a breath pass before “We thought you were our friend.”
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE090-PANEL03 / Veer — current disguise / hat / glove
+[PNContext] Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE090-PANEL03 / spare custody — established state only
+[PNContext] The Wooden Carrying Helper gains sole possession of the spare and shields it behind its back.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   Ahana finds the words
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE090-PANEL03; CH06-PAGE090-PANEL04
+[Illustrationdirection] Stay close to Ahana through the gap between her two balloons. Her eyes move from the hat in Veer’s hand to his face. Let a breath pass before “We thought you were our friend.”
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[PNEnd] END PANEL CH06-PAGE090-PANEL03
+[PNRunning] CH06-PAGE090-PANEL04
+[PNMeta] SOURCE: Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE090-PANEL04 / Reading and production
+[PNMeta] SOURCE: How to illustrate the cast  |  APPLIES TO: CH06-PAGE090-PANEL04 / How to illustrate the cast
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL04 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Safe positions and sightlines  |  APPLIES TO: CH06-PAGE090-PANEL04 / low tool cart / writing shelf / Gate Helper
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE090-PANEL04 / braked handcart / guide / support / shelf
+[PNMeta] SOURCE: CH06-05   Back to the Gate / ART DIRECTION   /   Wedge removal  |  APPLIES TO: CH06-PAGE090-PANEL04 / bracket / main leaf / public door
+[PNContext] The bent bracket remains bolted to the guide. The main leaf and the little public door are still jammed.
+[PNMeta] SOURCE: CH06-04   Which repair needs the spare? / ART DIRECTION   /   Inspection confirmed  |  APPLIES TO: CH06-PAGE090-PANEL04 / Pavilion roof report / register / warnings / pictogram / stolen note — custody only
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The children draw back  |  APPLIES TO: CH06-PAGE090-PANEL04 / children / notebook — established state only; assigned current beat governs
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove  |  APPLIES TO: CH06-PAGE090-PANEL04 / CH06-06   The hand on the bracket / ART DIRECTION   /   The empty glove
+[PNContext] The empty glove hangs limp from the cart handle.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE090-PANEL04 / CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[PNContext] Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare. Tara stays between him and the children while Ahana speaks.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   Ahana finds the words  |  APPLIES TO: CH06-PAGE090-PANEL04 / Stay close to Ahana through the gap between her two balloons. / Her eyes move from the hat in Veer’s hand to his face.
+[PNContext] Stay close to Ahana through the gap between her two balloons. Her eyes move from the hat in Veer’s hand to his face.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] SPEECH BUBBLE TEXT   /   Ahana
+[Readertext] We thought you were our friend.
+[Productioncue] SPEECH BUBBLE TEXT   /   Veer
+[Readertext] That was the point. Your helpers watch for a man in a plum coat. Nobody stops your clown.
+[PNEnd] END PANEL CH06-PAGE090-PANEL04

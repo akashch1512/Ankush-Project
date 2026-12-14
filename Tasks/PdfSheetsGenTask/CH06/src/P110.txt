@@ -1,0 +1,43 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 110
+[PNRunning] CH06-PAGE110 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T056  Worksheets completed during the holidays
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T056: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question table. Pair worksheets with students in this order: 4 → 8, 5 → 7, 6 → 8, 7 → 6, 8 → 7. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Worksheets | 4 | 5 | 6 | 7 | 8
+Row 1 · Students | 8 | 7 | 8 | 6 | 7
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T056  Worksheets completed during the holidays
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE110-PANEL01
+[PNMeta] SOURCE: Example 8 · Now you try
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE110-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE110-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE110-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T056  Worksheets completed during the holidays  |  APPLIES TO: CH06-PAGE110-PANEL01 / CH06-T056 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question table. Pair worksheets with students in this order: 4 → 8, 5 → 7, 6 → 8, 7 → 6, 8 → 7. Keep the labels, units and zero counts visible. Do not add solution highlights.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Worksheets | 4 | 5 | 6 | 7 | 8
+Row 1 · Students | 8 | 7 | 8 | 6 | 7
+[PNMeta] SOURCE: CH06-T056  Worksheets completed during the holidays  |  APPLIES TO: CH06-PAGE110-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 8 · Now you try
+[Question] During the holidays, students completed the numbers of worksheets shown.
+(a) How many students took part?
+(b) Find the median number of worksheets.
+[Visualcaption] Worksheets completed during the holidays   CH06-T056
+| Worksheets | 4 | 5 | 6 | 7 | 8 |
+| Students | 8 | 7 | 8 | 6 | 7 |
+[Answer] Worked answer
+[Calculation] (a) 8 + 7 + 8 + 6 + 7 = 36 students.
+(b) Half of 36 is 18, so we need the 18th and 19th values in order. The first 8 students completed 4 worksheets. The next 7 completed 5 worksheets, so we have counted 8 + 7 = 15 students. The next 8 completed 6 worksheets. They fill positions 16 to 23, including both middle positions. Both middle values are 6.
+[Calculation] Median = (6 + 6) ÷ 2 = 6 worksheets.
+[PNEnd] END PANEL CH06-PAGE110-PANEL01

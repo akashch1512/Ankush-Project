@@ -1,0 +1,54 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 093
+[PNRunning] CH06-PAGE093 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Carried forward from: How to illustrate the cast
+[GNContextLabel] Carried forward from: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[GNContextText] Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare.
+[GNContextLabel] Carried forward from: Handoff from Chapter 5
+[GNContextText] A padlock on the inside hasp closes the separate equipment exit.
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE093-PANEL01
+[PNMeta] SOURCE: Inside the timber passage, frame the hasp on the inner face of the separate blue equipment door.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE093-PANEL01 / Reading and production
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE093-PANEL01 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE093-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[PNContext] Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The separate exit  |  APPLIES TO: CH06-PAGE093-PANEL01 / CH06-06   The hand on the bracket / ART DIRECTION   /   The separate exit
+[PNContext] Inside the timber passage, frame the hasp on the inner face of the separate blue equipment door. Veer uses the small brass padlock key. The service-ticket plate remains beside the door.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] ART DIRECTION   /   The separate exit
+[PNLabel] ORIGINAL SHARED PRODUCTION CONTENT
+[PNMeta] APPLIES TO: CH06-PAGE093-PANEL01; CH06-PAGE093-PANEL02; CH06-PAGE093-PANEL03
+[Illustrationdirection] Inside the timber passage, frame the hasp on the inner face of the separate blue equipment door. Veer uses the small brass padlock key. The service-ticket plate remains beside the door. Veer pulls the heavy door shut after passing through and the unlocked hasp is free. The escort can reopen it. Cut outside to Veer turning the lane corner; the main public doors are still jammed.
+[PNLabel] END ORIGINAL SHARED PRODUCTION CONTENT
+[PNEnd] END PANEL CH06-PAGE093-PANEL01
+[PNRunning] CH06-PAGE093-PANEL02
+[PNMeta] SOURCE: Veer pulls the heavy door shut after passing through and the unlocked hasp is free.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE093-PANEL02 / Reading and production
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE093-PANEL02 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE093-PANEL02 / CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[PNContext] Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The separate exit  |  APPLIES TO: CH06-PAGE093-PANEL02 / Veer pulls the heavy door shut after passing through and the unlocked hasp is free. / The escort can reopen it.
+[PNContext] Veer pulls the heavy door shut after passing through and the unlocked hasp is free. The escort can reopen it.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] CAPTION TEXT
+[Readertext] Veer reaches the equipment door first. He unlocks the padlock with his small brass key and slips outside, pulling the heavy door shut. By the time the escort opens it, he’s gone round the lane corner.
+[PNEnd] END PANEL CH06-PAGE093-PANEL02
+[PNRunning] CH06-PAGE093-PANEL03
+[PNMeta] SOURCE: Cut outside to Veer turning the lane corner; the main public doors are still jammed.
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE093-PANEL03 / Reading and production
+[PNMeta] SOURCE: CH06-05   Back to the Gate / SETTING AND VIEW   /   non-printing  |  APPLIES TO: CH06-PAGE093-PANEL03 / Gate / public door / equipment exit
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off  |  APPLIES TO: CH06-PAGE093-PANEL03 / CH06-06   The hand on the bracket / ART DIRECTION   /   The disguise comes off
+[PNContext] Use the hat-removed disguise reference for his face from here, retaining the same costume and the single glove. He keeps the hat in his gloved hand. His other hand is bare.
+[PNMeta] SOURCE: CH06-06   The hand on the bracket / ART DIRECTION   /   The separate exit  |  APPLIES TO: CH06-PAGE093-PANEL03 / Cut outside to Veer turning the lane corner; the main public doors are still jammed.
+[PNContext] Cut outside to Veer turning the lane corner; the main public doors are still jammed.
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNEnd] END PANEL CH06-PAGE093-PANEL03

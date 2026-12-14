@@ -1,0 +1,63 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 102
+[PNRunning] CH06-PAGE102 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T048  Heights of seven students
+[GNContextLabel] Applies to: CH06-08   Time to leave / T6.4 — CH06-T048: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Question data. List each student once in source order with their height in metres. Preserve both decimal places, including 1.50. Keep values unmarked.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Student | Height (m)
+Row 1 · Jay | 1.68
+Row 2 · Ganesh | 1.58
+Row 3 · Rita | 1.55
+Row 4 · Sanjay | 1.55
+Row 5 · Kavya | 1.50
+Row 6 · Pranav | 1.58
+Row 7 · Rishab | 1.55
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T048  Heights of seven students
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE102-PANEL01
+[PNMeta] SOURCE: TEACHING   /   T6.4   /   friendly narrator
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE102-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE102-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE102-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T048  Heights of seven students  |  APPLIES TO: CH06-PAGE102-PANEL01 / CH06-T048 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Question data. List each student once in source order with their height in metres. Preserve both decimal places, including 1.50. Keep values unmarked.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Student | Height (m)
+Row 1 · Jay | 1.68
+Row 2 · Ganesh | 1.58
+Row 3 · Rita | 1.55
+Row 4 · Sanjay | 1.55
+Row 5 · Kavya | 1.50
+Row 6 · Pranav | 1.58
+Row 7 · Rishab | 1.55
+[PNMeta] SOURCE: CH06-T048  Heights of seven students  |  APPLIES TO: CH06-PAGE102-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Productioncue] TEACHING   /   T6.4   /   friendly narrator
+# 6.4  Measures of Averages and Spread
+### What you’ll learn
+[Teachingbullet] •	Calculate mean, mode, median and range.
+## Averages
+Suppose someone asks, “How tall are the students in this group?” You have seven heights, but you want to give one useful answer. Which height would you choose?
+[Visualcaption] Heights of seven students   CH06-T048
+| Student | Height (m) |
+| Jay | 1.68 |
+| Ganesh | 1.58 |
+| Rita | 1.55 |
+| Sanjay | 1.55 |
+| Kavya | 1.50 |
+| Pranav | 1.58 |
+| Rishab | 1.55 |
+[Question] Would the greatest height or the least height describe this group well?
+[Answer] Think it through
+Jay is 1.68 m tall and Kavya is 1.50 m tall. These are the greatest and least heights in the group. Five of the seven heights lie between 1.55 m and 1.58 m. A value near those five would give a better picture of the group.
+A set of values is called a data set. An average is one value that helps us describe the set. We’ll try three common averages: the mean, the mode and the median. Then we’ll look at how far apart the values are.
+[PNEnd] END PANEL CH06-PAGE102-PANEL01

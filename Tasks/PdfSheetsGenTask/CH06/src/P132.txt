@@ -1,0 +1,87 @@
+[GNPageID] The Clown Who Did Not Bow — PAGE 132
+[PNRunning] CH06-PAGE132 / NON-PRINTING PAGE CONTEXT
+[GNContextLabel] NON-PRINTING PRODUCTION CONTEXT
+[GNContextLabel] Carried forward from: Reading and production
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — Assigned teaching material only.
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / For the manuscript and illustration team
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F043  Who chose a paneer dish?
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-F043: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching Venn diagram. Rectangle contains six people. Oval labelled Paneer dishes contains Uma, Ananya, Meera. Outside it but inside rectangle: Akash, Saanvi, Rohan. No overlaps or duplicate names. Match the same 3/3 classification in CH06-T066.
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T066  The same six people in a Carroll diagram
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T066: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Teaching Carroll diagram. Paneer dishes column: Uma, Ananya, Meera. Not paneer dishes column: Akash, Saanvi, Rohan. Preserve the same six names and 3/3 split as CH06-F043.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Paneer dishes | Not paneer dishes
+Row 1 · Uma | Akash
+Row 2 · Ananya | Saanvi
+Row 3 · Meera | Rohan
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-T067  How students get to school
+[GNContextLabel] Applies to: CH06-09   A message from the store / R06 — CH06-T067: assigned figure/table at its original question, intermediate or answer position.
+[GNContextText] Key Ideas, teaching data. Place transport down the first column and years across. Preserve the final row and column. Both sets of marginal totals must give 71.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Transport | Year 7 | Year 8 | Total
+Row 1 · Walk | 16 | 12 | 28
+Row 2 · Bicycle | 3 | 17 | 20
+Row 3 · Car | 18 | 5 | 23
+Row 4 · Total | 37 | 34 | 71
+[GNContextLabel] Carried forward from: Visual production appendix / CH06-F043  Who chose a paneer dish?
+[GNContextLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNRunning] CH06-PAGE132-PANEL01
+[PNMeta] SOURCE: Data Classification
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE132-PANEL01 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE132-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE132-PANEL01 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-F043  Who chose a paneer dish?  |  APPLIES TO: CH06-PAGE132-PANEL01 / CH06-F043 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching Venn diagram. Rectangle contains six people. Oval labelled Paneer dishes contains Uma, Ananya, Meera. Outside it but inside rectangle: Akash, Saanvi, Rohan. No overlaps or duplicate names. Match the same 3/3 classification in CH06-T066.
+[PNMeta] SOURCE: CH06-T066  The same six people in a Carroll diagram  |  APPLIES TO: CH06-PAGE132-PANEL01 / CH06-T066 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Teaching Carroll diagram. Paneer dishes column: Uma, Ananya, Meera. Not paneer dishes column: Akash, Saanvi, Rohan. Preserve the same six names and 3/3 split as CH06-F043.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Paneer dishes | Not paneer dishes
+Row 1 · Uma | Akash
+Row 2 · Ananya | Saanvi
+Row 3 · Meera | Rohan
+[PNMeta] SOURCE: CH06-F043  Who chose a paneer dish?  |  APPLIES TO: CH06-PAGE132-PANEL01 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Data Classification
+### Venn diagrams and Carroll diagrams
+Find Uma in the oval. Now find her in the Paneer dishes column. Both places tell you that her favourite food is a paneer dish. The Venn diagram sorts by position. The Carroll diagram sorts by column heading.
+[Visualcaption] Who chose a paneer dish?   CH06-F043
+[Visualcaption] The same six people in a Carroll diagram   CH06-T066
+| Paneer dishes | Not paneer dishes |
+| Uma | Akash |
+| Ananya | Saanvi |
+| Meera | Rohan |
+[PNEnd] END PANEL CH06-PAGE132-PANEL01
+[PNRunning] CH06-PAGE132-PANEL02
+[PNMeta] SOURCE: Two-way tables
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: Reading and production  |  APPLIES TO: CH06-PAGE132-PANEL02 / Reading and production
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE132-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: Visual production appendix / For the manuscript and illustration team  |  APPLIES TO: CH06-PAGE132-PANEL02 / Visual production appendix / For the manuscript and illustration team
+[PNMeta] SOURCE: CH06-T067  How students get to school  |  APPLIES TO: CH06-PAGE132-PANEL02 / CH06-T067 — assigned source figure/table; original question/intermediate/answer stage
+[PNContext] Key Ideas, teaching data. Place transport down the first column and years across. Preserve the final row and column. Both sets of marginal totals must give 71.
+
+Exact table content. A vertical bar separates cells. [blank] means an empty cell.
+Headings · Transport | Year 7 | Year 8 | Total
+Row 1 · Walk | 16 | 12 | 28
+Row 2 · Bicycle | 3 | 17 | 20
+Row 3 · Car | 18 | 5 | 23
+Row 4 · Total | 37 | 34 | 71
+[PNMeta] SOURCE: CH06-T067  How students get to school  |  APPLIES TO: CH06-PAGE132-PANEL02 / assigned teaching assets only
+[PNLabel] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Two-way tables
+A two-way table sorts answers by two things. Here they are year group and way of travelling. Find Bicycle, then move across to Year 8. The 17 tells you that 17 Year 8 students cycle. The total of 20 counts cyclists in both years together.
+[Visualcaption] How students get to school   CH06-T067
+| Transport | Year 7 | Year 8 | Total |
+| Walk | 16 | 12 | 28 |
+| Bicycle | 3 | 17 | 20 |
+| Car | 18 | 5 | 23 |
+| Total | 37 | 34 | 71 |
+[PNEnd] END PANEL CH06-PAGE132-PANEL02
