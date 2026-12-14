@@ -7,20 +7,101 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
-</style>
+  .page.ledger { background:#F7F1E3; color:#1d2433; font-family:"Source Sans 3",sans-serif; font-size:14pt; line-height:18pt; }
+  .ledger .blk { position:absolute; }
+  .ledger p { margin:0 0 5pt; font-size:14pt; line-height:18pt; color:#1d2433; }
+  .ledger .sh { font-family:"Source Sans 3",sans-serif; font-weight:600; color:#122A45; font-size:17pt; line-height:21pt; margin:0 0 5pt; display:flex; align-items:center; white-space:nowrap; }
+  .ledger .sh::after { content:""; display:block; width:30pt; border-top:.9pt solid #b3722f; margin-left:9pt; }
+  .ledger .sh.big { font-size:21pt; line-height:26pt; }
+  .ledger .sh.nr::after { display:none; }
+  .ledger b.m { font-weight:600; }
+  .ledger .frac { font-size:.84em; line-height:1.02; margin:-5pt 1.5pt; font-weight:inherit; }
+  .ledger b.nb { font-weight:inherit; white-space:nowrap; }
+  .qcard { background:#FBF7EE; border:.8pt solid #b3722f; padding:6pt 12pt; box-shadow:0 1.5pt 4pt rgba(60,40,10,.25); }
+  .qcard p { margin:0; font-family:"Source Serif 4",Georgia,serif; }
+  .qx { font-family:"Source Serif 4",Georgia,serif; font-size:19pt; line-height:26pt; font-weight:600; }
+  .qrow { display:flex; align-items:center; gap:12pt; margin:0 0 8pt; }
+  .qrow .lt { font-weight:700; color:#122A45; font-size:15pt; width:24pt; flex:0 0 auto; }
+  .slot { flex:0 0 112pt; height:34pt; margin-left:auto; border:1.2pt dashed #1F6F6B; border-radius:4pt; background:repeating-linear-gradient(0deg,transparent 0 16pt,rgba(31,111,107,.18) 16pt 17pt); }
+  .tag { background:#EFE6D2; border:.8pt solid #b3722f; border-left:5pt solid #1F6F6B; padding:5pt 10pt 3pt; box-shadow:0 1.5pt 4pt rgba(60,40,10,.2); }
+  .tag p { margin:0 0 2pt; }
+  .note { background:#FBF7EE; border:.8pt solid #b3722f; border-left:5pt solid #b3722f; padding:5pt 10pt 3pt; box-shadow:0 1.5pt 4pt rgba(60,40,10,.2); }
+  .note p { margin:0 0 2pt; }
+  .slate { background:#122A45; color:#FBF3DC; border:1.4pt solid #c98f45; border-radius:5pt; padding:6pt 16pt; box-shadow:0 2pt 5pt rgba(30,20,5,.35), inset 0 0 0 2pt #122A45, inset 0 0 0 2.6pt rgba(243,213,143,.5); }
+  .ledger .slate p { color:#FBF3DC; margin:0; font-size:15pt; line-height:24pt; }
+  .slate .eq { font-size:21pt; font-weight:600; color:#FFF3CF; }
+  .brasstag { background:#F3D58F; border:1.2pt solid #8a5a22; border-radius:3pt 12pt 3pt 12pt; padding:6pt 14pt; box-shadow:0 2pt 4pt rgba(60,40,10,.3); }
+  .ledger .brasstag p { margin:0; color:#2d1a05; font-weight:600; font-size:16pt; line-height:24pt; }
+  .flap { position:relative; background:#EFE6D2; border:.9pt dashed #b3722f; border-top:0; padding:14pt 14pt 8pt; box-shadow:0 4pt 7pt rgba(60,40,10,.28); box-sizing:border-box; }
+  .flap::before { content:""; position:absolute; left:-1pt; right:-1pt; top:0; height:14pt; background:linear-gradient(#cdb98f,#EFE6D2); }
+  .flap .hinge { position:absolute; left:-3pt; right:-3pt; top:-5pt; height:8pt; background:#b3722f; border-radius:2pt; border-bottom:1pt solid #6e4318; }
+  .flap .hinge i { position:absolute; top:-1.5pt; width:26pt; height:11pt; background:#d7a256; border:.6pt solid #6e4318; border-radius:2pt; }
+  .flap > * { position:relative; }
+  .flap p { margin:0 0 7pt; }
+  .col { display:flex; flex-direction:column; }
+  .rung { background:#FBF7EE; border:.8pt solid #b3722f; border-left:6pt solid #c98f45; padding:5pt 12pt 1pt; box-shadow:0 1.5pt 4pt rgba(60,40,10,.2); }
+  .rung p { margin:0 0 4pt; }
+  .caption { font-family:"Source Serif 4",Georgia,serif; font-style:italic; font-size:14pt; line-height:18pt; color:#122A45; text-align:center; margin:0; }
+.flap p{font-size:16pt;line-height:23pt}</style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH02" data-page="P036">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+<defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gI" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".6" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient>
+    <linearGradient id="gIR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".6" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1e8d1"/><stop offset=".5" stop-color="#e4d8bb"/><stop offset="1" stop-color="#c9b890"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".4" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".6"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  </defs>
+<rect x="16" y="16" width="832" height="616" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+<polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/><polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/>
+<polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/><polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/>
+<g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4"><path d="M0 4.2 H864 M0 7.6 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/><path d="M0 643.8 H556 M0 640.4 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/></g>
+<g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4"><path d="M4.2 0 V648 M7.6 0 V648" stroke-dasharray="64 11 140 6 50 9"/><path d="M859.8 0 V648 M856.4 0 V648" stroke-dasharray="110 8 46 13 90 6"/></g>
+<g stroke="#0a1730" stroke-width=".5" stroke-opacity=".8"><path d="M60 0V16 M120 0V16 M180 0V16 M240 0V16 M300 0V16 M360 0V16 M420 0V16 M480 0V16 M540 0V16 M600 0V16 M660 0V16 M720 0V16 M780 0V16 M804 0V16"/><path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M420 632V648 M480 632V648"/><path d="M0 84H16 M0 144H16 M0 204H16 M0 264H16 M0 324H16 M0 384H16 M0 444H16 M0 504H16 M0 564H16 M848 84H864 M848 144H864 M848 204H864 M848 264H864 M848 324H864 M848 384H864 M848 444H864 M848 504H864 M848 564H864"/></g>
+<rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".55" stroke-width=".6"/><rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/>
+<path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/><rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+<circle cx="578" cy="637" r="6.4" fill="url(#moonG)" stroke="#a8702c" stroke-width=".4"/><clipPath id="mc"><circle cx="578" cy="637" r="6.4"/></clipPath><circle cx="582" cy="637" r="6.4" fill="#F7F1E3" clip-path="url(#mc)"/><circle cx="578" cy="637" r="8.6" fill="none" stroke="#c9a24a" stroke-width=".5"/>
+<path fill="none" stroke="#c9a24a" stroke-width=".8" d="M852 636 V12 H12 V636 H546"/>
+<g><circle cx="24" cy="24" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="24" cy="24" r="13" fill="#0d1f3d" stroke="#f3d58f" stroke-width=".6"/><circle cx="24" cy="24" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="24.00,12.50 27.42,20.58 32.97,24.00 27.42,27.42 24.00,32.97 20.58,27.42 15.03,24.00 20.58,20.58" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="24" cy="24" r="1.6" fill="#122A45"/></g><g><circle cx="840" cy="24" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="840" cy="24" r="13" fill="#0d1f3d" stroke="#f3d58f" stroke-width=".6"/><circle cx="840" cy="24" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="851.50,24.00 843.42,27.42 840.00,32.97 836.58,27.42 831.03,24.00 836.58,20.58 840.00,15.03 843.42,20.58" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="840" cy="24" r="1.6" fill="#122A45"/></g><g><circle cx="24" cy="624" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="24" cy="624" r="13" fill="#0d1f3d" stroke="#f3d58f" stroke-width=".6"/><circle cx="24" cy="624" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="12.50,624.00 20.58,620.58 24.00,615.03 27.42,620.58 32.97,624.00 27.42,627.42 24.00,632.97 20.58,627.42" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="24" cy="624" r="1.6" fill="#122A45"/></g><g><circle cx="840" cy="624" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="840" cy="624" r="13" fill="#0d1f3d" stroke="#f3d58f" stroke-width=".6"/><circle cx="840" cy="624" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="840.00,635.50 836.58,627.42 831.03,624.00 836.58,620.58 840.00,615.03 843.42,620.58 848.97,624.00 843.42,627.42" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="840" cy="624" r="1.6" fill="#122A45"/></g>
+<circle cx="8" cy="84" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="83.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="144" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="143.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="204" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="203.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="264" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="263.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="324" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="323.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="384" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="383.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="444" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="443.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="504" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="503.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="564" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="563.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="84" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="83.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="144" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="143.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="204" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="203.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="264" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="263.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="324" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="323.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="384" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="383.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="444" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="443.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="504" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="503.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="564" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="563.5" r=".55" fill="#fff0c4"/>
+<path d="M60 12 H404 M460 12 H804" stroke="#c9a24a" stroke-width=".5" opacity="0"/>
+<rect x="22" y="626" width="520" height="16" rx="2" fill="#EFE6D2" stroke="#b3722f" stroke-width=".8"/><path d="M26 630 C80 637 130 628 200 639 M260 630 C330 640 400 628 470 637" stroke="#b6a47c" stroke-width=".6" fill="none"/><rect x="60" y="624.5" width="9" height="19" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="495" y="624.5" width="9" height="19" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/></svg>
+<div class="blk col" style="left:46pt; top:34pt; width:772pt; height:584pt;">
+<div class="sh big">Practice 2B Question 5</div>
+<div class="qcard" style="margin-bottom:9pt"><p>Read each method. Comment on it and improve the answer.</p></div>
+<div style="display:flex; gap:16pt">
+<div class="qcard" style="border-left:6pt solid #1F6F6B; flex:1"><p>(a)  James writes: <b class="m" data-math="(1 + (2)/(3)) + (2 + (5)/(6)) = ((5)/(3)) + ((17)/(6)) = ((10)/(6)) + ((17)/(6)) = ((27)/(6))"><b class="nb">1 <span class="frac"><span>2</span><span>3</span></span></b> + <b class="nb">2 <span class="frac"><span>5</span><span>6</span></span></b> = <span class="frac"><span>5</span><span>3</span></span> + <span class="frac"><span>17</span><span>6</span></span> = <span class="frac"><span>10</span><span>6</span></span> + <span class="frac"><span>17</span><span>6</span></span> = <span class="frac"><span>27</span><span>6</span></span></b>.</p></div>
+<div class="qcard" style="border-left:6pt solid #B5603A; flex:1"><p>(b)  Serene writes: <b class="m" data-math="(1 + (2)/(3)) + (2 + (5)/(6)) = (1 + (4)/(6)) + (2 + (5)/(6)) = (3 + (9)/(6)) = 3 ((3)/(2))"><b class="nb">1 <span class="frac"><span>2</span><span>3</span></span></b> + <b class="nb">2 <span class="frac"><span>5</span><span>6</span></span></b> = <b class="nb">1 <span class="frac"><span>4</span><span>6</span></span></b> + <b class="nb">2 <span class="frac"><span>5</span><span>6</span></span></b> = <b class="nb">3 <span class="frac"><span>9</span><span>6</span></span></b> = 3 <span class="frac"><span>3</span><span>2</span></span></b>.</p></div>
+</div>
+<div class="flap" style="flex:1; margin-top:16pt; display:flex; flex-direction:column;"><div class="hinge"><i style="left:10%"></i><i style="left:45%"></i><i style="left:80%"></i></div>
+<div class="sh">Check your method</div>
+<div style="display:flex; gap:22pt; flex:1">
+<div style="flex:1; display:flex; flex-direction:column; justify-content:space-evenly;">
+<p style="">(a) James’s method is correct. He changes both mixed numbers to improper fractions: <b class="m" data-math="(1 + (2)/(3)) = (((1 × 3 + 2))/(3)) = ((5)/(3))"><b class="nb">1 <span class="frac"><span>2</span><span>3</span></span></b> = <span class="frac"><span>1 × 3 + 2</span><span>3</span></span> = <span class="frac"><span>5</span><span>3</span></span></b>, and <b class="m" data-math="(2 + (5)/(6)) = (((2 × 6 + 5))/(6)) = ((17)/(6))"><b class="nb">2 <span class="frac"><span>5</span><span>6</span></span></b> = <span class="frac"><span>2 × 6 + 5</span><span>6</span></span> = <span class="frac"><span>17</span><span>6</span></span></b>.</p>
+<p style="">He then uses <b class="m" data-math="((5)/(3)) = (((5 × 2))/((3 × 2))) = ((10)/(6))"><span class="frac"><span>5</span><span>3</span></span> = <span class="frac"><span>5 × 2</span><span>3 × 2</span></span> = <span class="frac"><span>10</span><span>6</span></span></b> and adds <b class="m" data-math="((10)/(6)) + ((17)/(6)) = ((27)/(6))"><span class="frac"><span>10</span><span>6</span></span> + <span class="frac"><span>17</span><span>6</span></span> = <span class="frac"><span>27</span><span>6</span></span></b>.</p>
+<p style="">His answer can be simplified: <b class="m" data-math="((27)/(6)) = (((27 ÷ 3))/((6 ÷ 3))) = ((9)/(2)) = (4 + (1)/(2))"><span class="frac"><span>27</span><span>6</span></span> = <span class="frac"><span>27 ÷ 3</span><span>6 ÷ 3</span></span> = <span class="frac"><span>9</span><span>2</span></span> = <b class="nb">4 <span class="frac"><span>1</span><span>2</span></span></b></b>.</p>
+</div>
+<div style="width:0; border-left:1.2pt dashed #b3722f"></div>
+<div style="flex:1; display:flex; flex-direction:column; justify-content:space-evenly;">
+<p style="">(b) Serene’s calculation gives the right amount too. But in her answer, 3 <span class="frac"><span>3</span><span>2</span></span>, the fraction part <span class="frac"><span>3</span><span>2</span></span> is larger than 1. A mixed number should have a fraction part smaller than 1.</p>
+<p style="">Change <span class="frac"><span>3</span><span>2</span></span> to <b class="nb">1 <span class="frac"><span>1</span><span>2</span></span></b>, then add: <b class="m" data-math="3 + (1 + (1)/(2)) = (4 + (1)/(2))">3 + <b class="nb">1 <span class="frac"><span>1</span><span>2</span></span></b> = <b class="nb">4 <span class="frac"><span>1</span><span>2</span></span></b></b>.</p>
+</div></div>
+<div style="text-align:center; margin-top:8pt"><svg viewBox="0 0 780 64" width="780pt" height="64pt" aria-hidden="true"><path d="M40 32 H390 V56 M740 32 H390" stroke="#8a5a22" stroke-width="2.4" fill="none"/><path d="M40 32 H390 M740 32 H390" stroke="#f3d58f" stroke-width=".7" fill="none"/><circle cx="390" cy="58" r="5" fill="#c98f45" stroke="#5a3510" stroke-width=".7"/><rect x="65.0" y="12" width="90" height="40" rx="7" fill="#FBF7EE" stroke="#b3722f" stroke-width="1.4"/><text x="110" y="30.2" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">27</text><path d="M99.3 32.75H120.7" stroke="#122A45" stroke-width="1.05"/><text x="110" y="45.8" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">6</text><rect x="205.0" y="12" width="90" height="40" rx="7" fill="#FBF7EE" stroke="#b3722f" stroke-width="1.4"/><text x="250" y="30.2" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">9</text><path d="M243.65 32.75H256.35" stroke="#122A45" stroke-width="1.05"/><text x="250" y="45.8" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">2</text><rect x="625.0" y="12" width="90" height="40" rx="7" fill="#FBF7EE" stroke="#b3722f" stroke-width="1.4"/><text x="663.65" y="37.25" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">3</text><text x="676.0" y="30.2" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">9</text><path d="M669.65 32.75H682.35" stroke="#122A45" stroke-width="1.05"/><text x="676.0" y="45.8" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">6</text><rect x="485.0" y="12" width="90" height="40" rx="7" fill="#FBF7EE" stroke="#b3722f" stroke-width="1.4"/><text x="523.65" y="37.25" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">3</text><text x="536.0" y="30.2" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">3</text><path d="M529.65 32.75H542.35" stroke="#122A45" stroke-width="1.05"/><text x="536.0" y="45.8" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" fill="#122A45">2</text><circle cx="40" cy="32" r="6" fill="#1F6F6B" stroke="#5a3510" stroke-width=".7"/><circle cx="740" cy="32" r="6" fill="#B5603A" stroke="#5a3510" stroke-width=".7"/></svg></div>
+<div class="slate" style="margin:-4pt auto 4pt; text-align:center; padding:4pt 30pt"><p style="">Both methods give <b class="nb">4 <span class="frac"><span>1</span><span>2</span></span></b>.</p></div>
+</div></div>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 02 · FRACTIONS · PG 36</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {
