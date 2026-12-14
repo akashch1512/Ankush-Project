@@ -879,7 +879,7 @@
    ]
   },
   "S10": {
-   "status": "queued",
+   "status": "review",
    "attempts": [
     {
      "n": 1,
@@ -894,22 +894,52 @@
      ],
      "instruction": null,
      "usd": 0.0243
+    },
+    {
+     "n": 2,
+     "kind": "fix",
+     "via": "batch:ch06-fix1",
+     "at": "2026-12-14T15:20:26",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "9caa76514edb",
+     "refs": [
+      "item:S10"
+     ],
+     "instruction": "Add one plain wooden chair with indigo seat and brass fittings (Navya's chair), empty, standing on the paving beside the near edge of the table in the clear floor at lower right of the table, facing the table. Change nothing else; no person, nothing on the table.",
+     "usd": 0.0216
     }
    ],
-   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "note": "",
    "qc": [
     {
      "at": "2026-12-14T12:42:45",
      "verdict": "pass",
      "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
     }
-   ],
-   "prev_status": "fixq"
+   ]
   },
   "S09": {
-   "status": "queued",
-   "attempts": [],
-   "note": "reuse lacks Report Court table",
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-fix1",
+     "at": "2026-12-14T15:20:26",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "3853abe09129",
+     "refs": [
+      "Reference/Chap6/Moon Square’s raised bench and screen.png",
+      "Reference/Chap6/Report court arcade.png",
+      "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+     ],
+     "instruction": null,
+     "usd": 0.0389
+    }
+   ],
+   "note": "",
    "qc": [
     {
      "at": "2026-12-14T08:01:04",
@@ -921,8 +951,7 @@
      "verdict": "fail",
      "note": "reuse lacks Report Court table"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "S08": {
    "status": "approved",
