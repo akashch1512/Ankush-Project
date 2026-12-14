@@ -879,7 +879,7 @@
    ]
   },
   "S10": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -910,17 +910,22 @@
      "usd": 0.0216
     }
    ],
-   "note": "",
+   "note": "chair added",
    "qc": [
     {
      "at": "2026-12-14T12:42:45",
      "verdict": "pass",
      "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    },
+    {
+     "at": "2026-12-14T17:42:05",
+     "verdict": "pass",
+     "note": "chair added"
     }
    ]
   },
   "S09": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -939,7 +944,7 @@
      "usd": 0.0389
     }
    ],
-   "note": "",
+   "note": "table, pillar, clear strip, wall right/colonnade left",
    "qc": [
     {
      "at": "2026-12-14T08:01:04",
@@ -950,6 +955,11 @@
      "at": "2026-12-14T15:13:17",
      "verdict": "fail",
      "note": "reuse lacks Report Court table"
+    },
+    {
+     "at": "2026-12-14T17:42:04",
+     "verdict": "pass",
+     "note": "table, pillar, clear strip, wall right/colonnade left"
     }
    ]
   },
