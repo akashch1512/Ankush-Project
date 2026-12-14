@@ -6,11 +6,11 @@
  "errors": null,
  "input_file_id": "file-JsU1JsjXw7yu66fxSHumnA",
  "completion_window": "24h",
- "status": "validating",
+ "status": "in_progress",
  "output_file_id": null,
  "error_file_id": null,
  "created_at": 1797270871,
- "in_progress_at": null,
+ "in_progress_at": 1797270872,
  "expires_at": 1797357271,
  "finalizing_at": null,
  "completed_at": null,
@@ -19,7 +19,7 @@
  "cancelling_at": null,
  "cancelled_at": null,
  "request_counts": {
-  "total": 0,
+  "total": 1,
   "completed": 0,
   "failed": 0
  },
