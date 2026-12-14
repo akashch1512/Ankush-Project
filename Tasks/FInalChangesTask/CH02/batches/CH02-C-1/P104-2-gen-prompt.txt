@@ -1,0 +1,25 @@
+Use case: ChandRush CH02 comic panel P104-2, visual beat CH02 10D B.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_A (Food Street drink and weighing counter). Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any text on it: nothing readable may appear.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height. Ignore its layout, labels and any text.
+- Image 3: size chart of the wooden helpers. Use ONLY for relative heights (Wooden Carrying Helper about 0.89 of Tara; other helpers as drawn). Ignore its layout, labels and any text.
+- Image 4: character sheet of the wooden fair helpers (the pear-faced WOODEN FOOD HELPER with cream cap and orange apron; the small saffron-waistband WOODEN DRINK ASSISTANT; all are carved wooden helpers, never robots, never metal). Use ONLY for identity of the helper(s) named below: face, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame, camera and staging (follow exactly): Medium on the urn and carrier, SAME axis as P104-1 but closer (L05_A as painted). Behind the counter the saffron wooden drink assistant works the urn tap with its RIGHT hand and holds one quarter-litre cup under the spout with its LEFT; a short steady stream into that cup. In the 4 × 4 carrier on the slab: some cups already full, the rest empty (no exact count needed). In front at the counter edge, Ahana (left, three-quarter view) and Vihaan (centre-left, three-quarter view, a little behind her) lift spare DRY utensils (an empty ladle, a dry tray) away from the wet end with both hands, moving them off frame-left. The order record lies flat at the slab's front-right, blank. Capped reserve bottle at the urn's right side. The upper-left 50% x 30% (blue wall) stays EMPTY for the caption; heads below 34%. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.
+Characters and action (every character not listed is absent; none may be cut off or turned away unless stated):
+1. Drink assistant (the smaller saffron wooden assistant per the Wooden Fair Helpers sheet, as painted in P069-2; never a robot, never metal): behind the counter at the urn tap; right hand on the tap, left hand holding one cup under the spout; gaze: the cup; expression: steady, careful; holding: one quarter-litre cup (left hand).
+2. Ahana: front edge, screen-left, three-quarter view; lifts a dry spare tray away with both hands; gaze: the counter; expression: busy, focused; holding: dry spare tray (both hands).
+3. Vihaan: front edge, centre-left, three-quarter view; lifts a dry empty ladle and small dry bowl away with both hands; gaze: the counter; expression: busy; holding: dry ladle and bowl (both hands).
+Props and states at this moment (exact):
+1. carrier part-filled (some cups full, the rest empty; no exact count)
+2. urn level window blank
+3. order record flat and blank at front-right
+4. reserve bottle capped at 0.50 L
+5. no two-dial siphon, no extra pour
+Absent / out of frame: Navya (manuscript: stays at the dry packet end, beyond the left edge), Tara and Tez.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page, packet and scale display blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): upper-left over the blue wall (81 chars at ~240 pt = 3 lines = 72 pt): width 50% x height 28%, heads below 34% from the top.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; robots or metal helpers; any state from another beat.

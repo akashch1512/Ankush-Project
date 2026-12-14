@@ -1,0 +1,23 @@
+Use case: ChandRush CH02 comic panel P106-1, visual beat CH02 11A A.
+Asset: one 1024x1536 portrait graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_C (Food Street drink and weighing counter). Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any text on it: nothing readable may appear.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height. Ignore its layout, labels and any text.
+- Image 3: size chart of the wooden helpers. Use ONLY for relative heights (Wooden Carrying Helper about 0.89 of Tara; other helpers as drawn). Ignore its layout, labels and any text.
+- Image 4: character sheet of the wooden fair helpers (the pear-faced WOODEN FOOD HELPER with cream cap and orange apron; the small saffron-waistband WOODEN DRINK ASSISTANT; all are carved wooden helpers, never robots, never metal). Use ONLY for identity of the helper(s) named below: face, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: face reference of the pear-faced wooden food helper. Use ONLY for that helper's face. Ignore any text.
+- Image 6: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame, camera and staging (follow exactly): High three-quarter close on the dry record area of the counter (L05_C as painted, camera above slab height looking down; the scale pushed to the upper-left edge, bowl gone to the next batch). The pear-faced wooden food helper's two wooden hands lay an older blank record card beside a newer blank transfer card on the pale marble slab (both cards upright to the reader, each with a blank line for its signed change and a blank boxed 'combined' area). The CAPPED reserve bottle (one-litre, about half full, 0.50 L) stands upright just beside the cards. Navya at the lower-right, three-quarter, looking DOWN at the cards: pencil held at rest in her RIGHT hand, LEFT hand on the clear dry edge. The helper's face is visible at the upper-right, looking down. The top 16% (blue wall) stays EMPTY for the caption; heads below 20%. No urn tap or pour in view. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.
+Characters and action (every character not listed is absent; none may be cut off or turned away unless stated):
+1. Food helper (wooden helper per the Wooden Fair Helpers sheet + pear-shaped kitchen helper face, as in P043-2; never a robot, never metal): behind the slab, upper-right; lays the earlier record beside the new transfer with both wooden hands; gaze: the records; expression: orderly, calm; holding: the earlier record card (both hands, setting it down).
+2. Navya: lower-right, three-quarter, looking down; pencil at rest in her right hand; left hand on the clear dry edge; gaze: the two records; expression: thinking; holding: pencil (right hand).
+Props and states at this moment (exact):
+1. two records side by side: earlier preparation record and new transfer record; both decreases readable (HTML); combined-change box BLANK
+2. reserve bottle capped, 0.50 L, beside the records
+3. no pour, urn tap out of view
+4. bowl of 600 g already gone to the next batch
+Absent / out of frame: Tara (just beyond the right edge; seen in P106-2), Ahana, Vihaan, Tez, the drink assistant (seen in P106-3), the urn and its spent tap.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page, packet and scale display blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): top band over the blue wall (122 chars at ~290 pt = 3 lines = 72 pt): width 94% x height 15%, heads below 20% from the top.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; robots or metal helpers; any state from another beat.

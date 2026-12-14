@@ -2934,6 +2934,159 @@
      "note": "matches pair camera; blank card; no drink/pour"
     }
    ]
+  },
+  "P087-1": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P087-2": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P087-3": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P088-1": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P088-2": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P088-4": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P089-1": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P089-2": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P089-3": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P093-1": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P093-2": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P093-3": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P093-4": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P094-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P094-2": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P094-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "V-NAVYA-P099": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P104-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P104-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P104-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P105-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P105-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P105-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P105-4": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P106-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P106-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P106-3": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "V-VIHAAN-P108": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": {}

@@ -1,0 +1,19 @@
+Use case: ChandRush CH02 comic panel P105-2, visual beat CH02 10E B.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_C (Food Street drink and weighing counter). Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any text on it: nothing readable may appear.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height. Ignore its layout, labels and any text.
+- Image 3: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame, camera and staging (follow exactly): Closer on the dry record area (L05_C as painted, camera at slab height, slightly high, record in the lower-centre). Navya at frame-left, three-quarter front, writes on a large BLANK cream record card with a pencil in her RIGHT hand while her LEFT steadies the card. The sealed packet rests upright on the dry slab beside the scale, clear of the weighing platform and of the record. The scale stands empty at frame-right, display blank; the brass bowl sits EMPTY to one side (no food in it). The upper-right 55% x 32% (blue wall) stays EMPTY for the caption; Navya's head at the left, below 34%. The record card is big enough for two HTML lines. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.
+Characters and action (every character not listed is absent; none may be cut off or turned away unless stated):
+1. Navya: frame-left, three-quarter front; writes with the pencil in her right hand; left hand steadies the record; gaze: the record; expression: concentrating; holding: pencil (right hand).
+Props and states at this moment (exact):
+1. packet sealed, resting on the dry slab beside the scale
+2. scale empty, display blank
+3. bowl empty, not on the scale
+4. record card blank (HTML)
+Absent / out of frame: the food helper (just beyond the right edge), Ahana, Vihaan, Tara, Tez.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page, packet and scale display blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): upper-right over the blue wall (130 chars at ~240 pt = 4 lines = 90 pt): width 55% x height 33%, heads below 34% from the top.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; robots or metal helpers; any state from another beat.
