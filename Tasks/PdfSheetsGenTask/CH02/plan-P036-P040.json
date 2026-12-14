@@ -1,0 +1,983 @@
+{
+ "pages": [
+  {
+   "page": "P036",
+   "category": "practice-set",
+   "pattern": "title band over two side-by-side method cards (James / Serene, the question) and a full-width 'Check your method' fold-down flap below that brings both routes to one result",
+   "theme": "b1 ledger plate (calm cream #F7F1E3 field); border from L02_C: blue timber backdrop with brass corner plates and the cream stone slab edge of the filling area",
+   "title": "Practice 2B Question 5",
+   "purpose": "teaching (practice set, T2.2, last page of the block): Practice 2B Question 5, judge two worked methods for 1 2/3 + 2 5/6 (improper fractions vs. mixed numbers), then the separable Check: both are right, James's 27/6 simplifies to 4 1/2, Serene's 3 3/2 must regroup to 4 1/2.",
+   "beats": [
+    "CH02-PAGE036-PANEL01 Practice 2B Question 5"
+   ],
+   "panels": [
+    {
+     "id": "P036-1",
+     "beat": "CH02-PAGE036-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      280
+     ],
+     "art": {
+      "kind": "none",
+      "note": "title band; question instruction, then two equal 'student method' cards side by side: (a) James (left), (b) Serene (right), each method typeset as a working line (mixed numbers as whole + stacked fraction, never '5 2/3'-style run-ons); question cards print the methods exactly, with no tick, cross or correction marks"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P036-2",
+     "beat": "CH02-PAGE036-PANEL01",
+     "box": [
+      24,
+      312,
+      816,
+      306
+     ],
+     "art": {
+      "kind": "none",
+      "note": "'Check your method' on a separable fold/flap: (a) column under James's card, (b) column under Serene's card, then the final line 'Both methods give 4 1/2.' as the slate/plaque joining both columns"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.2",
+     "heading": "Practice 2B Question 5",
+     "questions": [
+      "Read each method. Comment on it and improve the answer.",
+      "(a)  James writes: 1 2/3 + 2 5/6 = 5/3 + 17/6 = 10/6 + 17/6 = 27/6.",
+      "(b)  Serene writes: 1 2/3 + 2 5/6 = 1 4/6 + 2 5/6 = 3 9/6 = 3 3/2."
+     ],
+     "text": [
+      "Check your method",
+      "(a) James’s method is correct. He changes both mixed numbers to improper fractions: 1 2/3 = (1 × 3 + 2)/3 = 5/3, and 2 5/6 = (2 × 6 + 5)/6 = 17/6.",
+      "He then uses 5/3 = (5 × 2)/(3 × 2) = 10/6 and adds 10/6 + 17/6 = 27/6.",
+      "His answer can be simplified: 27/6 = (27 ÷ 3)/(6 ÷ 3) = 9/2 = 4 1/2.",
+      "(b) Serene’s calculation gives the right amount too. But in her answer, 3 3/2, the fraction part 3/2 is larger than 1. A mixed number should have a fraction part smaller than 1.",
+      "Change 3/2 to 1 1/2, then add: 3 + 1 1/2 = 4 1/2.",
+      "Both methods give 4 1/2."
+     ],
+     "equations": [
+      "(1 + 2/3) + (2 + 5/6) = 5/3 + 17/6 = 10/6 + 17/6 = 27/6",
+      "(1 + 2/3) + (2 + 5/6) = (1 + 4/6) + (2 + 5/6) = 3 + 9/6 = 3 + 3/2",
+      "1 + 2/3 = (1 × 3 + 2)/3 = 5/3",
+      "2 + 5/6 = (2 × 6 + 5)/6 = 17/6",
+      "5/3 = (5 × 2)/(3 × 2) = 10/6",
+      "10/6 + 17/6 = 27/6",
+      "27/6 = (27 ÷ 3)/(6 ÷ 3) = 9/2 = 4 + 1/2",
+      "3/2 > 1",
+      "3/2 = 1 + 1/2",
+      "3 + (1 + 1/2) = 4 + 1/2",
+      "27/6 = 3 + 3/2 = 4 + 1/2"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-two-routes",
+       "id": "R1",
+       "spec": "Inside the Check flap only (it shows the answer): two monoline brass routes, James's (improper fractions: 5/3 + 17/6 → 27/6 → 9/2) and Serene's (mixed numbers: 3 9/6 → 3 3/2 → regroup 3/2 = 1 1/2), meeting at one plaque '4 1/2'. Exact values only, nothing else."
+      },
+      {
+       "type": "svg-fraction-bars",
+       "id": "R2",
+       "spec": "Optional, beside the (b) check: three whole bars plus one bar of halves showing 3/2 = 1 whole + 1 half (three equal halves, two of them fill a whole bar). Exact proportions; no other numbers."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Last page of teaching block T2.2 (story paused at Scene CH02 04A: the 4¼ kg total stays OFF the bowl and out of the page decoration until P037; the border must not show the bowls' labels or any total). No companion (no manuscript quote on this page). James and Serene are names in the exercise only: draw no figures of them. Their methods are the QUESTION: print exactly as written (no correction marks, no strike-through, 3 3/2 typeset as a mixed number 3 with stacked 3/2, not corrected); the comments are only in the separable 'Check your method'. Serene's line is a correct equality (3 3/2 = 4 1/2 in value), not a deliberate mistake: tag it normally (no data-math-expect=false); the point is the non-standard form. '3/2 is larger than 1' is tagged '3/2 > 1'; 'Both methods give 4 1/2' is tagged '27/6 = 3 + 3/2 = 4 + 1/2'. data-math notation: the manuscript prints mixed numbers as '1 2/3'; tag them as whole + fraction, e.g. '1 + 2/3' (in sums, bracket each mixed number: '(1 + 2/3) + (2 + 5/6)'). Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.py evaluate) at planning. Next page P037 resumes the story (Scene CH02 04B)."
+  },
+  {
+   "page": "P037",
+   "category": "story-maths",
+   "pattern": "wide establishing band of the filling bowls (Navya's half) over a wide speaking panel (Vihaan's total) and a narrow close insert of the helper labelling the mixing bowl",
+   "theme": "a4",
+   "title": "",
+   "purpose": "story: Sequence 04 Combine the filling, Scene CH02 04B The combined amount. Navya: one half is two quarters; Vihaan adds the bowls 1¾ kg + 2½ kg as three wholes and five quarters = 4¼ kg; the helper marks 4¼ kg on the mixing bowl's label.",
+   "beats": [
+    "CH02 04B A",
+    "CH02 04B B",
+    "CH02 04B C"
+   ],
+   "panels": [
+    {
+     "id": "P037-1",
+     "beat": "CH02 04B A",
+     "box": [
+      24,
+      24,
+      816,
+      300
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P037-1",
+      "aspect": "landscape 1536x768 (2:1); the 2.72:1 panel crops about 13% top and bottom: keep all action in the middle 74%",
+      "frame": "medium-wide of the filling area (L02_C as painted, camera pulled back and a little lower so the children stand at the slab's front edge): the two covered filling bowls (labels facing the camera, BLANK) centre-left at the back of the filling zone, the empty mixing bowl in the middle, the five empty sharing trays along the front, the recipe book and balance at frame-left, the brass tank base at the right edge. Vihaan on the customer side at frame-left beside the recipe book, waist up, three-quarter front, looking down at both bowls. Navya on the customer side centre-right, waist up, three-quarter towards Vihaan, face and mouth visible, right index finger pointing at the 2½ bowl's blank label (finger stops short of the label, does not hide it), empty left hand resting on the clear pale front edge. The wooden food helper stands BEHIND the counter, centre, between and behind the two children, still, hands at its sides. Tara stands at frame-right by the dispenser end of the counter (the accessible shut-off end), full figure from the knees up, staff in her right hand, left hand relaxed, listening. Upper-left 26% x 20% (blue wall, hanging lamp) stays empty for Navya's balloon; every head below 26% of the height.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "out_of_frame": [
+       "Ahana (listening, just right of the crop beside the dry plate shelf)",
+       "Tez (on the paving beside Ahana, out of frame)",
+       "the helper's two assistants (on the packing route)"
+      ]
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "same three-quarter angle as the plate, pulled back and slightly lower to take in the children waist-up at the front edge, the helper behind the counter and Tara at the right edge"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "customer side, centre-right, at the front edge, waist up, three-quarter front",
+       "action": "points with her right index finger at the half in the 2½-kilogram label; empty left hand rests on the clear front edge",
+       "gaze": "Vihaan",
+       "expression": "bright, explaining",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "customer side, frame-left beside the recipe book, waist up, three-quarter front",
+       "action": "looks from one bowl to the other",
+       "gaze": "both filling bowls",
+       "expression": "concentrating",
+       "holding": "nothing"
+      },
+      {
+       "name": "Food helper (wooden helper exactly as in the Wooden Fair Helpers sheet and as painted in P010-1/P011-1; never a robot or metal)",
+       "position": "behind the counter, centre, behind the mixing bowl",
+       "action": "stands still, hands at its sides, waiting",
+       "gaze": "the bowls",
+       "expression": "calm",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "frame-right, customer side at the dispenser end (accessible shut-off end), knees up",
+       "action": "listens, staff upright in her right hand, left hand relaxed",
+       "gaze": "Navya",
+       "expression": "calm and composed: serene, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt",
+       "holding": "staff (right hand)"
+      }
+     ],
+     "props_state": [
+      "exactly the L02_C plate layout, nothing moved or added: open recipe book, two-pan balance (pans empty) and seven unmarked weights at the dry entrance end (frame-left); the two covered filling bowls at the back of the filling zone; the large empty mixing bowl in the middle with its blank dry label facing the camera; five empty sharing trays in one countable row along the front; small empty trial bowl towards the dispenser end; brass tank base at the right edge",
+      "NO NUMERALS OR WORDS PAINTED ANYWHERE: book page, bowl labels, tray tags and weights are blank surfaces (the plate paints '1¾ kg' on the book and '1¾ kg'/'2½ kg' on the bowls: paint all of them blank)",
+      "the weights stay unlabelled; the recipe book's page stays blank with NO overlay on this page (the bowls carry the readable amounts)",
+      "dispenser untouched: supply tap closed, heater off, tank and cup empty; nobody near the cooking plate",
+      "Ahana's brass lamp rests on the near packing bench (out of frame); her sketchbook is packed; Tara's evidence sleeve is in her sash pocket",
+      "mixing bowl EMPTY, its label BLANK (no total yet)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "1¾ kg",
+       "on": "the blank dry label of the left covered filling bowl"
+      },
+      {
+       "text": "2½ kg",
+       "on": "the blank dry label of the right covered filling bowl (the one Navya points at)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left, over the blue wall and lamp",
+       "w": 0.26,
+       "h": 0.2,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.26
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "One half is two quarters.",
+       "where": "upper-left",
+       "tail_to": "Navya's mouth (short tail from above, tip 2–6 pt off her face; place the balloon close above her if the head sits right of centre)"
+      }
+     ]
+    },
+    {
+     "id": "P037-2",
+     "beat": "CH02 04B B",
+     "box": [
+      24,
+      332,
+      500,
+      286
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P037-2",
+      "aspect": "landscape 1536x1024 (3:2); the 1.75:1 panel crops about 7% top and bottom",
+      "frame": "wide medium from the customer aisle, lower and closer than P037-1, centred on the two covered filling bowls (blank labels facing camera) with the empty mixing bowl beside them; same object placement as L02_C. Vihaan stands on the customer side at frame-centre-left, waist up, turned three-quarter towards the reader and the crew, face and mouth clearly visible, right palm open and turned up in the space between the two bowls, empty left hand resting flat on the clear pale counter edge; pleased but focused. Navya at frame-right edge, waist up, three-quarter, her pointing hand lowered, looking at Vihaan. The wooden food helper behind the counter, upper-right, still, looking at Vihaan. The top 40% of the panel is calm blue timber wall (lamp may sit at an upper corner) for the caption and balloon: every head top below 42% of the height.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "out_of_frame": [
+       "Tara (at the dispenser end, right of the crop, calm)",
+       "Ahana and Tez (right of the crop)"
+      ]
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "lower and closer than P037-1, centred on the two bowls; same object placement; wall kept clear above heads"
+     },
+     "characters": [
+      {
+       "name": "Vihaan",
+       "position": "customer side, centre-left, waist up, three-quarter front",
+       "action": "faces the crew with his right palm open between the two bowls; empty left hand against the clear counter edge",
+       "gaze": "the crew (towards camera-right)",
+       "expression": "pleased but focused",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "customer side, frame-right edge, waist up",
+       "action": "has lowered her pointing hand; listens",
+       "gaze": "Vihaan",
+       "expression": "attentive",
+       "holding": "nothing"
+      },
+      {
+       "name": "Food helper (wooden helper exactly as in the Wooden Fair Helpers sheet and as painted in P010-1/P011-1; never a robot or metal)",
+       "position": "behind the counter, upper-right",
+       "action": "still, listening",
+       "gaze": "Vihaan",
+       "expression": "calm",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "exactly the L02_C plate layout, nothing moved or added: open recipe book, two-pan balance (pans empty) and seven unmarked weights at the dry entrance end (frame-left); the two covered filling bowls at the back of the filling zone; the large empty mixing bowl in the middle with its blank dry label facing the camera; five empty sharing trays in one countable row along the front; small empty trial bowl towards the dispenser end; brass tank base at the right edge",
+      "NO NUMERALS OR WORDS PAINTED ANYWHERE: book page, bowl labels, tray tags and weights are blank surfaces (the plate paints '1¾ kg' on the book and '1¾ kg'/'2½ kg' on the bowls: paint all of them blank)",
+      "the weights stay unlabelled; the recipe book's page stays blank with NO overlay on this page (the bowls carry the readable amounts)",
+      "dispenser untouched: supply tap closed, heater off, tank and cup empty; nobody near the cooking plate",
+      "Ahana's brass lamp rests on the near packing bench (out of frame); her sketchbook is packed; Tara's evidence sleeve is in her sash pocket",
+      "mixing bowl EMPTY, its label BLANK (the total is spoken, not yet written)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "1¾ kg",
+       "on": "blank label of the left covered filling bowl"
+      },
+      {
+       "text": "2½ kg",
+       "on": "blank label of the right covered filling bowl"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left",
+       "w": 0.42,
+       "h": 0.14,
+       "lines": 1,
+       "height_pt": 36,
+       "heads_below": 0.42
+      },
+      {
+       "for": "bubble",
+       "where": "upper-right of the caption, over the wall, above Vihaan",
+       "w": 0.54,
+       "h": 0.24,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.42
+      }
+     ],
+     "captions": [
+      "Vihaan combines the amounts:"
+     ],
+     "bubbles": [
+      {
+       "speaker": "Vihaan",
+       "text": "Three wholes and five quarters. That is four and one quarter kilograms.",
+       "where": "upper-centre, after the caption in reading order",
+       "tail_to": "Vihaan's mouth (short tail from above, tip 2–6 pt off his face)"
+      }
+     ]
+    },
+    {
+     "id": "P037-3",
+     "beat": "CH02 04B C",
+     "box": [
+      532,
+      332,
+      308,
+      286
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P037-3",
+      "aspect": "square 1024x1024 (panel 1.08:1)",
+      "frame": "close insert anchored by the pale counter edge along the bottom: the large mixing bowl fills the centre, its dry blank label facing the camera; the wooden food helper's right hand writes on the label with a pencil (pencil tip touching the label's lower-left, hand below and right of the label so the label's writing area stays clear), its left hand steadies the LABEL (not the food). Both covered source bowls stand beside it, one either side, labels turned slightly away (blank). Only the helper's wooden hands, forearms and torso edge are in frame (face cropped or at the upper edge). The top 24% is calm blue timber wall for the caption. No lettering or numerals anywhere; the label stays blank in the art.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "out_of_frame": [
+       "all children, Tara and Tez (close insert)"
+      ]
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "close insert on the mixing bowl, anchored by the pale counter edge"
+     },
+     "characters": [
+      {
+       "name": "Food helper (wooden helper exactly as in the Wooden Fair Helpers sheet and as painted in P010-1/P011-1; never a robot or metal)",
+       "position": "behind the counter; only hands, forearms and torso edge in frame",
+       "action": "writes on the mixing bowl's dry label with a pencil in its right hand; its left hand steadies the label",
+       "gaze": "the label",
+       "expression": "calm (face out of frame or cropped)",
+       "holding": "pencil (right hand)"
+      }
+     ],
+     "props_state": [
+      "mixing bowl still EMPTY (mixing begins on P038), blank dry label being written on",
+      "both source bowls (1¾ kg and 2½ kg) still beside it, covered, labels turned away and blank",
+      "NO NUMERALS OR WORDS PAINTED ANYWHERE: book page, bowl labels, tray tags and weights are blank surfaces (the plate paints '1¾ kg' on the book and '1¾ kg'/'2½ kg' on the bowls: paint all of them blank)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "4¼ kg",
+       "on": "the mixing bowl's blank dry label, as pencil handwriting right after the pencil tip (a label on the bowl, not a free-floating caption)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, over the blue wall",
+       "w": 0.92,
+       "h": 0.2,
+       "lines": 2,
+       "height_pt": 54,
+       "heads_below": 0.26
+      }
+     ],
+     "captions": [
+      "The helper marks that total on the mixing bowl."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Story resumes after T2.2. Plate L02_C is the scene's own view (two covered filling bowls, central mixing bowl with blank label, five trays, trial bowl): stage inside it, move nothing. Numerals are never painted: '1¾ kg' and '2½ kg' are HTML on the blank bowl labels (typeset as mixed numbers: 1 and stacked 3/4, 2 and stacked 1/2); the plate's painted '1¾ kg' on the book and on the bowl label must be painted out; the book page stays blank (no overlay) so the reader sees only the two amounts being added. The total '4¼ kg' appears ONLY on P037-3, after Vihaan's spoken calculation (manuscript: the helper's label follows the calculation). Mixing has NOT started: mixing bowl empty on all three panels; the batter stock tray is not wrap filling (never pour it in). Maths (for the checker; nothing typeset as an equation, the overlay label is a quantity): 1¾ + 2½ = 1¾ + 2 2/4 = 3 + 5/4 = 4¼ kg (tag the label overlay data-math only if the builder adds an equation; recomputed with Fraction: (1 + 3/4) + (2 + 1/2) = (1 + 3/4) + (2 + 2/4) = 3 + 5/4 = 4 + 1/4 TRUE; 1/2 = 2/4 TRUE). Cast (manuscript 04B): Vihaan beside the recipe book, Navya beside the measuring-cup control, Ahana nearest the dry plate shelf, Tara at the accessible shut-off end with staff in her right hand, Tez on the paving beside Ahana; Ahana, Tez and the two assistants stay out of frame to keep each request at ≤ 6 refs. Tara always calm. Pip, Kabir and the girl in green are not on this page. Next page P038 starts Scene 05A (helper mixes, five ⅓-kg trays, cold trial)."
+  },
+  {
+   "page": "P038",
+   "category": "dialogue-story",
+   "pattern": "2 x 2 grid of wide shots with a calm upper band in each panel for the long captions: mixing/trays (L02_C), Tara at the cold valve (L02_D), the empty bowl at the cold outlet (L02_E), Navya's two questions (L02_A)",
+   "theme": "a4",
+   "title": "",
+   "purpose": "story: Sequence 05 Five trays and one small trial, Scene CH02 05A Two separate requests. The helper mixes the 4¼ kg filling for five ⅓-kg trays; Tara sets up a cold dispenser test of 1/5 of the usual 2/3-kg trial; Navya asks how much filling the five trays need and how much batter goes in the test. Question only: no product, no answer.",
+   "beats": [
+    "CH02 05A A",
+    "CH02 05A B",
+    "CH02 05A C",
+    "CH02 05A D"
+   ],
+   "panels": [
+    {
+     "id": "P038-1",
+     "beat": "CH02 05A A",
+     "box": [
+      24,
+      24,
+      404,
+      293
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P038-1",
+      "aspect": "landscape 1536x1024 (3:2); the 1.38:1 panel crops about 4% at the sides",
+      "frame": "medium-wide of the filling area (L02_C as painted, camera pulled back slightly): the wooden food helper stands BEHIND the counter centre, mixing the filling in the large mixing bowl with a spoon in its right hand, its left hand steadying the bowl; the mixing bowl's label faces the camera (BLANK); the five empty sharing trays lie in one countable row along the front edge, each with a small blank cream tag on its rim; the two source bowls stand empty at the back, lids off, labels blank; the small empty trial bowl rests towards the dispenser end. Ahana, Navya and Vihaan stand on the customer side at the front edge, seen three-quarter from behind (heads and shoulders only, below the slab line at the lower edge so the trays stay visible), watching the helper. The top 32% (blue wall, hanging lamp) stays empty for the caption: every head below 36% of the height.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara (at the dispenser/shut-off end, right of the crop, calm)",
+       "Tez (on the paving beside Ahana, below the crop)",
+       "the helper's two assistants"
+      ]
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "same angle as the plate, pulled back a little to take in the children's heads and shoulders along the bottom edge"
+     },
+     "characters": [
+      {
+       "name": "Food helper (wooden helper exactly as in the Wooden Fair Helpers sheet and as painted in P010-1/P011-1; never a robot or metal)",
+       "position": "behind the counter, centre, behind the mixing bowl",
+       "action": "mixes the cooled filling with a spoon in its right hand; left hand steadies the large bowl",
+       "gaze": "the bowl",
+       "expression": "calm, busy",
+       "holding": "spoon (right hand)"
+      },
+      {
+       "name": "Ahana",
+       "position": "customer side, lower-right foreground, three-quarter back",
+       "action": "watches",
+       "gaze": "the mixing bowl",
+       "expression": "interested (lost profile)",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "customer side, lower-centre, three-quarter back",
+       "action": "watches",
+       "gaze": "the trays",
+       "expression": "interested (lost profile)",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "customer side, lower-left, three-quarter back",
+       "action": "watches",
+       "gaze": "the mixing bowl",
+       "expression": "interested (lost profile)",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "mixing bowl now holds the combined wrap filling (4¼ kg) being mixed; its label carries the total written on P037-3",
+      "five EMPTY sharing trays in one row, each a ⅓-kilogram request (small blank tag on each rim)",
+      "two source bowls emptied, set at the back, labels blank",
+      "recipe book page blank; seven unmarked weights; balance pans empty",
+      "Food Street powered for work: warm fixed lamp on the worktop, cool moonlit edges",
+      "Dosa heater visibly OFF (switch off, no indicator glow), cooking plate cold: no flame, no steam, no batter flow anywhere",
+      "supply tap CLOSED",
+      "the small test bowl is EMPTY on every panel of this page",
+      "wrap filling (mixing bowl) and batter (stock tray at the dry end) stay in separate vessels; the test bowl stays apart from the filling",
+      "Ahana's lamp on the near packing bench (out of frame); Tara's evidence sleeve in her sash pocket; nobody reaches over the cooking plate except to set the empty bowl on the COLD plate (P038-3)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "4¼ kg",
+       "on": "the mixing bowl's blank label (continuity from P037-3; only if legible at panel size, else leave it to P037)"
+      },
+      {
+       "text": "⅓ kg",
+       "on": "each of the five blank tray tags (five identical small tags)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, over the blue wall and lamp",
+       "w": 0.92,
+       "h": 0.27,
+       "lines": 3,
+       "height_pt": 72,
+       "heads_below": 0.36
+      }
+     ],
+     "captions": [
+      "The helper mixes the wrap filling. It needs five sharing trays, each containing one third of a kilogram."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P038-2",
+     "beat": "CH02 05A B",
+     "box": [
+      436,
+      24,
+      404,
+      293
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P038-2",
+      "aspect": "landscape 1536x1024 (3:2); the 1.38:1 panel crops about 4% at the sides",
+      "frame": "cut closer to the dispenser (L02_D camera, pulled back a little so Tara fits knees-up): the brass tank, supply tap, seated measuring cup, long raised handle, cooking plate and the pale cool front edge. CHANGE ONLY THE STATE: heater switch OFF with NO orange indicator glow, cooking plate cold and empty, supply tap CLOSED. Tara stands on the cool customer side at frame-left (the accessible shut-off end), knees up, three-quarter front, staff upright in her right hand, her LEFT index finger indicating the closed supply tap (not touching the hot side, not reaching over the plate). A small EMPTY test bowl waits on the cool slab at frame-centre-left, near the front edge, away from the filling area. Navya stands at frame-right beside the measuring-cup control, waist up, looking at Tara's finger. The two old cooked dosas stay on their plates on the dry shelf at the right as painted. The top 34% (blue wall, lamp, tank top) stays clear of heads for the caption; tank top may sit behind the caption area only if the builder needs the full height: every head below 38%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_D.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana and Vihaan (left of the crop, at the filling area)",
+       "Tez",
+       "the food helper (at the filling bowls, left of the crop)"
+      ]
+     },
+     "background": {
+      "record": "L02_D",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "camera": "same three-quarter angle as L02_D, slightly pulled back for Tara knees-up; state changed: heater off, tap closed"
+     },
+     "characters": [
+      {
+       "name": "Tara",
+       "position": "customer side, frame-left at the shut-off end, knees up, three-quarter front",
+       "action": "left index finger indicates the closed supply tap; right hand holds the staff upright",
+       "gaze": "the supply tap",
+       "expression": "calm and composed: serene, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt",
+       "holding": "staff (right hand)"
+      },
+      {
+       "name": "Navya",
+       "position": "customer side, frame-right beside the measuring-cup control, waist up",
+       "action": "listens",
+       "gaze": "the tap Tara indicates",
+       "expression": "attentive",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "measuring cup seated as painted; long handle raised; portion stop unchanged above the lower unlabelled tick",
+      "small EMPTY test bowl on the separate cool side area of the slab, away from the filling",
+      "two old cooked dosas on the dry shelf as painted (oversized and tiny)",
+      "Food Street powered for work: warm fixed lamp on the worktop, cool moonlit edges",
+      "Dosa heater visibly OFF (switch off, no indicator glow), cooking plate cold: no flame, no steam, no batter flow anywhere",
+      "supply tap CLOSED",
+      "the small test bowl is EMPTY on every panel of this page",
+      "wrap filling (mixing bowl) and batter (stock tray at the dry end) stay in separate vessels; the test bowl stays apart from the filling",
+      "Ahana's lamp on the near packing bench (out of frame); Tara's evidence sleeve in her sash pocket; nobody reaches over the cooking plate except to set the empty bowl on the COLD plate (P038-3)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, full width over the wall",
+       "w": 0.94,
+       "h": 0.31,
+       "lines": 4,
+       "height_pt": 90,
+       "heads_below": 0.38
+      }
+     ],
+     "captions": [
+      "While those are prepared, Tara will test the dosa dispenser with its heat switched off and a small bowl under the outlet. The trial must not waste a full batch."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P038-3",
+     "beat": "CH02 05A C",
+     "box": [
+      24,
+      325,
+      404,
+      293
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P038-3",
+      "aspect": "landscape 1536x1024 (3:2); the 1.38:1 panel crops about 4% at the sides",
+      "frame": "close three-quarter at the cold outlet (L02_E camera pulled back so the figures fit waist-up): the tank's lower body, closed supply tap and spout, the measuring cup swung aside on its hinge as painted, long handle, cooking plate (COLD, heater off, no glow). Navya, on the cool customer side at frame-centre-right, waist up, three-quarter, sets the EMPTY test bowl down on the cold plate directly below the spout with BOTH hands (dry gap between spout and bowl; no batter in the bowl, none flowing). Tara at frame-left at the shut-off reach, waist up, three-quarter, watching the tap, staff in her right hand, left hand free and relaxed. The wooden food helper behind the counter at upper-left beyond the covered filling bowls, spoon lifted and still, head turned to listen. The filling bowls stay at the left edge, clearly apart from the test bowl. The top 34% stays clear of heads for the caption: every head below 38%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_E.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Vihaan and Tez (left of the crop)"
+      ]
+     },
+     "background": {
+      "record": "L02_E",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_E.png",
+      "camera": "same close three-quarter as L02_E, pulled back for two figures waist-up; state changed: the test bowl is EMPTY and being placed"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "customer side, frame-centre-right, waist up, three-quarter",
+       "action": "places the empty test bowl under the cold outlet with both hands",
+       "gaze": "the bowl under the spout",
+       "expression": "careful, focused",
+       "holding": "the empty test bowl (both hands)"
+      },
+      {
+       "name": "Tara",
+       "position": "customer side, frame-left at the shut-off reach, waist up",
+       "action": "watches the closed supply tap; staff in her right hand, left hand free",
+       "gaze": "the supply tap",
+       "expression": "calm and composed: serene, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt",
+       "holding": "staff (right hand)"
+      },
+      {
+       "name": "Food helper (wooden helper exactly as in the Wooden Fair Helpers sheet and as painted in P010-1/P011-1; never a robot or metal)",
+       "position": "behind the counter, upper-left, beyond the filling bowls",
+       "action": "has stopped mixing; spoon held still; listens",
+       "gaze": "Tara",
+       "expression": "calm",
+       "holding": "spoon (right hand)"
+      }
+     ],
+     "props_state": [
+      "test bowl EMPTY (the plate's painted trial batter in the bowl must NOT appear; no batter visible below the tap)",
+      "measuring cup swung aside on its hinge as painted; handle raised; portion stop unchanged",
+      "no test record card shown (the ⅔ and ⅕ amounts are in the caption only)",
+      "NO NUMERALS OR WORDS PAINTED ANYWHERE: book page, bowl labels, tray tags and weights are blank surfaces (the plate paints '1¾ kg' on the book and '1¾ kg'/'2½ kg' on the bowls: paint all of them blank)",
+      "Food Street powered for work: warm fixed lamp on the worktop, cool moonlit edges",
+      "Dosa heater visibly OFF (switch off, no indicator glow), cooking plate cold: no flame, no steam, no batter flow anywhere",
+      "supply tap CLOSED",
+      "the small test bowl is EMPTY on every panel of this page",
+      "wrap filling (mixing bowl) and batter (stock tray at the dry end) stay in separate vessels; the test bowl stays apart from the filling",
+      "Ahana's lamp on the near packing bench (out of frame); Tara's evidence sleeve in her sash pocket; nobody reaches over the cooking plate except to set the empty bowl on the COLD plate (P038-3)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top, full width",
+       "w": 0.95,
+       "h": 0.31,
+       "lines": 4,
+       "height_pt": 90,
+       "heads_below": 0.38
+      }
+     ],
+     "captions": [
+      "The dispenser’s usual trial uses two thirds of a kilogram of batter. Tara asks for only one fifth of that trial, measured from the batter tray. Navya sets its empty test bowl apart from the wrap filling."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P038-4",
+     "beat": "CH02 05A D",
+     "box": [
+      436,
+      325,
+      404,
+      293
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P038-4",
+      "aspect": "landscape 1536x1024 (3:2); the 1.38:1 panel crops about 4% at the sides",
+      "frame": "medium along the cool counter (L02_A camera pushed in on its centre-right: batter stock tray and weights at frame-left, the five empty trays and mixing bowl centre, the brass tank and the empty test bowl on the cold plate at frame-right; crop excludes the dry plate shelf). Navya on the customer side centre-right, waist up, three-quarter front, face and mouth visible: her right palm opens towards the five empty trays while her head turns and she freezes, looking left towards the separate batter stock tray; left hand flat on clear counter space. Tara at frame-right by the tank (shut-off end), knees up, staff in her right hand, listening. Vihaan at frame-left beside the recipe book, waist up, three-quarter back, listening. The wooden food helper behind the counter, centre-left, still, spoon resting in the mixing bowl. The top 38% (blue wall, moon medallion, lamp) is empty for the balloon: every head below 40%.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "out_of_frame": [
+       "Ahana and Tez (right of the crop, by the dry plate shelf)"
+      ]
+     },
+     "background": {
+      "record": "L02_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_A.png",
+      "camera": "L02_A pushed in on its centre-right half, a little lower, characters on the paving strip in front of the counter"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "customer side, centre-right, waist up, three-quarter front",
+       "action": "has released the test bowl; opens her right palm towards the five wrap trays, then freezes looking at the separate batter stock tray; left hand rests on clear counter space",
+       "gaze": "the batter stock tray (frame-left)",
+       "expression": "puzzled, thinking",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "customer side, frame-right by the tank, knees up",
+       "action": "listens, staff upright in her right hand",
+       "gaze": "Navya",
+       "expression": "calm and composed: serene, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt",
+       "holding": "staff (right hand)"
+      },
+      {
+       "name": "Vihaan",
+       "position": "customer side, frame-left by the recipe book, waist up, three-quarter back",
+       "action": "listens",
+       "gaze": "Navya",
+       "expression": "attentive (lost profile)",
+       "holding": "nothing"
+      },
+      {
+       "name": "Food helper (wooden helper exactly as in the Wooden Fair Helpers sheet and as painted in P010-1/P011-1; never a robot or metal)",
+       "position": "behind the counter, centre-left, behind the mixing bowl",
+       "action": "still, spoon resting in the bowl, listening",
+       "gaze": "Navya",
+       "expression": "calm",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "test bowl EMPTY on the cold plate under the spout",
+      "five EMPTY sharing trays (small blank tags) in a row; mixing bowl full of filling",
+      "batter stock tray at the dry end beside the unmarked weights",
+      "the plate's painted '1¾ kg' on the book page painted BLANK",
+      "Food Street powered for work: warm fixed lamp on the worktop, cool moonlit edges",
+      "Dosa heater visibly OFF (switch off, no indicator glow), cooking plate cold: no flame, no steam, no batter flow anywhere",
+      "supply tap CLOSED",
+      "the small test bowl is EMPTY on every panel of this page",
+      "wrap filling (mixing bowl) and batter (stock tray at the dry end) stay in separate vessels; the test bowl stays apart from the filling",
+      "Ahana's lamp on the near packing bench (out of frame); Tara's evidence sleeve in her sash pocket; nobody reaches over the cooking plate except to set the empty bowl on the COLD plate (P038-3)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "⅓ kg",
+       "on": "each of the five blank tray tags, only if they read clearly at panel size (else omit; P038-1 carries them)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left to centre, over the blue wall",
+       "w": 0.62,
+       "h": 0.3,
+       "lines": 3,
+       "height_pt": 72,
+       "heads_below": 0.4
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "How much filling do the five trays need, and how much batter should go in this small test?",
+       "where": "upper-centre-right, above Navya",
+       "tail_to": "Navya's mouth (short tail from above, tip 2–6 pt off her face)"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Scene CH02 05A (manuscript planning requirements): do NOT show 5/3 kg or 2/15 kg anywhere (no filled trays, no batter in the test bowl, no amounts on a record); the heat-off indicator is a control state, not teaching copy. Tray tags '⅓ kg' are HTML over blank painted tags (manuscript: 'each identified as a ⅓-kilogram request'); never paint numerals. Plates: L02_C (trays/mixing), L02_D for the closer dispenser cut (paint heater OFF and tap CLOSED: the plate shows them on/open), L02_E for the cold outlet (paint the test bowl EMPTY: the plate shows the later 2/15 kg trial batter; keep the cup swung aside as painted), L02_A for the counter-long two-request view. Continuity from P037: mixing bowl label carries 4¼ kg; source bowls now emptied into it. Next page P039 starts teaching block T2.3A (story paused in this exact 05A state). Tara always calm; Ahana and Tez out of frame on P038-2 to -4 (refs ≤ 6). Pip, Kabir and the girl in green are not on this page. Maths (checker only, nothing printed): 5 × 1/3 = 5/3 and 2/3 × 1/5 = 2/15 are the later answers and must not appear here."
+  },
+  {
+   "page": "P039",
+   "category": "concept",
+   "pattern": "section-opener title band; short narrator text left, the V10 regroup figure as the hero across the right/centre, the single equation on a key-result slate, a bridge line to P040 at the foot",
+   "theme": "b1 ledger plate (calm cream #F7F1E3 field); border from L02_C/L02_E: blue timber with brass corner plates, the brass tank's riveted band; no countable objects (no tray rows) near the figure",
+   "title": "2.3 Multiplication and Division of Proper Fractions",
+   "purpose": "teaching (concept, T2.3A opener): 1/3 × 5 means 5 lots of 1/3; five one-third pieces regroup into 1 whole and 2/3 (V10), so 1/3 × 5 = 5/3 = 1 2/3; bridge to 1/5 of 1/3.",
+   "beats": [
+    "CH02-PAGE039-PANEL01 Section 2.3 opening"
+   ],
+   "panels": [
+    {
+     "id": "P039-1",
+     "beat": "CH02-PAGE039-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "title band (section heading); narrator paragraphs; V10 figure large with its caption directly under it; the equation on a slate; closing bridge paragraph last"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.3A",
+     "heading": "2.3 Multiplication and Division of Proper Fractions",
+     "questions": [],
+     "text": [
+      "What does 1/3 × 5 mean? It means 5 lots of 1/3.",
+      "In this picture, each small blue rectangle is 1/3 of a whole bar. Count 5 of them. Three pieces fill 1 whole bar; 2 pieces remain. So we have 1 whole and 2/3 of another whole.",
+      "Five one-third pieces regroup into one whole and two thirds.",
+      "1/3 × 5 = 1/3 + 1/3 + 1/3 + 1/3 + 1/3 = 5/3 = 1 2/3.",
+      "Now we will find 1/5 of 1/3. This means taking only one fifth of the shaded third, rather than taking 5 copies of it. Let’s show the difference with a picture."
+     ],
+     "equations": [
+      "1/3 × 5 = 1/3 + 1/3 + 1/3 + 1/3 + 1/3 = 5/3 = 1 + 2/3",
+      "5 = 1 × 3 + 2"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-fraction-regroup",
+       "id": "V10",
+       "caption": "Five one-third pieces regroup into one whole and two thirds.",
+       "spec": "Production note V10: Row 1: five identical separate blue rectangles, each exactly 1/3 of a whole bar's length (small gaps between them). Row 2: the SAME five pieces regrouped inside the outlines of two equal whole bars (each bar = 3 piece-widths): bar 1 completely filled by 3 pieces, bar 2 holding 2 pieces with its third cell empty (outline only), reading 1 2/3. No piece changes size or area; equal wholes; optional thin arrows/leader lines from row 1 to row 2. Labels allowed: '1/3' on a piece, '1 whole' under bar 1, '2/3' under the filled part of bar 2. Blue for the pieces (current ChandRush palette if it stays clear; maths clarity first). No kg, trays or story amounts."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only (T2.3A; story paused in Scene CH02 05A state: five empty ⅓-kg trays, empty test bowl, heater off). No companion (no manuscript quote on this page): use the space for a large, exact V10 figure. 'What does 1/3 × 5 mean?' is the narrator's rhetorical opener, answered at once: not a question card. Keep the teaching abstract: do NOT attach kilograms or the five trays to 5/3 (the story answer 5/3 kg is for the reader to connect later), and no tray-row decoration in the border. The [Caption] sentence is the V10 figure caption, printed directly under the figure. 'Three pieces fill 1 whole bar; 2 pieces remain' is tagged '5 = 1 × 3 + 2' (remainder form). data-math notation: the manuscript prints mixed numbers as '1 2/3'; tag them as whole + fraction, e.g. '1 + 2/3' (in sums, bracket each mixed number: '(1 + 2/3) + (2 + 5/6)'). Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.py evaluate) at planning. The last paragraph bridges to P040's three-stage square figure (V11a-R); show nothing of it here."
+  },
+  {
+   "page": "P040",
+   "category": "diagram-led",
+   "pattern": "subhead band; the V11a-R three-stage square strip as the full-width hero (Stage 1 → Stage 2 → Stage 3 with the stage text under each square), then the counting line, the multiplication on a key-result slate, the rule paragraph and the 'does not always make bigger' note as a final plaque",
+   "theme": "b1 ledger plate (calm cream #F7F1E3 field); border from L02_E: blue timber and the brass tank/spout band; no countable decoration near the grid",
+   "title": "Multiplying a Fraction by a Fraction",
+   "purpose": "teaching (diagram-led, T2.3A): 1/5 of 1/3 on a square sheet: 3 rows, 1 blue, cut into 5 columns, 1 dark hatched cell of 15, so 1/3 × 1/5 = (1 × 1)/(3 × 5) = 1/15; multiply top by top, bottom by bottom; 1/15 < 1/3.",
+   "beats": [
+    "CH02-PAGE040-PANEL01 Multiplying a Fraction by a Fraction"
+   ],
+   "panels": [
+    {
+     "id": "P040-1",
+     "beat": "CH02-PAGE040-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "subhead band; three stage squares in a row, each with its own stage paragraph beneath; V11a-R caption under the strip; counting line; equation slate; rule paragraphs; final note plaque"
+     },
+     "background": {
+      "record": "L02_E",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_E.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.3A",
+     "heading": "Multiplying a Fraction by a Fraction",
+     "questions": [],
+     "text": [
+      "In Stage 1, the full square represents 1 whole sheet of paper.",
+      "In Stage 2, divide the sheet into 3 equal strips. Shade 1 strip blue: that is 1/3 of the sheet.",
+      "In Stage 3, divide the blue strip into 5 equal pieces and choose 1 of them. The dark, hatched piece is 1/5 of the blue 1/3. Extend the same cuts through the rest of the square so we can count the equal pieces in the whole sheet.",
+      "Take 1/5 of the shaded 1/3: 1 of the 15 equal cells.",
+      "Count the whole sheet: 3 rows × 5 columns = 15 equal pieces. We chose 1 dark piece, so the answer is 1/15 of the sheet.",
+      "We write “of” as multiplication here: 1/3 × 1/5 = (1 × 1)/(3 × 5) = 1/15.",
+      "The diagram explains the calculation. Multiplying the denominators, 3 × 5, gives the 15 equal parts in the whole. Multiplying the numerators, 1 × 1, gives the 1 part chosen.",
+      "So, to multiply fractions, multiply top by top and bottom by bottom, then simplify. The next example shows this with 2/3 × 1/5.",
+      "Notice that 1/15 is smaller than 1/3. Taking only 1/5 of a positive amount makes it smaller. Multiplication does not always make a number bigger!"
+     ],
+     "equations": [
+      "3 × 5 = 15",
+      "1/3 × 1/5 = (1 × 1)/(3 × 5) = 1/15",
+      "1/15 < 1/3"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-area-grid",
+       "id": "V11a-R",
+       "caption": "Take 1/5 of the shaded 1/3: 1 of the 15 equal cells.",
+       "spec": "Production note V11a-R: three identical squares in a row labelled Stage 1, Stage 2, Stage 3. Stage 1: the whole square, uncut. Stage 2: three equal HORIZONTAL rows, exactly 1 row shaded blue. Stage 3: the same three rows (1 blue) crossed by five equal VERTICAL columns through the whole square = 15 equal cells; exactly ONE cell selected: the first-column cell of the blue row, in dark teal with hatching. Product 1/15. Show no other value and nothing of the 2/3 × 1/5 example (that is P041). Maths clarity first; ChandRush colours only where they keep this clear."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only (T2.3A; story paused in Scene CH02 05A). No companion (no manuscript quote). The manuscript's [Caption] is the V11a-R figure caption (under the three squares). '3 rows × 5 columns = 15 equal pieces' is tagged '3 × 5 = 15'; 'Notice that 1/15 is smaller than 1/3' is tagged '1/15 < 1/3'; '3 × 5' and '1 × 1' in the rule paragraph are not equations (no '='), no extra tags. The text says '1/5 of 1/3' and writes it as 1/3 × 1/5: keep the manuscript's order exactly. Do not show 2/15 or the 2/3 example (next page P041, Example 8, figure V11b-R) and do not attach kilograms or the test bowl to 1/15. Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.py evaluate) at planning."
+  }
+ ]
+}
