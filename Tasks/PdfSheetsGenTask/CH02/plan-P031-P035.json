@@ -1,0 +1,854 @@
+{
+ "pages": [
+  {
+   "page": "P031",
+   "category": "worked-example",
+   "pattern": "bridge line across the top; left 60%: Example 6 question card then the 'Let’s work it through' ledger, (a) and (b) as two ledger sections with a hinge between; right 40%: F6 sixths/tenths bars on top, Your turn card below it and the separable Check flap at the bottom-right",
+   "theme": "b1 ledger plate; border from L02_C: cream marble slab edge with brass trim along the bottom, a brass bowl-rim arc at the top-left corner, blue cupboard timber strip on the left edge",
+   "title": "Example 6",
+   "purpose": "teaching (worked example, T2.2): mixed numbers whose denominators differ but one is a multiple of the other (2 1/3 + 1 1/6 = 3 1/2; 3 1/5 + 1 3/10 = 4 1/2), estimate first; Your turn 2 3/4 + 1 1/2 and 1 4/7 + 2 1/14 with a separable Check.",
+   "beats": [
+    "CH02-PAGE031-PANEL01 Example 6",
+    "CH02-PAGE031-PANEL02 Your turn after Example 6"
+   ],
+   "panels": [
+    {
+     "id": "P031-1",
+     "beat": "CH02-PAGE031-PANEL01",
+     "box": [
+      24,
+      24,
+      500,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "bridge line, Example 6 question card, 'Let’s work it through' ledger (a) 7 steps, (b) 4 steps. F6 sits top-right (x 540-840, y 24-250) and belongs to this panel"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 04A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P031-2",
+     "beat": "CH02-PAGE031-PANEL02",
+     "box": [
+      540,
+      258,
+      300,
+      360
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Your turn question card on top; 'Check your method' as a separable flap below it (answers only there)"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 04A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.2",
+     "role": "bridge line printed above the Example 6 heading (no heading of its own)",
+     "text": [
+      "In those additions, the two fraction parts already had the same denominator. Next we will add numbers such as 2 1/3 and 1 1/6, where the denominators 3 and 6 are different."
+     ],
+     "equations": [],
+     "diagrams": [],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.2",
+     "heading": "Example 6",
+     "questions": [
+      "Evaluate each sum.",
+      "(a)  2 1/3 + 1 1/6",
+      "(b)  3 1/5 + 1 3/10"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) We are adding 2 1/3 + 1 1/6. For a quick estimate, use 2 instead of 2 1/3 and 1 instead of 1 1/6: 2 + 1 = 3. The exact answer will be a little higher.",
+      "Add the whole-number parts: 2 + 1 = 3.",
+      "Next add 1/3 and 1/6. Their denominators differ, so make them match:",
+      "1/3 = (1 × 2)/(3 × 2) = 2/6. Keep the other fraction, 1/6, unchanged.",
+      "Add the fractions: 2/6 + 1/6 = 3/6. Together with the 3 wholes, that gives 3 3/6.",
+      "Simplify: 3/6 = (3 ÷ 3)/(6 ÷ 3) = 1/2.",
+      "Answer: 3 1/2. Check: 3 1/2 is 1/2 more than our estimate of 3.",
+      "(b) For 3 1/5 + 1 3/10, an estimate using nearby halves is 3 + 1 1/2 = 4 1/2.",
+      "For the exact sum, add the whole-number parts: 3 + 1 = 4. Then give the fraction parts, 1/5 and 3/10, denominator 10:",
+      "1/5 = (1 × 2)/(5 × 2) = 2/10. The fraction 3/10 stays as it is.",
+      "Add: 2/10 + 3/10 = 5/10. Simplify: 5/10 = (5 ÷ 5)/(10 ÷ 5) = 1/2."
+     ],
+     "equations": [
+      "2 + 1 = 3",
+      "1/3 = (1 × 2)/(3 × 2) = 2/6",
+      "2/6 + 1/6 = 3/6",
+      "3/6 = (3 ÷ 3)/(6 ÷ 3) = 1/2",
+      "3 + (1 + 1/2) = 4 + 1/2",
+      "3 + 1 = 4",
+      "1/5 = (1 × 2)/(5 × 2) = 2/10",
+      "2/10 + 3/10 = 5/10",
+      "5/10 = (5 ÷ 5)/(10 ÷ 5) = 1/2",
+      "(3 + 1/5) + (1 + 3/10) = 4 + 1/2 = 4 + 1/2"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-fraction-bars",
+       "id": "F6",
+       "spec": "Top-right (x 540-840, y 24-250), exact SVG, two rows of identical-width whole bars. Row 1: a bar in thirds with 1 third shaded directly above a bar in sixths with 2 sixths shaded (label '1/3 = 2/6'); then that sixths bar with 2 + 1 sixths shaded (label '2/6 + 1/6 = 3/6 = 1/2', a light half-mark at the midpoint). Row 2: a bar in fifths with 1 fifth shaded above a bar in tenths with 2 tenths shaded (label '1/5 = 2/10'). No Your turn values."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.2",
+     "heading": "Your turn after Example 6",
+     "questions": [
+      "Evaluate and simplify.",
+      "(a)  2 3/4 + 1 1/2",
+      "(b)  1 4/7 + 2 1/14"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Change 1/2 to (1 × 2)/(2 × 2) = 2/4.",
+      "2 3/4 + 1 1/2 = 3 + 3/4 + 2/4 = 3 + 5/4.",
+      "Since 5/4 = 1 1/4, the total is 3 + 1 1/4 = 4 1/4.",
+      "(b) Change 4/7 to (4 × 2)/(7 × 2) = 8/14.",
+      "1 4/7 + 2 1/14 = 3 + (8 + 1)/14 = 3 9/14."
+     ],
+     "equations": [
+      "1/2 = (1 × 2)/(2 × 2) = 2/4",
+      "(2 + 3/4) + (1 + 1/2) = 3 + 3/4 + 2/4 = 3 + 5/4",
+      "5/4 = 1 + 1/4",
+      "3 + (1 + 1/4) = 4 + 1/4",
+      "4/7 = (4 × 2)/(7 × 2) = 8/14",
+      "(1 + 4/7) + (2 + 1/14) = 3 + (8 + 1)/14 = 3 + 9/14"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only (two manuscript panels: Example 6, then Your turn). No companion quote on this page, so no companion figure (LESSONS 2026-11-26): the space goes to F6. The bridge line ('In those additions…') prints first, above the Example 6 heading. Your turn questions sit before their Check; the Check is separable/covered. data-math notation: the manuscript prints mixed numbers as '2 1/3'; tag them as '2 + 1/3' (in a sum, bracket each mixed number: '(2 + 1/3) + (1 + 1/6)'). Typeset every mixed number as a whole number plus a stacked fraction, never '21/3'. Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.evaluate) at planning. Manuscript: friendly teacher narrator; paused story state 04A only (two covered filling bowls 1 3/4 kg and 2 1/2 kg, empty mixing bowl); keep the total 4 1/4 kg out of every picture and border until T2.2 is complete (P036).",
+   "art": {
+    "idea": "Match the denominators by doubling: thirds become sixths and fifths become tenths, then add the wholes and the parts.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_C",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_C materials (cool filling end of the recipe counter); B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "cream marble slab edge with brass trim as the bottom rail; a narrow blue cupboard-timber strip with brass corner plates on the LEFT edge only; a single brass bowl-rim arc at the top-left corner"
+    },
+    "hero": "F6: thirds over sixths (1/3 = 2/6) and fifths over tenths (1/5 = 2/10), identical-width bars",
+    "panes": {
+     "bridge line": "full-width .tbox at the top",
+     "left 60%": "Example 6 question card, ledger (a) then (b) with a hinge line between",
+     "F6": "top-right, x 540-840, y 24-250",
+     "Your turn + Check": "right column below F6; Check as a fold-up flap"
+    },
+    "illustrate": "Exact SVG; each pair of bars has identical width; heavier ticks for thirds/fifths, light ticks for sixths/tenths; labels only as specified.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for the matched denominator (2/6, 2/10), terracotta for the whole-number parts",
+    "delights": [
+     "the hinge between (a) and (b) is a brass bowl-lid seam",
+     "each estimate sits on a small brass weight-shaped tag (no numerals painted)",
+     "the Check flap has a cool-marble back"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "First T2.2 page with a right-column figure over the Your turn card; differs from P030's layout (keep different).",
+    "needs_new_art": false
+   }
+  },
+  {
+   "page": "P032",
+   "category": "worked-example",
+   "pattern": "intro .tbox across the top; Example 7 question card (both parts, (b) is solved on P033) on the left; a wide ledger for (a) down the left two-thirds; right third: F7a multiples ladders meeting at 12 over F7b twelfths bars",
+   "theme": "b1 ledger plate; border from L02_C: brass hanging-lamp bracket arm at the top-right corner, blue timber with brass pinstripe along the top, cream marble slab edge down the right side",
+   "title": "Example 7",
+   "purpose": "teaching (worked example, T2.2): unlike denominators 3 and 4, common denominator 12 from the multiples lists; 3 1/3 + 1 3/4 = 5 1/12 after regrouping 13/12; part (b) is set here and solved on P033.",
+   "beats": [
+    "CH02-PAGE032-PANEL01 Example 7"
+   ],
+   "panels": [
+    {
+     "id": "P032-1",
+     "beat": "CH02-PAGE032-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "intro line, Example 7 question card ((a) and (b)), 'Let’s work it through' ledger for (a) only (9 steps); F7a/F7b in the right third (x 580-840). Part (b)'s working is on P033: no (b) answer here"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 04A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.2",
+     "role": "intro line printed above the Example 7 heading",
+     "text": [
+      "Next we will add 3 1/3 + 1 3/4. The fraction parts have denominators 3 and 4. Neither 3 nor 4 works as a common denominator, so we will find a new denominator for both fractions."
+     ],
+     "equations": [],
+     "diagrams": [],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.2",
+     "heading": "Example 7",
+     "questions": [
+      "Evaluate each sum.",
+      "(a)  3 1/3 + 1 3/4",
+      "(b)  4 1/5 + 1 1/3"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) First estimate using nearby halves: 3 1/3 is near 3 1/2, and 1 3/4 is near 1 1/2. So a useful estimate is 3 1/2 + 1 1/2 = 5.",
+      "Now add the whole-number parts exactly: 3 + 1 = 4.",
+      "For the fraction parts, 1/3 and 3/4, find a common denominator. Multiples of 3 are 3, 6, 9, 12, … . Multiples of 4 are 4, 8, 12, … . The first shared multiple is 12.",
+      "Give 1/3 denominator 12: 1/3 = (1 × 4)/(3 × 4) = 4/12.",
+      "Give 3/4 denominator 12 too: 3/4 = (3 × 3)/(4 × 3) = 9/12.",
+      "Add the fraction parts: 4/12 + 9/12 = 13/12.",
+      "We can take 1 whole out of 13/12: 13/12 = 12/12 + 1/12 = 1 + 1/12.",
+      "Add the extra whole to the 4 we already had: 4 + 1 + 1/12 = 5 1/12.",
+      "Our answer, 5 1/12, is close to the estimate of 5."
+     ],
+     "equations": [
+      "(3 + 1/2) + (1 + 1/2) = 5",
+      "3 + 1 = 4",
+      "LCM(3, 4) = 12",
+      "1/3 = (1 × 4)/(3 × 4) = 4/12",
+      "3/4 = (3 × 3)/(4 × 3) = 9/12",
+      "4/12 + 9/12 = 13/12",
+      "13/12 = 12/12 + 1/12 = 1 + 1/12",
+      "4 + 1 + 1/12 = 5 + 1/12"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-multiples-ladders",
+       "id": "F7a",
+       "spec": "Right third, top: two short horizontal ladders of rungs, 'Multiples of 3: 3, 6, 9, 12' and 'Multiples of 4: 4, 8, 12', aligned on a shared scale so both reach 12 at the same x; 12 ringed once in teal where they meet. Only the numbers the step prints (3, 6, 9, 12 and 4, 8, 12)."
+      },
+      {
+       "type": "svg-fraction-bars",
+       "id": "F7b",
+       "spec": "Right third, below F7a: two identical-width whole bars cut into 12 equal parts. Bar 1: 4 parts teal (label '1/3 = 4/12', heavier ticks every 4 parts); bar 2: 9 parts terracotta (label '3/4 = 9/12', heavier ticks every 3 parts). Below them: one full bar of 12 plus a second bar with 1 part shaded, label '13/12 = 1 + 1/12' (print as 1 1/12). Every part the same width."
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only, one manuscript panel. No companion quote, no figure of a character. The question card shows both (a) and (b); only (a) is worked here, (b) continues on P033 (question before solution holds). The phrase 'The first shared multiple is 12' is tagged LCM(3, 4) = 12. data-math notation: the manuscript prints mixed numbers as '2 1/3'; tag them as '2 + 1/3' (in a sum, bracket each mixed number: '(2 + 1/3) + (1 + 1/6)'). Typeset every mixed number as a whole number plus a stacked fraction, never '21/3'. Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.evaluate) at planning. Manuscript: friendly teacher narrator; paused story state 04A only (two covered filling bowls 1 3/4 kg and 2 1/2 kg, empty mixing bowl); keep the total 4 1/4 kg out of every picture and border until T2.2 is complete (P036).",
+   "art": {
+    "idea": "Two counting ladders, threes and fours, meet at 12; then the twelfths overflow into one whole and 1/12.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_C",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_C materials (cool filling end of the recipe counter); B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "blue timber band with a gold pinstripe along the TOP; cream marble slab edge running down the RIGHT side beside the figures; a brass lamp-bracket arm at the top-right corner holding an unlit-looking small lantern (no countable decoration near the figures)"
+    },
+    "hero": "F7a ladders meeting at 12 above F7b twelfths bars, with the overflow 13/12 = 1 1/12 shown as one full bar plus one part",
+    "panes": {
+     "intro": ".tbox across the top",
+     "question card": "left, both parts",
+     "ledger": "left two-thirds, (a) only",
+     "F7a/F7b": "right third, x 580-840"
+    },
+    "illustrate": "Exact SVG; ladders on one shared scale; every twelfth the same width.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for 4/12 and the meeting point 12, terracotta for 9/12",
+    "delights": [
+     "the two ladders are brass rails with round rungs, like the counter's bowl rims",
+     "the overflow whole is drawn as a full brass bowl outline",
+     "13/12 sits on a small marble plaque"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "One wide ledger with a tall figure column; unlike P031's two-section ledger and right-column Your turn.",
+    "needs_new_art": false
+   }
+  },
+  {
+   "page": "P033",
+   "category": "worked-example",
+   "pattern": "left two-thirds: Example 7 (b) ledger continued from P032, then Your turn card and the separable Check flap; right column: F7c 3 × 5 grid on top, Tez companion inset (Q02) at the bottom-right, read last",
+   "theme": "b1 ledger plate; border from L02_C: blue cupboard doors with brass corner plates and the cupboard's compass-star medallion on the RIGHT edge beside the inset, cream marble slab edge along the top",
+   "title": "Example 7",
+   "purpose": "teaching (worked example, T2.2): Example 7 (b) 4 1/5 + 1 1/3 = 5 8/15 with denominator 15; Your turn 4 1/3 + 1 1/5 and 3 1/2 + 1 6/7 with a separable Check; companion inset CH02 Q02 (Tez) after the completed passage.",
+   "beats": [
+    "CH02-PAGE033-PANEL01 Example 7 (b) continued",
+    "CH02-PAGE033-PANEL01 Your turn after Example 7",
+    "CH02-PAGE033-PANEL02 Companion inset CH02 Q02"
+   ],
+   "panels": [
+    {
+     "id": "P033-1",
+     "beat": "CH02-PAGE033-PANEL01",
+     "box": [
+      24,
+      24,
+      576,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 7 (b) ledger (5 steps; a small 'Example 7' running heading so the reader knows it continues; never print the word 'continued'), then Your turn question card and the separable 'Check your method' flap. F7c sits top-right (x 612-840, y 24-300) and belongs to this panel"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 04A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P033-2",
+     "beat": "CH02-PAGE033-PANEL02 Companion inset CH02 Q02",
+     "box": [
+      612,
+      316,
+      228,
+      302
+     ],
+     "art": {
+      "kind": "new",
+      "item": "V-TEZ-P033",
+      "aspect": "portrait 1024x1536 (cropped to ~0.75:1 inset)",
+      "as": "companion inset framed by the blue cupboard timber of the right border, soft edges into the page; balloon = the panel bubble",
+      "frame": "very low camera at Tez's eye height on the clear paving in front of the cool filling end of the recipe counter (L02_C as painted, camera dropped to floor level and pulled back). The blue cupboard doors with brass corner plates fill the middle band; the pale marble counter edge runs across the top 18% with one closed, covered brass filling bowl just showing at its left end (lid on, its front label turned away or blank; no numerals, no food visible). Tez sits upright on the paving at frame-centre-lower, forepaws together, nose lifted, three-quarter front, looking at the reader with a sly, pleased look. The upper 30% (marble edge and the cupboard doors above his head) stays calm for the balloon; Tez's head top below 52%. Nothing eaten or mixed; the empty mixing bowl, the weights, the book and the balance are out of frame. No lettering or numerals anywhere.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Navya, Vihaan, Tara and the food helper (independent companion moment; no plot)"
+      ],
+      "reuse_checked": "CH02 Tez panels P001-2, P001-4, P002-1, P003-1, P003-3, P003-4, P004-1, P006-3 show him on four paws or looking at the counter/shelf/Ahana at other plates, never sitting with forepaws together facing the reader at the cool end; CH01 V-TEZ-P039 is Lantern Street (wrong location). New vignette needed (1 image)."
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "floor level, pulled back: paving in front, cupboard doors, pale counter edge at the top; the covered bowls' painted labels cropped out or turned away"
+     },
+     "characters": [
+      {
+       "name": "Tez",
+       "position": "centre-lower of the inset, sitting on the clear paving below the cool counter, three-quarter front",
+       "action": "sits upright, forepaws together, nose lifted",
+       "gaze": "the reader",
+       "expression": "sly, pleased (nose following the filling)",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "one closed, covered filling bowl at the counter edge, top-left, lid on, label blank or turned away",
+      "empty mixing bowl: out of frame (no 4 1/4 kg anywhere)",
+      "book, balance and the seven weights: out of frame",
+      "no food eaten, poured or mixed (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top of the inset over the marble edge and upper cupboard doors, tail down to Tez's mouth from the open side (63 chars at ~200 pt = 3 lines = 72 pt)",
+       "w": 0.9,
+       "h": 0.3
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Tez",
+       "text": "I’m following the fractions. My nose is following the filling.",
+       "where": "top of the inset",
+       "tail_to": "Tez's mouth (tip 2-6 pt short of the face)",
+       "role": "companion remark: .say.aside, warm-cream tint"
+      }
+     ]
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.2",
+     "heading": "Example 7",
+     "role": "continuation of Example 7 from P032: part (b) only",
+     "questions": [],
+     "text": [
+      "(b) Now add 4 1/5 + 1 1/3. Estimate using 4 and 1 1/2: 4 + 1 1/2 = 5 1/2.",
+      "The exact whole-number total is 4 + 1 = 5. Give the fraction parts, 1/5 and 1/3, denominator 15:",
+      "1/5 = (1 × 3)/(5 × 3) = 3/15; 1/3 = (1 × 5)/(3 × 5) = 5/15.",
+      "Add the fractions: 3/15 + 5/15 = 8/15.",
+      "Add the whole-number total: 5 + 8/15 = 5 8/15."
+     ],
+     "equations": [
+      "4 + (1 + 1/2) = 5 + 1/2",
+      "4 + 1 = 5",
+      "1/5 = (1 × 3)/(5 × 3) = 3/15",
+      "1/3 = (1 × 5)/(3 × 5) = 5/15",
+      "3/15 + 5/15 = 8/15",
+      "5 + 8/15 = 5 + 8/15"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-grid",
+       "id": "F7c",
+       "spec": "Top-right (x 612-840, y 24-300): one square whole cut into a 3 × 5 grid of 15 equal cells (3 rows, 5 columns). One column of 3 cells shaded teal (label '1/5 = 3/15'); one row of 5 cells shaded terracotta (label '1/3 = 5/15'); the overlap cell hatched in both colours. Caption under it uses only those two labels. No Your turn values."
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.2",
+     "heading": "Your turn after Example 7",
+     "questions": [
+      "Evaluate and simplify.",
+      "(a)  4 1/3 + 1 1/5",
+      "(b)  3 1/2 + 1 6/7"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Use denominator 15: 1/3 = (1 × 5)/(3 × 5) = 5/15; 1/5 = (1 × 3)/(5 × 3) = 3/15.",
+      "4 1/3 + 1 1/5 = 5 + (5 + 3)/15 = 5 8/15.",
+      "(b) Use denominator 14: 1/2 = (1 × 7)/(2 × 7) = 7/14; 6/7 = (6 × 2)/(7 × 2) = 12/14.",
+      "3 1/2 + 1 6/7 = 4 + 7/14 + 12/14 = 4 + 19/14.",
+      "19/14 = 1 5/14, so 4 + 1 5/14 = 5 5/14."
+     ],
+     "equations": [
+      "1/3 = (1 × 5)/(3 × 5) = 5/15",
+      "1/5 = (1 × 3)/(5 × 3) = 3/15",
+      "(4 + 1/3) + (1 + 1/5) = 5 + (5 + 3)/15 = 5 + 8/15",
+      "1/2 = (1 × 7)/(2 × 7) = 7/14",
+      "6/7 = (6 × 2)/(7 × 2) = 12/14",
+      "(3 + 1/2) + (1 + 6/7) = 4 + 7/14 + 12/14 = 4 + 19/14",
+      "19/14 = 1 + 5/14",
+      "4 + (1 + 5/14) = 5 + 5/14"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [
+    {
+     "item": "V-TEZ-P033",
+     "kind": "vignette",
+     "desc": "Tez (pack sheet) sitting on the paving below the L02_C cool counter, forepaws together, nose lifted, looking at the reader; one covered bowl at the counter edge, label blank/turned away"
+    }
+   ],
+   "notes": "Companion inset Q02 is printed because the manuscript gives Tez's line; it follows the completed teaching passage (bottom-right, read last). Location CH02 L02 (cool filling end, L02_C). The plate paints '1 3/4 kg' and '2 1/2 kg' on the covered bowls: the vignette must crop those labels out or paint them blank (painted art never carries numerals). In F7c the grid is 3 × 5 = 15 cells: shade one column (1/5) and one row (1/3). Example 7 (b)'s question was printed on P032. data-math notation: the manuscript prints mixed numbers as '2 1/3'; tag them as '2 + 1/3' (in a sum, bracket each mixed number: '(2 + 1/3) + (1 + 1/6)'). Typeset every mixed number as a whole number plus a stacked fraction, never '21/3'. Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.evaluate) at planning. Manuscript: friendly teacher narrator; paused story state 04A only (two covered filling bowls 1 3/4 kg and 2 1/2 kg, empty mixing bowl); keep the total 4 1/4 kg out of every picture and border until T2.2 is complete (P036).",
+   "art": {
+    "idea": "Fifteenths from a 3 × 5 grid: a column is 1/5, a row is 1/3; Tez's nose follows the filling while we follow the fractions.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_C",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_C materials (cool filling end of the recipe counter); B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "cream marble slab edge as the TOP rail; blue cupboard doors with brass corner plates and the gold compass-star medallion forming the RIGHT edge around the Tez inset; thin brass hairline at the bottom breaking around the pagemark"
+    },
+    "hero": "F7c 3 × 5 grid above the Tez inset in the right column",
+    "panes": {
+     "left two-thirds": "Example 7 (b) ledger, Your turn card, Check flap",
+     "F7c": "right column top, x 612-840, y 24-300",
+     "Tez inset": "bottom-right, x 612-840, y 316-618, read last, his quote in a speech balloon never covering his head"
+    },
+    "illustrate": "Exact SVG grid of 15 identical cells; one column teal, one row terracotta.",
+    "cast": "Tez vignette V-TEZ-P033 at the cool counter (sitting, forepaws together, nose lifted, looking at the reader)",
+    "colour": "Teal 3/15, terracotta 5/15; Tez's warm amber against the cool blue cupboards",
+    "delights": [
+     "Tez's inset opens like a cupboard door on brass hinges",
+     "a faint curl of steam-free cool air line (no smell lines on food)",
+     "the compass-star medallion sits just above the inset"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Grid figure over a companion inset; unlike P032's ladders and P031's bars.",
+    "needs_new_art": true
+   }
+  },
+  {
+   "page": "P034",
+   "category": "practice-set",
+   "pattern": "title band (Practice 2B heading, the estimate idea with a small number line); two question rows: Question 1 (a)-(c) cards then Question 2 (a)-(c) cards with an empty 'Estimate' slot and an empty 'Actual value' slot each; Check your method for both as one separable fold-up strip along the bottom",
+   "theme": "b1 ledger plate; border from L02_C: a row of brass bowl rims as an unmarked top rule (five, evenly spaced, not near any fraction), cream marble with brass trim at the bottom",
+   "title": "Practice 2B",
+   "purpose": "teaching (practice set, T2.2): Practice 2B intro (estimate with easy nearby numbers, 4 2/3 + 2 1/3 is about 5 + 2 = 7), Question 1 (same denominators, regroup) and Question 2 (estimate, then actual), with a separable Check.",
+   "beats": [
+    "CH02-PAGE034-PANEL01 Practice 2B intro",
+    "CH02-PAGE034-PANEL01 Practice 2B Question 1",
+    "CH02-PAGE034-PANEL01 Practice 2B Question 2"
+   ],
+   "panels": [
+    {
+     "id": "P034-1",
+     "beat": "CH02-PAGE034-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "title band with heading, intro and F8 number line; Question 1 cards (a)-(c); Question 2 cards (a)-(c) with empty Estimate/Actual slots (never pre-filled); 'Check your method' for Q1 then Q2 on a covered strip/flap below the cards"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 04A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.2",
+     "heading": "Practice 2B",
+     "questions": [],
+     "text": [
+      "An estimate uses easy numbers near the given numbers. For example, 4 2/3 is near 5 and 2 1/3 is near 2, so their sum is about 5 + 2 = 7. Then calculate the exact answer. Different sensible estimates are possible."
+     ],
+     "equations": [
+      "5 + 2 = 7"
+     ],
+     "diagrams": [
+      {
+       "type": "numberline",
+       "id": "F8",
+       "spec": "Small, in the title band: number line 0 to 8 with whole-number ticks; 2 1/3 marked one third of the way from 2 to 3 with a short arrow to 2; 4 2/3 marked two thirds of the way from 4 to 5 with a short arrow to 5. Labels '2 1/3' and '4 2/3' (stacked fractions); no sum painted on the line."
+      }
+     ],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.2",
+     "heading": "Practice 2B Question 1",
+     "questions": [
+      "Evaluate. Give answers in simplest form.",
+      "(a)  2 1/4 + 1/4",
+      "(b)  3 5/8 + 2 7/8",
+      "(c)  1 6/19 + 2 13/19"
+     ],
+     "text": [
+      "Check your method",
+      "(a) 2 1/4 + 1/4 = 2 + (1 + 1)/4 = 2 2/4 = 2 1/2.",
+      "(b) 3 5/8 + 2 7/8 = 5 + (5 + 7)/8 = 5 + 12/8.",
+      "Regroup 12/8 = 1 4/8 = 1 1/2, so the total is 5 + 1 1/2 = 6 1/2.",
+      "(c) 1 6/19 + 2 13/19 = 3 + (6 + 13)/19 = 3 + 1 = 4."
+     ],
+     "equations": [
+      "(2 + 1/4) + 1/4 = 2 + (1 + 1)/4 = 2 + 2/4 = 2 + 1/2",
+      "(3 + 5/8) + (2 + 7/8) = 5 + (5 + 7)/8 = 5 + 12/8",
+      "12/8 = 1 + 4/8 = 1 + 1/2",
+      "5 + (1 + 1/2) = 6 + 1/2",
+      "(1 + 6/19) + (2 + 13/19) = 3 + (6 + 13)/19 = 3 + 1 = 4"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.2",
+     "heading": "Practice 2B Question 2",
+     "questions": [
+      "Estimate first, then find the actual value. Give answers in simplest form.",
+      "(a)  4 2/3 + 2 1/3",
+      "(b)  3 1/4 + 1 3/4",
+      "(c)  6 1/6 + 2 5/6"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Estimate: 5 + 2 = 7.",
+      "Actual value: 4 2/3 + 2 1/3 = 6 + (2 + 1)/3 = 6 + 1 = 7.",
+      "(b) Estimate: 3 + 2 = 5.",
+      "Actual value: 3 1/4 + 1 3/4 = 4 + (1 + 3)/4 = 4 + 1 = 5.",
+      "(c) Estimate: 6 + 3 = 9.",
+      "Actual value: 6 1/6 + 2 5/6 = 8 + (1 + 5)/6 = 8 + 1 = 9."
+     ],
+     "equations": [
+      "5 + 2 = 7",
+      "(4 + 2/3) + (2 + 1/3) = 6 + (2 + 1)/3 = 6 + 1 = 7",
+      "3 + 2 = 5",
+      "(3 + 1/4) + (1 + 3/4) = 4 + (1 + 3)/4 = 4 + 1 = 5",
+      "6 + 3 = 9",
+      "(6 + 1/6) + (2 + 5/6) = 8 + (1 + 5)/6 = 8 + 1 = 9"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Practice set; Questions 3 and 4 continue on P035, Question 5 on P036. No companion (no manuscript quote). Question cards must not leak answers: Estimate and Actual slots stay empty; answers only in the separable Check. The intro's example (4 2/3 + 2 1/3 about 7) is also Question 2 (a): that is the manuscript's choice, keep both. data-math notation: the manuscript prints mixed numbers as '2 1/3'; tag them as '2 + 1/3' (in a sum, bracket each mixed number: '(2 + 1/3) + (1 + 1/6)'). Typeset every mixed number as a whole number plus a stacked fraction, never '21/3'. Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.evaluate) at planning. Manuscript: friendly teacher narrator; paused story state 04A only (two covered filling bowls 1 3/4 kg and 2 1/2 kg, empty mixing bowl); keep the total 4 1/4 kg out of every picture and border until T2.2 is complete (P036).",
+   "art": {
+    "idea": "Estimate first with easy nearby whole numbers, then add exactly: six sums that regroup into whole numbers.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_C",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_C materials (cool filling end of the recipe counter); B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "a brass rail along the top carrying five evenly spaced, unlabelled bowl-rim discs (decorative, away from the fractions); cream marble slab edge with brass trim as the bottom rail"
+    },
+    "hero": "F8 small number line in the title band, then two rows of three cream question cards",
+    "panes": {
+     "title band": "Practice 2B heading, intro text, F8",
+     "Question 1 row": "three cards (a)-(c)",
+     "Question 2 row": "three cards with empty Estimate / Actual slots",
+     "Check strip": "separable fold-up strip, Q1 then Q2"
+    },
+    "illustrate": "Exact SVG number line, ticks evenly spaced, thirds placed exactly.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for estimates (in the Check only), ink on cream for the cards",
+    "delights": [
+     "each Q2 card has a small brass 'about' dial slot (empty)",
+     "the Check strip folds up on a marble hinge",
+     "the heading rule ends in the compass-star medallion"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Two-row card sheet with a number-line title band; unlike P020's 3 x 2 grid of pair cards.",
+    "needs_new_art": false
+   }
+  },
+  {
+   "page": "P035",
+   "category": "practice-set",
+   "pattern": "two columns: left Question 3 (a)-(c) as a vertical stack of cards, right Question 4 (a)-(c) as a stack with empty Estimate slots; each column's Check your method as its own covered flap at the column foot (Q3 flap left, Q4 flap right)",
+   "theme": "b1 ledger plate; border from L02_C: brass dispenser pipe running down the LEFT edge with two plain brass valve wheels, cream marble slab edge along the bottom with brass trim",
+   "title": "Practice 2B",
+   "purpose": "teaching (practice set, T2.2): Practice 2B Question 3 (one denominator a multiple of the other) and Question 4 (estimate, then actual, with regrouping: 5 1/6, 19 1/14, 16 8/9), with separable Checks.",
+   "beats": [
+    "CH02-PAGE035-PANEL01 Practice 2B Question 3",
+    "CH02-PAGE035-PANEL01 Practice 2B Question 4"
+   ],
+   "panels": [
+    {
+     "id": "P035-1",
+     "beat": "CH02-PAGE035-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "two columns: Question 3 cards + its Check flap (left), Question 4 cards with empty Estimate slots + its Check flap (right, 11 steps: the longer flap). Answers only on the flaps"
+     },
+     "background": {
+      "record": "L02_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: paused story state 04A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.2",
+     "heading": "Practice 2B Question 3",
+     "questions": [
+      "Evaluate. Give answers in simplest form.",
+      "(a)  2 3/5 + 1 3/10",
+      "(b)  3 7/10 + 1 1/2",
+      "(c)  2 1/3 + 3 5/9"
+     ],
+     "text": [
+      "Check your method",
+      "(a) 3/5 = (3 × 2)/(5 × 2) = 6/10.",
+      "2 3/5 + 1 3/10 = 3 + (6 + 3)/10 = 3 9/10.",
+      "(b) 1/2 = (1 × 5)/(2 × 5) = 5/10.",
+      "3 7/10 + 1 1/2 = 4 + (7 + 5)/10 = 4 + 12/10.",
+      "Since 12/10 = 1 2/10 = 1 1/5, the total is 5 1/5.",
+      "(c) 1/3 = (1 × 3)/(3 × 3) = 3/9.",
+      "2 1/3 + 3 5/9 = 5 + (3 + 5)/9 = 5 8/9."
+     ],
+     "equations": [
+      "3/5 = (3 × 2)/(5 × 2) = 6/10",
+      "(2 + 3/5) + (1 + 3/10) = 3 + (6 + 3)/10 = 3 + 9/10",
+      "1/2 = (1 × 5)/(2 × 5) = 5/10",
+      "(3 + 7/10) + (1 + 1/2) = 4 + (7 + 5)/10 = 4 + 12/10",
+      "12/10 = 1 + 2/10 = 1 + 1/5",
+      "1/3 = (1 × 3)/(3 × 3) = 3/9",
+      "(2 + 1/3) + (3 + 5/9) = 5 + (3 + 5)/9 = 5 + 8/9"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.2",
+     "heading": "Practice 2B Question 4",
+     "questions": [
+      "Estimate first, then find the actual value. Give answers in simplest form.",
+      "(a)  3 1/2 + 1 2/3",
+      "(b)  10 5/7 + 8 5/14",
+      "(c)  9 5/9 + 7 1/3"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  Estimate: 3 + 2 = 5.",
+      "Use denominator 6: 1/2 = (1 × 3)/(2 × 3) = 3/6; 2/3 = (2 × 2)/(3 × 2) = 4/6.",
+      "3 1/2 + 1 2/3 = 4 + 3/6 + 4/6 = 4 + 7/6.",
+      "Regroup 7/6 = 1 1/6, giving 4 + 1 1/6 = 5 1/6.",
+      "(b)  Estimate: 11 + 8 = 19.",
+      "Change 5/7 to (5 × 2)/(7 × 2) = 10/14.",
+      "10 5/7 + 8 5/14 = 18 + 10/14 + 5/14 = 18 + 15/14.",
+      "Regroup 15/14 = 1 1/14, giving 18 + 1 1/14 = 19 1/14.",
+      "(c)  Estimate: 10 + 7 = 17.",
+      "Change 1/3 to (1 × 3)/(3 × 3) = 3/9.",
+      "9 5/9 + 7 1/3 = 16 + (5 + 3)/9 = 16 8/9."
+     ],
+     "equations": [
+      "3 + 2 = 5",
+      "1/2 = (1 × 3)/(2 × 3) = 3/6",
+      "2/3 = (2 × 2)/(3 × 2) = 4/6",
+      "(3 + 1/2) + (1 + 2/3) = 4 + 3/6 + 4/6 = 4 + 7/6",
+      "7/6 = 1 + 1/6",
+      "4 + (1 + 1/6) = 5 + 1/6",
+      "11 + 8 = 19",
+      "5/7 = (5 × 2)/(7 × 2) = 10/14",
+      "(10 + 5/7) + (8 + 5/14) = 18 + 10/14 + 5/14 = 18 + 15/14",
+      "15/14 = 1 + 1/14",
+      "18 + (1 + 1/14) = 19 + 1/14",
+      "10 + 7 = 17",
+      "1/3 = (1 × 3)/(3 × 3) = 3/9",
+      "(9 + 5/9) + (7 + 1/3) = 16 + (5 + 3)/9 = 16 + 8/9"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Practice set continued from P034 (heading 'Practice 2B' kept as the page title); Question 5 follows on P036. No companion (no manuscript quote). Question cards must not leak answers: Estimate slots empty; answers only on the separable flaps. Q3 (b)'s final total ('the total is 5 1/5') is in words in the manuscript: print it as written (no extra equation). The text is long (18 Check steps): use the full 816 pt width in two columns, 14/18 type, no figure. data-math notation: the manuscript prints mixed numbers as '2 1/3'; tag them as '2 + 1/3' (in a sum, bracket each mixed number: '(2 + 1/3) + (1 + 1/6)'). Typeset every mixed number as a whole number plus a stacked fraction, never '21/3'. Every entry in teaching[].equations was recomputed exactly (Fraction, pipeline/mathcheck.evaluate) at planning. Manuscript: friendly teacher narrator; paused story state 04A only (two covered filling bowls 1 3/4 kg and 2 1/2 kg, empty mixing bowl); keep the total 4 1/4 kg out of every picture and border until T2.2 is complete (P036).",
+   "art": {
+    "idea": "Two stacks of sums, one stack per question, each with its own fold-down answer flap.",
+    "scene": {
+     "plate": "none behind text (calm light field); border materials from L02_C",
+     "grade": "calm light field #F7F1E3 (no plate behind text); border built from L02_C materials (cool filling end of the recipe counter); B1 P039 markup and V09 type",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "a brass dispenser pipe running down the LEFT edge with two plain valve wheels (no gauges with numerals); cream marble slab edge with brass trim as the bottom rail, broken around the pagemark"
+    },
+    "hero": "two columns of question cards with their Check flaps; no figure (text is long)",
+    "panes": {
+     "left column": "Question 3 cards (a)-(c) and its Check flap",
+     "right column": "Question 4 cards (a)-(c) with empty Estimate slots and its Check flap"
+    },
+    "illustrate": "No SVG figure; fractions typeset as stacked fractions, mixed numbers as whole + stacked fraction.",
+    "cast": "none: teaching pause, no companion, no scenic background (manuscript)",
+    "colour": "Teal for the matched denominators in the Checks; ink on cream for the cards",
+    "delights": [
+     "the two flaps hang from the pipe like valve tags",
+     "a brass seam divides the columns",
+     "the Q4 estimates in the Check sit in small brass 'about' rings"
+    ],
+    "folio": "moon phase for page/last page; bottom-right pagemark (x 560-820, y 624-648) kept clear, border breaks around it",
+    "varies": "Two-column question stacks with separate flaps; unlike P034's two-row cards and single strip.",
+    "needs_new_art": false
+   }
+  }
+ ]
+}
