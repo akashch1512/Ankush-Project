@@ -1,0 +1,20 @@
+{
+ "name": "CH02-B-4",
+ "created": "2026-12-14T17:51:37",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P088-4",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "66c5331da852",
+   "refs": [
+    "item:P088-4"
+   ],
+   "instruction": "Change only the two children's gaze and gesture: Ahana points her RIGHT hand across towards the brass urn at the far left (not towards the teal jugs on the right), her head turned to look at the urn; Vihaan looks at the urn too, and his hands are out of his pockets resting at his sides. Keep everything else identical.",
+   "custom_id": "P088-4~fix~2"
+  }
+ ],
+ "bytes": 416772
+}

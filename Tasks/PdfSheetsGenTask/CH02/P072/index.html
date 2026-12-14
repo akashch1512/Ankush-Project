@@ -132,6 +132,12 @@
 .rw+.rw,.rwb{border-top:.8pt dashed #b3722f}
 .ledger .note.t{border-left-color:#1F6F6B}
 .ledger .slate p:last-child{margin-bottom:0}
+.board{border:5pt solid #b3722f;border-image:none;border-radius:4pt;background:#0b3a38;padding:8pt 10pt;margin:0 0 8pt;box-shadow:0 0 0 1pt #5a3510,inset 0 0 0 1pt #f3d58f,0 3pt 7pt rgba(60,40,10,.3);position:relative}
+.board::after{content:"";position:absolute;right:30pt;top:-5pt;width:46pt;height:5pt;background:linear-gradient(90deg,transparent,#fff6d0,transparent);opacity:.9}
+.lanes{display:grid;grid-template-columns:1fr;gap:4pt}
+.lane{display:flex;justify-content:space-between;align-items:center;background:#FBF7EE;border-left:5pt solid #B5603A;padding:0 12pt;height:26pt;font-size:16pt;font-weight:600;color:#122A45}
+.lane.hd{background:#E4EFEA;border-left-color:#1F6F6B;font-size:14pt;font-weight:700;color:#0b3a38}
+.lane .tm{font-variant-numeric:tabular-nums;text-align:right}
 </style>
 </head>
 <body>

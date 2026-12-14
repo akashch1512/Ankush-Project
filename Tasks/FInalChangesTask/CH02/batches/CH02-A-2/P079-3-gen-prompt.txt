@@ -1,0 +1,21 @@
+Use case: ChandRush CH02 comic panel P079-3: Vihaan studies the urn's gauge and turns to ask Tara.
+Asset: one 1536x768 wide landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_B. Keep its architecture, materials, light and every fixed object exactly; only the camera and the listed states change. Any printed card or amount on it is painted BLANK.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara. Ignore its layout, labels and any text.
+- Image 3: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: raw background plate L03_A, used ONLY for the design of the sixteen-cup trolley. Do not copy its location.
+Frame and camera: Medium, child eye height, at the urn end from the cool side (plate as painted: the urn large at right-centre on the counter, blue counter front, lamp glow above-left). The sixteen-cup trolley (design from Image 5) partly in frame at the lower-left edge, its cups EMPTY. No lettering or numerals anywhere in the painting: every label, card, tag, record and gauge is painted BLANK (HTML overlays carry the values).
+COMPOSITION FIX: pull the camera back so the empty blue wall fills the top 34% of the frame. Vihaan's head top below 36% of frame height and Tara's head top below 30%; leave the upper-left 40% x 30% and the area just above/right of Vihaan's head (upper-centre) calm wall, no lamp there.
+Characters (every character not listed is absent or out of frame):
+1. Vihaan: screen-centre at the counter, three-quarter profile facing the urn, RIGHT index finger beside (NOT touching) the gauge's liquid line, LEFT hand empty on the trolley's clear rail; eyes turned to screen-right towards Tara; curious, thinking.
+2. Tara: at the right edge, standing calm, brass staff upright in one hand, serene closed-mouth near-smile, relaxed brows, upright posture, looking at Vihaan. Tara is taller than Vihaan per the chart.
+Exactly two figures.
+Props and states at this moment (exact):
+1. Urn gauge: liquid line JUST BELOW the top major tick (one small step under it), small blank brass tag at the line; ticks unnumbered
+2. Trolley with 16 EMPTY cups at the lower-left (partly in frame)
+3. One reserve bottle (exactly one): a one-litre clear glass bottle, cork-capped, filled with amber juice, standing on the low wooden shelf in the counter-front alcove between the two gold-medallion panels (the plate shows that shelf empty: paint the bottle there). Never on the counter top or any shelf above.
+Reserved empty areas for lettering (calm, low-detail; no face, hand or key prop inside): the upper-left 40% wide x 28% high (blue wall) and the upper-centre 34% wide x 26% high beside Vihaan's head; every head below 32% of frame height.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone. Tara, if present, is a calm composed wise old lady: serene closed-mouth face, relaxed brows, no animated expression.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

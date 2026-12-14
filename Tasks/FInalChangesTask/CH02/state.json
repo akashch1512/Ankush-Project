@@ -2936,69 +2936,391 @@
    ]
   },
   "P087-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "3a5caf75a0c4",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0466
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:25",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P087-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "d34c6b439224",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0461
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:25",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P087-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "b2c24c3db75d",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0526
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:25",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P088-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "9286bf334670",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0464
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:25",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P088-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "6d3cabd9b9b7",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0404
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:25",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P088-4": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "queued",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-3",
+     "at": "2026-12-14T17:51:29",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "26c9f815c855",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "item:P088-2"
+     ],
+     "instruction": null,
+     "usd": 0.0523
+    }
+   ],
+   "note": "",
+   "prev_status": "fixq"
   },
   "P089-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "9f69db24c6cd",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0406
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:26",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P089-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "70b740c9bfa7",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0405
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:26",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P089-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "4c9dcc88c1f7",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0344
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:26",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P093-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "f51580aa9812",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0404
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:26",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P093-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "63e52cea66ba",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0403
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:26",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P093-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "ab08ed5de902",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0464
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:26",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P093-4": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-1",
+     "at": "2026-12-14T17:50:13",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "860a1efa0b01",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png"
+     ],
+     "instruction": null,
+     "usd": 0.0279
+    }
+   ],
+   "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:26",
+     "verdict": "pass",
+     "note": "contact-sheet QC: characters per sheets, counts, blank cards, reserves clear; P088-1 16 empty cups counted"
+    }
+   ]
   },
   "P094-1": {
    "status": "queued",
@@ -3089,16 +3411,14 @@
    "prev_status": "todo"
   },
   "P112-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P112-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P112-3": {
    "status": "todo",
@@ -3106,16 +3426,14 @@
    "note": ""
   },
   "P113-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P113-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P113-3": {
    "status": "todo",
@@ -3123,22 +3441,19 @@
    "note": ""
   },
   "P114-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P114-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P114-3": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P114-4": {
    "status": "todo",
@@ -3146,16 +3461,14 @@
    "note": ""
   },
   "P115-1": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P115-2": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P115-3": {
    "status": "todo",
@@ -3163,78 +3476,23 @@
    "note": ""
   },
   "V-TEZ-P117": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "V-NAVYA-P073": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1024x1536",
-     "prompt_sha": "f273c1561203",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_C.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.0342
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   },
   "V-TEZ-P084": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1024x1536",
-     "prompt_sha": "59195c8ccc9a",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_A.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.0341
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   },
   "P078-1": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1536x1024",
-     "prompt_sha": "18ce1cb7ebdd",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_A.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
-     ],
-     "instruction": null,
-     "usd": 0.0528
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   },
   "P078-2": {
@@ -3243,48 +3501,13 @@
    "note": ""
   },
   "P078-3": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1024x1536",
-     "prompt_sha": "0cbab9c8ed3d",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_A.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.031
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   },
   "P078-4": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1536x1024",
-     "prompt_sha": "6a3f7012e6ce",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_B.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
-     ],
-     "instruction": null,
-     "usd": 0.0468
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   },
   "P078-5": {
@@ -3298,73 +3521,18 @@
    "note": ""
   },
   "P079-1": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1536x768",
-     "prompt_sha": "de14b3fe94ad",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_A.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
-      "BagroundGenTask/ch02/out/plates/L03_A.png"
-     ],
-     "instruction": null,
-     "usd": 0.0432
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   },
   "P079-2": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1024x1024",
-     "prompt_sha": "a870942a3966",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_B.png",
-      "BagroundGenTask/ch02/out/plates/L05_A.png"
-     ],
-     "instruction": null,
-     "usd": 0.0338
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   },
   "P079-3": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:CH02-A-1",
-     "at": "2026-12-14T17:50:43",
-     "quality": "high",
-     "size": "1536x768",
-     "prompt_sha": "97ae5d5d7738",
-     "refs": [
-      "BagroundGenTask/ch02/out/plates/L05_B.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-      "BagroundGenTask/ch02/out/plates/L03_A.png"
-     ],
-     "instruction": null,
-     "usd": 0.0368
-    }
-   ],
+   "status": "todo",
+   "attempts": [],
    "note": ""
   }
  },
