@@ -2014,9 +2014,10 @@
    "prev_status": "todo"
   },
   "P054-3": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}"
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "prev_status": "todo"
   },
   "P055-1": {
    "status": "queued",

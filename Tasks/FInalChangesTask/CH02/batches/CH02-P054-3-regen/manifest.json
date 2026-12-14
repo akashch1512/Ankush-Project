@@ -1,0 +1,23 @@
+{
+ "name": "CH02-P054-3-regen",
+ "created": "2026-12-14T12:42:42",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P054-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "3d07557f403e",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L02_D.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P054-3~gen~1"
+  }
+ ],
+ "bytes": 1672585
+}

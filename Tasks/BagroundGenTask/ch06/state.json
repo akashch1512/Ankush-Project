@@ -29,7 +29,7 @@
    ]
   },
   "S41": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -46,10 +46,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:46",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S40": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -66,7 +73,14 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:46",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S39": {
    "status": "approved",
@@ -265,7 +279,7 @@
    ]
   },
   "S32": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -283,7 +297,14 @@
      "usd": 0.0259
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S31": {
    "status": "approved",
@@ -561,7 +582,7 @@
    ]
   },
   "S21": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -578,10 +599,17 @@
      "usd": 0.0245
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S20": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -598,10 +626,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S19": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -618,10 +653,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S18": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -638,10 +680,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S17": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -658,10 +707,17 @@
      "usd": 0.0239
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S16": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -678,10 +734,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S15": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -698,10 +761,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S14": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -718,10 +788,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S13": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -738,10 +815,17 @@
      "usd": 0.0238
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S12": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -758,7 +842,14 @@
      "usd": 0.0239
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S11": {
    "status": "approved",
@@ -788,7 +879,7 @@
    ]
   },
   "S10": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -805,7 +896,14 @@
      "usd": 0.0243
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S09": {
    "status": "approved",
@@ -848,7 +946,7 @@
    ]
   },
   "S07": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -866,7 +964,14 @@
      "usd": 0.0301
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: state, bare surfaces, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-14T12:42:45",
+     "verdict": "pass",
+     "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
+    }
+   ]
   },
   "S06": {
    "status": "approved",
