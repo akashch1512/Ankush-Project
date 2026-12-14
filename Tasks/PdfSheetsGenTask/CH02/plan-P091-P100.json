@@ -1,0 +1,1765 @@
+{
+ "pages": [
+  {
+   "page": "P091",
+   "category": "worked-example",
+   "pattern": "one manuscript panel laid out as two columns: LEFT (~46%) the intro line, Example 21 question card ((a) and (b), no answers), then 'Let’s work it through' (a) estimate + V27c-R vertical subtraction 30.92 − 10.11 with its caption + the check line as a small plaque; RIGHT (~54%) part (b): estimate, the 17.625 − 2.300 = 15.325 line, the borrowing paragraph, the V27d-R vertical subtraction 15.325 − 14.162 (teal replacement digits 2 and 12 over crossed-out 3 and 2) with its caption, then the result and the two-step check as the key-result plaque",
+   "theme": "b1 ledger plate; border from L05_A drink counter: indigo timber backdrop panels with a brass trim rail, the urn's calibrated sight tube as a thin vertical brass-and-glass side rule (no numbers), gold moon medallion only at the entry corner (vary from P090)",
+   "title": "Example 21",
+   "purpose": "teaching (T2.7A, worked example): subtracting decimals in columns; Example 21 (a) 30.92 − 10.11 = 20.81 (V27c-R) and (b) 17.625 − 2.3 − 14.162 = 1.163 with borrowing shown by replacement digits (V27d-R).",
+   "beats": [
+    "CH02-PAGE091-PANEL01 Example 21"
+   ],
+   "panels": [
+    {
+     "id": "P091-1",
+     "beat": "CH02-PAGE091-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Intro line first, then the Example 21 question card ((a) 30.92 − 10.11, (b) 17.625 − 2.3 − 14.162; no answers on the card) BEFORE 'Let’s work it through'. Left column: (a) steps with the V27c-R vertical calculation and its caption 'The decimal points stay in one column.'; right column: (b) steps with the V27d-R vertical subtraction and its caption 'Use the small replacement numbers when you subtract.'. About 2,300 printed characters plus two figures: keep 14/18 body, no companion, no ornament in the columns; keep x 560–820, y 600–618 clear for the page mark band."
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7A",
+     "role": "intro line printed above the Example 21 heading (no heading of its own)",
+     "heading": "",
+     "text": [
+      "For subtraction, line up the decimal points and work from right to left. If a top digit is too small to subtract from, borrow from the place on its left. We’ll show the changed digits above the calculation."
+     ],
+     "equations": [],
+     "diagrams": [],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.7A",
+     "heading": "Example 21",
+     "questions": [
+      "Estimate without a calculator. Then evaluate.",
+      "(a)  30.92 − 10.11",
+      "(b)  17.625 − 2.3 − 14.162"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) For 30.92 − 10.11, estimate using 31 and 10: 31 − 10 = 21.",
+      "For the exact calculation, write 30.92 above 10.11 and line up their decimal points.",
+      "The decimal points stay in one column.",
+      "Subtract from right to left: hundredths 2 − 1 = 1; tenths 9 − 1 = 8; whole-number parts 30 − 10 = 20.",
+      "30.92 − 10.11 = 20.81. Check: 20.81 + 10.11 = 30.92.",
+      "(b) We need 17.625 − 2.3 − 14.162. Estimate with 18, 2 and 14: 18 − 2 − 14 = 2.",
+      "Work from left to right. First line up the places: 17.625 − 2.300 = 15.325.",
+      "Now subtract 14.162 from 15.325. In the hundredths column, 2 is smaller than 6. Borrow from the 3 next door: the 3 becomes 2, and the 2 becomes 12. One tenth is ten hundredths, so the amount stays the same: 0.32 = 0.20 + 0.12.",
+      "Use the small replacement numbers when you subtract.",
+      "Start on the right: 5 − 2 = 3. Then use the replacement numbers: 12 − 6 = 6 and 2 − 1 = 1. Finish with 5 − 4 = 1.",
+      "So 17.625 − 2.3 − 14.162 = 15.325 − 14.162 = 1.163.",
+      "Check by adding back both amounts taken away: 1.163 + 14.162 = 15.325, and 15.325 + 2.300 = 17.625."
+     ],
+     "equations": [
+      "31 − 10 = 21",
+      "2 − 1 = 1",
+      "9 − 1 = 8",
+      "30 − 10 = 20",
+      "30.92 − 10.11 = 20.81",
+      "20.81 + 10.11 = 30.92",
+      "18 − 2 − 14 = 2",
+      "17.625 − 2.300 = 15.325",
+      "2 < 6",
+      "0.32 = 0.20 + 0.12",
+      "15.325 − 14.162 = 1.163",
+      "5 − 2 = 3",
+      "12 − 6 = 6",
+      "2 − 1 = 1",
+      "5 − 4 = 1",
+      "17.625 − 2.3 − 14.162 = 15.325 − 14.162 = 1.163",
+      "1.163 + 14.162 = 15.325",
+      "15.325 + 2.300 = 17.625"
+     ],
+     "diagrams": [
+      {
+       "type": "vertical calculation (exact HTML/SVG, production note V27c-R)",
+       "id": "V27c-R",
+       "constraints": [
+        "fixed-width aligned digits, decimal points in one column: 30.92 / − 10.11 / rule / 20.81",
+        "no borrowing in this one (every top digit ≥ the digit below it)",
+        "read from the smallest place to the largest; optional quiet column heads tens · ones · tenths · hundredths",
+        "caption 'The decimal points stay in one column.' directly under it"
+       ],
+       "check": "30.92 − 10.11 = 20.81"
+      },
+      {
+       "type": "vertical subtraction with regrouping (exact HTML/SVG, production note V27d-R)",
+       "id": "V27d-R",
+       "constraints": [
+        "15.325 / − 14.162 / rule / 1.163, decimal points aligned",
+        "cross out the original tenths digit 3 and hundredths digit 2 of 15.325; write TEAL replacement numbers 2 (tenths) and 12 (hundredths) directly above them",
+        "all other digits unchanged (1, 5, 5)",
+        "caption 'Use the small replacement numbers when you subtract.' directly under it",
+        "the first line 17.625 − 2.300 = 15.325 stays as a text line (not a second figure)"
+       ],
+       "check": "15.325 − 14.162 = 1.163; columns 5−2=3, 12−6=6, 2−1=1, 5−4=1, 1−1=0"
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only (story paused at the L05 drink counter, Scene 10A: urn 3.9 L, reserve bottle 0.60 L capped beside it; nothing in the art). No companion quote on this page, so no companion figure. Question before solution: the Example 21 card prints before 'Let’s work it through'. The two [Caption] lines are in the second block's text (index 3 and 9) and print directly under their figures. data-math: '2 is smaller than 6' tagged '2 < 6'; 'the 3 becomes 2, and the 2 becomes 12 … 0.32 = 0.20 + 0.12' tagged as printed. Every equation recomputed exactly (Decimal) at planning. Continuity: P090 is Example 20 (addition, V27a/b-R); P092 continues with Your turn after Example 21."
+  },
+  {
+   "page": "P092",
+   "category": "practice-set",
+   "pattern": "left ~60%: 'Your turn after Example 21' card ((a), (b), no answers) over a separable 'Check your method' flap: (a) estimate + the V27f-R vertical subtraction 16.42 − 1.50 (replacements 5 and 14) with its caption and result line; right ~40% top: (b) estimate and two lines, then the V27e-R pair of vertical subtractions read left to right (28.300 − 1.676 = 26.624 → 26.624 − 12.570 = 14.054) with its caption, the result and check lines as a plaque; the Ahana companion inset (Q08) bottom-right, read last",
+   "theme": "b1 ledger plate; border from L05_C dry weighing end: cream slab edge with brass trim as the bottom rail, the indigo front-panel joint as the side rail, the brass scale-platform rim as two corner caps (vary from P091's urn sight-tube rule)",
+   "title": "Your turn after Example 21",
+   "purpose": "teaching (practice, T2.7A): Your turn after Example 21 — 16.42 − 1.5 = 14.92 (V27f-R) and 28.3 − 1.676 − 12.57 = 14.054 with borrowing through zeros (V27e-R); companion inset CH02 Q08 (Ahana) closes T2.7A.",
+   "beats": [
+    "CH02-PAGE092-PANEL01 Your turn after Example 21",
+    "CH02-PAGE092-PANEL02 Companion inset CH02 Q08"
+   ],
+   "panels": [
+    {
+     "id": "P092-1",
+     "beat": "CH02-PAGE092-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Your turn card + separable Check flap. (a) at the left with V27f-R; (b) at the right with the V27e-R pair (two vertical subtractions side by side, ~300 pt wide). The companion inset P092-2 occupies x 620–840, y 392–618 and is read last: keep the (b) plaque above y 384."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P092-2",
+     "beat": "CH02-PAGE092-PANEL02 Companion inset CH02 Q08",
+     "box": [
+      620,
+      392,
+      220,
+      226
+     ],
+     "art": {
+      "kind": "new",
+      "item": "V-AHANA-P092",
+      "aspect": "portrait 1024x1536 (cropped to ~0.97:1 inset)",
+      "as": "companion inset opening in the border, soft edges into the cream page; the balloon is the panel bubble",
+      "frame": "Medium-close, child eye height, at the DRY end of the L05 drink counter (L05_C as painted, camera closer and turned so the indigo front-panel joint and the pale cream slab edge run along the lower frame). Ahana stands beside the dry counter at frame-centre, waist up, three-quarter front, facing the reader; her RIGHT index finger makes a small vertical alignment gesture in clear air at shoulder height (finger upright, as if drawing a short vertical line), her LEFT hand relaxed at her side; friendly, focused half-smile. Behind her only the blue timber wall and the fixed work lamp's warm glow from above-left. Crop OUT the scale, bowl, mixing jug, the urn, the reserve bottle and the measuring jug (manuscript: all transfer equipment outside the crop). The top 34% is calm blue timber wall in lamp glow for the balloon; her head top below 38%; her raised finger stays below 36% and clear of the balloon area. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Navya, Vihaan, Tara, Tez and the helpers (independent companion moment)"
+      ],
+      "reuse_checked": "V-AHANA-P049 is set at the L02 plate shelf leaning with both hands on the edge; Q08 needs the L05 dry counter and the vertical alignment gesture. New vignette (1 image)."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "closer, child eye height, dry end; only the blue wall, lamp glow and slab edge"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "centre of the inset, three-quarter front, beside the dry counter",
+       "action": "right index finger makes a small vertical alignment gesture in clear air; left hand relaxed at her side",
+       "gaze": "the reader",
+       "expression": "friendly, focused half-smile",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "no transfer equipment in the crop (bottle, measuring jug, urn out)",
+      "fixed work lamp above-left lit (glow only)",
+      "pale slab edge in the lower frame"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top of the inset over the blue wall, tail down to Ahana's mouth from the open side (54 chars at ~174 pt text width = 3 lines = 72 pt)",
+       "w": 0.9,
+       "h": 0.34,
+       "heads_below": 0.38
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Ahana",
+       "text": "Line up the points. Then let the digits do their jobs.",
+       "where": "top of the inset",
+       "tail_to": "Ahana's mouth (tip 2–6 pt short of the face)",
+       "role": "companion remark: .say.aside"
+      }
+     ]
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7A",
+     "heading": "Your turn after Example 21",
+     "questions": [
+      "Estimate without a calculator. Then evaluate.",
+      "(a)  16.42 − 1.5",
+      "(b)  28.3 − 1.676 − 12.57"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Estimate: 16 − 2 = 14. For the exact answer, write 1.5 as 1.50 and subtract in columns:",
+      "Line up the decimal points; show the borrowing above the digits.",
+      "16.42 − 1.50 = 14.92.",
+      "(b) Estimate: 28 − 2 − 13 = 13. Now subtract from left to right. Write 28.3 as 28.300 so the decimal places line up.",
+      "The two zeros in 28.300 mean the borrowing passes through more than one column. Follow the small replacement numbers in the first subtraction. Then use its answer, 26.624, to start the second subtraction.",
+      "Finish the first subtraction, then use its answer in the second.",
+      "So 28.3 − 1.676 − 12.57 = 14.054.",
+      "Check: 14.054 + 12.570 + 1.676 = 28.300."
+     ],
+     "equations": [
+      "16 − 2 = 14",
+      "16.42 − 1.50 = 14.92",
+      "28 − 2 − 13 = 13",
+      "28.300 − 1.676 = 26.624",
+      "26.624 − 12.570 = 14.054",
+      "28.3 − 1.676 − 12.57 = 14.054",
+      "14.054 + 12.570 + 1.676 = 28.300"
+     ],
+     "diagrams": [
+      {
+       "type": "vertical subtraction with regrouping (exact HTML/SVG, production note V27f-R)",
+       "id": "V27f-R",
+       "constraints": [
+        "16.42 / − 1.50 / rule / 14.92, decimal points and all place values aligned",
+        "cross out the ones digit 6 and the tenths digit 4; write replacements 5 and 14 directly above them (teal)",
+        "caption 'Line up the decimal points; show the borrowing above the digits.' directly under it"
+       ],
+       "check": "hundredths 2−0=2; tenths 14−5=9; ones 5−1=4; tens 1 → 14.92"
+      },
+      {
+       "type": "two vertical subtractions read left to right (exact HTML/SVG, production note V27e-R)",
+       "id": "V27e-R",
+       "constraints": [
+        "first: 28.300 / − 1.676 / 26.624; replacements above the top row: ones 7, tenths 12, hundredths 9, thousandths 10 (cross out 8, 3, 0, 0)",
+        "second: 26.624 / − 12.570 / 14.054; replacements tenths 5, hundredths 12 (cross out 6, 2)",
+        "an arrow or 'then' link carries 26.624 from the first answer to the second top row",
+        "teal replacements directly above their own columns; keep every decimal point and zero",
+        "caption 'Finish the first subtraction, then use its answer in the second.' directly under it"
+       ],
+       "check": "28.300 − 1.676 = 26.624 (10−6=4, 9−7=2, 12−6=6, 7−1=6, 2−0=2); 26.624 − 12.570 = 14.054 (4−0=4, 12−7=5, 5−5=0, 6−2=4, 2−1=1)"
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [
+    {
+     "item": "V-AHANA-P092",
+     "kind": "vignette",
+     "desc": "Ahana (pack sheet) at the L05 dry counter end, right index finger making a small vertical alignment gesture, left hand relaxed; blue wall and lamp glow only, no transfer equipment"
+    }
+   ],
+   "notes": "Last page of T2.7A ('END TEACHING BLOCK T2.7A — STORY RESUMES BELOW'). Companion inset CH02 Q08 (Ahana) is read last. The three [Caption] lines are in the block's text and print directly under their figures. Question before solution: the Your turn card prints first; the Check flap is separable. Every equation recomputed exactly at planning; the replacement digits in V27e-R/V27f-R were checked column by column."
+  },
+  {
+   "page": "P093",
+   "category": "story-maths",
+   "pattern": "four panels, two rows: top row a wide pour (P093-1) and a tall check close-up (P093-2); bottom row the silent pour into the urn (P093-3, Tara watching) and the result insert of the three vessels (P093-4)",
+   "theme": "b1 story page; border from L05_A drink counter: indigo lacquer gutters with a brass trim hairline, the brass urn's band as the corner caps",
+   "title": "",
+   "purpose": "story (Scene CH02 10B One measured transfer): 4 − 3.9 = 0.1 L shortfall measured into a jug, checked, poured; urn 4 L, bottle 0.5 L left.",
+   "beats": [
+    "CH02 10B A",
+    "CH02 10B B",
+    "CH02 10B C",
+    "CH02 10B D"
+   ],
+   "panels": [
+    {
+     "id": "P093-1",
+     "beat": "CH02 10B A",
+     "box": [
+      24,
+      24,
+      520,
+      300
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P093-1",
+      "aspect": "landscape 1536x1024 (the 1.73:1 panel crops ~9% top and bottom)",
+      "frame": "Medium at the wet end of the drink counter (L05_A as painted, camera closer on the brass urn, the reserve-bottle shelf and the slab beside the urn; child eye height from the customer aisle). On the pale slab beside the urn stands the small clear measuring jug (the plate's transfer jug). Ahana, centre-right, three-quarter view, face visible, pours from the UNCAPPED one-litre reserve bottle with BOTH hands into the measuring jug: a thin steady stream; freeze when the jug holds a small amount at its lowest marked line; the bottle still about half full. Its cap lies beside it on the slab. Navya at frame-right, side-on to the jug, three-quarter view, watching the marked line with her hands clear (at her sides). The urn's sight tube shows the level a little below its top line (3.9 L, unchanged); tap closed. The upper-left 46% x 34% (indigo backdrop wall and lamp glow above the dry end) stays EMPTY for the caption; every head below 0.38 and right of 0.48. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara, Vihaan, Tez and the helpers (Tara joins in P093-3)"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "closer on the urn, the reserve shelf and the slab beside it; child eye height; lamp above-left"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "centre-right at the slab beside the urn, three-quarter view",
+       "action": "pours from the uncapped reserve bottle with both hands into the small measuring jug on the counter (frozen at the jug's 0.10 L line)",
+       "gaze": "the jug's marked line",
+       "expression": "concentrating",
+       "holding": "the reserve bottle (both hands)"
+      },
+      {
+       "name": "Navya",
+       "position": "frame-right, side-on to the jug",
+       "action": "watches the marked line, hands clear",
+       "gaze": "the jug's 0.10 L line",
+       "expression": "attentive",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "urn sight tube 3.9 L (unchanged), tap closed",
+      "measuring jug: 0.10 L at the freeze (stream in progress)",
+      "reserve bottle uncapped, cap on the slab beside it",
+      "fixed work lamp above-left lit amber; dry records and the ingredient scale at the far (dry, frame-left) end away from the pour; no two-dial siphon, no extra pour (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left over the indigo wall (101 chars at ~214 pt text width = 4 lines = 90 pt)",
+       "w": 0.46,
+       "h": 0.32,
+       "heads_below": 0.38
+      }
+     ],
+     "captions": [
+      "Four litres minus 3.9 litres leaves a shortfall of 0.1 litre. Ahana measures that amount into a jug."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P093-2",
+     "beat": "CH02 10B B",
+     "box": [
+      552,
+      24,
+      288,
+      300
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P093-2",
+      "aspect": "portrait 1024x1536 (the 0.96:1 panel crops ~26% top and bottom; keep the action in the middle band)",
+      "frame": "Close view on the slab beside the urn (L05_A, camera at slab height, much closer). The small clear measuring jug stands on the slab at centre with a little juice exactly at its lowest marked line; a small BLANK brass tag beside that line. Navya, frame-left, three-quarter view, face visible, holds her RIGHT index finger upright just beside the mark (not touching, not covering it), her LEFT hand flat on the dry slab edge. The reserve bottle stands upright on the counter behind-right, about half full, its cap lying beside it. Ahana at frame-right, waist-up, three-quarter view, has released the bottle and waits with both hands free, looking at the mark. The top 22% (indigo wall) stays EMPTY for the caption; heads below 0.28. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara, Vihaan, Tez and the helpers"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "much closer on the measuring jug on the slab; slab height"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "frame-left, three-quarter view",
+       "action": "right index finger held beside the jug's 0.10 L mark; left hand on the dry edge",
+       "gaze": "the mark",
+       "expression": "careful, focused",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "frame-right, waist-up",
+       "action": "has released the bottle; waits with both hands free",
+       "gaze": "the mark",
+       "expression": "patient",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "measuring jug 0.10 L (the check before the pour, not a second measurement)",
+      "reserve bottle upright on the counter at 0.50 L, cap beside it",
+      "urn unchanged at 3.9 L (edge of frame or out of frame)",
+      "fixed work lamp above-left lit amber; dry records and the ingredient scale at the far (dry, frame-left) end away from the pour; no two-dial siphon, no extra pour (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "0.1 L",
+       "on": "the small blank brass tag beside the jug's marked line"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top over the indigo wall (57 chars at ~250 pt text width = 2 lines = 54 pt)",
+       "w": 0.92,
+       "h": 0.2,
+       "heads_below": 0.28
+      }
+     ],
+     "captions": [
+      "Navya checks the line before Ahana pours it into the urn."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P093-3",
+     "beat": "CH02 10B C",
+     "box": [
+      24,
+      332,
+      404,
+      286
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P093-3",
+      "aspect": "landscape 1536x1024 (the 1.41:1 panel crops ~3% each side)",
+      "frame": "Medium-wide at the urn (L05_A as painted, camera a little wider than P093-1, child eye height). Ahana, centre, three-quarter view, holds the small measuring jug by its handle in her RIGHT hand and supports its base with her LEFT, tipping its small contents into the urn's open top/filling mouth (one short stream, no second vessel pouring). Navya beside her at frame-left has withdrawn her finger, hands at her sides, watching. Tara stands at frame-right, upright, staff in her right hand, watching calmly: serene face, soft closed-mouth near-smile, relaxed brows, no head tilt. The reserve bottle stands upright on the slab, about half full, capped or cap beside it. Silent panel: no text space needed. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Vihaan, Tez and the helpers"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "same counter as P093-1, a little wider so Tara fits at frame-right"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "centre at the urn, three-quarter view",
+       "action": "tips the measuring jug (right hand on handle, left under the base) into the urn",
+       "gaze": "the stream",
+       "expression": "careful",
+       "holding": "measuring jug"
+      },
+      {
+       "name": "Navya",
+       "position": "frame-left",
+       "action": "has withdrawn her finger; hands at her sides",
+       "gaze": "the stream",
+       "expression": "attentive",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "frame-right, standing",
+       "action": "watches; staff upright in her right hand",
+       "gaze": "the urn",
+       "expression": "calm, serene, closed-mouth near-smile (always calm)",
+       "holding": "staff"
+      }
+     ],
+     "props_state": [
+      "single 0.10 L transfer into the urn (the only pour)",
+      "reserve bottle upright at 0.50 L",
+      "fixed work lamp above-left lit amber; dry records and the ingredient scale at the far (dry, frame-left) end away from the pour; no two-dial siphon, no extra pour (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P093-4",
+     "beat": "CH02 10B D",
+     "box": [
+      436,
+      332,
+      404,
+      286
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P093-4",
+      "aspect": "landscape 1536x1024 (the 1.41:1 panel crops ~3% each side)",
+      "frame": "Result insert, still life on the slab (L05_A, camera close at slab height on the urn end). The brass urn at frame-right with its calibrated sight tube showing the level exactly at its top marked line (a small BLANK brass tag at that line); tap closed. The capped one-litre reserve bottle upright at centre-left, liquid exactly at its half-way line (a small BLANK tag at that line). The small measuring jug empty and upright on the slab between them. No hands, no people, no pouring stream. The top 26% (indigo wall, lamp glow from above-left) stays EMPTY for the caption. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png"
+      ],
+      "out_of_frame": [
+       "everyone (still-life result insert; Ahana's hands clear)"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "close at slab height on the urn end; still life"
+     },
+     "characters": [],
+     "props_state": [
+      "urn sight tube at 4.00 L, tap closed",
+      "reserve bottle capped at 0.50 L",
+      "measuring jug empty and upright",
+      "no pouring stream",
+      "fixed work lamp above-left lit amber; dry records and the ingredient scale at the far (dry, frame-left) end away from the pour; no two-dial siphon, no extra pour (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "4.00 L",
+       "on": "blank brass tag at the urn sight tube's level"
+      },
+      {
+       "text": "0.50 L",
+       "on": "blank tag at the reserve bottle's level"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top over the indigo wall (69 chars at ~225 pt text width = 3 lines = 72 pt)",
+       "w": 0.62,
+       "h": 0.26
+      }
+     ],
+     "captions": [
+      "The urn now holds four litres. The reserve bottle has 0.5 litre left."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "story overlay (P093 captions and tags)",
+     "heading": "",
+     "questions": [],
+     "text": [],
+     "equations": [
+      "4 − 3.9 = 0.1",
+      "3.9 + 0.1 = 4",
+      "0.6 − 0.1 = 0.5"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "render": "NO teaching pane: P093-1's caption says 'Four litres minus 3.9 litres leaves a shortfall of 0.1 litre' (tag '4 − 3.9 = 0.1'); P093-4's caption and tags show 4.00 L and 0.50 L (tags '3.9 + 0.1 = 4', '0.6 − 0.1 = 0.5'). Nothing else prints as maths."
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Scene CH02 10B at L05 (all panels L05_A). Continuity from P089: the reserve bottle (1 L capacity, 0.60 L, capped) stands on the slab beside the urn where Ahana set it; urn 3.9 L; P090–P092 were the teaching pause. One transfer only: 0.6 − 0.1 = 0.5 L left; 3.9 + 0.1 = 4 L. The measuring jug is the plate's small transfer jug. The empty delivery trolley (16 empty cups) stays in the trolley bay beside the urn, out of these close frames or only its edge. Vihaan and Tez are present in the scene but out of frame (no sheet attached). Tara appears only in P093-3 (manuscript: 'Tara watches'). The plate's painted urn/bottle numerals are repainted as blank ticks; values come only from the HTML tags."
+  },
+  {
+   "page": "P094",
+   "category": "dialogue-story",
+   "pattern": "two equal speaking panels on top (same camera: Vihaan and Ahana at the empty carrier, Navya beside), then a wide cut to the dry end below (Navya with the 0.6 kg packet beside the gram scale, the food helper beside her) carrying the long caption and her balloon",
+   "theme": "b1 story page; border from L05_A/L05_C: indigo timber gutters, brass trim, the cream slab edge as the bottom rail",
+   "title": "",
+   "purpose": "story (Scene CH02 10C Check the order and match the units): Vihaan proposes checking the 4 L order by 16 × 0.25; the 0.6 kg refill packet must be expressed in grams (no answers yet).",
+   "beats": [
+    "CH02 10C A",
+    "CH02 10C B",
+    "CH02 10C C"
+   ],
+   "panels": [
+    {
+     "id": "P094-1",
+     "beat": "CH02 10C A",
+     "box": [
+      24,
+      24,
+      404,
+      290
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P094-1",
+      "aspect": "landscape 1536x1024 (the 1.39:1 panel crops ~4% each side)",
+      "frame": "Medium at the right (drink) counter's wet end (L05_A as painted, camera from the customer aisle, child eye height). In the trolley bay beside the urn: the blue-and-brass delivery trolley in the trolley bay beside the urn, its 4×4 upper cup carrier holding sixteen EMPTY cups (design as on L01_B; give L01_B as a trolley reference only). Vihaan, centre-left, three-quarter view, face visible, faces Ahana across the carrier's end: his RIGHT hand indicates one 4-cup group (a row of four cups) of the carrier, his LEFT hand rests empty on the carrier's clear rail. Ahana, centre-right, three-quarter view, looks at him with encouragement, hands relaxed. Navya at frame-right, three-quarter view, beside the slab, listening. A small blank cream order card is clipped upright to the trolley's end rail (blank). The urn behind them shows its level at the top line (4 L, after the transfer); capped reserve bottle at its half line; measuring jug empty. The upper-left 50% x 30% (indigo wall above the counter) stays EMPTY for Vihaan's balloon; every head below 0.34. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "BagroundGenTask/ch02/out/plates/L01_B.png"
+      ],
+      "out_of_frame": [
+       "Tara, Tez and the helpers (Tara is near but outside this medium)"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "from the customer aisle at the wet end, child eye height; trolley in the trolley bay"
+     },
+     "characters": [
+      {
+       "name": "Vihaan",
+       "position": "centre-left at the carrier's end, three-quarter view",
+       "action": "right hand indicates the carrier's four-cup grouping; left hand resting empty on the clear rail",
+       "gaze": "Ahana",
+       "expression": "thoughtful, recovering confidence",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "centre-right",
+       "action": "listens, hands relaxed",
+       "gaze": "Vihaan",
+       "expression": "encouraging",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "frame-right beside the slab",
+       "action": "listens, hands clear",
+       "gaze": "Vihaan",
+       "expression": "attentive",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "urn at 4 L (current physical result), tap closed",
+      "reserve bottle capped at 0.50 L; measuring jug empty",
+      "carrier: sixteen EMPTY cups in a 4×4 grid (no cup fills on this page)",
+      "blank order card on the trolley's end rail",
+      "fixed work lamp above-left lit amber; dry records and the ingredient scale at the far (dry, frame-left) end away from the pour; no two-dial siphon, no extra pour (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left over the indigo wall, tail to Vihaan's mouth (51 chars at ~180 pt text width = 2 lines = 60 pt incl. padding)",
+       "w": 0.5,
+       "h": 0.28,
+       "heads_below": 0.34
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Vihaan",
+       "text": "We found the order’s four litres with quarter-cups.",
+       "where": "upper-left",
+       "tail_to": "Vihaan's mouth"
+      }
+     ]
+    },
+    {
+     "id": "P094-2",
+     "beat": "CH02 10C B",
+     "box": [
+      436,
+      24,
+      404,
+      290
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P094-2",
+      "aspect": "landscape 1536x1024 (the 1.39:1 panel crops ~4% each side)",
+      "frame": "The SAME camera, background and character positions as P094-1 (give P094-1's accepted art as a staging reference only, never for a face, in place of the L01_B trolley reference). Vihaan now opens his RIGHT palm towards the blank order card on the trolley's end rail and turns his gaze to Navya (frame-right); his LEFT hand stays on the rail. Ahana and Navya as before; Navya meets his look. No cup fills. The upper-left 50% x 30% stays EMPTY for his balloon; every head below 0.34. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "FInalChangesTask/CH02/out/P094-1.png"
+      ],
+      "out_of_frame": [
+       "Tara, Tez and the helpers"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "same as P094-1"
+     },
+     "characters": [
+      {
+       "name": "Vihaan",
+       "position": "as P094-1",
+       "action": "opens his right palm towards the order card; left hand on the rail",
+       "gaze": "Navya",
+       "expression": "curious, asking",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "as P094-1",
+       "action": "listens",
+       "gaze": "Vihaan",
+       "expression": "interested",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "as P094-1",
+       "action": "turns to Vihaan",
+       "gaze": "Vihaan",
+       "expression": "thinking",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "as P094-1; no cups fill during this question",
+      "order card blank (no amounts)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left over the indigo wall, tail to Vihaan's mouth (53 chars at ~180 pt = 2 lines = 60 pt)",
+       "w": 0.5,
+       "h": 0.28,
+       "heads_below": 0.34
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Vihaan",
+       "text": "Can multiplying sixteen by 0.25 check it another way?",
+       "where": "upper-left",
+       "tail_to": "Vihaan's mouth"
+      }
+     ]
+    },
+    {
+     "id": "P094-3",
+     "beat": "CH02 10C C",
+     "box": [
+      24,
+      322,
+      816,
+      296
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P094-3",
+      "aspect": "landscape 1536x1024 (the 2.76:1 panel crops ~24% top and bottom; keep figures in the middle band, heads around 0.40–0.55)",
+      "frame": "Wide cut to the DRY weighing end of the drink counter (L05_C as painted, camera pulled back and lower, child eye height). The compact gram scale with its EMPTY flat platform at centre-right on the cream slab, its display blank; the clean empty bowl beside it; the blank record surface at the front. Navya stands at the slab, right of centre, three-quarter view, face visible, holding a sealed refill packet upright in BOTH hands at chest height beside the empty scale, its blank front label turned to the reader and unobscured; she looks over the top of the packet towards the others (frame-left). The wooden food helper stands beside her (behind the slab, frame-right of the scale), both hands withdrawn and empty, attentive. The urn and reserve bottle are outside this tight crop; the mixing jug may stay at the far edge, empty. The LEFT 42% (indigo wall and dry slab, no figures) stays EMPTY for the caption, and the space above-left of Navya's head for her balloon; every head right of 0.52. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Vihaan, Tara and Tez (tight crop at the dry end; they are off-left)"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "pulled back and lower at the dry weighing end; child eye height"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "right of centre at the dry slab, three-quarter view",
+       "action": "holds the sealed packet upright in both hands beside the empty scale, label unobscured; speaks over its top",
+       "gaze": "the others (off-left)",
+       "expression": "purposeful",
+       "holding": "sealed 0.6 kg refill packet"
+      },
+      {
+       "name": "Food helper",
+       "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "view": "face visible (wooden food helper: Wooden Fair Helpers sheet + pear-shaped kitchen helper face; never a robot or metal)",
+       "position": "beside Navya behind the slab, frame-right of the scale",
+       "action": "has handed over the packet; both hands withdrawn and empty",
+       "gaze": "Navya",
+       "expression": "attentive",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "gram scale platform EMPTY, display blank (reads 0 g in HTML)",
+      "bowl empty, record surface blank (no 600 g written yet)",
+      "packet sealed, label blank in the art (0.6 kg in HTML)",
+      "urn and bottle outside the crop; wet and dry areas distinct"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "0.6 kg",
+       "on": "the packet's blank front label"
+      },
+      {
+       "text": "0 g",
+       "on": "the scale's blank display"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "left over the indigo wall and dry slab (160 chars at ~300 pt text width = 4 lines = 90 pt)",
+       "w": 0.4,
+       "h": 0.32
+      },
+      {
+       "for": "bubble",
+       "where": "upper-centre, above-left of Navya's head, tail to her mouth (51 chars at ~230 pt = 2 lines = 60 pt)",
+       "w": 0.3,
+       "h": 0.22,
+       "heads_below": 0.38
+      }
+     ],
+     "captions": [
+      "The food helper also brings a sealed refill packet marked 0.6 kg to the dry end of the counter. Its scale reads grams. Navya turns the packet towards the others."
+     ],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "We need this amount in grams before the next batch.",
+       "where": "upper-centre",
+       "tail_to": "Navya's mouth"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Question before solution: Vihaan only ASKS whether 16 × 0.25 checks the 4 L order and Navya only says the 0.6 kg needs grams; neither answer (4, 600 g) may appear in art, overlays or captions on this page (the 600 g result is pending; T2.7B follows). The order card stays blank. Continuity from P093: urn 4 L, bottle 0.50 L capped, measuring jug empty; trolley with sixteen empty cups in the trolley bay. Ahana's portable lamp stays at the packing bench. Food helper = wooden helper (Wooden Fair Helpers sheet + pear-shaped kitchen helper face), never a robot. Tez is not in this scene's staging: keep him out of frame."
+  },
+  {
+   "page": "P095",
+   "category": "worked-example",
+   "pattern": "bridge note on top across the page; LEFT ~55%: the subhead and intro paragraph with a small tenths-counting strip (12 tenths × 4 = 48 tenths), then the Example 22 question card and 'Let’s work it through' ledger for (a) 10.2 × 3 via 102 tenths and (b) 3.4 × 20 via × 10 then × 2; RIGHT ~45%: the 'Your turn after Example 22' card over a separable Check flap",
+   "theme": "b1 ledger plate; border from L05_C dry weighing end: cream slab edge as the rail, brass scale-pan rim corner caps, a thin teal sliver (glazed vessels) at the entry; new section opener feel (T2.7B) without a scene",
+   "title": "Multiplying and Dividing Decimals",
+   "purpose": "teaching (T2.7B): multiplying a decimal by a whole number by counting tenths; Example 22 (10.2 × 3 = 30.6, 3.4 × 20 = 68) and Your turn (1.2 × 4 = 4.8, 5.3 × 50 = 265).",
+   "beats": [
+    "CH02-PAGE095-PANEL01 Teaching block T2.7B"
+   ],
+   "panels": [
+    {
+     "id": "P095-1",
+     "beat": "CH02-PAGE095-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Order: bridge note (.tbox, friendly), subhead, intro paragraph, Example 22 card ((a) 10.2 × 3, (b) 3.4 × 20; no answers), 'Let’s work it through' ledger, then the Your turn card and its separable Check. Optional exact strip for the intro: 12 tenths in four rows → 48 tenths = 4.8 (only the text's numbers). ~2,000 characters: 14/18 body, no companion."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "role": "[TeacherBridge]: print as the bridge note before the lesson (a .tbox), not as body prose",
+     "heading": "",
+     "text": [
+      "Sixteen cups and a packet of ingredients—decimals have two jobs waiting. Let’s practise multiplying them, including by 1,000."
+     ],
+     "equations": [],
+     "diagrams": [],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Multiplying and Dividing Decimals",
+     "questions": [],
+     "text": [
+      "Let’s multiply a decimal by a whole number. We can count tenths first: for example, 1.2 means 12 tenths. Four lots of 12 tenths make 48 tenths, or 4.8. Counting the place-value units helps us put the decimal point in the right place."
+     ],
+     "equations": [
+      "1.2 = 12 × 0.1",
+      "4 × 12 = 48",
+      "48 × 0.1 = 4.8"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact SVG tenths strip",
+       "constraints": [
+        "four rows of 12 tenths = 48 tenths = 4.8",
+        "only the text's numbers",
+        "no decoration that can be counted"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Example 22",
+     "questions": [
+      "Estimate without a calculator. Then evaluate.",
+      "(a)  10.2 × 3",
+      "(b)  3.4 × 20"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) For 10.2 × 3, estimate with 10 × 3 = 30.",
+      "Now count the tenths in 10.2. Its 10 wholes contain 10 × 10 = 100 tenths. Add the 2 tenths after the point: 100 + 2 = 102 tenths.",
+      "Multiply: 102 × 3 = 306 tenths. Change back to a decimal: 300 tenths = 30 wholes, and 6 tenths = 0.6.",
+      "So 10.2 × 3 = 30 + 0.6 = 30.6.",
+      "Check: 30.6 ÷ 3 = 10.2.",
+      "(b)  Estimate: 3 × 20 = 60.",
+      "Use 20 = 10 × 2, so 3.4 × 20 = (3.4 × 10) × 2.",
+      "First 3.4 × 10 = 34. The 3 ones become 3 tens, or 30; the 4 tenths become 4 ones. Together, 30 + 4 = 34.",
+      "Then 34 × 2 = 68. So 3.4 × 20 = 68."
+     ],
+     "equations": [
+      "10 × 3 = 30",
+      "10 × 10 = 100",
+      "100 + 2 = 102",
+      "102 × 3 = 306",
+      "300 × 0.1 = 30",
+      "6 × 0.1 = 0.6",
+      "10.2 × 3 = 30 + 0.6 = 30.6",
+      "30.6 ÷ 3 = 10.2",
+      "3 × 20 = 60",
+      "20 = 10 × 2",
+      "3.4 × 20 = (3.4 × 10) × 2",
+      "3.4 × 10 = 34",
+      "3 × 10 = 30",
+      "4 × 0.1 × 10 = 4",
+      "30 + 4 = 34",
+      "34 × 2 = 68",
+      "3.4 × 20 = 68"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Your turn after Example 22",
+     "questions": [
+      "Estimate without a calculator. Then evaluate.",
+      "(a)  1.2 × 4",
+      "(b)  5.3 × 50"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  Estimate: 1 × 4 = 4. Twelve tenths × 4 = 48 tenths, so 1.2 × 4 = 4.8.",
+      "(b)  Estimate: 5 × 50 = 250. Since 50 = 5 × 10, calculate 5.3 × 5 = 26.5, then 26.5 × 10 = 265."
+     ],
+     "equations": [
+      "1 × 4 = 4",
+      "12 × 4 = 48",
+      "1.2 × 4 = 4.8",
+      "5 × 50 = 250",
+      "50 = 5 × 10",
+      "5.3 × 5 = 26.5",
+      "26.5 × 10 = 265"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Opens teaching block T2.7B (story paused at the dry end with the 0.6 kg packet unweighed and the order check unanswered). text[0] of the first block is the [TeacherBridge] — it names the two pending jobs but gives no answers. No companion quote: no companion figure. Question before solution throughout. data-math: '12 tenths' tagged '1.2 = 12 × 0.1'; 'Four lots of 12 tenths make 48 tenths, or 4.8' tagged '4 × 12 = 48' and '48 × 0.1 = 4.8'; '300 tenths = 30 wholes, and 6 tenths = 0.6' tagged '300 × 0.1 = 30', '6 × 0.1 = 0.6'; 'The 3 ones become 3 tens … the 4 tenths become 4 ones' tagged '3 × 10 = 30', '4 × 0.1 × 10 = 4'; 'Twelve tenths × 4 = 48 tenths' tagged '12 × 4 = 48'. Every equation recomputed exactly at planning."
+  },
+  {
+   "page": "P096",
+   "category": "worked-example",
+   "pattern": "TOP band: the intro line beside an exact sharing diagram (21 wholes + 9 tenths into 3 equal groups: 7 wholes and 3 tenths each); LEFT ~58% below: Example 23 card and 'Let’s work it through' ledger, (a) four short steps and (b) six steps with a small place-value sharing table for 5.08 ÷ 2 (ones 2 r 1 → 10 tenths → 5 tenths; 8 hundredths → 4); RIGHT ~42%: Your turn card over a separable Check flap",
+   "theme": "b1 ledger plate; border from L05_A drink counter: indigo panels with a brass trim hairline and three brass cup rims as the top-right corner piece (sharing motif, no numbers); vary from P095's slab rail",
+   "title": "Example 23",
+   "purpose": "teaching (T2.7B): dividing decimals by sharing wholes and tenths; Example 23 (21.9 ÷ 3 = 7.3, 50.8 ÷ 20 = 2.54) and Your turn (30.2 ÷ 2 = 15.1, 108.6 ÷ 60 = 1.81).",
+   "beats": [
+    "CH02-PAGE096-PANEL01 Teaching block T2.7B Example 23"
+   ],
+   "panels": [
+    {
+     "id": "P096-1",
+     "beat": "CH02-PAGE096-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Intro line, Example 23 card ((a) 21.9 ÷ 3, (b) 50.8 ÷ 20; no answers) before the ledger; Your turn card before its Check flap. Diagrams use only the text's numbers. ~1,900 characters: 14/18 body."
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "role": "intro line printed above the Example 23 heading (no heading of its own)",
+     "heading": "",
+     "text": [
+      "For 21.9 ÷ 3, we will share 21 wholes and 9 tenths among 3 equal groups. Keeping the whole and decimal parts visible makes this division easier to follow."
+     ],
+     "equations": [],
+     "diagrams": [
+      {
+       "type": "exact SVG sharing diagram",
+       "constraints": [
+        "21 wholes and 9 tenths shared into 3 equal groups",
+        "each group: 7 wholes and 3 tenths",
+        "do NOT print 7.3 in the diagram above the question card (keep it a picture of the sharing; the result 7.3 first appears in the (a) steps)"
+       ]
+      }
+     ],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Example 23",
+     "questions": [
+      "Estimate without a calculator. Then evaluate.",
+      "(a)  21.9 ÷ 3",
+      "(b)  50.8 ÷ 20"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a)  Choose a nearby multiple of 3: 21 ÷ 3 = 7 is a useful estimate.",
+      "Share the 21 wholes: 21 ÷ 3 = 7 wholes per group.",
+      "Share the 9 tenths: 9 ÷ 3 = 3 tenths per group, or 0.3.",
+      "Add the two parts of each share: 7 + 0.3 = 7.3. So 21.9 ÷ 3 = 7.3. Check: 7.3 × 3 = 21.9.",
+      "(b)  Estimate: 50 ÷ 20 = 2.5.",
+      "Since 20 = 10 × 2, we can divide by 10, then by 2: 50.8 ÷ 20 = (50.8 ÷ 10) ÷ 2.",
+      "First 50.8 ÷ 10 = 5.08. Now divide 5.08 by 2.",
+      "The 5 ones give 2 ones to each share, leaving 5 − 4 = 1 one. Change that remaining one to 10 tenths. Since 5.08 has 0 tenths, there are 10 tenths to share: 10 ÷ 2 = 5 tenths per share.",
+      "Finally, share the 8 hundredths: 8 ÷ 2 = 4 hundredths per share.",
+      "Each share is 2 + 0.5 + 0.04 = 2.54. Therefore 50.8 ÷ 20 = 2.54. Check: 2.54 × 20 = 50.8."
+     ],
+     "equations": [
+      "21 ÷ 3 = 7",
+      "9 ÷ 3 = 3",
+      "3 × 0.1 = 0.3",
+      "7 + 0.3 = 7.3",
+      "21.9 ÷ 3 = 7.3",
+      "7.3 × 3 = 21.9",
+      "50 ÷ 20 = 2.5",
+      "20 = 10 × 2",
+      "50.8 ÷ 20 = (50.8 ÷ 10) ÷ 2",
+      "50.8 ÷ 10 = 5.08",
+      "5 = 2 × 2 + 1",
+      "5 − 4 = 1",
+      "1 = 10 × 0.1",
+      "10 ÷ 2 = 5",
+      "8 ÷ 2 = 4",
+      "2 + 0.5 + 0.04 = 2.54",
+      "50.8 ÷ 20 = 2.54",
+      "2.54 × 20 = 50.8"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact place-value sharing table for 5.08 ÷ 2",
+       "constraints": [
+        "columns ones · tenths · hundredths",
+        "ones: 5 → 2 each, 1 left → exchanged for 10 tenths (5.08 has 0 tenths of its own)",
+        "tenths: 10 → 5 each",
+        "hundredths: 8 → 4 each",
+        "share = 2.54, only after the question card"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Your turn after Example 23",
+     "questions": [
+      "Estimate without a calculator. Then evaluate.",
+      "(a)  30.2 ÷ 2",
+      "(b)  108.6 ÷ 60"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Estimate: 30 ÷ 2 = 15. Share the whole and fraction parts: 30 ÷ 2 = 15 and 0.2 ÷ 2 = 0.1. So 30.2 ÷ 2 = 15 + 0.1 = 15.1.",
+      "(b) Estimate 108.6 ÷ 60 with 108 ÷ 60 = 1.8. Since 60 = 6 × 10, divide by 6, then by 10.",
+      "108.6 ÷ 6 = 18.1, because 108 ÷ 6 = 18 and 0.6 ÷ 6 = 0.1. Then 18.1 ÷ 10 = 1.81. Check: 1.81 × 60 = 108.6."
+     ],
+     "equations": [
+      "30 ÷ 2 = 15",
+      "0.2 ÷ 2 = 0.1",
+      "30.2 ÷ 2 = 15 + 0.1 = 15.1",
+      "108 ÷ 60 = 1.8",
+      "60 = 6 × 10",
+      "108.6 ÷ 6 = 18.1",
+      "108 ÷ 6 = 18",
+      "0.6 ÷ 6 = 0.1",
+      "18.1 ÷ 10 = 1.81",
+      "1.81 × 60 = 108.6"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only, T2.7B continued; no companion quote, no companion figure. data-math: '9 tenths … 3 tenths per group, or 0.3' tagged '9 ÷ 3 = 3', '3 × 0.1 = 0.3'; 'The 5 ones give 2 ones to each share, leaving 5 − 4 = 1 one' tagged '5 = 2 × 2 + 1' and '5 − 4 = 1'; 'Change that remaining one to 10 tenths' tagged '1 = 10 × 0.1'. Estimates are printed as written (50 ÷ 20 = 2.5 and 108 ÷ 60 = 1.8 are exact equalities of the rounded numbers). Every equation recomputed exactly at planning."
+  },
+  {
+   "page": "P097",
+   "category": "worked-example",
+   "pattern": "TOP strip: the three law paragraphs as three side-by-side 'rule tags' (distributive with a small split-array picture 3 × (10 + 1); commutative with 2 × 5 ⇄ 5 × 2; 'swapping fails' for − and ÷ with the two counter-examples); BELOW LEFT: Example 24 card and ledger ((a) split 11 = 10 + 1; (b) reorder, then 19 = 20 − 1); BELOW RIGHT: Your turn card over a separable Check flap",
+   "theme": "b1 ledger plate; border from L05_B low drink-counter view: blue lacquer panel with brass corner straps and rivets, gold star medallion only at entry and finish (vary from P096)",
+   "title": "Example 24",
+   "purpose": "teaching (T2.7B): distributive and commutative laws as mental-maths tools; Example 24 (6.8 × 11 = 74.8; 0.5 × 19 × 10 = 95) and Your turn (8.4 × 9 = 75.6; 1.3 × 21 × 100 = 2730).",
+   "beats": [
+    "CH02-PAGE097-PANEL01 Teaching block T2.7B Example 24"
+   ],
+   "panels": [
+    {
+     "id": "P097-1",
+     "beat": "CH02-PAGE097-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Three law tags across the top, then the Example 24 card ((a) 6.8 × 11, (b) 0.5 × 19 × 10; no answers) before its ledger; Your turn card before its Check flap. ~1,600 characters."
+     },
+     "background": {
+      "record": "L05_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "role": "law paragraphs printed above the Example 24 heading (no heading of their own)",
+     "heading": "",
+     "text": [
+      "Splitting a number can help with multiplication too. For example, 3 × 11 = 3 × (10 + 1) = 3 × 10 + 3 × 1 = 30 + 3 = 33. We multiply both parts, 10 and 1, by 3. This is called the distributive law.",
+      "We may also swap the numbers in a multiplication: 2 × 5 = 5 × 2 = 10. This is called the commutative law. We will use it to put easy multiplications first.",
+      "Swapping does not work for subtraction or division: 8 − 2 = 6, but 2 − 8 = −6; 8 ÷ 2 = 4, but 2 ÷ 8 = 1/4."
+     ],
+     "questions": [],
+     "equations": [
+      "3 × 11 = 3 × (10 + 1) = 3 × 10 + 3 × 1 = 30 + 3 = 33",
+      "2 × 5 = 5 × 2 = 10",
+      "8 − 2 = 6",
+      "2 − 8 = −6",
+      "8 ÷ 2 = 4",
+      "2 ÷ 8 = 1/4"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact split-array",
+       "constraints": [
+        "3 rows of 11 split as 3 × 10 and 3 × 1 (30 + 3 = 33)",
+        "only the text's numbers"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Example 24",
+     "questions": [
+      "Calculate without a calculator.",
+      "(a)  6.8 × 11",
+      "(b)  0.5 × 19 × 10"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) For 6.8 × 11, write 11 as 10 + 1. Then multiply 6.8 by both parts:",
+      "6.8 × 11 = 6.8 × 10 + 6.8 × 1 = 68 + 6.8 = 74.8.",
+      "(b) In 0.5 × 19 × 10, all the signs are multiplication signs, so we can change the order. Multiply 0.5 by 10 first:",
+      "0.5 × 19 × 10 = 0.5 × 10 × 19 = 5 × 19.",
+      "Now use 19 = 20 − 1. Twenty lots of 5 make 100; remove 1 lot of 5 to leave 19 lots:",
+      "5 × 19 = 5 × 20 − 5 × 1 = 100 − 5 = 95."
+     ],
+     "equations": [
+      "11 = 10 + 1",
+      "6.8 × 11 = 6.8 × 10 + 6.8 × 1 = 68 + 6.8 = 74.8",
+      "0.5 × 19 × 10 = 0.5 × 10 × 19 = 5 × 19",
+      "19 = 20 − 1",
+      "20 × 5 = 100",
+      "5 × 19 = 5 × 20 − 5 × 1 = 100 − 5 = 95"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Your turn after Example 24",
+     "questions": [
+      "Calculate without a calculator.",
+      "(a)  8.4 × 9",
+      "(b)  1.3 × 21 × 100"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  8.4 × 9 = 8.4 × (10 − 1) = 84 − 8.4 = 75.6.",
+      "(b)  Reorder: 1.3 × 100 × 21 = 130 × 21. Split 21: 130 × 20 + 130 × 1 = 2600 + 130 = 2730."
+     ],
+     "equations": [
+      "8.4 × 9 = 8.4 × (10 − 1) = 84 − 8.4 = 75.6",
+      "1.3 × 100 × 21 = 130 × 21",
+      "130 × 21 = 130 × 20 + 130 × 1 = 2600 + 130 = 2730"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only; no companion quote. The first block's text are three [WorkedStep] law paragraphs (printed before the Example 24 heading). '2 − 8 = −6' uses a true minus sign; '2 ÷ 8 = 1/4' prints the fraction stacked. 'Twenty lots of 5 make 100' tagged '20 × 5 = 100'. Every equation recomputed exactly at planning."
+  },
+  {
+   "page": "P098",
+   "category": "diagram-led",
+   "pattern": "subhead and the index paragraphs at top-left with the three powers of 10 set as a small stepped 'index ladder' (10², 10³, 10⁴ with their factors); the HERO is the V28 set of four fixed place-value charts in a 2 × 2 grid across the right/centre (4.51 × 100, 0.028 × 1000, 8.5 ÷ 100, 137 ÷ 1000), each with digit arrows and the fixed red decimal-point line, caption under the grid; the explanatory paragraphs sit beside their own chart; the placeholder-zero paragraph as the closing key-result slate",
+   "theme": "b1 ledger plate (diagram-led); border from L05_C dry weighing end: cream slab with brass trim, indigo front-panel joint rail; the red decimal-point line is the only red on the page",
+   "title": "Multiplying and Dividing by Powers of 10",
+   "purpose": "teaching (T2.7B): powers of 10 and index notation; place-value charts show digits moving 2 or 3 places left (× 100, × 1000) or right (÷ 100, ÷ 1000) while the decimal point stays fixed (V28); placeholder zeros.",
+   "beats": [
+    "CH02-PAGE098-PANEL01 Multiplying and Dividing by Powers of 10"
+   ],
+   "panels": [
+    {
+     "id": "P098-1",
+     "beat": "CH02-PAGE098-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Subhead, index paragraphs and the three power lines at top-left; V28 four-chart grid as the hero with its caption; the four explanatory paragraphs next to their charts; placeholder-zero paragraph last. ~1,500 characters + figure."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "heading": "Multiplying and Dividing by Powers of 10",
+     "questions": [],
+     "text": [
+      "Multiplying by 100 is the same as multiplying by 10 twice, because 100 = 10 × 10. We write 10 × 10 as 10².",
+      "In 10², the small raised 2 tells us to multiply two 10s. It is called an index; the plural is indices. So 10² means 10 × 10 = 100, not 10 × 2 = 20.",
+      "Read the next three examples by counting the factors of 10.",
+      "10² = 10 × 10 = 100",
+      "10³ = 10 × 10 × 10 = 1000",
+      "10⁴ = 10 × 10 × 10 × 10 = 10 000",
+      "The decimal point stays between ones and tenths. The digits change place value.",
+      "Look at the first place-value chart, for 4.51 × 100. Each digit becomes worth 100 times as much: 4 ones become 4 hundreds = 400; 5 tenths become 5 tens = 50; 1 hundredth becomes 1 one = 1. Add: 400 + 50 + 1 = 451.",
+      "So 4.51 × 100 = 451. Each digit moves 2 places left in the chart. The red decimal-point line stays between ones and tenths.",
+      "For 0.028 × 1000, 2 hundredths become 2 tens = 20, and 8 thousandths become 8 ones = 8. So 0.028 × 1000 = 20 + 8 = 28. Each digit moves 3 places left.",
+      "Division goes the other way. For 8.5 ÷ 100, 8 ones become 8 hundredths = 0.08, and 5 tenths become 5 thousandths = 0.005. So 8.5 ÷ 100 = 0.08 + 0.005 = 0.085. Each digit moves 2 places right.",
+      "For 137 ÷ 1000, each digit moves 3 places right in the chart: 137 ÷ 1000 = 0.137. The 1 now means one tenth, the 3 means three hundredths and the 7 means seven thousandths.",
+      "Use zeros to show empty places. In 0.085, the 0 after the decimal point shows there are no tenths. Leaving it out would give 0.85, a different number."
+     ],
+     "equations": [
+      "100 = 10 × 10",
+      "10² = 10 × 10 = 100",
+      "10 × 2 = 20",
+      "10³ = 10 × 10 × 10 = 1000",
+      "10⁴ = 10 × 10 × 10 × 10 = 10000",
+      "4 × 100 = 400",
+      "0.5 × 100 = 50",
+      "0.01 × 100 = 1",
+      "400 + 50 + 1 = 451",
+      "4.51 × 100 = 451",
+      "0.02 × 1000 = 20",
+      "0.008 × 1000 = 8",
+      "0.028 × 1000 = 20 + 8 = 28",
+      "8 ÷ 100 = 0.08",
+      "0.5 ÷ 100 = 0.005",
+      "8.5 ÷ 100 = 0.08 + 0.005 = 0.085",
+      "137 ÷ 1000 = 0.137",
+      "0.085 ≠ 0.85"
+     ],
+     "diagrams": [
+      {
+       "type": "four fixed place-value charts (exact HTML/SVG, production note V28)",
+       "id": "V28",
+       "constraints": [
+        "chart 1: 4.51 × 100 = 451 — digits 4, 5, 1 each move 2 places left (ones→hundreds, tenths→tens, hundredths→ones)",
+        "chart 2: 0.028 × 1000 = 28 — digits 2, 8 move 3 places left (hundredths→tens, thousandths→ones)",
+        "chart 3: 8.5 ÷ 100 = 0.085 — digits 8, 5 move 2 places right (ones→hundredths, tenths→thousandths); placeholder 0 in the tenths and a 0 in the ones",
+        "chart 4: 137 ÷ 1000 = 0.137 — digits 1, 3, 7 move 3 places right (hundreds→tenths, tens→hundredths, ones→thousandths); 0 in the ones",
+        "one arrow per nonzero digit; column heads from thousands/hundreds to thousandths as needed",
+        "the decimal boundary is a fixed RED line between ones and tenths in every chart (the text calls it 'the red decimal-point line')",
+        "include placeholder zeros; caption 'The decimal point stays between ones and tenths. The digits change place value.' under the grid"
+       ],
+       "check": "4.51 × 100 = 451; 0.028 × 1000 = 28; 8.5 ÷ 100 = 0.085; 137 ÷ 1000 = 0.137"
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching only, no question on this page (exposition), no companion quote. Print '10 000' with a thin space as the manuscript does; tag it '10000'. '10² means 10 × 10 = 100, not 10 × 2 = 20' tags '10² = 10 × 10 = 100' and '10 × 2 = 20'. 'Leaving it out would give 0.85, a different number' tagged '0.085 ≠ 0.85'. Superscript indices printed as true superscripts. Every equation recomputed exactly at planning."
+  },
+  {
+   "page": "P099",
+   "category": "worked-example",
+   "pattern": "LEFT ~60%: Example 25 question card (four items) then the ledger, each part drawn as an arrow chain of ×10 or ÷10 hops (6.8 → 68 → 680; 561 → … → 5 610 000; 127.4 → 12.74 → 1.274 → 0.1274; 53 285 → … → 5.3285); RIGHT ~40% top: Your turn card (four items) over a separable Check flap; the Navya companion inset (Q09) bottom-right, read last",
+   "theme": "b1 ledger plate; border from L05_C dry weighing end: brass scale-platform rim corner caps, cream slab rail, indigo joint; vary from P098 by moving the strongest accent to the hop arrows (teal)",
+   "title": "Example 25",
+   "purpose": "teaching (T2.7B): multiplying and dividing by 10², 10³, 10⁴ as repeated × 10 / ÷ 10; Example 25 and Your turn; companion inset CH02 Q09 (Navya: the unit belongs in the answer).",
+   "beats": [
+    "CH02-PAGE099-PANEL01 Example 25",
+    "CH02-PAGE099-PANEL02 Companion inset CH02 Q09"
+   ],
+   "panels": [
+    {
+     "id": "P099-1",
+     "beat": "CH02-PAGE099-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 25 card ((a) 6.8 × 10², (b) 561 × 10⁴, (c) 127.4 ÷ 10³, (d) 53 285 ÷ 10⁴; no answers) before the ledger; Your turn card before its Check flap. The companion inset P099-2 occupies x 620–840, y 392–618 and is read last: keep the Check flap above y 384 in the right column."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P099-2",
+     "beat": "CH02-PAGE099-PANEL02 Companion inset CH02 Q09",
+     "box": [
+      620,
+      392,
+      220,
+      226
+     ],
+     "art": {
+      "kind": "new",
+      "item": "V-NAVYA-P099",
+      "aspect": "portrait 1024x1536 (cropped to ~0.97:1 inset)",
+      "as": "companion inset opening in the border, soft edges into the cream page; the balloon is the panel bubble",
+      "frame": "Medium-close, child eye height, at the DRY ingredient-counter end of L05 (L05_C as painted, camera closer; the pale cream slab edge along the lower frame). Navya stands at frame-centre-left, waist up, three-quarter front, facing the reader with a confident small smile; her RIGHT palm open, turned up at chest height; her LEFT hand empty, resting on the clear slab edge. At frame-right, soft and partly cropped: the compact gram scale's silhouette with its display turned away/hidden (no reading), platform EMPTY. No packet, no bowl contents, no weighing in progress. The top 30% is calm blue timber wall in the fixed lamp's glow (above-left) for the balloon; her head top below 34%. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Vihaan, Tara, Tez, the food helper and the 0.6 kg packet (independent companion moment)"
+      ],
+      "reuse_checked": "V-NAVYA-P019 shows the same gesture but at the L02 cooking counter with the recipe book; Q09 is anchored at the L05 dry end with the scale silhouette. New vignette (1 image)."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "closer, child eye height, dry end; scale silhouette at frame-right, display hidden"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre-left of the inset, three-quarter front",
+       "action": "right palm open to the reader; left hand empty on the clear slab edge",
+       "gaze": "the reader",
+       "expression": "confident small smile",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "scale silhouette only, display hidden, platform empty",
+      "no packet, no 600 g reading",
+      "fixed work lamp above-left lit (glow only)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top of the inset over the blue wall, tail down to Navya's mouth (35 chars at ~174 pt = 2 lines = 54 pt)",
+       "w": 0.85,
+       "h": 0.28,
+       "heads_below": 0.34
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "The unit belongs in the answer too.",
+       "where": "top of the inset",
+       "tail_to": "Navya's mouth (tip 2–6 pt short of the face)",
+       "role": "companion remark: .say.aside"
+      }
+     ]
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "heading": "Example 25",
+     "questions": [
+      "Calculate.",
+      "(a)  6.8 × 10²",
+      "(b)  561 × 10⁴",
+      "(c)  127.4 ÷ 10³",
+      "(d)  53 285 ÷ 10⁴"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) 10² = 100, so multiply by 10 twice: 6.8 → 68 → 680. Therefore 6.8 × 10² = 680.",
+      "(b) 10⁴ means four factors of 10. Multiply by 10 at each arrow: 561 → 5610 → 56 100 → 561 000 → 5 610 000. So 561 × 10⁴ = 5 610 000.",
+      "(c) Since 10³ = 1000, divide by 10 three times: 127.4 ÷ 10 = 12.74; 12.74 ÷ 10 = 1.274; 1.274 ÷ 10 = 0.1274. So 127.4 ÷ 1000 = 0.1274.",
+      "(d) Since 10⁴ = 10 000, divide by 10 four times: 53 285 → 5328.5 → 532.85 → 53.285 → 5.3285. Each arrow means ÷ 10. So 53 285 ÷ 10 000 = 5.3285."
+     ],
+     "equations": [
+      "10² = 100",
+      "6.8 × 10 = 68",
+      "68 × 10 = 680",
+      "6.8 × 10² = 680",
+      "561 × 10 = 5610",
+      "5610 × 10 = 56100",
+      "56100 × 10 = 561000",
+      "561000 × 10 = 5610000",
+      "561 × 10⁴ = 5610000",
+      "10³ = 1000",
+      "127.4 ÷ 10 = 12.74",
+      "12.74 ÷ 10 = 1.274",
+      "1.274 ÷ 10 = 0.1274",
+      "127.4 ÷ 1000 = 0.1274",
+      "10⁴ = 10000",
+      "53285 ÷ 10 = 5328.5",
+      "5328.5 ÷ 10 = 532.85",
+      "532.85 ÷ 10 = 53.285",
+      "53.285 ÷ 10 = 5.3285",
+      "53285 ÷ 10000 = 5.3285"
+     ],
+     "diagrams": [
+      {
+       "type": "arrow chains (HTML)",
+       "constraints": [
+        "each arrow labelled × 10 or ÷ 10 (the text: 'Multiply by 10 at each arrow', 'Each arrow means ÷ 10')",
+        "numbers exactly as printed, thin-space grouping kept (56 100, 561 000, 5 610 000, 53 285)",
+        "chains only below the question card"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Your turn after Example 25",
+     "questions": [
+      "Calculate.",
+      "(a)  4.5 × 10³",
+      "(b)  27 × 10²",
+      "(c)  12.8 ÷ 10³",
+      "(d)  8508 ÷ 10⁴"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  4.5 × 1000 = 4500. Multiplication makes the value 1000 times as large.",
+      "(b)  27 × 100 = 2700.",
+      "(c)  12.8 ÷ 1000 = 0.0128. Check: 0.0128 × 1000 = 12.8.",
+      "(d)  8508 ÷ 10 000 = 0.8508. Check: 0.8508 × 10 000 = 8508."
+     ],
+     "equations": [
+      "4.5 × 1000 = 4500",
+      "27 × 100 = 2700",
+      "12.8 ÷ 1000 = 0.0128",
+      "0.0128 × 1000 = 12.8",
+      "8508 ÷ 10000 = 0.8508",
+      "0.8508 × 10000 = 8508"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [
+    {
+     "item": "V-NAVYA-P099",
+     "kind": "vignette",
+     "desc": "Navya (pack sheet) at the L05 dry ingredient end, right palm open to the reader, left hand on the slab edge; scale silhouette with its display hidden; no packet"
+    }
+   ],
+   "notes": "Companion inset CH02 Q09 (Navya) is read last; it must not reveal or weigh the pending 600 g packet (no packet, no scale reading). Question before solution: both cards print before their solutions. Arrow-chain numbers keep the manuscript's thin-space grouping; data-math tags drop the spaces ('5 610 000' → 5610000). The (b)/(d) chains '561 → 5610 → …' and '53 285 → 5328.5 → …' are tagged hop by hop. Every equation recomputed exactly at planning."
+  },
+  {
+   "page": "P100",
+   "category": "practice-set",
+   "pattern": "top band: 'Practice 2G' heading with the brackets rule as a small worked chip ((4 + 2) − 3 → 6 − 3 → 3) and the below-zero note as a quiet margin tag; main: Question 1 card ((a)–(d) as four tickets) over a separable Check flap whose lower half is the V27g-R pair of solved vertical subtractions (c) and (d) side by side with the caption and the check line",
+   "theme": "b1 ledger plate; border from L05_B low drink-counter view: blue lacquer panel, cream stone front-lip rail, brass rivets; practice-set opener for 2G (vary from P092)",
+   "title": "Practice 2G",
+   "purpose": "teaching (practice, T2.7B): Practice 2G introduction (brackets first; a subtraction that goes below zero is flagged for later) and Question 1 (decimal addition and subtraction with estimates; V27g-R).",
+   "beats": [
+    "CH02-PAGE100-PANEL01 Practice 2G"
+   ],
+   "panels": [
+    {
+     "id": "P100-1",
+     "beat": "CH02-PAGE100-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Heading and two intro paragraphs, Question 1 card ((a)–(d), no answers), then the separable Check flap: (a), (b), (c), (d) lines, the V27g-R figure with (c) on the LEFT and (d) on the RIGHT (the text says 'as shown on the left/right'), its caption, the check line. ~1,100 characters + figure. V27g-R (d) is BLOCKED pending the author: see notes."
+     },
+     "background": {
+      "record": "L05_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G",
+     "questions": [],
+     "text": [
+      "Some questions below contain brackets. Calculate what is inside each pair of brackets first. For example, in (4 + 2) − 3, first find 4 + 2 = 6; then find 6 − 3 = 3.",
+      "A calculation such as 3.8 − 8.51 goes below zero because we subtract more than we started with. We will show the steps when we reach that question, then practise negative decimals in the next section."
+     ],
+     "equations": [
+      "4 + 2 = 6",
+      "6 − 3 = 3",
+      "(4 + 2) − 3 = 3"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 1",
+     "questions": [
+      "Estimate without a calculator, then evaluate.",
+      "(a)  20.1 + 2.1",
+      "(b)  77.8 + 3.2",
+      "(c)  16.4 − 5.5",
+      "(d)  66.02 − 12.11"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  Estimate: 20 + 2 = 22. Exact: 20.1 + 2.1 = 22.2.",
+      "(b)  Estimate: 78 + 3 = 81. Exact: 77.8 + 3.2 = 81.0 = 81.",
+      "(c) Estimate: 16 − 6 = 10. For the exact answer, line up 16.4 and 5.5, as shown on the left.",
+      "(d) Estimate: 66 − 12 = 54. Line up 66.02 and 12.11, as shown on the right. The small numbers record the borrowing.",
+      "Use the same column method for both subtractions.",
+      "Check: 53.91 + 12.11 = 66.02."
+     ],
+     "equations": [
+      "20 + 2 = 22",
+      "20.1 + 2.1 = 22.2",
+      "78 + 3 = 81",
+      "77.8 + 3.2 = 81.0 = 81",
+      "16 − 6 = 10",
+      "16.4 − 5.5 = 10.9",
+      "66 − 12 = 54",
+      "66.02 − 12.11 = 53.91",
+      "53.91 + 12.11 = 66.02"
+     ],
+     "diagrams": [
+      {
+       "type": "two solved vertical subtractions (exact HTML/SVG, production note V27g-R)",
+       "id": "V27g-R",
+       "constraints": [
+        "(c) on the left: 16.4 / − 5.5 / 10.9; cross out ones 6 and tenths 4, replacements 5 and 14 above them",
+        "(d) on the right: 66.02 / − 12.11 / 53.91; BLOCKED — the manuscript note asks for replacements ones 6→5, tenths 0→9 and hundredths 2→12, but the hundredths need no borrowing (2 − 1 = 1) and 12 − 1 = 11 cannot be written in one column. Correct regrouping: ones 6→5 and tenths 0→10 only; then 2−1=1, 10−1=9, 5−2=3, 6−1=5 → 53.91. Build only after the author confirms.",
+        "decimal points aligned; replacements above their own columns (teal); caption 'Use the same column method for both subtractions.' under the pair"
+       ],
+       "check": "16.4 − 5.5 = 10.9; 66.02 − 12.11 = 53.91"
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": [
+    "MANUSCRIPT MATHS ERROR (figure V27g-R (d), non-printing production note): 'For (d), replace ones 6 with 5, tenths 0 with 9 and hundredths 2 with 12' is not a valid column regrouping for 66.02 − 12.11 (hundredths 2 ≥ 1 need no borrow; 12 − 1 = 11 would not fit a column). The printed text and the answer 53.91 are correct. Proposed fix: replacements ones 5 and tenths 10 only. Ask the author before building the (d) figure. The intro names '3.8 − 8.51' (a later question) without a result: no data-math tag on this page. Question before solution: the card prints first, the Check flap is separable. '81.0 = 81' printed as written. Teaching only; no companion quote.",
+    "MASTER 2026-12-14: production note V27g-R (d) borrowing is wrong (hundredths 2->12, tenths 0->9). Draw the CORRECT borrowing: ones 6->5, tenths 0->10; hundredths unchanged. Flagged to the author; printed text unchanged."
+   ]
+  }
+ ]
+}
