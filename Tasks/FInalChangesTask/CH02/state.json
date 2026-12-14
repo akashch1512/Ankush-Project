@@ -1106,7 +1106,7 @@
    ]
   },
   "P025-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1126,10 +1126,17 @@
      "usd": 0.0475
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:10",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P025-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1150,10 +1157,17 @@
      "usd": 0.0465
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:10",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P025-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1172,10 +1186,17 @@
      "usd": 0.0358
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:10",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P026-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1194,10 +1215,17 @@
      "usd": 0.0324
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:10",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P026-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1219,10 +1247,17 @@
      "usd": 0.0443
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:10",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P026-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1241,10 +1276,17 @@
      "usd": 0.0322
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:10",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P026-4": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1264,10 +1306,17 @@
      "usd": 0.0344
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:10",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P026-5": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1287,10 +1336,17 @@
      "usd": 0.0341
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P027-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1312,10 +1368,17 @@
      "usd": 0.0594
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P027-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1336,10 +1399,17 @@
      "usd": 0.0498
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P027-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1360,10 +1430,17 @@
      "usd": 0.0496
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "V-TEZ-P033": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1382,10 +1459,17 @@
      "usd": 0.0347
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P037-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1407,10 +1491,17 @@
      "usd": 0.047
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P037-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1431,10 +1522,17 @@
      "usd": 0.0473
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P037-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1452,10 +1550,17 @@
      "usd": 0.0372
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P038-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1477,10 +1582,17 @@
      "usd": 0.0537
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P038-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1500,10 +1612,17 @@
      "usd": 0.0413
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P038-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1524,10 +1643,17 @@
      "usd": 0.0475
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P038-4": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1549,10 +1675,17 @@
      "usd": 0.0535
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "V-VIHAAN-P042": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1571,10 +1704,17 @@
      "usd": 0.0346
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P043-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1596,10 +1736,17 @@
      "usd": 0.0536
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P043-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1621,10 +1768,17 @@
      "usd": 0.0532
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:11",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P043-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1644,10 +1798,17 @@
      "usd": 0.0405
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:12",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P044-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1668,7 +1829,14 @@
      "usd": 0.0525
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:12",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P044-2": {
    "status": "todo",
@@ -1676,7 +1844,7 @@
    "note": ""
   },
   "P044-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1697,10 +1865,17 @@
      "usd": 0.0467
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:12",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P045-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1722,10 +1897,17 @@
      "usd": 0.053
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:12",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P045-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1745,10 +1927,17 @@
      "usd": 0.0409
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:12",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   },
   "P045-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1770,7 +1959,14 @@
      "usd": 0.0533
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast/count/reserve/blank labels ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:46:12",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
+    }
+   ]
   }
  },
  "fix_queue": {}
