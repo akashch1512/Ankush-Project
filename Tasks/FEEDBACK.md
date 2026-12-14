@@ -76,3 +76,4 @@ First open a pr to master branch and then write strong instructions to use this 
 ## 2026-12-14 · author answers
 - "i have provided single pictures of kabir and veer in combined sheet." → Kabir from `size reference children + tara.png`; Veer, Veer in Clown Disguise, Young Veer from `size reference characters + tara.png`. Crops in `FInalChangesTask/CH06/refs/cast/`.
 - "yes chapter 02 is fractions, decimals and percentage" → CH02 page mark `CH 02 · FRACTIONS, DECIMALS AND PERCENTAGE · PG n`.
+- 2026-12-14 · "restart !" → continue CH02 next pages (P071–P120). "also create the baground images !" → fix the CH06 flagged plates (S09 Report Court table, S10 Navya's chair, S24 padlock, S12–S20 table scale).
