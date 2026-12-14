@@ -7,20 +7,163 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 5pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 5pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 20pt; line-height: 24pt; }
+  .ledger .sh.nr::after { display: none; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger b.m { font-weight: 600; white-space: nowrap; }
+  .ledger p.dl { font-size: 17pt; line-height: 23pt; font-weight: 600; margin: 0 0 3pt; white-space: nowrap; }
+  .qcard { background: #FBF7EE; border: .8pt solid #b3722f; padding: 6pt 12pt 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .qcard p { margin: 0; font-family: "Source Serif 4", Georgia, serif; }
+  .qrow { display: flex; align-items: center; gap: 14pt; margin: 0 0 8pt; }
+  .qrow .sh { margin: 0; }
+  .qrow .qcard { flex: 0 0 auto; }
+  .tag { background: #EFE6D2; border: .8pt solid #b3722f; border-left: 5pt solid #1F6F6B; padding: 5pt 10pt 3pt; margin: 4pt 0 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .tag p { margin: 0 0 2pt; }
+  .note { background: #FBF7EE; border: .8pt solid #b3722f; border-left: 5pt solid #b3722f; padding: 5pt 10pt 3pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .note p { margin: 0 0 2pt; }
+  /* the separable check flap: hinge on top, dashed cut edges */
+  .flap { position: absolute; background: #EFE6D2; border: .9pt dashed #b3722f; border-top: 0; padding: 12pt 14pt 6pt; box-shadow: 0 4pt 7pt rgba(60,40,10,.28); }
+  .flap::before { content: ""; position: absolute; left: -1pt; right: -1pt; top: 0; height: 14pt; background: linear-gradient(#cdb98f, #EFE6D2); }
+  .flap .hinge { position: absolute; left: -3pt; right: -3pt; top: -5pt; height: 8pt; background: #b3722f; border-radius: 2pt; border-bottom: 1pt solid #6e4318; }
+  .flap .hinge i { position: absolute; top: -1.5pt; width: 26pt; height: 11pt; background: #d7a256; border: .6pt solid #6e4318; border-radius: 2pt; }
+  .flap > * { position: relative; }
+  .flap p { margin: 0 0 8pt; }
+  .ledger .lc p { margin: 0 0 8pt; }
+  .ledger .lc p.dl { margin: 0 0 4pt; }
+  .flap .sh { margin-top: 2pt; }
+  .eqgrid { display: grid; grid-template-columns: auto; margin: 0 0 4pt; }
+  .pair { position: absolute; background: #FBF7EE; border: .8pt solid #b3722f; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); display: flex; align-items: center; padding-left: 12pt; gap: 10pt; }
+  .pair .lt { font-weight: 700; font-size: 14pt; color: #122A45; width: 22pt; }
+  .pair .ov { font-size: 0; position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1pt solid #b3722f; border-radius: 50%; padding: 4pt 15pt; min-width: 72pt; height: 50pt; background: #FFFDF6; box-shadow: inset 0 0 0 2pt #FFFDF6, inset 0 0 0 2.5pt rgba(179,114,47,.35); }
+  .pair .frac { font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 18pt; line-height: 1.1; }
+  .pair .c1::after { content: ","; position: absolute; right: -8pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .cmx { position: absolute; right: -7pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .stud { position: absolute; width: 5pt; height: 5pt; border-radius: 50%; background: #c98f45; border: .5pt solid #6e4318; }
+
+  .frac, .mixed { white-space: nowrap; }
+  .ledger b.m { white-space: nowrap;
+  } .ledger b.m.w { white-space: normal; font-weight: 600; }
+  .ledger b.m .frac { font-size: .92em; }
+  .ledger .eqd { font-size: 17pt; line-height: 24pt; font-weight: 600; margin: 0 0 4pt; white-space: nowrap; }
+  .ledger .eqd .frac { font-size: .88em; }
+  .ledger .tbox { font-family: "Source Serif 4", Georgia, serif; --tb-bg: #FBF7EE; --tb-line: #1F6F6B; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .ledger .figcap { font-family: "Source Serif 4", Georgia, serif; font-style: italic; font-size: 14pt; line-height: 18pt; margin: 4pt 0 0; color: #122A45; }
+  .ledger .slate { background: #E4E9E5; border: 1pt solid #b3722f; border-left: 5pt solid #1F6F6B; padding: 7pt 12pt 5pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .ledger .slate p { margin: 0 0 5pt; }
+  .ledger .plaque { background: #FBF7EE; border: 1.2pt solid #b3722f; outline: .6pt solid #c9a24a; outline-offset: 2.5pt; padding: 8pt 16pt 6pt; box-shadow: 0 2pt 5pt rgba(60,40,10,.3); }
+  .ledger .plaque p { margin: 0 0 3pt; }
+
+
+ .tk { flex: 1 1 0; position: relative; background: #FBF7EE; border: .9pt solid #b3722f; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.28); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8pt; padding: 6pt 12pt; font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 28pt; color: #1F6F6B; white-space: nowrap; }
+ .tk .row { display: flex; align-items: center; gap: 10pt; }
+ .tk .lt { font-size: 14pt; font-weight: 700; color: #122A45; width: 32pt; height: 22pt; line-height: 22pt; text-align: center; border: 1pt solid #b3722f; border-radius: 11pt; background: #FFFDF6; }
+ .tk .frac { font-size: .9em; margin: 0 1pt; }
+ .tk .slot { width: 130pt; height: 30pt; border: 1pt dashed #b3722f; border-radius: 4pt; background: #FFFDF6; }
+ .wk p { margin: 0 0 3pt; }
+ .wk .eqd { font-size: 20pt; line-height: 30pt; display: block; margin: 0; font-weight: 600; white-space: normal; } .wk .eqd > span { display: block; white-space: nowrap; }
+ .wk p.lab { float: left; margin: 0 8pt 0 0; line-height: 30pt; } .wk .col { min-width: 0; display: flex; flex-direction: column; }
+ .wk .col + .col { border-left: .8pt dashed #b3722f; padding-left: 12pt; }
+ .ledger b.q { font-weight: 400; } .ledger b.q.w { white-space: normal; }
+
+
+.ledger .ch{display:block;font-weight:600;font-size:18pt;line-height:24pt;margin:0 0 5pt;white-space:normal;color:#1d2433}
+.ledger .ch>span{display:block;white-space:nowrap}
+.ledger .ch .frac{font-size:.88em}
+.ledger .tx{font-style:normal;font-weight:400;font-size:14pt}
+.u1{font-style:normal;display:inline-block;border-bottom:2.4pt solid rgba(181,96,58,.72);padding-bottom:1pt;line-height:1.1}
+.ledger i.nw{font-style:normal;white-space:nowrap}
+.ledger b.q{font-weight:400}
+.ledger b.m{font-weight:600}
+.ledger .mn{font-style:normal;color:#3b5f9e;font-weight:700}
+.ledger .flap p{margin:0 0 6pt}
+.ledger .flap .sh{margin:0 0 5pt}
+.ledger .tg{display:inline-block;background:#E4EFEA;border:.8pt solid #1F6F6B;border-radius:9pt;padding:0 7pt;font-weight:600;color:#0b3a38;white-space:nowrap;line-height:17pt}
+.ledger .tg.r{background:#F3E2D6;border-color:#B5603A;color:#6e2e14}
+
+.p64 p{margin:0}
+.it{flex:1 1 0;display:flex;align-items:center;gap:8pt;justify-content:center;font-size:38pt;font-weight:600;color:#1F6F6B;white-space:nowrap;background:#FFFDF6;border:1pt solid #b3722f;border-radius:5pt;padding:10pt 6pt}
+.it .lt{font-size:14pt;font-weight:700;color:#122A45;width:32pt;height:22pt;line-height:22pt;text-align:center;border:1pt solid #b3722f;border-radius:11pt;background:#FBF7EE}
+.it .frac{font-size:.85em}
+.qc2{background:#FBF7EE;border:.8pt solid #b3722f;border-left:5pt solid #1F6F6B;padding:8pt 12pt 12pt;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25)}
+.qc2 p{font-family:"Source Serif 4",Georgia,serif;margin:0 0 6pt}
+.pq{background:#FBF7EE;border:1.2pt solid #b3722f;outline:.6pt solid #c9a24a;outline-offset:2.5pt;box-shadow:0 2pt 5pt rgba(60,40,10,.3);padding:10pt 16pt 8pt;font-size:24pt;line-height:34pt;font-weight:600;text-align:center}
+.pq .frac{font-size:.88em}
+.strip{background:#E4E9E5;border:1pt solid #b3722f;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25);padding:8pt 12pt 7pt}
+.strip p{margin:0}
+.rowe{display:flex;align-items:center;justify-content:space-between;gap:10pt}
+.rowe .ch{margin:0;flex:0 0 auto;font-size:23pt;line-height:30pt}
+.conv{position:relative;flex:0 0 28pt}
+.conv svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.conv i{position:absolute;right:0;top:50%;margin-top:-6pt;width:12pt;height:12pt;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0c4,#c98f45 55%,#6e4318);border:.6pt solid #5a3510;box-shadow:0 1pt 1.5pt rgba(60,40,10,.4)}
+
+.ledger i.nw{font-style:normal;white-space:nowrap}
+.frac,.mixed{white-space:nowrap}
+.ledger b.m{font-weight:600;white-space:nowrap}
+.ledger b.m.w{white-space:normal}
+.ledger b.m .frac{font-size:.92em}
+.ledger .mr{color:#B5603A;font-weight:700}
+.ledger .slate p:last-child,.ledger .tag p:last-child{margin-bottom:0}
+.col{display:flex;flex-direction:column}
+
+.ps{background:#E4E9E5;border:1pt solid #b3722f;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25);padding:6pt 12pt;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box}
+.ps .pg{display:grid;grid-template-columns:52pt 20pt 86pt 106pt;grid-auto-rows:auto;align-items:center;justify-content:center;row-gap:3pt}
+.ps .ph{font-size:13pt;font-weight:700;color:#1F6F6B;text-align:center;border-bottom:1.2pt solid #1F6F6B}
+.ps .pd{font-size:30pt;line-height:38pt;font-weight:600;text-align:center;color:#1d2433;background:#FFFDF6;border:.8pt solid #b3722f;margin:0 2pt}
+.ps .pd.dot{background:none;border:0;color:#6e4318;margin:0}
+.ps .pd.hi{background:#1F6F6B;color:#fff;border-color:#0b3a38}
+.ps .pd.empty{background:none;border:.8pt dashed #b3722f}
+.ps .pk{display:flex;flex-direction:column;gap:1pt;font-size:14pt;line-height:17pt;font-weight:600;color:#122A45;padding-left:8pt;border-left:3pt solid #B5603A}
+.qc2{background:#FBF7EE;border:.8pt solid #b3722f;border-left:5pt solid #1F6F6B;padding:6pt 10pt 8pt;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25)}
+.qc2 p{font-family:"Source Serif 4",Georgia,serif}
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH02" data-page="P065">
+<svg class="blk" style="left:0;top:0;width:864pt;height:648pt" viewBox="0 0 864 648" aria-hidden="true"><defs><linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".55" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient><linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".55" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient><linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".55" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c9b890"/><stop offset=".55" stop-color="#e4d8bb"/><stop offset="1" stop-color="#f1e8d1"/></linearGradient><radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".75"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient></defs><polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/><polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/><polygon points="816,648 864,648 848,632 816,632" fill="url(#gB)"/><polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/><polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/><path d="M0 0 L16 16 M864 0 L848 16 M0 648 L16 632" stroke="#0a1730" stroke-width=".5" stroke-opacity=".7" fill="none"/><circle cx="8" cy="400" r="26" fill="url(#glow)"/><rect x="120" y="0" width="14" height="16" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="121" y="1" width="2" height="14" fill="#f3d58f"/><rect x="300" y="0" width="14" height="16" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="301" y="1" width="2" height="14" fill="#f3d58f"/><rect x="480" y="0" width="14" height="16" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="481" y="1" width="2" height="14" fill="#f3d58f"/><rect x="848" y="150" width="16" height="14" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="849" y="151" width="14" height="2" fill="#f3d58f"/><rect x="848" y="330" width="16" height="14" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="849" y="331" width="14" height="2" fill="#f3d58f"/><rect x="848" y="510" width="16" height="14" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="849" y="511" width="14" height="2" fill="#f3d58f"/><rect x="46" y="0" width="14" height="16" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><rect x="47" y="1" width="2" height="14" fill="#f3d58f"/><rect x="49" y="0" width="3" height="16" fill="#9fe0d4" opacity=".7"/><rect x="1.5" y="86" width="13" height="6" rx="1.5" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><rect x="1.5" y="528" width="13" height="6" rx="1.5" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><rect x="3" y="92" width="10" height="436" rx="4" fill="#cfe9e3" stroke="#0b3a38" stroke-width=".6"/><rect x="4.4" y="290" width="7.2" height="236" rx="3" fill="#f0a540"/><rect x="4.4" y="290" width="7.2" height="6" fill="#ffd98a"/><rect x="5" y="98" width="1.8" height="426" fill="#ffffff" opacity=".7"/><circle cx="8" cy="568" r="4" fill="none" stroke="#c98f45" stroke-width="1.2"/><path d="M8 572 V590 M3 590 H13 M3 562 H13" stroke="#c98f45" stroke-width="1.2" fill="none"/><rect x="0" y="0" width="16" height="16" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><circle cx="8" cy="8" r="2" fill="#f3d58f" stroke="#5a3510" stroke-width=".4"/><rect x="848" y="0" width="16" height="16" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><circle cx="856" cy="8" r="2" fill="#f3d58f" stroke="#5a3510" stroke-width=".4"/><rect x="0" y="632" width="16" height="16" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><circle cx="8" cy="640" r="2" fill="#f3d58f" stroke="#5a3510" stroke-width=".4"/><path d="M16 640 H548 M16 636 H300" stroke="#a8956a" stroke-width=".4" opacity=".6" fill="none"/><rect x="0" y="632" width="0" height="0"/><rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".4" stroke-width=".6"/><rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/><path fill="none" stroke="#c9a24a" stroke-width=".8" d="M852 636 V12 H12 V636 H546"/><path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/><rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/><circle cx="578" cy="637" r="6.4" fill="url(#moonG)" stroke="#a8702c" stroke-width=".4"/><clipPath id="mc"><circle cx="578" cy="637" r="6.4"/></clipPath><circle cx="580" cy="637" r="6.4" fill="#F7F1E3" clip-path="url(#mc)"/><circle cx="578" cy="637" r="8.6" fill="none" stroke="#c9a24a" stroke-width=".5"/><circle cx="856" cy="640" r="0"/></svg>
 
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
+<div class="blk" style="left:30pt;top:31pt;width:804pt"><div class="sh big nr" style="font-size:26pt;line-height:32pt;border-bottom:1.2pt solid #b3722f;padding-bottom:3pt;margin:0">Converting Decimals to Fractions</div></div>
+<div class="blk" style="left:30pt;top:76pt;width:476pt">
+<p style="font-size:17pt;line-height:24pt">Now let’s change a decimal back to a fraction. Read the place of its last digit. In 0.6, the 6 is in the tenths place, so <b class="m w" data-math="0.6 = 6/10">0.6 = <span class="frac"><span>6</span><span>10</span></span></b>. In 0.35, the 5 is in the hundredths place, so <b class="m w" data-math="0.35 = 35/100">0.35 = <span class="frac"><span>35</span><span>100</span></span></b>.</p>
+<p style="font-size:17pt;line-height:24pt">Count only the digits after the decimal point: 1 place means denominator 10, 2 places mean 100, and 3 places mean 1000. Then simplify the fraction if possible.</p>
+</div>
+<div class="blk ps" style="left:524pt;top:76pt;width:310pt;height:178pt">
+<div class="pg"><i></i><i></i><span class="ph">tenths</span><span class="ph">hundredths</span>
+<span class="pd">0</span><span class="pd dot">.</span><span class="pd hi">6</span><span class="pd empty"></span>
+<span class="pd">0</span><span class="pd dot">.</span><span class="pd">3</span><span class="pd hi">5</span></div>
+<div class="pk"><span>1 place → 10</span><span>2 places → 100</span><span>3 places → 1000</span></div>
+</div>
+<div class="blk col" style="left:30pt;top:264pt;width:292pt;height:353pt;justify-content:space-between">
+<div class="tag" style="align-self:flex-start;margin:0"><div class="sh nr" style="margin:0;font-size:22pt">Example 12</div></div>
+<div class="qc2" style="font-size:16pt"><p style="margin:0 0 6pt;font-size:16pt;line-height:22pt">Convert these decimals to fractions in simplest form.</p><p style="margin:0 0 2pt;font-size:22pt;line-height:30pt">(a) 0.6</p><p style="margin:0;font-size:22pt;line-height:30pt">(b) 1.35</p></div>
+<div class="sh nr" style="margin:0">Let’s work it through</div>
+<div class="slate" style="flex:1;margin-top:6pt;display:flex;flex-direction:column;justify-content:space-between"><p style="font-size:16pt;line-height:22pt;margin:0">(a) 0.6 is six tenths, so <b class="m w" data-math="0.6 = 6/10">0.6 = <span class="frac"><span>6</span><span>10</span></span></b>. Divide top and bottom by 2:</p>
+<p class="eqd" style="margin:0;font-size:24pt;line-height:42pt"><b class="m w" data-math="6/10 = (6 ÷ 2)/(10 ÷ 2) = 3/5"><i class="nw"><span class="frac"><span>6</span><span>10</span></span></i> <i class="nw">= <span class="frac"><span>6 ÷ 2</span><span>10 ÷ 2</span></span></i> <i class="nw">= <span class="mr"><span class="frac"><span>3</span><span>5</span></span></span></i></b>.</p>
+<p style="font-size:18pt;line-height:24pt;margin:0">Check: <b class="m w" data-math="3 ÷ 5 = 0.6">3 ÷ 5 = 0.6</b>.</p></div>
+</div>
+<div class="blk col" style="left:340pt;top:264pt;width:494pt;height:353pt">
+<div class="slate" style="margin:0"><p style="margin:0">(b) In 1.35, the 1 is a whole and the .35 means 35 hundredths: <b class="m w" data-math="1.35 = 1 + 35/100">1.35 = 1 + <span class="frac"><span>35</span><span>100</span></span></b>.</p></div>
+<svg viewBox="0 0 494 26" width="494pt" height="26pt" style="display:block;flex:0 0 auto" aria-hidden="true"><path d="M247 0 V5 C247 17 90 11 90 26 M247 5 C247 17 344 11 344 26" stroke="#b3722f" stroke-width="2" fill="none"/><circle cx="247" cy="3" r="3.5" fill="#c98f45" stroke="#5a3510" stroke-width=".6"/><path d="M85 20 L90 26 L95 20 M339 20 L344 26 L349 20" stroke="#b3722f" stroke-width="2" fill="none"/></svg>
+<div style="display:flex;gap:14pt;flex:1">
+<div class="slate" style="flex:0 0 180pt;margin:0;display:flex;flex-direction:column;justify-content:space-between"><p style="font-size:17pt;line-height:24pt;margin:0">Simplify the fraction part:</p>
+<p class="eqd" style="margin:0;font-size:20pt;line-height:46pt"><b class="m w" data-math="35/100 = (35 ÷ 5)/(100 ÷ 5) = 7/20"><i class="nw"><span class="frac"><span>35</span><span>100</span></span></i> <i class="nw">= <span class="frac"><span>35 ÷ 5</span><span>100 ÷ 5</span></span></i> <i class="nw">= <span class="frac"><span>7</span><span>20</span></span></i></b>.</p>
+<p class="eqd" style="margin:0;font-size:22pt">So <b class="m w" data-math="1.35 = 1 + 7/20">1.35 = 1 <span class="frac"><span>7</span><span>20</span></span></b>.</p></div>
+<div class="slate" style="flex:1;margin:0;border-left-color:#B5603A;display:flex;flex-direction:column;justify-content:space-between"><p style="margin:0;font-size:15pt;line-height:20pt">We can also write an improper fraction. The 1 whole is <span class="frac"><span>100</span><span>100</span></span>, so</p>
+<p class="eqd" style="margin:0;font-size:17pt;line-height:34pt"><b class="m w" data-math="1.35 = 100/100 + 35/100 = 135/100"><i class="nw">1.35</i> <i class="nw">= <span class="frac"><span>100</span><span>100</span></span> + <span class="frac"><span>35</span><span>100</span></span></i> <i class="nw">= <span class="frac"><span>135</span><span>100</span></span></i></b>.</p>
+<p style="margin:0;font-size:15pt;line-height:20pt">Divide top and bottom by 5:</p>
+<p class="eqd" style="margin:0;font-size:17pt;line-height:34pt"><b class="m w" data-math="135/100 = (135 ÷ 5)/(100 ÷ 5) = 27/20"><i class="nw"><span class="frac"><span>135</span><span>100</span></span></i> <i class="nw">= <span class="frac"><span>135 ÷ 5</span><span>100 ÷ 5</span></span></i> <i class="nw">= <span class="mr"><span class="frac"><span>27</span><span>20</span></span></span></i></b>.</p></div></div>
+<svg viewBox="0 0 494 22" width="494pt" height="22pt" style="display:block;flex:0 0 auto" aria-hidden="true"><path d="M90 0 C90 12 247 6 247 18 M344 0 C344 12 247 6 247 18" stroke="#b3722f" stroke-width="2" fill="none"/><circle cx="247" cy="18" r="3.5" fill="#c98f45" stroke="#5a3510" stroke-width=".6"/></svg>
+<div class="plaque" style="font-size:18pt;line-height:24pt;font-weight:600;text-align:center;padding:5pt 14pt 3pt"><p style="margin:0;font-size:18pt;line-height:24pt">Both <b class="m w" data-math="1 + 7/20 = 27/20">1 <span class="frac"><span>7</span><span>20</span></span></b> and <span class="frac"><span>27</span><span>20</span></span> are correct.</p></div>
+</div>
 
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 02 · FRACTIONS · PG 65</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {
