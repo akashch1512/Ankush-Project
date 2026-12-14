@@ -334,3 +334,9 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-14T08:08:48	chandrush-ch02-panels	V-TARA-P066	gen	batch:CH02-P059-P069-w1	715	2988	1372	0.0343
 2026-12-14T08:08:48	chandrush-ch02-panels	P069-1	gen	batch:CH02-P059-P069-w1	724	3072	1372	0.0347
 2026-12-14T08:08:48	chandrush-ch02-panels	P069-2	gen	batch:CH02-P059-P069-w1	912	4440	1372	0.0406
+2026-12-14T08:12:12	chandrush-ch02-panels	P038-3	fix	batch:CH02-fix-P038-P044	184	1536	1372	0.0272
+2026-12-14T08:12:12	chandrush-ch02-panels	P038-4	fix	batch:CH02-fix-P038-P044	192	1536	1372	0.0272
+2026-12-14T08:12:12	chandrush-ch02-panels	P038-1	fix	batch:CH02-fix-P038-P044	188	1536	1372	0.0272
+2026-12-14T08:12:12	chandrush-ch02-panels	P043-3	fix	batch:CH02-fix-P038-P044	184	1536	1372	0.0272
+2026-12-14T08:12:12	chandrush-ch02-panels	P044-1	fix	batch:CH02-fix-P038-P044	190	1024	1756	0.0309
+2026-12-14T08:12:13	chandrush-ch02-panels	P044-2	fix	batch:CH02-fix-P038-P044	190	1536	1372	0.0272
