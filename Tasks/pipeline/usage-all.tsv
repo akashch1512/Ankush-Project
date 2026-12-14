@@ -340,3 +340,5 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-14T08:12:12	chandrush-ch02-panels	P043-3	fix	batch:CH02-fix-P038-P044	184	1536	1372	0.0272
 2026-12-14T08:12:12	chandrush-ch02-panels	P044-1	fix	batch:CH02-fix-P038-P044	190	1024	1756	0.0309
 2026-12-14T08:12:13	chandrush-ch02-panels	P044-2	fix	batch:CH02-fix-P038-P044	190	1536	1372	0.0272
+2026-12-14T08:15:10	chandrush-ch02-panels	P060-4	gen	batch:CH02-P059-P069-w2	807	5976	1372	0.0465
+2026-12-14T08:15:10	chandrush-ch02-panels	P069-3	gen	batch:CH02-P059-P069-w2	925	5976	1372	0.0468
