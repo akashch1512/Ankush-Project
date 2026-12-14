@@ -1,0 +1,21 @@
+Use case: ChandRush CH02 comic panel P060-3, visual beat CH02 07B C: the girl searches for a drink; Ira reassures her.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L04_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every sign, card, label, scale and page on it must be painted BLANK (no numerals, no words).
+- Image 2: size chart. Use ONLY for relative heights as drawn (children about three-quarters of Tara; Tez about 0.22 of Tara; wooden helpers as drawn). Ignore its layout, labels and text.
+- Image 3: character sheet of Ira. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of the wooden fair helpers (use the right figure for each helper named below: Gate helper = green vest; the small saffron-waistband assistants and the main food helper are wooden helpers in this same carved style, never robots, never metal). Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame and camera: Exterior medium near the service doorway, camera at child eye height behind the waiting group (same geography as the plate, closer). The 1.36:1 panel crops about 5% left and right.
+Characters and action (every character not listed is absent):
+1. The girl in green (no sheet; three-quarter back to camera, lost profile at most) at the foreground right with her two friends beside her (backs): she has smiled at the food and now turns her head away from the tray towards the service doorway, searching for the absent drinks.
+2. Ira: left-centre, facing the camera three-quarter, turns towards the girl, right hand lowered, left hand holding the folded note; reassuring expression.
+3. A small saffron-waistband wooden assistant (helper style of Image 4): midground, behind its ONE wrap tray.
+Props and states at this moment (exact):
+1. No drinks anywhere in the frame.
+2. Exactly one wrap tray on the assistant's side.
+3. Update note folded in Ira's left hand.
+Not in frame / absent: Kabir, Pip, Tara, Tez, the trio, the Gate helper.
+Physical inscriptions: none. No lettering or numerals anywhere in the painting; every label, tag, card, scale and book page is painted BLANK (or plain unnumbered ticks).
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): top 20% (upper blue gate leaf) and the space above-left of Ira's head stay EMPTY; every head below 36%.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

@@ -1,0 +1,20 @@
+Use case: ChandRush CH02 comic panel P069-2, visual beat CH02 08B B: the assistant pauses with the pot above the second jug.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every sign, card, label, scale and page on it must be painted BLANK (no numerals, no words).
+- Image 2: size chart. Use ONLY for relative heights as drawn (children about three-quarters of Tara; Tez about 0.22 of Tara; wooden helpers as drawn). Ignore its layout, labels and text.
+- Image 3: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of the wooden fair helpers (use the right figure for each helper named below: Gate helper = green vest; the small saffron-waistband assistants and the main food helper are wooden helpers in this same carved style, never robots, never metal). Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame and camera: Medium of the recipe-jug area, camera a little closer and slightly from the front-left so the LEFT (second) jug is nearer and its gauge clear while the RIGHT (first) jug stays farther back beside the recipe card; urn edge at the right; fixed work lamp above-left. The 1.78:1 panel crops about 8% top and bottom.
+Characters and action (every character not listed is absent):
+1. The small saffron-waistband wooden drink assistant (helper style of Image 4, never a robot): behind the counter, centre-left, holds a brass pouring pot UPRIGHT in both hands just above the second jug, NOT pouring (no stream, no drips); head toward the jugs.
+2. Navya: screen-left front edge, three-quarter back / lost profile (matching her sheet), both hands flat on clear counter space, looking from the second jug to the recipe card.
+Props and states at this moment (exact):
+1. Two teal recipe jugs of EQUAL capacity: the RIGHT jug (beside the small recipe card) is the FIRST jug, juice exactly at the 0.75 L level; the LEFT jug is the SECOND jug with juice at a visibly lower level (0.7 L). Gauge windows show plain unnumbered ticks only; the recipe card is a blank cream card.
+2. The recipe card and the small jug-mark tags are painted BLANK. Gauge ticks unnumbered.
+3. The pot is empty-handed of any stream; the second jug level is unchanged.
+Not in frame / absent: Ahana and Vihaan just beyond the left edge, Tara, Tez.
+Physical inscriptions: none. No lettering or numerals anywhere in the painting; every label, tag, card, scale and book page is painted BLANK (or plain unnumbered ticks).
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): upper-right 42% x 30% (blue timber wall above the urn) stays EMPTY; the assistant's head below 34% and left of 55%.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

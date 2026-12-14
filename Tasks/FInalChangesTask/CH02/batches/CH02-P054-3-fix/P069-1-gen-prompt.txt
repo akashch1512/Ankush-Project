@@ -1,0 +1,17 @@
+Use case: ChandRush CH02 comic panel P069-1, visual beat CH02 08B A: Ahana relaxes after verifying the first jug at its mark.
+Asset: one 1024x1536 portrait graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every sign, card, label, scale and page on it must be painted BLANK (no numerals, no words).
+- Image 2: size chart. Use ONLY for relative heights as drawn (children about three-quarters of Tara; Tez about 0.22 of Tara; wooden helpers as drawn). Ignore its layout, labels and text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame and camera: Close view at the drink counter, camera much closer at child eye height, on the RIGHT teal recipe jug and the small recipe card standing beside it. The 0.48:1 panel crops about 13% each side, so keep the action in the central 70% width.
+Characters and action (every character not listed is absent):
+1. Ahana: lower-left foreground, three-quarter back / lost profile turned towards the jug (face partly visible, matching her sheet), her right hand relaxing from a point and coming to rest on the pale marble counter edge, her left hand flat on the clear edge; she looks at the matching mark, calm and satisfied. Her head sits between 34% and 58% of the frame height, left of the jug.
+Props and states at this moment (exact):
+1. Upper half: the first (RIGHT) jug, its gauge window showing the juice at one level mark, a small blank brass tag at that mark; the blank cream recipe card beside it; fixed work lamp's warm glow from above-left.
+2. Gauge ticks unnumbered. The recipe card and the small jug-mark tags are painted BLANK.
+Not in frame / absent: Navya, Vihaan, Tara, Tez, the assistant.
+Physical inscriptions: none. No lettering or numerals anywhere in the painting; every label, tag, card, scale and book page is painted BLANK (or plain unnumbered ticks).
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): the lower 20% is the calm blue lacquered counter front (gold medallion partly in view) and stays EMPTY of faces and detail.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.
