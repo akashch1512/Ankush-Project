@@ -1,0 +1,19 @@
+Use case: ChandRush CH02 comic panel P113-2, visual beat CH02 11C B.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L03_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every label, plaque, tag, record sheet, display and card is painted BLANK: no numerals, no words (the plate's 'MAXIMUM LOAD', '36 PACKS', '0 g', '1 L', '3/4 OF CAPACITY' and '%' signs must not be readable).
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez about 0.22 of Tara's height (head below her knee); the Wooden Carrying Helper about 0.89 of Tara. Ignore its layout, labels and text.
+- Image 3: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Tez. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame and camera: Closer low medium at the same place (L03_A packing bench end; the trolley's right side partly in frame at the right edge, cups upright and untouched). This camera is locked for the next panel.
+Characters and action (every character not listed is absent):
+1. Navya (Image 3): centre, three-quarter front, looks down at Tez with a small amused smile, points with her right index finger down-left to the folded clean cloth on the dry end of the pale bench (lower-left); left hand rests on the clear trolley rail away from the cups. Head below 26%.
+2. Tez (Image 4): lower-right on the paving, seated, forepaws together, looking up at her, expectant. Head below 55%.
+Props and states at this moment (exact):
+1. folded clean cloth on the bench, not handed over
+2. 16 full uncapped cups upright, untouched
+3. no spill
+Physical inscriptions: none. Paint every sign, card, label, display, plaque, page and paper BLANK.
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): top 22% (wall and doorway lintel) for a balloon, top-centre.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

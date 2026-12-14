@@ -1,0 +1,23 @@
+Use case: ChandRush CH02 comic panel P115-1, visual beat CH02 12B A.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L03_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every label, plaque, tag, record sheet, display and card is painted BLANK: no numerals, no words (the plate's 'MAXIMUM LOAD', '36 PACKS', '0 g', '1 L', '3/4 OF CAPACITY' and '%' signs must not be readable).
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez about 0.22 of Tara's height (head below her knee); the Wooden Carrying Helper about 0.89 of Tara. Ignore its layout, labels and text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: the wooden helpers sheet; the Wooden Carrying Helper has the blue vest and dark sash. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame and camera: Medium view low enough to read the trolley's lower shelf (L03_A as painted, camera lowered to the upper-carrier height and moved a little right so the shelf's front plaque faces the viewer); upper cup carrier and the pale packing bench beyond on the left. Heads and plaque inside y 0.20-0.80.
+Characters and action (every character not listed is absent):
+1. Wooden Carrying Helper (Image 6, blue vest, dark sash): right end of the trolley, three-quarter front, points with its right index finger at the BLANK brass plaque on the lower shelf's front, left hand resting empty on the trolley's fixed frame; steady. Head left of x 0.52.
+2. Ahana (Image 3): left by the bench, outside the wheel track, three-quarter front, watches the plaque; attentive.
+3. Navya (Image 4): left beside Ahana, watches the plaque; focused.
+4. Vihaan (Image 5): left beside Navya, watches the plaque; attentive. Every head below 38%.
+Props and states at this moment (exact):
+1. exactly 16 (sixteen) full uncapped cups in the upper carrier
+2. empty snack tray on the lower shelf; nothing loaded
+3. lower-shelf front plaque painted BLANK
+Physical inscriptions: none. Paint every sign, card, label, display, plaque, page and paper BLANK.
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): upper-right 46% x 34% (canopy and lane) for a caption; lower-right 22% x 28% (paving in front of the wheels) for a label insert.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

@@ -1,0 +1,23 @@
+Use case: ChandRush CH02 comic panel P114-1, visual beat CH02 12A A.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L03_A. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every label, plaque, tag, record sheet, display and card is painted BLANK: no numerals, no words (the plate's 'MAXIMUM LOAD', '36 PACKS', '0 g', '1 L', '3/4 OF CAPACITY' and '%' signs must not be readable).
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez about 0.22 of Tara's height (head below her knee); the Wooden Carrying Helper about 0.89 of Tara. Ignore its layout, labels and text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: the wooden helpers sheet. The broad Wooden Carrying Helper (blue vest, dark sash) is the large figure top-middle. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: the wooden-helpers size chart; the Wooden Carrying Helper is 0.89 of Tara, taller than the children. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame and camera: Wide medium view of the packing area from the entrance aisle (L03_A as painted, camera pulled back a little and slightly higher). Keep every head, the trolley's two tiers and the distant assistants inside the band y 0.28-0.72.
+Characters and action (every character not listed is absent):
+1. Ahana (Image 3): left-centre by the bench, three-quarter front, turning her gaze from the full cups down to the snack shelf; focused.
+2. Navya (Image 4): beside Ahana, same gaze, thoughtful.
+3. Wooden Carrying Helper (Image 5, blue vest, dark sash): standing beside the lower shelf on the trolley's right, hands at rest, steady, looking at the empty tray.
+4. Two small saffron wooden assistants (wooden helper build from Image 5), far distance down the lane, each carrying a hot-food tray level along the service route towards the Return Walk side.
+Props and states at this moment (exact):
+1. exactly 16 (sixteen) full uncapped cups in the upper carrier
+2. the lower snack tray EMPTY
+3. no packs on the trolley; crooked cart parked against the near-left wall
+Physical inscriptions: none. Paint every sign, card, label, display, plaque, page and paper BLANK.
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): upper-left 50% x 30% of the band (wall, doorway top and canopy) for a caption; heads below 0.36 of band height or right of x 0.50.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

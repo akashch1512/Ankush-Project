@@ -1,0 +1,18 @@
+Use case: ChandRush CH02 comic panel P112-2, visual beat CH02 11B B.
+Asset: one 1024x1024 square graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_C. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every label, plaque, tag, record sheet, display and card is painted BLANK: no numerals, no words (the plate's 'MAXIMUM LOAD', '36 PACKS', '0 g', '1 L', '3/4 OF CAPACITY' and '%' signs must not be readable).
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez about 0.22 of Tara's height (head below her knee); the Wooden Carrying Helper about 0.89 of Tara. Ignore its layout, labels and text.
+- Image 3: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+Frame and camera: Close insert, top-down three-quarter onto the dry slab (L05_C marble and the indigo front edge): the RIGHT record sheet (urn transfer record) fills the centre; Navya's right hand writes on it with a pencil, her left hand holds the sheet flat at its left edge (sleeves from her sheet; hands and forearms only, no face). The finished LEFT (bottle) record lies beside it at the left edge, partly cropped. the capped clear-glass one-litre reserve bottle with a brass cap has its base just entering at the top-right. Warm lamp glow from the upper-left.
+Characters and action (every character not listed is absent):
+1. Navya (Image 3): only her two hands and sleeves, entering from the lower-left; right hand holds pencil writing, left hand flat on the sheet's left edge; each hand has 5 fingers.
+Props and states at this moment (exact):
+1. right record sheet (urn transfer) blank, being written on
+2. left record sheet blank, finished, partly cropped
+3. capped reserve bottle base at top-right, no mixing jug
+4. no pouring jug in any hand
+Physical inscriptions: none. Paint every sign, card, label, display, plaque, page and paper BLANK.
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): the lower 28% (calm indigo front panel and pale edge) for a caption, 92% wide.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.
