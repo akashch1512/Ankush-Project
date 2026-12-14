@@ -70,3 +70,4 @@ First open a pr to master branch and then write strong instructions to use this 
 - 2026-12-13 · "Create full pages" (CH02 P001–P010, after the scene sheet)
 - 2026-12-13 · "Don't ask me like this everytime... When I will say do 10 pages then you must build full pages till stage complete when Thier is no reason to stop" (no scene-sheet or sample stops; run ranges to published pages unless blocked)
 - 2026-12-13 · "Now do next 10 pages too" (CH02 P011–P020, straight through to published pages)
+- 2026-12-14 · "do next 50 pages, you can do the task sequentially to reduce the uses all at once still keep atleast 4 works a time / Create full pages" (CH02 P021–P070; chunks in sequence, at least 4 workers running at a time)
