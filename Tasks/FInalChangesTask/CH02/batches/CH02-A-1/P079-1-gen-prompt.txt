@@ -1,0 +1,24 @@
+Use case: ChandRush CH02 comic panel P079-1: the first delivery's trolley of sixteen empty cups beside the urn.
+Asset: one 1536x768 wide landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_A. Keep its architecture, materials, light and every fixed object exactly; only the camera and the listed states change. Any printed card or amount on it is painted BLANK.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara. Ignore its layout, labels and any text.
+- Image 3: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: raw background plate L03_A, used ONLY for the design of the sixteen-cup trolley (clear 4 x 4 carrier). Do not copy its location. It carries no labels.
+Frame and camera: Medium at the wet (right) end of the drink counter (plate as painted), a little closer. The sixteen-cup delivery trolley stands on the paving beside the counter's front at centre-left: its upper carrier is a clear 4 x 4 grid of exactly sixteen (16) EMPTY cups, every cup separate and countable (design from Image 5); one sample cup in the front row carries a small blank tag. A blank cream order record card is clipped to the trolley's rail. The urn at right-centre on the counter with its gauge clearly visible. No lettering or numerals anywhere in the painting: every label, card, tag, record and gauge is painted BLANK (HTML overlays carry the values).
+Characters (every character not listed is absent or out of frame):
+1. Vihaan: at the trolley's right side, three-quarter front, RIGHT index finger tracing one row of four cups, LEFT hand empty on the clear carrier rail; focused.
+2. Ahana: left side of the trolley, three-quarter view, reading the blank order card, hands clear; attentive.
+3. Navya: left side beside Ahana, three-quarter view, reading the card, hands clear; thoughtful.
+Exactly three figures.
+Props and states at this moment (exact):
+1. Trolley carrier: exactly 4 rows x 4 columns = 16 cups, ALL EMPTY
+2. One sample cup with a small blank tag; blank order card on the rail
+3. Large brass urn: gauge liquid line JUST BELOW the top major tick (one small step under it), a small blank brass tag at the liquid line; ticks unnumbered; no 4.0 level
+4. Recipe jugs small on the counter, not foregrounded
+5. Capped reserve bottle on its low counter-front shelf (plate as is, if in view)
+Reserved empty areas for lettering (calm, low-detail; no face, hand or key prop inside): the upper-left 46% wide x 26% high (blue wall above the counter); every head below 32% of frame height.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone. Tara, if present, is a calm composed wise old lady: serene closed-mouth face, relaxed brows, no animated expression.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

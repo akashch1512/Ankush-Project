@@ -1,0 +1,128 @@
+{
+ "name": "CH02-A-1",
+ "created": "2026-12-14T17:46:34",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P078-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "18ce1cb7ebdd",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_A.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+   ],
+   "instruction": null,
+   "custom_id": "P078-1~gen~1"
+  },
+  {
+   "rid": "P078-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "0cbab9c8ed3d",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_A.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "P078-3~gen~1"
+  },
+  {
+   "rid": "P078-4",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "6a3f7012e6ce",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_B.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+   ],
+   "instruction": null,
+   "custom_id": "P078-4~gen~1"
+  },
+  {
+   "rid": "P079-1",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x768",
+   "prompt_sha": "de14b3fe94ad",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_A.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "BagroundGenTask/ch02/out/plates/L03_A.png"
+   ],
+   "instruction": null,
+   "custom_id": "P079-1~gen~1"
+  },
+  {
+   "rid": "P079-2",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "a870942a3966",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_B.png",
+    "BagroundGenTask/ch02/out/plates/L05_A.png"
+   ],
+   "instruction": null,
+   "custom_id": "P079-2~gen~1"
+  },
+  {
+   "rid": "P079-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x768",
+   "prompt_sha": "97ae5d5d7738",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_B.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "BagroundGenTask/ch02/out/plates/L03_A.png"
+   ],
+   "instruction": null,
+   "custom_id": "P079-3~gen~1"
+  },
+  {
+   "rid": "V-NAVYA-P073",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "f273c1561203",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_C.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "V-NAVYA-P073~gen~1"
+  },
+  {
+   "rid": "V-TEZ-P084",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "59195c8ccc9a",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_A.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+   ],
+   "instruction": null,
+   "custom_id": "V-TEZ-P084~gen~1"
+  }
+ ],
+ "bytes": 12567256
+}
