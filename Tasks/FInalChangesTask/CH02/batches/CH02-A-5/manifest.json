@@ -1,0 +1,24 @@
+{
+ "name": "CH02-A-5",
+ "created": "2026-12-14T18:01:51",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P078-6",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "788a45158dea",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_B.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+    "item:P078-5"
+   ],
+   "instruction": null,
+   "custom_id": "P078-6~gen~1"
+  }
+ ],
+ "bytes": 2151146
+}
