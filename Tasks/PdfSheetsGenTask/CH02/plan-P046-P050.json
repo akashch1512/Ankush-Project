@@ -1,0 +1,692 @@
+{
+ "pages": [
+  {
+   "page": "P046",
+   "category": "concept",
+   "pattern": "bridge note (.tbox) across the top; two-column prose field below; V12 three-row apple-strip figure as the hero spanning the right column's upper half with its caption directly under it; the reciprocal paragraphs and the '2/3 × 3/2 = 1' check on a slate at the lower right; closing 'So 6 ÷ 2/3 = 6 × 3/2' line last as the key-result plaque",
+   "theme": "b1 ledger plate (calm cream #F7F1E3 field); border from L02_A/L02_G recipe-counter materials: indigo cupboard timber with brass corner plates and the gold moon medallion, the pale dry-shelf slab edge as the bottom rail; no countable decoration near the figure",
+   "title": "",
+   "purpose": "teaching (concept, T2.3B opener): division as 'how many groups'; 6 ÷ 2 = 3, 6 ÷ 1/2 = 12, 6 ÷ 2/3 = 9 through thirds; dividing by 2/3 = multiplying by its reciprocal 3/2; a number × its reciprocal = 1; zero has no reciprocal.",
+   "beats": [
+    "CH02-PAGE046-PANEL01 Teaching block T2.3B"
+   ],
+   "panels": [
+    {
+     "id": "P046-1",
+     "beat": "CH02-PAGE046-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "teacher bridge note first (light .tbox, friendly), then the lesson prose; V12 figure + caption beside paragraphs 2–4; the 6 ÷ 2/3 working and the reciprocal definition below; the check line on a slate; the last paragraph is the hand-off to fraction ÷ fraction (P047)"
+     },
+     "background": {
+      "record": "L02_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_A.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause, paused story state of Scene CH02 06A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.3B",
+     "heading": "",
+     "text": [
+      "Four plates are waiting. Let’s see how division counts servings, starting with apples before we return to the batter.",
+      "For division, ask how many groups we can make. Suppose we have 6 apples and put 2 apples in each group. Then 6 ÷ 2 = 3 groups.",
+      "Now let each serving be 1/2 of an apple. Each apple gives 2 servings, so 6 apples give 6 × 2 = 12 servings. We write 6 ÷ 1/2 = 12.",
+      "Each row in the next diagram represents the same 6 apples. A length of 1 stands for 1 apple. The colours mark the groups: 2 apples per group in the first row, 1/2 apple per group in the second row. We will use the third row next.",
+      "Divide 6 apples into groups of 2, 1/2 or 2/3 apple.",
+      "Now look at the third row: each serving is 2/3 of an apple. Cut every apple into 3 equal parts. From 6 apples we get 6 × 3 = 18 one-third pieces.",
+      "Each serving needs 2 of those pieces, so 18 ÷ 2 = 9 servings.",
+      "6 ÷ 2/3 = (6 × 3) ÷ 2 = 18 ÷ 2 = 9.",
+      "The calculation multiplied by 3, then divided by 2. We can write those two operations as multiplying by 3/2:",
+      "6 × 3/2 = (6 × 3)/2 = 18/2 = 9.",
+      "The fraction 3/2 is called the reciprocal of 2/3. To find it, swap the top and bottom numbers: 2 over 3 becomes 3 over 2.",
+      "Check: 2/3 × 3/2 = (2 × 3)/(3 × 2) = 6/6 = 1. Any non-zero number multiplied by its reciprocal gives 1. Zero has no reciprocal.",
+      "So 6 ÷ 2/3 = 6 × 3/2. The starting number, 6, stays unchanged. Only the fraction we divide by, 2/3, is turned over. Let’s use the same idea when the starting amount is a fraction."
+     ],
+     "equations": [
+      "6 ÷ 2 = 3",
+      "6 × 2 = 12",
+      "6 ÷ (1/2) = 12",
+      "6 × 3 = 18",
+      "18 ÷ 2 = 9",
+      "6 ÷ (2/3) = (6 × 3) ÷ 2 = 18 ÷ 2 = 9",
+      "6 × (3/2) = (6 × 3)/2 = 18/2 = 9",
+      "(2/3) × (3/2) = (2 × 3)/(3 × 2) = 6/6 = 1",
+      "6 ÷ (2/3) = 6 × (3/2)"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-group-strips (exact SVG, production note V12)",
+       "id": "V12",
+       "title": "Divide 6 apples into groups of 2, 1/2 or 2/3 apple. (the [Caption]; prints as the figure caption, directly under the figure)",
+       "constraints": [
+        "three rows of the SAME total length: 6 equal unit lengths (1 unit = 1 apple), left edges aligned, unit ticks shared across rows",
+        "row 1: the 6 wholes grouped in 2s: 3 braces/colour blocks, each exactly 2 units",
+        "row 2: every unit halved (12 halves); 12 groups of 1/2, alternating colours, each brace exactly half a unit",
+        "row 3: every unit cut into 3 equal parts (18 thirds); 9 groups of 2 thirds, alternating colours, each brace exactly 2/3 unit; group boundaries fall at 2/3, 4/3, 2, … 6",
+        "no lost or leftover pieces in any row; partitions exact",
+        "row labels at the left: 'groups of 2', 'groups of 1/2', 'groups of 2/3' (stacked fractions); group counts 3, 12, 9 at the right end",
+        "apples as plain unit lengths, not painted fruit; teaching colours and contrast take priority over decoration (V12)"
+       ]
+      }
+     ],
+     "questions": [],
+     "answers_on_page": false
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching block T2.3B, friendly teacher narrator. Manuscript: teaching pause; paused story equipment only, no scenic background behind the maths; no companion quote on this page, so no companion figure (LESSONS 2026-11-26): the space goes to V12. text[0] is the [TeacherBridge]: print it as the bridge note before the lesson (a .tbox), not as body prose. text[4] is the V12 figure [Caption]: print it directly under the figure. Do NOT show or hint how many 1/6 kg portions the 2/3 kg batch makes (the story answer comes later); the 'four plates' are words only. Apples are a textbook example, never drawn as story props. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P047",
+   "category": "worked-example",
+   "pattern": "title band (section heading) with the intro paragraph; Example 9 question card listing (a)–(c) at the top; 'Let’s work it through' for (a) as a ribbon-measure ledger on the left; V13-R two-bar figure as the wide hero on the right with its caption under it; the reciprocal shortcut and length check on a result tag at the foot",
+   "theme": "b1 ledger plate; border from L02_B: cream stone slab edge with brass trim, blue lacquered cupboard timber with brass corner caps; a measuring-tape/ribbon rule motif (blank ticks only) may run along the title band",
+   "title": "Dividing a Fraction by a Fraction",
+   "purpose": "teaching (worked example, T2.3B): fraction ÷ fraction giving less than 1 group; Example 9 questions (a)–(c); (a) 3/8 ÷ 4/5 solved with a 40-cell ribbon model (15/40 vs 32/40 → 15/32) and by the reciprocal shortcut, with a length check.",
+   "beats": [
+    "CH02-PAGE047-PANEL01 Dividing a Fraction by a Fraction",
+    "CH02-PAGE047-PANEL01 Example 9 (a)"
+   ],
+   "panels": [
+    {
+     "id": "P047-1",
+     "beat": "CH02-PAGE047-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "heading band + intro paragraph; Example 9 question card with all three parts; then (a) only: setup steps, 15/40 and 32/40 conversions, V13-R + caption, the reading of the bars, shortcut, check. Parts (b) and (c) are solved on P048: print no working or answer for them here"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause, paused story state of Scene CH02 06A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.3B",
+     "heading": "Dividing a Fraction by a Fraction",
+     "text": [
+      "A division can also give us less than 1 group. For example, we may have less material than one full group needs. The answer will then tell us what fraction of a group we can make."
+     ],
+     "equations": [],
+     "diagrams": [],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.3B",
+     "heading": "Example 9",
+     "questions": [
+      "Evaluate and simplify.",
+      "(a)  3/8 ÷ 4/5",
+      "(b)  1/9 ÷ 2/3",
+      "(c)  5/11 ÷ 10/11"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) We need 3/8 ÷ 4/5. Think of a ribbon 1 metre long. We have 3/8 metre, and one full group needs 4/5 metre. How much of that group can we make?",
+      "In the diagram, each full bar stands for 1 metre. To compare the lengths, write 3/8 and 4/5 with denominator 40: 8 × 5 = 40, and 5 × 8 = 40.",
+      "3/8 = (3 × 5)/(8 × 5) = 15/40.",
+      "4/5 = (4 × 8)/(5 × 8) = 32/40.",
+      "We have 15 pieces; 1 group needs 32 of those pieces.",
+      "The blue length has 15 small pieces. One full gold length needs 32 pieces of that same size.",
+      "We have 15 of the 32 pieces needed. So we have 15/32 of one gold length. That is why the answer is 15/32.",
+      "The shorter calculation gives the same answer. Keep 3/8 and multiply by the reciprocal of 4/5, which is 5/4:",
+      "3/8 ÷ 4/5 = 3/8 × 5/4 = (3 × 5)/(8 × 4) = 15/32.",
+      "Check the length: 15/32 × 4/5 = 60/160 = 3/8 metre, the amount we started with."
+     ],
+     "equations": [
+      "8 × 5 = 40",
+      "5 × 8 = 40",
+      "3/8 = (3 × 5)/(8 × 5) = 15/40",
+      "4/5 = (4 × 8)/(5 × 8) = 32/40",
+      "(15/40) ÷ (32/40) = 15/32",
+      "(3/8) ÷ (4/5) = (3/8) × (5/4) = (3 × 5)/(8 × 4) = 15/32",
+      "(15/32) × (4/5) = 60/160 = 3/8"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-fraction-bars (exact SVG, production note V13-R)",
+       "id": "V13-R",
+       "title": "We have 15 pieces; 1 group needs 32 of those pieces. (the [Caption]; text[5]; prints directly under the figure)",
+       "constraints": [
+        "two bars of EQUAL width, one above the other, each = 1 metre of ribbon, each partitioned into exactly 40 equal cells (heavier ticks every 5 cells for eighths and every 8 cells for fifths are allowed only if they stay unambiguous)",
+        "top bar: first 15 cells shaded blue, label '15/40 m' (available length)",
+        "bottom bar: first 32 cells shaded gold, label '32/40 m' (length for 1 group); brace ONLY the 32-cell gold portion, labelled '1 group'",
+        "the cell is 1/40 metre; make clear the blue 15 cells are 15 of the 32 cells one group needs (15/32 counts groups, not metres): e.g. a light dashed guide from the end of the blue run down into the gold run",
+        "no answer value painted beside the question card; teaching colours and contrast take priority (V13-R)"
+       ],
+       "check": "(15/40) ÷ (32/40) = 15/32 groups"
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Example 9 spans P047–P048: P047 prints the three questions and solves (a) only; (b) and (c) are worked on P048, so P047 must not leak 1/6 or 1/2. 'Let’s work it through' is the ledger's subhead. The ribbon is a textbook model, not a story prop: no painted ribbon, figure only. No companion quote on this page: no companion figure. Vary from the previous worked-example pages (P019, and any P041–P045 worked-example): ribbon-measure ledger device, different hero position. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P048",
+   "category": "worked-example",
+   "pattern": "three bands: top-left Example 9 (b) and (c) continued as a short stepped ledger; top-right the 'Your turn after Example 9' question card over its separable 'Check your method' flap (two-column steps); bottom full-width 'compare' strip: three equation tags side by side (÷ 1/2 bigger, ÷ 3/2 smaller, ÷ 1 same) with the size-check and 'full bottles' paragraphs as the closing note",
+   "theme": "b1 ledger plate; border from L02_C cool filling area materials: pale slab edge with brass trim, blue timber with the brass bowl-rim curve as corner pieces",
+   "title": "",
+   "purpose": "teaching (worked example, T2.3B): Example 9 (b) 1/9 ÷ 2/3 = 1/6 and (c) 5/11 ÷ 10/11 = 1/2; Your turn 10/12 ÷ 9/11, 7/8 ÷ 7/13, 2/11 ÷ 4/9 with separable Check; size checks for dividing 6 by 1/2, 3/2, 2/2; bridge to 'full bottles'.",
+   "beats": [
+    "CH02-PAGE048-PANEL01 Example 9 (b), (c)",
+    "CH02-PAGE048-PANEL02 Your turn after Example 9",
+    "CH02-PAGE048-PANEL03 Compare three divisions"
+   ],
+   "panels": [
+    {
+     "id": "P048-1",
+     "beat": "CH02-PAGE048-PANEL01",
+     "box": [
+      24,
+      24,
+      396,
+      300
+     ],
+     "art": {
+      "kind": "none",
+      "note": "continuation of Example 9 from P047: a small running tag 'Example 9' then the (b) and (c) steps as a ledger; the cancel steps may show the cancelled numbers with light strike marks drawn in SVG (exact, no new values)"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause, paused story state of Scene CH02 06A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P048-2",
+     "beat": "CH02-PAGE048-PANEL02",
+     "box": [
+      428,
+      24,
+      412,
+      300
+     ],
+     "art": {
+      "kind": "none",
+      "note": "'Your turn after Example 9' question card (instruction + (a)–(c)) first, then 'Check your method' on a separable fold/flap below it; mixed numbers set as whole + stacked fraction"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause, paused story state of Scene CH02 06A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P048-3",
+     "beat": "CH02-PAGE048-PANEL03",
+     "box": [
+      24,
+      332,
+      816,
+      286
+     ],
+     "art": {
+      "kind": "none",
+      "note": "intro line, then the three '6 ÷ …' statements as three equal tags in a row (bigger / smaller / unchanged, an exact SVG mini number line from 0 to 12 under them marking 12, 4 and 6 is allowed), then the positive-amounts paragraph and the 'full bottles' bridge paragraph last (leads into Example 10 on P049)"
+     },
+     "background": {
+      "record": "L02_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause, paused story state of Scene CH02 06A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.3B",
+     "heading": "Example 9",
+     "text": [
+      "(b) Keep 1/9 and turn 2/3 over: 1/9 ÷ 2/3 = 1/9 × 3/2.",
+      "Divide 3 and 9 by 3, then multiply: (1 × 1)/(3 × 2) = 1/6.",
+      "(c) The fractions 5/11 and 10/11 already have denominator 11. We have 5 pieces and a full group needs 10 of the same pieces. Since 5 ÷ 10 = 1/2, the answer should be 1/2.",
+      "5/11 ÷ 10/11 = 5/11 × 11/10 = 5/10 = 1/2."
+     ],
+     "equations": [
+      "(1/9) ÷ (2/3) = (1/9) × (3/2)",
+      "(1/9) × (3/2) = (1 × 1)/(3 × 2) = 1/6",
+      "5 ÷ 10 = 1/2",
+      "(5/11) ÷ (10/11) = (5/11) × (11/10) = 5/10 = 1/2"
+     ],
+     "diagrams": [],
+     "questions": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.3B",
+     "heading": "Your turn after Example 9",
+     "questions": [
+      "Evaluate and simplify.",
+      "(a)  10/12 ÷ 9/11",
+      "(b)  7/8 ÷ 7/13",
+      "(c)  2/11 ÷ 4/9"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Turn 9/11 over: 10/12 ÷ 9/11 = 10/12 × 11/9. Divide 10 and 12 by 2:",
+      "10/12 × 11/9 = (5 × 11)/(6 × 9) = 55/54 = 1 1/54.",
+      "The answer 1 1/54 is just over 1 group. That fits: 10/12 = 110/132 is slightly more than 9/11 = 108/132.",
+      "(b) 7/8 ÷ 7/13 = 7/8 × 13/7. Divide both 7s by 7:",
+      "= (1 × 13)/(8 × 1) = 13/8 = 1 5/8.",
+      "(c) 2/11 ÷ 4/9 = 2/11 × 9/4. Divide 2 and 4 by 2:",
+      "= (1 × 9)/(11 × 2) = 9/22."
+     ],
+     "equations": [
+      "(10/12) ÷ (9/11) = (10/12) × (11/9)",
+      "(10/12) × (11/9) = (5 × 11)/(6 × 9) = 55/54 = 1 + 1/54",
+      "1 + 1/54 > 1",
+      "10/12 = 110/132",
+      "9/11 = 108/132",
+      "110/132 > 108/132",
+      "(7/8) ÷ (7/13) = (7/8) × (13/7)",
+      "(7/8) × (13/7) = (1 × 13)/(8 × 1) = 13/8 = 1 + 5/8",
+      "(2/11) ÷ (4/9) = (2/11) × (9/4)",
+      "(2/11) × (9/4) = (1 × 9)/(11 × 2) = 9/22"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.3B",
+     "heading": "",
+     "text": [
+      "Let’s compare three divisions with the same starting number, 6.",
+      "6 ÷ 1/2 = 12. Dividing by 1/2, a positive fraction below 1, gives a number greater than 6.",
+      "6 ÷ 3/2 = 6 × 2/3 = 4. Dividing by 3/2, a fraction greater than 1, gives a number smaller than 6.",
+      "6 ÷ 2/2 = 6 ÷ 1 = 6. Dividing by 1 leaves the number unchanged.",
+      "These size checks apply to positive starting amounts. Read the fraction you divide by before deciding whether the answer should be bigger or smaller.",
+      "Our answer 15/32 in Example 9 was part of a group. But if a question asks how many full bottles we can fill, a part-filled bottle does not count as full. Watch for that word in the next question."
+     ],
+     "equations": [
+      "6 ÷ (1/2) = 12",
+      "1/2 < 1",
+      "12 > 6",
+      "6 ÷ (3/2) = 6 × (2/3) = 4",
+      "3/2 > 1",
+      "4 < 6",
+      "6 ÷ (2/2) = 6 ÷ 1 = 6"
+     ],
+     "diagrams": [],
+     "questions": [],
+     "answers_on_page": false
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Continues Example 9 from P047 ((a) solved there). The P048-1 running tag 'Example 9' is the manuscript heading repeated as a continuation marker. Your turn: questions print before the separable Check flap. The size claims in words ('greater than 6', 'smaller than 6', 'a positive fraction below 1', 'greater than 1') are tagged with the comparison entries listed. The last paragraph sets up 'full bottles' for Example 10 (P049); show no bottle art here. No companion quote on this page: no companion figure. Dense page (about 1,900 characters): keep 14/18 text, two columns, no shrinking. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P049",
+   "category": "worked-example",
+   "pattern": "left ~62%: Example 10 question ticket then 'Let’s work it through' ledger walking down the steps (oil-level gauge as the step device); right column: V14 six-bottle figure with its caption on top, the 'Your turn after Example 10' card + separable Check flap in the middle, and the Ahana companion inset (Q04) at the bottom-right, read last",
+   "theme": "b1 ledger plate; border from L02_G low plate-shelf view: pale dry-shelf slab as the bottom rail, blue timber cupboards with brass corner plates, a sliver of the saffron/teal awning colour at the top-left corner",
+   "title": "Example 10",
+   "purpose": "teaching (worked example, T2.3B): word problem 9/10 L ÷ 1/6 L bottles = 27/5 = 5 2/5, so 5 full bottles, 1/15 L left (the sixth bottle 2/5 full); Your turn 12/13 ÷ 3/13 = 4 full bags with a separable Check; companion inset CH02 Q04 (Ahana) after the completed passage.",
+   "beats": [
+    "CH02-PAGE049-PANEL01 Example 10",
+    "CH02-PAGE049-PANEL01 Your turn after Example 10",
+    "CH02-PAGE049-PANEL02 Companion inset CH02 Q04"
+   ],
+   "panels": [
+    {
+     "id": "P049-1",
+     "beat": "CH02-PAGE049-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 10: question ticket, 'Let’s work it through' ledger (9 steps) with the remainder step and the full-bottle decision on a result tag ('5 full bottles' comes from the step text, not a new label); V14 + caption in the right column (x 548–840, y 24–220); then the Your turn card and separable 'Check your method' flap in the right column (y 228–380). The companion inset P049-2 occupies x 620–840, y 388–618 and is read last"
+     },
+     "background": {
+      "record": "L02_G",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_G.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause, paused story state of Scene CH02 06A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P049-2",
+     "beat": "CH02-PAGE049-PANEL02 Companion inset CH02 Q04",
+     "box": [
+      620,
+      388,
+      220,
+      230
+     ],
+     "art": {
+      "kind": "new",
+      "item": "V-AHANA-P049",
+      "aspect": "portrait 1024x1536 (cropped to ~0.96:1 inset)",
+      "as": "companion inset opening in the blue timber, soft edges into the page; the balloon is the panel bubble",
+      "frame": "low child-eye-height reverse view from the DRY PLATE-SHELF END of the counter (L02_G as painted), looking slightly back along the counter towards the far opening. Ahana stands in the foreground at frame-centre, waist up, three-quarter front, leaning lightly on the pale dry-shelf slab's front edge with BOTH hands empty and apart on the edge; head slightly tilted in thought, looking at the reader. Behind her: blue timber wall with brass trim; the cold brass dispenser soft and out of focus mid-distance (supply tap closed, cooking plate cold, no batter flowing, no orange glow); far beyond, a soft out-of-focus glimpse of the saffron awning and moonlit lane at the upper-left. The shelf surface in frame stays CLEAR: crop out the four empty plates and the old oversized and tiny dosas (they lie behind/right of the camera). No bottles, jars or oil anywhere. The top 28% is calm blue timber wall/soft background for the balloon; her head top below 32%. No lettering or numerals anywhere.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L02_G.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Navya, Vihaan, Tara, Tez and the food helper (independent companion moment; no plot)"
+      ],
+      "reuse_checked": "CH02 art P001–P011 (FInalChangesTask/CH02/out/) shows Ahana only in group action shots; library C-AHANA-LEAN-01/02 are soft CH01 Lantern Street cut-outs (wrong location; LESSONS 2026-11-28 bans traced cut-outs and 2026-11-26 limits them to small use); P045 art is being planned in parallel and shows her handling plates. New vignette needed (1 image)."
+     },
+     "background": {
+      "record": "L02_G",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_G.png",
+      "camera": "lower, child eye height, reverse angle from the dry plate-shelf end looking back along the counter; dispenser and awning soft in the distance"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "centre of the inset, standing at the dry shelf's front edge, three-quarter front",
+       "action": "leans lightly on the shelf edge, both hands empty and apart on the edge",
+       "gaze": "the reader",
+       "expression": "thoughtful, small knowing half-smile",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "dry plate shelf: clear slab edge in frame; the four empty plates and the old oversized and tiny dosas out of frame",
+      "dispenser cold: supply tap closed, plate cold and empty, no glow (batch loaded, unpoured, P045 state)",
+      "no real bottle, jar or oil in the scene (manuscript: no bottle added to the story stock)",
+      "no plot progression or equipment-state change (manuscript)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top of the inset over the calm wall, tail down to Ahana's mouth from the open side (46 chars at ~196 pt = 2 lines = 54 pt)",
+       "w": 0.9,
+       "h": 0.26
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Ahana",
+       "text": "A part-filled bottle still isn’t a full bottle.",
+       "where": "top of the inset",
+       "tail_to": "Ahana's mouth (tip 2–6 pt short of the face)",
+       "role": "companion remark: .say.aside, warm-cream tint"
+      }
+     ]
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.3B",
+     "heading": "Example 10",
+     "questions": [
+      "Rina has 9/10 L of cooking oil. She pours it into bottles holding 1/6 L each. How many full bottles can she fill?"
+     ],
+     "text": [
+      "Let’s work it through",
+      "We have 9/10 L of oil. Each bottle holds 1/6 L. Divide the total oil by the amount for one bottle:",
+      "Number of bottlefuls = 9/10 ÷ 1/6.",
+      "9/10 ÷ 1/6 = 9/10 × 6/1 = 54/10 = (54 ÷ 2)/(10 ÷ 2) = 27/5.",
+      "Change 27/5 to a mixed number: 27 ÷ 5 = 5 remainder 2, so 27/5 = 5 2/5.",
+      "This means 5 full bottles and 2/5 of another bottle. The question asks for full bottles, so the answer is 5.",
+      "Let’s check the oil left. Five bottles use 5 × 1/6 = 5/6 L. Compare that with the 9/10 L available, using denominator 30:",
+      "5/6 = (5 × 5)/(6 × 5) = 25/30 L; 9/10 = (9 × 3)/(10 × 3) = 27/30 L.",
+      "Oil left: 27/30 − 25/30 = 2/30 = 1/15 L. Six full bottles would need 6 × 1/6 = 1 L, more than our 9/10 L. So we must stop at 5 full bottles.",
+      "In the picture, each rectangle is 1 bottle holding 1/6 L. Five are full. The sixth is 2/5 full. Here 2/5 describes a fraction of a bottle; the actual oil left is 1/15 L, not 2/5 L.",
+      "The leftover oil fills only part of the next bottle."
+     ],
+     "equations": [
+      "(9/10) ÷ (1/6) = (9/10) × (6/1) = 54/10 = (54 ÷ 2)/(10 ÷ 2) = 27/5",
+      "27 = 5 × 5 + 2",
+      "27/5 = 5 + 2/5",
+      "5 × (1/6) = 5/6",
+      "5/6 = (5 × 5)/(6 × 5) = 25/30",
+      "9/10 = (9 × 3)/(10 × 3) = 27/30",
+      "27/30 − 25/30 = 2/30 = 1/15",
+      "6 × (1/6) = 1",
+      "1 > 9/10"
+     ],
+     "diagrams": [
+      {
+       "type": "svg-capacity-bars (exact SVG, production note V14)",
+       "id": "V14",
+       "title": "The leftover oil fills only part of the next bottle. (the [Caption]; the last text[] entry; prints directly under the figure)",
+       "constraints": [
+        "six bottle bars of EQUAL capacity side by side (plain rectangles with a neck cap at most; not painted bottles), each marked '1/6 L'",
+        "bars 1–5 completely filled with oil colour",
+        "bar 6 partitioned into 5 equal parts with exactly 2 filled (2/5 full); label it '1/15 L' and make clear 2/5 is a fraction of the bottle, NOT litres (manuscript: 'the actual oil left is 1/15 L, not 2/5 L')",
+        "no values beyond those in the text; teaching colours and contrast take priority (V14)"
+       ],
+       "check": "(1/15) ÷ (1/6) = 2/5 of a bottle; 5 × (1/6) + 1/15 = 9/10"
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.3B",
+     "heading": "Your turn after Example 10",
+     "questions": [
+      "Mr Li has 12/13 kg of rice. He packs it into bags holding 3/13 kg each. How many full bags can he fill?"
+     ],
+     "text": [
+      "Check your method",
+      "12/13 ÷ 3/13 = 12/13 × 13/3 = 12/3 = 4.",
+      "He fills 4 full bags, with no rice left. Check: 4 × 3/13 = 12/13 kg."
+     ],
+     "equations": [
+      "(12/13) ÷ (3/13) = (12/13) × (13/3) = 12/3 = 4",
+      "4 × (3/13) = 12/13"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [
+    {
+     "item": "V-AHANA-P049",
+     "kind": "vignette",
+     "desc": "Ahana (pack sheet) leaning lightly at the L02 dry plate shelf, both hands empty on the edge, thoughtful look to the reader; plates, dosas and bottles out of frame; cold dispenser and saffron awning soft behind"
+    }
+   ],
+   "notes": "Companion inset Q04 is printed because the manuscript gives Ahana's quote; it follows the completed teaching passage (Example 10 and its Your turn), so it sits bottom-right and is read last. Location CH02 L02, paused state of Scene 06A (2/3 kg batch loaded, outlet closed, four empty plates on the dry shelf): the inset shows no plates, bottles or values and changes nothing. '27 ÷ 5 = 5 remainder 2' is tagged '27 = 5 × 5 + 2' (division with remainder); '27/5 = 5 2/5' is tagged '27/5 = 5 + 2/5'; '6 × 1/6 = 1 L, more than our 9/10 L' is tagged '1 > 9/10'. Units (L, kg) are dropped from the tags. Rina and Mr Li are textbook names, not cast: never draw them. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P050",
+   "category": "practice-set",
+   "pattern": "title band 'Practice 2C'; 'Practice 2C Question 1' with its instruction, then eight equal question cards in a 4 × 2 grid on a quiet ground linked by a thin brass rule; 'Check your method' as a separate answer strip/flap below (or a fold-out right column) with the eight workings in the same (a)–(h) order",
+   "theme": "b1 ledger plate; border from L02_A recipe-counter working view: indigo cupboard doors with brass ring pulls as the corner motif, the brass weights row as a repeated blank border bead (uncountable, away from the cards)",
+   "title": "Practice 2C",
+   "purpose": "teaching (practice set, T2.3B): Practice 2C Question 1, eight fraction multiplications (a)–(h), cancelling before multiplying, with a separable 'Check your method'.",
+   "beats": [
+    "CH02-PAGE050-PANEL01 Practice 2C Question 1"
+   ],
+   "panels": [
+    {
+     "id": "P050-1",
+     "beat": "CH02-PAGE050-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "title band, then 'Practice 2C Question 1' subhead, the instruction and the eight question cards (questions only, no answers on the cards); the 'Check your method' strip is visually separable (fold/flap/strip) and lists the eight workings; cancelled factors shown as written (÷ 3, ÷ 13 …), no extra strike-through values"
+     },
+     "background": {
+      "record": "L02_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L02_A.png",
+      "camera": "none in the panel: border/material source only (manuscript: teaching pause, paused story state of Scene CH02 06A; main teaching has no scenic background)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.3B",
+     "heading": "Practice 2C Question 1",
+     "questions": [
+      "Multiply and give answers in simplest form.",
+      "(a)  1/3 × 6/7",
+      "(b)  2/7 × 6/7",
+      "(c)  3/5 × 7/8",
+      "(d)  3/4 × 7/12",
+      "(e)  2/13 × 26/39",
+      "(f)  5/11 × 55/77",
+      "(g)  2/3 × 6/14",
+      "(h)  2/9 × 3/10"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Let’s keep the numbers small: divide 6 and 3 by 3 before multiplying. 1/3 × 6/7 = (1 × (6 ÷ 3))/((3 ÷ 3) × 7).",
+      "= (1 × 2)/(1 × 7) = 2/7.",
+      "(b)  2/7 × 6/7 = (2 × 6)/(7 × 7) = 12/49.",
+      "(c)  3/5 × 7/8 = (3 × 7)/(5 × 8) = 21/40.",
+      "(d) 3/4 × 7/12 = ((3 ÷ 3) × 7)/(4 × (12 ÷ 3)) = (1 × 7)/(4 × 4) = 7/16.",
+      "(e) 2/13 × 26/39 = (2 × (26 ÷ 13))/((13 ÷ 13) × 39).",
+      "= (2 × 2)/(1 × 39) = 4/39.",
+      "(f) 5/11 × 55/77 = (5 × (55 ÷ 11))/((11 ÷ 11) × 77).",
+      "= (5 × 5)/(1 × 77) = 25/77.",
+      "(g) Divide 6 and 3 by 3, then 2 and 14 by 2: 2/3 × 6/14 = (2 × 2)/(1 × 14) = (1 × 2)/(1 × 7) = 2/7.",
+      "(h) Divide 2 and 10 by 2, and 3 and 9 by 3: 2/9 × 3/10 = (1 × 1)/(3 × 5) = 1/15."
+     ],
+     "equations": [
+      "(1/3) × (6/7) = (1 × (6 ÷ 3))/((3 ÷ 3) × 7) = (1 × 2)/(1 × 7) = 2/7",
+      "(2/7) × (6/7) = (2 × 6)/(7 × 7) = 12/49",
+      "(3/5) × (7/8) = (3 × 7)/(5 × 8) = 21/40",
+      "(3/4) × (7/12) = ((3 ÷ 3) × 7)/(4 × (12 ÷ 3)) = (1 × 7)/(4 × 4) = 7/16",
+      "(2/13) × (26/39) = (2 × (26 ÷ 13))/((13 ÷ 13) × 39) = (2 × 2)/(1 × 39) = 4/39",
+      "(5/11) × (55/77) = (5 × (55 ÷ 11))/((11 ÷ 11) × 77) = (5 × 5)/(1 × 77) = 25/77",
+      "(2/3) × (6/14) = (2 × 2)/(1 × 14) = (1 × 2)/(1 × 7) = 2/7",
+      "(2/9) × (3/10) = (1 × 1)/(3 × 5) = 1/15"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Practice 2C starts here; Question 2 (division) is on P051, so do not print it here. Questions print before the separable Check. All eight answers are in simplest form (2/7, 12/49, 21/40, 7/16, 4/39, 25/77, 2/7, 1/15). No companion quote on this page: no companion figure; use the room for generous cards, not decoration. Vary from the last practice-set pages (P020, P036). data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  }
+ ]
+}
