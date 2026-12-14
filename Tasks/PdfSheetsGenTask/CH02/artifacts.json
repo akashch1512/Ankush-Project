@@ -383,6 +383,14 @@
   "version": "1797236192-dc42",
   "note": "2026-12-14 v1"
  },
+ "P049": {
+  "url": "https://claude.ai/artifact/EZXw4iVsHJVWcMntr18mN4",
+  "file_path": "PdfSheetsGenTask/CH02/P049/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P049.pdf",
+  "version": "1797256083-cc0d",
+  "note": "2026-12-14 v1"
+ },
  "P050": {
   "url": "https://claude.ai/artifact/CZw3gLTxZzuq2fm686V62d",
   "file_path": "PdfSheetsGenTask/CH02/P050/artifact.html",
@@ -413,6 +421,46 @@
   "math": "math-checker PASS 2026-12-14",
   "pdf": "Output/CH02/CH02-P053.pdf",
   "version": "1797252516-319a",
+  "note": "2026-12-14 v1"
+ },
+ "P054": {
+  "url": "https://claude.ai/artifact/VTtFXu62N6PyAbhbLGWHby",
+  "file_path": "PdfSheetsGenTask/CH02/P054/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P054.pdf",
+  "version": "1797256084-9225",
+  "note": "2026-12-14 v1"
+ },
+ "P055": {
+  "url": "https://claude.ai/artifact/RCmz1gQ1rwe81QVUiqYFhj",
+  "file_path": "PdfSheetsGenTask/CH02/P055/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P055.pdf",
+  "version": "1797256085-e412",
+  "note": "2026-12-14 v1"
+ },
+ "P056": {
+  "url": "https://claude.ai/artifact/QyQ1ybPsYtLfRAEmgP8Z4X",
+  "file_path": "PdfSheetsGenTask/CH02/P056/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P056.pdf",
+  "version": "1797256086-56de",
+  "note": "2026-12-14 v1"
+ },
+ "P057": {
+  "url": "https://claude.ai/artifact/XYU1GqSaGkKFirHuLMpxsA",
+  "file_path": "PdfSheetsGenTask/CH02/P057/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P057.pdf",
+  "version": "1797256087-a9d7",
+  "note": "2026-12-14 v1"
+ },
+ "P058": {
+  "url": "https://claude.ai/artifact/CzUFmaUavh2PQNcnTWjCcJ",
+  "file_path": "PdfSheetsGenTask/CH02/P058/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P058.pdf",
+  "version": "1797256089-15f8",
   "note": "2026-12-14 v1"
  },
  "P059": {
