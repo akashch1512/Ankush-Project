@@ -1,0 +1,848 @@
+{
+ "pages": [
+  {
+   "page": "P061",
+   "category": "story-maths",
+   "pattern": "wide establishing strip across the top (the assistant's problem, long caption in the plain upper-left wall); below, a close insert of the recipe card beside the 0.75 jug (left) and a medium of Ahana asking (right)",
+   "theme": "a4 story look family re-materialed for the Food Street drink counter (L05): indigo timber panels with brass trim and the gold moon medallion as corner pieces, the cream stone slab edge as the bottom rail, a teal-glaze sliver from the recipe jugs; vary from the L02/L03 brass-rivet borders of P045–P059",
+   "title": "",
+   "purpose": "story + maths set-up, Sequence 08 Read the juice quantities, Scene CH02 08A: a returning wooden assistant cannot match the recipe's fractions to the jugs' decimal marks; the recipe says ¾ litre, one jug is marked 0.75 litre; Ahana asks if it is ready (question only: no '=' between ¾ and 0.75 on this page).",
+   "beats": [
+    "CH02 08A A",
+    "CH02 08A B",
+    "CH02 08A C"
+   ],
+   "panels": [
+    {
+     "id": "P061-1",
+     "beat": "CH02 08A A",
+     "box": [
+      24,
+      24,
+      816,
+      340
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P061-1",
+      "aspect": "landscape 1536x1024 (shown as a 2.4:1 crop: the top and bottom 19% of the image are trimmed, so keep every head, hand and key prop inside the middle 62% band)",
+      "frame": "wide working view of the drink counter from the customer aisle (L05_A), camera pulled back and a little higher than the plate so the counter top sits at about 60% of the panel height. Behind the counter, centre-left between the recipe card and the two recipe jugs, the small saffron wooden assistant stands with both hands EMPTY at its sides, head turned between the blank recipe card and the jugs' sight windows, puzzled-still; its empty serving tray lies flat on the dry back edge of the slab at the frame-left dry end. On the near side of the counter, at the cool pale front edge: Ahana (centre-right, three-quarter view, face visible, looking at the jugs), Navya beside her on her left (three-quarter view, face visible), Vihaan in the lower-left foreground with his BACK to the camera (no face), all just arrived across the clear lane, hands clear of the vessels. Tara enters from frame-right along the aisle (the Lantern Street side), staff in her RIGHT hand, serene closed-mouth near-smile, upright, calm. The upper-left 50% x 40% of the panel (indigo backdrop wall/awning, fixed lamp just to its right) stays EMPTY for the caption; every head below 42% of the panel height in the left half. No lettering or numerals anywhere in the painting: the recipe card, every tag and the jugs' and urn's sight-window scales are painted BLANK or as plain unnumbered ticks (the plates paint '¾ L' and other marks: paint them blank).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tez (not named in Scene 08A; keep him out of this view)",
+       "Pip and Ira (at the Gate, P060)",
+       "the left cooking counter (across the lane, behind the camera, never behind this counter)"
+      ],
+      "turned_away": [
+       "Vihaan (back to camera; no sheet attached: 6-ref cap)"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "pulled back and slightly higher than the plate, same axis; recipe card painted blank"
+     },
+     "characters": [
+      {
+       "name": "Drink assistant (Drink assistant = the smaller saffron wooden assistant from P060 (Wooden Fair Helpers sheet; smaller than the Carrying Helper; wooden, never a robot or metal))",
+       "position": "behind the counter, centre-left between the recipe card and the jugs",
+       "action": "has just set its empty tray on the dry back edge; stops, hands empty",
+       "gaze": "between the recipe card and the jugs' level windows",
+       "expression": "puzzled, still",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "front edge of the counter, centre-right, three-quarter view",
+       "action": "arrives at the cool front edge, hands clear",
+       "gaze": "the jugs",
+       "expression": "curious, focused",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "beside Ahana on her left, three-quarter view",
+       "action": "arrives at the front edge",
+       "gaze": "the assistant",
+       "expression": "attentive",
+       "holding": "nothing"
+      },
+      {
+       "name": "Vihaan",
+       "position": "lower-left foreground, back to camera",
+       "action": "arrives across the lane, stopping behind the girls",
+       "gaze": "the counter (face not visible)",
+       "expression": "n/a (back view)",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "frame-right in the aisle, a step behind the children",
+       "action": "follows calmly, staff upright in her right hand",
+       "gaze": "the counter",
+       "expression": "calm, serene closed-mouth near-smile (never animated)",
+       "holding": "staff (right hand)"
+      }
+     ],
+     "props_state": [
+      "assistant's empty tray flat on the dry back edge (frame-left dry end)",
+      "recipe jugs as the plate: first (left) jug liquid at its 0.75 L line, second (right) jug a little lower at 0.7 L; no numerals",
+      "brass urn tap closed; capped reserve bottle on the low shelf as the plate; small transfer jug empty",
+      "no two-dial siphon, no extra pour, no pouring in progress (manuscript)",
+      "fixed work lamp above-left lit amber; cool full-moon light; plate lighting otherwise unchanged",
+      "recipe card blank (¾ L in HTML)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "¾ L",
+       "on": "the blank recipe card beside the jugs (small; omit if the card is under 14 pt tall in the crop)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left",
+       "w": 0.5,
+       "h": 0.4
+      }
+     ],
+     "captions": [
+      "Across Food Street, one of the wooden assistants returns from the Gate and stops at the drink counter. It has a different problem. The juice recipe uses fractions, but the marks on its jugs use decimals. Since the loose instructions were changed, it has been adding too much to some jugs and too little to others."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P061-2",
+     "beat": "CH02 08A B",
+     "box": [
+      24,
+      372,
+      396,
+      252
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P061-2",
+      "aspect": "landscape 1536x1024",
+      "frame": "close insert on the slab (L05_A, much closer, camera at slab height): the fixed work-lamp bracket in the upper-left corner, the pale counter edge across the bottom. The first (left) teal recipe jug fills the centre-left with its aisle-facing sight window showing the liquid exactly at a level tick, a small BLANK level tag beside that tick; the BLANK recipe card stands just right of the jug. Ahana's right index fingertip points to the jug's level mark (almost touching, not covering it); her empty left hand rests flat on the clear pale edge at the bottom. Only her hands and teal cuffs are in view, no face. The upper-right 56% x 30% (plain indigo backdrop wall) stays EMPTY for the caption. No equality sign or any mark linking the card and the jug. No lettering or numerals anywhere in the painting: the recipe card, every tag and the jugs' and urn's sight-window scales are painted BLANK or as plain unnumbered ticks (the plates paint '¾ L' and other marks: paint them blank).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "everyone except Ahana's hands"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "close insert at slab height on the first jug and the recipe card, lamp bracket upper-left"
+     },
+     "characters": [
+      {
+       "name": "Ahana (hands only)",
+       "position": "lower centre",
+       "action": "right fingertip points to the jug's level mark; empty left hand on the clear pale edge",
+       "gaze": "n/a (off-frame)",
+       "expression": "n/a",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "first jug liquid at its 0.75 L tick (no numerals painted)",
+      "recipe card blank",
+      "no pouring, no equality sign"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "¾ L",
+       "on": "blank recipe card"
+      },
+      {
+       "text": "0.75 L",
+       "on": "blank level tag beside the jug's sight window at the liquid line"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-right",
+       "w": 0.56,
+       "h": 0.3
+      }
+     ],
+     "captions": [
+      "The recipe calls for three quarters of a litre. One filled jug is marked 0.75 litre."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P061-3",
+     "beat": "CH02 08A C",
+     "box": [
+      428,
+      372,
+      412,
+      252
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P061-3",
+      "aspect": "landscape 1536x1024",
+      "frame": "medium on Ahana from the low drink-counter view (L05_B): Ahana waist-up at the child standing position, lower centre-left, three-quarter view, face fully visible, her RIGHT palm open towards the teal jugs on the slab above her, her LEFT hand still on the clear stone lip; she looks up at the small saffron wooden assistant, who stands behind the counter between the jugs and the brass urn (upper right, hands empty, attentive). The upper-left 40% x 24% (far lane and lanterns) stays EMPTY for her speech balloon; Ahana's head sits just below and right of it (head top below 30%). Second jug at its lower (0.7) level, first jug at 0.75, as P061-1. The small-animal position stays empty. No lettering or numerals anywhere in the painting: the recipe card, every tag and the jugs' and urn's sight-window scales are painted BLANK or as plain unnumbered ticks (the plates paint '¾ L' and other marks: paint them blank).",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_B.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png"
+      ],
+      "out_of_frame": [
+       "Navya, Vihaan and Tara (left of the crop, at the front edge)",
+       "Tez"
+      ]
+     },
+     "background": {
+      "record": "L05_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "camera": "low medium three-quarter from the entrance end, a little closer on the child standing position; the plate's 0.75 check tags painted blank and the second jug lowered to its 0.7 level (Scene 08A state)"
+     },
+     "characters": [
+      {
+       "name": "Ahana",
+       "position": "lower centre-left at the child standing position, three-quarter view",
+       "action": "opens her right palm towards the jug; left hand stays on the clear edge",
+       "gaze": "the assistant",
+       "expression": "curious, asking",
+       "holding": "nothing"
+      },
+      {
+       "name": "Drink assistant (Drink assistant = the smaller saffron wooden assistant from P060 (Wooden Fair Helpers sheet; smaller than the Carrying Helper; wooden, never a robot or metal))",
+       "position": "behind the counter, upper right between the jugs and the urn",
+       "action": "listens, hands empty",
+       "gaze": "Ahana",
+       "expression": "attentive",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "recipe jugs as the plate: first (left) jug liquid at its 0.75 L line, second (right) jug a little lower at 0.7 L; no numerals",
+      "brass urn tap closed; capped reserve bottle on the low shelf as the plate; small transfer jug empty",
+      "no two-dial siphon, no extra pour, no pouring in progress (manuscript)",
+      "fixed work lamp above-left lit amber; cool full-moon light; plate lighting otherwise unchanged",
+      "no check tags on the jugs yet (the plate's tags painted blank or removed)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left",
+       "w": 0.4,
+       "h": 0.24
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Ahana",
+       "text": "Is this ready, or does it need more?",
+       "where": "upper-left",
+       "tail_to": "Ahana's mouth (short tail from above-left)"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Continuity: P060 ends at the Gate (Ira, the girl in green); P061 cuts back across Food Street to the right-hand drink counter (L05), the opposite side of the lane from the L02 cooking counter (never behind it). The returning assistant is the saffron assistant that carried the wrap tray in P060. Tez was at Food Street on P059 but is not named in Scene 08A: keep him out of frame (L05_B's small-animal place stays empty). Jug state for the whole sequence: first jug 0.75 L, second jug 0.7 L (later pages confirm 'The next jug holds 0.7 litre'). Do NOT print or imply ¾ = 0.75 yet (manuscript: 'Do not add an equality sign yet'); P062 teaches it. The ¾ L and 0.75 L labels are HTML on blank painted surfaces; they are labels, not equations (no data-math). Plate L05_A paints a '¾ L' card and L05_B paints '0.75 L' check tags: the panel art paints them blank. Text reserves sized: caption 1 ≈ 300 chars at 0.5 x 816 pt → 6 lines (126 pt ≈ 0.37 of 340); caption 2 ≈ 85 chars → 3 lines (72 pt ≈ 0.29 of 252); bubble 36 chars → 2 lines."
+  },
+  {
+   "page": "P062",
+   "category": "concept",
+   "pattern": "teacher-bridge note (.tbox) across the top under the '2.4 Fractions and Decimals' title band; two columns: LEFT (panel 1) the place-value table V15 as the hero with its caption, then the before/after-the-point paragraphs; RIGHT (panel 2) the staged strip-zoom model V16 with its caption, its three paragraphs beside/below it, and the expanded form of 123.456 as the key-result plaque at the foot",
+   "theme": "b1 ledger plate (calm cream #F7F1E3 field); border from L05_A drink-counter materials: indigo timber panel with brass trim, the gold moon medallion as corner caps, the cream stone slab edge as the bottom rail; a teal-glaze sliver from the recipe jugs; no countable ticks or beads near the table or the strips",
+   "title": "2.4 Fractions and Decimals",
+   "purpose": "teaching (concept, T2.4 opener): tenths/hundredths/thousandths as decimals; place value of 123.456 (table V15); the zoom strip model V16 (1 → tenths → hundredths → thousandths); expanded form of 123.456.",
+   "beats": [
+    "CH02-PAGE062-PANEL01 Teaching block T2.4",
+    "CH02-PAGE062-PANEL02 Teaching block T2.4"
+   ],
+   "panels": [
+    {
+     "id": "P062-1",
+     "beat": "CH02-PAGE062-PANEL01",
+     "box": [
+      24,
+      24,
+      404,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "bridge note first (friendly .tbox), then the section title, the intro paragraphs, the V15 place-value table with its caption directly under it, then the two 'read the digits' paragraphs"
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 08A at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P062-2",
+     "beat": "CH02-PAGE062-PANEL02",
+     "box": [
+      436,
+      24,
+      404,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "the V16 strip-zoom figure with its caption, the three paragraphs that walk through its rows, and the expanded-form line 123.456 = 100 + 20 + 3 + 4/10 + 5/100 + 6/1000 as the closing plaque"
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 08A at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.4",
+     "heading": "2.4 Fractions and Decimals",
+     "text": [
+      "The recipe speaks in fractions; the jug speaks in decimals. Let’s learn to read both.",
+      "Fractions such as 1/10, 1/100 and 1/1000 can also be written as decimals: 0.1, 0.01 and 0.001. The dot is the decimal point.",
+      "Let’s read 123.456 using the place-value table. The position of each digit tells us its value. Read the headings first: hundreds, tens, ones, tenths, hundredths, thousandths.",
+      "123.456 — read the place names from left to right; the decimal point belongs between ones and tenths.",
+      "In 123.456, read the digits before the point: 1 hundred = 100, 2 tens = 20, and 3 ones = 3.",
+      "Now read the digits after the point: 4 tenths = 4/10 = 0.4; 5 hundredths = 5/100 = 0.05; 6 thousandths = 6/1000 = 0.006."
+     ],
+     "equations": [
+      "1/10 = 0.1",
+      "1/100 = 0.01",
+      "1/1000 = 0.001",
+      "1 × 100 = 100",
+      "2 × 10 = 20",
+      "3 × 1 = 3",
+      "4 × (1/10) = 4/10 = 0.4",
+      "5 × (1/100) = 5/100 = 0.05",
+      "6 × (1/1000) = 6/1000 = 0.006"
+     ],
+     "diagrams": [
+      {
+       "type": "table (exact HTML/SVG, production note V15)",
+       "id": "V15",
+       "rows": [
+        [
+         "Hundreds",
+         "Tens",
+         "Ones",
+         "Tenths",
+         "Hundredths",
+         "Thousandths"
+        ],
+        [
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6"
+        ],
+        [
+         "100",
+         "20",
+         "3",
+         "4/10",
+         "5/100",
+         "6/1000"
+        ]
+       ],
+       "constraints": [
+        "represents 123.456",
+        "a visible decimal-point marker between the Ones and Tenths columns",
+        "each digit vertically aligned with its value",
+        "fractions stacked; whole-number side and decimal side may carry two quiet tints (teaching colours win over decoration)",
+        "caption '123.456 — read the place names…' directly under the table"
+       ]
+      }
+     ],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.4",
+     "heading": "",
+     "text": [
+      "Look at the next diagram. Its first full bar represents 1 whole. Split it into 10 equal parts; the blue part is 1/10 = 0.1.",
+      "The second row enlarges that blue tenth so we can see inside it. Split the tenth into 10 equal parts. Each new part is 1/100 = 0.01 of the original whole, because 10 × 10 = 100.",
+      "The third row enlarges one hundredth. Split it into 10 equal parts again. Each new part is 1/1000 = 0.001 of the original whole. The drawing gets larger so we can see the cuts; the amount has not grown.",
+      "One whole splits into ten tenths. One tenth splits into ten hundredths.",
+      "123.456 = 100 + 20 + 3 + 4/10 + 5/100 + 6/1000"
+     ],
+     "equations": [
+      "10 × 10 = 100",
+      "(1/10) ÷ 10 = 1/100 = 0.01",
+      "(1/100) ÷ 10 = 1/1000 = 0.001",
+      "10 × (1/10) = 1",
+      "10 × (1/100) = 1/10",
+      "123.456 = 100 + 20 + 3 + 4/10 + 5/100 + 6/1000"
+     ],
+     "diagrams": [
+      {
+       "type": "svg staged strip-zoom model (exact SVG, production note V16)",
+       "id": "V16",
+       "constraints": [
+        "row 1: one full bar = 1 whole, split into 10 equal parts, one part blue = 1/10 = 0.1",
+        "row 2: an explicitly labelled ZOOM of that blue tenth (zoom lines/brace from the blue part to the enlarged bar), split into 10 equal parts; one part marked 1/100 = 0.01 of the original whole",
+        "row 3: a further labelled zoom of one hundredth, split into 10 equal parts; one part marked 1/1000 = 0.001 of the original whole",
+        "braces and labels make clear the enlarged bars are zooms of the SAME whole, never new wholes (e.g. 'zoom ×10' tags; the label says 'of the original whole')",
+        "partitions exact (10 equal parts each); teaching colours and contrast take priority",
+        "caption 'One whole splits into ten tenths. One tenth splits into ten hundredths.' directly under the figure"
+       ]
+      }
+     ],
+     "questions": [],
+     "answers_on_page": false
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teaching block T2.4 opens here (story paused at the drink counter, Scene 08A). text[0] of the first block is the [TeacherBridge]: print it as the bridge note, not as body prose. The two [Caption] lines (first block text[3], second block text[3]) print directly under V15 and V16. The last line of the second block is the expanded form: a key-result plaque, tagged. '4 tenths = 4/10' etc. are tagged as 4 × (1/10) = 4/10 = 0.4; '1 hundred = 100' as 1 × 100 = 100. The V16 statements 'each new part is 1/100 of the original whole' are tagged as (1/10) ÷ 10 = 1/100 = 0.01 etc. No companion quote on this page: no companion figure; the space goes to V15/V16. Do not show the juice ¾ = 0.75 link here (it arrives with Example 11 on P063). Vary from the last concept pages (P046 and the earlier T2.3 concept pages). data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P063",
+   "category": "worked-example",
+   "pattern": "two unequal columns: LEFT (panel 1, wider) 'Converting Fractions to Decimals' subhead and the concept prose, with a small exact 1 ÷ 3 exchange ledger (tenths, hundredths, '3 remainder 1' repeating) and 'terminating' / 'recurring' as two definition tags; RIGHT (panel 2) Example 11 question card (a)(b)(c) on top, then the (a) steps as a ledger beside the V17-R8 long division of 3.00 ÷ 4 = 0.75 with its caption, and the '3/4 = 0.75. Check' line as the key-result plaque",
+   "theme": "b1 ledger plate; border from L05_C dry weighing end: cream slab edge with brass trim, the brass scale platform's rim and the brass bowl curve as corner pieces, indigo front-panel joint as the side rail (vary from P062's moon-medallion corners)",
+   "title": "Converting Fractions to Decimals",
+   "purpose": "teaching (T2.4): the fraction bar as division; 19/100 = 0.19 (terminating); 1/3 = 0.333… by repeated exchange (recurring); Example 11 question (3/4, 3/2, 2 1/10) and part (a) 3/4 = 0.75 by long division (V17-R8).",
+   "beats": [
+    "CH02-PAGE063-PANEL01 Teaching block T2.4",
+    "CH02-PAGE063-PANEL02 Teaching block T2.4 Example 11"
+   ],
+   "panels": [
+    {
+     "id": "P063-1",
+     "beat": "CH02-PAGE063-PANEL01",
+     "box": [
+      24,
+      24,
+      470,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "subhead and the seven concept paragraphs; optional exact SVG ledger of the 1 ÷ 3 exchanges (1 whole → 10 tenths → 3 each, 1 left → 10 hundredths → 3 each, 1 left …) using only the manuscript's numbers; 'terminating' and 'recurring' set as definition tags"
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 08A at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P063-2",
+     "beat": "CH02-PAGE063-PANEL02",
+     "box": [
+      502,
+      24,
+      338,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 11 heading and question card FIRST ((a) 3/4, (b) 3/2, (c) 2 1/10, no answers on the card), then 'Let’s work it through' and the (a) steps, the V17-R8 long division with its caption, and the closing '3/4 = 0.75. Check: 0.75 × 4 = 3.' plaque; (b) and (c) continue on P064"
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 08A at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.4",
+     "heading": "Converting Fractions to Decimals",
+     "text": [
+      "The fraction bar can mean division: 19/100 means 19 ÷ 100. It also tells us we have 19 hundredths.",
+      "Ten hundredths make 1 tenth. So 19/100 = 10/100 + 9/100 = 0.1 + 0.09 = 0.19.",
+      "The decimal 0.19 stops after the 9. We call a decimal that stops a terminating decimal.",
+      "For 1/3, calculate 1 ÷ 3. Share 1 whole among 3 people. Nobody gets a whole, so start with 0. Change 1 whole to 10 tenths: 10 ÷ 3 = 3 remainder 1. Each person gets 0.3, with 1 tenth left.",
+      "Change the remaining 1 tenth to 10 hundredths. Again, 10 ÷ 3 = 3 remainder 1. Each person gets another 0.03, with 1 hundredth left.",
+      "We keep getting remainder 1. Each exchange gives 10 of the next smaller place, and 10 ÷ 3 again gives 3 remainder 1. So the digit 3 keeps coming: 1/3 = 0.333… . The dots say, “keep going”.",
+      "A decimal with a digit or block of digits that repeats forever is called recurring. Here, 0.333… repeats the digit 3. Going on forever is not enough: there must be a repeating pattern."
+     ],
+     "equations": [
+      "19/100 = 19 ÷ 100",
+      "10 × (1/100) = 1/10",
+      "19/100 = 10/100 + 9/100 = 0.1 + 0.09 = 0.19",
+      "1 = 10 × (1/10)",
+      "10 = 3 × 3 + 1",
+      "1 = 3 × 0.3 + 0.1",
+      "1/10 = 10 × (1/100)",
+      "0.1 = 3 × 0.03 + 0.01",
+      "1/3 ≈ 0.333"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact SVG exchange ledger for 1 ÷ 3",
+       "constraints": [
+        "rows: 1 whole → 10 tenths → each gets 3 tenths (0.3), 1 tenth left; 1 tenth → 10 hundredths → each gets 3 hundredths (0.03), 1 hundredth left; then '…' to show it keeps going",
+        "only numbers the text states; no new values",
+        "0.333… printed with the ellipsis; never a rounded '0.33' as an answer"
+       ]
+      }
+     ],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.4",
+     "heading": "Example 11",
+     "questions": [
+      "Express these fractions as decimals.",
+      "(a)  3/4",
+      "(b)  3/2",
+      "(c)  2 1/10"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a) To change 3/4 to a decimal, work out 3 ÷ 4. We will write 3 as 3.00 so there are places ready for the division. Since 3 < 4, the answer begins with 0.",
+      "Use the tenths next: 3 wholes = 30 tenths. Now 30 ÷ 4 gives 7 tenths, because 4 × 7 = 28. There are 30 − 28 = 2 tenths left. The answer so far is 0.7.",
+      "Exchange the remaining 2 tenths for 20 hundredths. Then 20 ÷ 4 = 5 hundredths, with nothing left.",
+      "So each share is 0.7 + 0.05 = 0.75. The written division below records those same steps; the decimal points line up.",
+      "In 3.00 ÷ 4, 30 tenths give 7 tenths; 20 hundredths give 5 hundredths.",
+      "3/4 = 0.75. Check: 0.75 × 4 = 3."
+     ],
+     "equations": [
+      "3 ÷ 4 = 3.00 ÷ 4",
+      "3 < 4",
+      "3 = 30 × (1/10)",
+      "4 × 7 = 28",
+      "30 − 28 = 2",
+      "30 = 7 × 4 + 2",
+      "2 × (1/10) = 20 × (1/100)",
+      "20 ÷ 4 = 5",
+      "20 − 20 = 0",
+      "0.7 + 0.05 = 0.75",
+      "3.00 ÷ 4 = 0.75",
+      "3/4 = 0.75",
+      "0.75 × 4 = 3"
+     ],
+     "diagrams": [
+      {
+       "type": "long division (exact HTML/SVG, production note V17-R8)",
+       "id": "V17-R8",
+       "constraints": [
+        "actual long division of 3.00 by 4, quotient 0.75 written above the dividend",
+        "decimal points aligned in dividend and quotient",
+        "first step: 30 tenths, 4 × 7 = 28 written under 30, subtraction 30 − 28 = 2 (tenths)",
+        "bring down the 0: 20 hundredths, 4 × 5 = 20, subtraction 20 − 20 = 0",
+        "column units legible (optional quiet column headers ones · tenths · hundredths)",
+        "caption 'In 3.00 ÷ 4, 30 tenths give 7 tenths; 20 hundredths give 5 hundredths.' directly under it"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Question before solution: the Example 11 question card ((a)–(c)) prints first in panel 2; only (a) is solved here, (b) and (c) are solved on P064, so P063 must not show 1.5 or 2.1. The 1 ÷ 3 text says '10 ÷ 3 = 3 remainder 1': tagged '10 = 3 × 3 + 1'; 'Each person gets 0.3, with 1 tenth left' tagged '1 = 3 × 0.3 + 0.1' (and the hundredths step likewise). '1/3 = 0.333…' prints exactly with the ellipsis and is tagged '1/3 ≈ 0.333'. '30 ÷ 4 gives 7 tenths … 2 left' tagged '30 = 7 × 4 + 2'. The second block's text[5] is the V17-R8 [Caption]: print it directly under the long division. The juice link (¾ L recipe vs 0.75 L jug, P061) can be echoed by colour only (the teal jug tint on the 0.75 result), no new words or art. No companion quote: no companion figure. Dense page (about 2,000 characters): keep 14/18 body, no shrinking; the left column is the longer one. data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P064",
+   "category": "worked-example",
+   "pattern": "LEFT half: 'Example 11' continuation tag, (b) as a short ledger beside an exact SVG share bar (3 wholes shared between 2: 1 whole each + the last whole cut into 10 tenths, 5 tenths each), its '3/2 = 1.5. Check' plaque, then (c) with the two routes as twin equation strips that meet at 2.1; RIGHT half: 'Your turn after Example 11' question card on top, its 'Check your method' as a separable fold-down flap below with (a)–(c)",
+   "theme": "b1 ledger plate; border from L05_B low counter view: indigo support posts with brass corner plates and the gold moon-and-stars panel medallion, the stone lip as the top rail (vary from P062/P063)",
+   "title": "",
+   "purpose": "teaching (worked example + your turn, T2.4): Example 11 (b) 3/2 = 1.5 by sharing, (c) 2 1/10 = 2.1 two ways; Your turn 1/2 = 0.5, 7/5 = 1.4, 5 1/4 = 5.25 by equivalent tenths/hundredths.",
+   "beats": [
+    "CH02-PAGE064-PANEL01 Teaching block T2.4 Example 11 (b)(c) + Your turn"
+   ],
+   "panels": [
+    {
+     "id": "P064-1",
+     "beat": "CH02-PAGE064-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "two columns: Example 11 (b)(c) left with an optional exact share-bar SVG for 3 ÷ 2; right the Your-turn question card FIRST, then the separable Check-your-method flap"
+     },
+     "background": {
+      "record": "L05_B",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 08A at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.4",
+     "heading": "Example 11",
+     "text": [
+      "(b) For 3/2, calculate 3 ÷ 2. Sharing 3 wholes between 2 people gives each person 1 whole, with 3 − 2 = 1 whole left.",
+      "Change that remaining whole into 10 tenths. Each person gets 10 ÷ 2 = 5 tenths more. Each share is 1 + 0.5 = 1.5.",
+      "3/2 = 1.5. Check: 1.5 × 2 = 3.",
+      "(c) In 2 1/10, keep the whole-number part 2. Change the fraction part: 1/10 = 0.1. Then add: 2 + 0.1 = 2.1.",
+      "Another route gives the same result: 2 1/10 = (2 × 10 + 1)/10 = 21/10 = 21 ÷ 10 = 2.1."
+     ],
+     "equations": [
+      "3 ÷ 2 = 3/2",
+      "3 − 2 = 1",
+      "3 = 1 × 2 + 1",
+      "1 = 10 × (1/10)",
+      "10 ÷ 2 = 5",
+      "5 × (1/10) = 0.5",
+      "1 + 0.5 = 1.5",
+      "3/2 = 1.5",
+      "1.5 × 2 = 3",
+      "1/10 = 0.1",
+      "2 + 0.1 = 2.1",
+      "2 + 1/10 = (2 × 10 + 1)/10 = 21/10 = 21 ÷ 10 = 2.1"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact SVG share bar for 3 ÷ 2",
+       "constraints": [
+        "3 equal whole bars; 2 people (two colours); each person gets 1 whole bar; the third bar split into 10 equal tenths, 5 of each colour",
+        "labels only from the text: 1 whole, 10 tenths, 5 tenths, 1 + 0.5 = 1.5",
+        "no people drawn as characters; simple brackets/colours"
+       ]
+      }
+     ],
+     "questions": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.4",
+     "heading": "Your turn after Example 11",
+     "questions": [
+      "Express these fractions as decimals.",
+      "(a)  1/2",
+      "(b)  7/5",
+      "(c)  5 1/4"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  1/2 = (1 × 5)/(2 × 5) = 5/10 = 0.5.",
+      "(b)  7/5 = (7 × 2)/(5 × 2) = 14/10 = 1.4.",
+      "(c) In 5 1/4, keep the whole-number part 5. Change 1/4 to hundredths: 1/4 = (1 × 25)/(4 × 25) = 25/100 = 0.25.",
+      "Then 5 1/4 = 5 + 0.25 = 5.25. Check the fraction part: 0.25 × 4 = 1."
+     ],
+     "equations": [
+      "1/2 = (1 × 5)/(2 × 5) = 5/10 = 0.5",
+      "7/5 = (7 × 2)/(5 × 2) = 14/10 = 1.4",
+      "1/4 = (1 × 25)/(4 × 25) = 25/100 = 0.25",
+      "5 + 1/4 = 5 + 0.25 = 5.25",
+      "0.25 × 4 = 1"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Continues Example 11 from P063 ((a) solved there): print a small 'Example 11' continuation tag. Your turn: the three questions print on their card BEFORE the separable 'Check your method' flap; no answer on the card or in any figure near it. '3 wholes between 2 … 1 whole left' tagged '3 = 1 × 2 + 1'. Mixed numbers 2 1/10 and 5 1/4 print as mixed numbers and are tagged 2 + 1/10, 5 + 1/4. No companion quote on this page: no companion figure; the space goes to the share bar. Vary from P063 (long-division hero) and P048 (worked-example + your-turn). data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  },
+  {
+   "page": "P065",
+   "category": "worked-example",
+   "pattern": "top band: 'Converting Decimals to Fractions' subhead with the two rule paragraphs beside an exact 'last-digit place' strip (0.6 and 0.35 with tenths/hundredths headers over the digits after the point, and a 1 · 2 · 3 places → 10 · 100 · 1000 key); below: Example 12 question card (left), then the worked steps as two ledgers — (a) short, (b) as a fork that splits 1.35 into the mixed-number route (1 7/20) and the improper route (27/20) and rejoins at 'Both … are correct'",
+   "theme": "b1 ledger plate; border from L05_A urn end: brass urn bands and its calibrated sight tube as a vertical side rail (uncountable, no ticks near the evidence), indigo timber with brass trim, cream slab bottom rail (vary from P062–P064)",
+   "title": "Converting Decimals to Fractions",
+   "purpose": "teaching (T2.4): decimals back to fractions by the place of the last digit; Example 12: 0.6 = 3/5, 1.35 = 1 7/20 = 27/20.",
+   "beats": [
+    "CH02-PAGE065-PANEL01 Teaching block T2.4 Example 12"
+   ],
+   "panels": [
+    {
+     "id": "P065-1",
+     "beat": "CH02-PAGE065-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "rule paragraphs with an optional exact place strip for 0.6 and 0.35 (place names over the digits; only the text's values); Example 12 question card FIRST, then 'Let’s work it through' and the (a)/(b) steps; the 'Both 1 7/20 and 27/20 are correct' line as the closing plaque"
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 08A at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.4",
+     "heading": "Converting Decimals to Fractions",
+     "text": [
+      "Now let’s change a decimal back to a fraction. Read the place of its last digit. In 0.6, the 6 is in the tenths place, so 0.6 = 6/10. In 0.35, the 5 is in the hundredths place, so 0.35 = 35/100.",
+      "Count only the digits after the decimal point: 1 place means denominator 10, 2 places mean 100, and 3 places mean 1000. Then simplify the fraction if possible."
+     ],
+     "equations": [
+      "0.6 = 6/10",
+      "0.35 = 35/100"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact place strip",
+       "constraints": [
+        "0.6: header 'tenths' over the 6; 0.35: 'tenths' over 3, 'hundredths' over 5 with the last digit highlighted",
+        "key: 1 place → 10, 2 places → 100, 3 places → 1000",
+        "no new numbers"
+       ]
+      }
+     ],
+     "questions": [],
+     "answers_on_page": false
+    },
+    {
+     "block": "T2.4",
+     "heading": "Example 12",
+     "questions": [
+      "Convert these decimals to fractions in simplest form.",
+      "(a)  0.6",
+      "(b)  1.35"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a)  0.6 is six tenths, so 0.6 = 6/10. Divide top and bottom by 2: 6/10 = (6 ÷ 2)/(10 ÷ 2) = 3/5.",
+      "Check: 3 ÷ 5 = 0.6.",
+      "(b) In 1.35, the 1 is a whole and the .35 means 35 hundredths: 1.35 = 1 + 35/100.",
+      "Simplify the fraction part: 35/100 = (35 ÷ 5)/(100 ÷ 5) = 7/20.",
+      "So 1.35 = 1 7/20.",
+      "We can also write an improper fraction. The 1 whole is 100/100, so 1.35 = 100/100 + 35/100 = 135/100.",
+      "Divide top and bottom by 5: 135/100 = (135 ÷ 5)/(100 ÷ 5) = 27/20. Both 1 7/20 and 27/20 are correct."
+     ],
+     "equations": [
+      "0.6 = 6/10",
+      "6/10 = (6 ÷ 2)/(10 ÷ 2) = 3/5",
+      "3 ÷ 5 = 0.6",
+      "1.35 = 1 + 35/100",
+      "35/100 = (35 ÷ 5)/(100 ÷ 5) = 7/20",
+      "1.35 = 1 + 7/20",
+      "1 = 100/100",
+      "1.35 = 100/100 + 35/100 = 135/100",
+      "135/100 = (135 ÷ 5)/(100 ÷ 5) = 27/20",
+      "1 + 7/20 = 27/20"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Example 12 question card prints before 'Let’s work it through'. '.35 means 35 hundredths' is words only. Mixed number 1 7/20 prints as a mixed number and is tagged 1 + 7/20. 'Your turn after Example 12' (0.42, 12.5) is on P066: do not print it here. No companion quote on this page (Tara's Q05 quote belongs to P066): no companion figure. data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+  }
+ ]
+}
