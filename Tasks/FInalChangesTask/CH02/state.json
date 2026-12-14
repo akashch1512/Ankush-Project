@@ -3167,6 +3167,69 @@
    "attempts": [],
    "note": "",
    "prev_status": "todo"
+  },
+  "V-NAVYA-P073": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "V-TEZ-P084": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P078-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P078-2": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P078-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P078-4": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P078-5": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P078-6": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P079-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P079-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P079-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": {}
