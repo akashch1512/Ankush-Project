@@ -1996,103 +1996,498 @@
    ]
   },
   "V-AHANA-P049": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_G.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0353
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P054-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0352
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P054-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1024x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.047
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P054-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P054-3-regen",
+     "at": "2026-12-14T13:39:12",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "3d07557f403e",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_D.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0468
+    }
+   ],
+   "note": "regen 2: full-bleed, Navya fastens stop at lower tick, Tara calm, heat off; contact QC",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "regen 2: full-bleed, Navya fastens stop at lower tick, Tara calm, heat off; contact QC"
+    }
+   ]
   },
   "P055-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "BagroundGenTask/ch02/out/plates/L02_D.png"
+     ],
+     "instruction": null,
+     "usd": 0.0445
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P055-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+     ],
+     "instruction": null,
+     "usd": 0.0405
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P055-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0539
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P056-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0479
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P056-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.041
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P056-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0471
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P057-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0537
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P057-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0471
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P057-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.047
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P058-1": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1024x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_F.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0587
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P058-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_G.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+     ],
+     "instruction": null,
+     "usd": 0.0407
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P058-3": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-P049-P058-w1",
+     "at": "2026-12-14T13:39:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L02_G.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0534
+    }
+   ],
+   "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-14T13:39:21",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, positions, states, reserved areas, no lettering; faces not zoomed"
+    }
+   ]
   },
   "P059-1": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2114,17 +2509,22 @@
      "usd": 0.0531
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P059-2": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2144,17 +2544,22 @@
      "usd": 0.0405
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P060-1": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2174,17 +2579,22 @@
      "usd": 0.046
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P060-2": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2205,17 +2615,22 @@
      "usd": 0.0464
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P060-3": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2235,12 +2650,17 @@
      "usd": 0.0404
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
@@ -2276,7 +2696,7 @@
    ]
   },
   "P061-1": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2298,17 +2718,22 @@
      "usd": 0.0533
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P061-2": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2327,17 +2752,22 @@
      "usd": 0.0345
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P061-3": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2357,17 +2787,22 @@
      "usd": 0.0408
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "V-TARA-P066": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2386,17 +2821,22 @@
      "usd": 0.0343
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P069-1": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2415,17 +2855,22 @@
      "usd": 0.0347
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
   "P069-2": {
-   "status": "todo",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -2445,12 +2890,17 @@
      "usd": 0.0406
     }
    ],
-   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
+   "note": "restored: image on disk, used in published page",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",
      "verdict": "pass",
      "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok"
+    },
+    {
+     "at": "2026-12-14T13:40:50",
+     "verdict": "pass",
+     "note": "restored: image on disk, used in published page"
     }
    ]
   },
