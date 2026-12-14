@@ -7,17 +7,81 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.act { overflow:hidden; background:radial-gradient(ellipse 80% 70% at 78% 6%, #2c3f86 0%, #14275a 52%, #0a1230 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #d6a64e; box-sizing:border-box; background:#0a1226; box-shadow:0 2pt 8pt rgba(0,0,0,.55); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn::after { content:""; position:absolute; inset:0; border:1.6pt solid var(--edge); pointer-events:none; }
+  .act .tbox { z-index:5; }
+  .act .bb { position:absolute; z-index:6; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3", sans-serif; text-align:center;
+     border-radius:16pt; box-sizing:border-box; display:flex; align-items:center; justify-content:center; box-shadow:0 3pt 8pt rgba(2,5,14,.5); }
+  .act .bb svg.tl { position:absolute; left:0; top:0; width:1pt; height:1pt; overflow:visible; }
+  .act .bb svg.tl path { fill:#fff; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; pointer-events:none; }
+  .act .cd{position:absolute;z-index:4;display:flex;align-items:center;justify-content:center;color:#2a1c0e;font-family:"Source Sans 3",sans-serif;font-weight:700;pointer-events:none;mix-blend-mode:multiply}
+  .act .cd span{display:inline-flex;align-items:center;gap:.25em}
+  .act .cd .fr{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+  .act .cd .fr i{font-style:normal;padding:0 .15em}.act .cd .fr i:first-child{border-bottom:1pt solid #2a1c0e}
+  .act .cd b{font-weight:700}
+
 </style>
 </head>
 <body>
-<div class="page ledger" id="page" data-chapter="CH02" data-page="P025">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<div class="page ledger act" id="page" data-chapter="CH02" data-page="P025">
+<div class="pagemark" style="--pm-ink:#f6dca0;--pm-ring:#d6a64e;--pm-coin:rgba(8,28,38,.7);--pm-bg:#0d0a22"><span class="pm-label">CH 02 · FRACTIONS · PG 25</span></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true"><g fill="none" stroke="#d6a64e" stroke-width=".9" stroke-linecap="round">
+ <path d="M44 12 H820 M852 44 V604 M44 636 H556 M12 44 V604"/>
+ <path d="M12 44 Q12 12 44 12 M820 12 Q852 12 852 44 M852 604 Q852 636 820 636 M44 636 Q12 636 12 604"/>
+ <path d="M44 17.5 H820 M846.5 44 V604 M44 630.5 H556 M17.5 44 V604" stroke-opacity=".28" stroke-width=".5"/></g><g id="cap"><path d="M0 0 H38 V5 H17 Q7 5 5 15 V38 H0 Z" fill="#b3722f" stroke="#f6dca0" stroke-width=".7"/><path d="M5.5 5.5 H20" stroke="#fff0c4" stroke-width=".6" opacity=".7"/><circle cx="10" cy="10" r="2.3" fill="#f6dca0"/></g><use href="#cap" transform="translate(864 0) scale(-1 1)"/><use href="#cap" transform="translate(0 648) scale(1 -1)"/><use href="#cap" transform="translate(864 648) scale(-1 -1)"/><circle cx="96" cy="636" r="3.2" fill="#1b2a4a" stroke="#d6a64e" stroke-width=".8"/><circle cx="95.1" cy="635.1" r=".8" fill="#6f86b8"/><circle cx="116" cy="636" r="3.2" fill="#1b2a4a" stroke="#d6a64e" stroke-width=".8"/><circle cx="115.1" cy="635.1" r=".8" fill="#6f86b8"/><circle cx="136" cy="636" r="3.2" fill="#1b2a4a" stroke="#d6a64e" stroke-width=".8"/><circle cx="135.1" cy="635.1" r=".8" fill="#6f86b8"/><circle cx="156" cy="636" r="3.2" fill="#1b2a4a" stroke="#d6a64e" stroke-width=".8"/><circle cx="155.1" cy="635.1" r=".8" fill="#6f86b8"/><circle cx="176" cy="636" r="3.2" fill="#1b2a4a" stroke="#d6a64e" stroke-width=".8"/><circle cx="175.1" cy="635.1" r=".8" fill="#6f86b8"/><circle cx="432" cy="12" r="9" fill="#1c1838" stroke="#d6a64e" stroke-width=".9"/><path d="M432 6 A6 6 0 0 1 432 18 A5.39 6 0 0 0 432 6 Z" fill="#f6dca0"/></svg>
+<div class="pn" id="P025-1" style="left:24pt;top:24pt;width:320pt;height:300pt;--edge:rgba(25,100,110,.95)"><img src="assets/img/P025-1.jpg" alt="" style="left:-0.0pt;width:320.0pt;height:320.0pt;top:-10.0pt"><div class="tbox" style="left:8pt;top:6pt;width:258pt">Seven quarters make one whole and three quarters, so 7/4 kilogram matches 1¾ kilograms. Five quarters would make only 1¼ kilograms.</div><div class="cd" style="left:58.4pt;top:176.4pt;width:56pt;height:24pt;font-size:11pt;transform:rotate(7deg)"><span data-math="1+3/4 = 1+3/4">1<span class="fr" style="font-size:11.6pt"><i>3</i><i>4</i></span><b>kg</b></span></div><div class="cd" style="left:198.6pt;top:216.4pt;width:54pt;height:24pt;font-size:11pt;transform:rotate(-4deg)"><span data-math="7/4 = 7/4"><span class="fr" style="font-size:11.6pt"><i>7</i><i>4</i></span><b>kg</b></span></div><div class="cd" style="left:249.8pt;top:222.8pt;width:54pt;height:24pt;font-size:11pt;transform:rotate(-4deg)"><span data-math="5/4 = 5/4"><span class="fr" style="font-size:11.6pt"><i>5</i><i>4</i></span><b>kg</b></span></div></div><div class="pn" id="P025-2" style="left:352pt;top:24pt;width:488pt;height:300pt;--edge:rgba(25,100,110,.95)"><img src="assets/img/P025-2.jpg" alt="" style="left:-0.0pt;width:488.0pt;height:325.3pt;top:-12.7pt"><div class="tbox" style="left:8pt;top:6pt;width:232pt">The helper weighs the tray. Seven quarter-kilogram weights balance it, confirming the book’s amount.</div></div><div class="pn" id="W7" style="left:24pt;top:332pt;width:258pt;height:286pt;background:#f7f1e3;border:1pt solid #b3722f"><svg viewBox="0 0 258 286" width="258pt" height="286pt" style="position:absolute;left:0;top:0"><rect x="5" y="5" width="248" height="276" rx="5" fill="none" stroke="#b3722f" stroke-width=".6" opacity=".6"/><g><ellipse cx="39" cy="124" rx="29" ry="3.5" fill="#000" opacity=".18"/>
+<rect x="34" y="34" width="10" height="9" rx="3" fill="#c88a35" stroke="#7a4a16" stroke-width=".8"/>
+<circle cx="39" cy="38" r="7" fill="#e0a84a" stroke="#7a4a16" stroke-width=".8"/>
+<path d="M22 46 H56 L66 118 Q66 122 62 122 H16 Q12 122 12 118 Z" fill="#d6a64e" stroke="#7a4a16" stroke-width="1"/>
+<path d="M26 50 L18 116" stroke="#fff0c4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M55 50 L63 116" stroke="#8f5a22" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="21" y="72" width="36" height="20" rx="2" fill="#fbf4e1" stroke="#b3722f" stroke-width=".9"/>
+<text x="39" y="86.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#2a1c0e">¼ kg</text></g><g><ellipse cx="98" cy="124" rx="29" ry="3.5" fill="#000" opacity=".18"/>
+<rect x="93" y="34" width="10" height="9" rx="3" fill="#c88a35" stroke="#7a4a16" stroke-width=".8"/>
+<circle cx="98" cy="38" r="7" fill="#e0a84a" stroke="#7a4a16" stroke-width=".8"/>
+<path d="M81 46 H115 L125 118 Q125 122 121 122 H75 Q71 122 71 118 Z" fill="#d6a64e" stroke="#7a4a16" stroke-width="1"/>
+<path d="M85 50 L77 116" stroke="#fff0c4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M114 50 L122 116" stroke="#8f5a22" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="80" y="72" width="36" height="20" rx="2" fill="#fbf4e1" stroke="#b3722f" stroke-width=".9"/>
+<text x="98" y="86.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#2a1c0e">¼ kg</text></g><g><ellipse cx="157" cy="124" rx="29" ry="3.5" fill="#000" opacity=".18"/>
+<rect x="152" y="34" width="10" height="9" rx="3" fill="#c88a35" stroke="#7a4a16" stroke-width=".8"/>
+<circle cx="157" cy="38" r="7" fill="#e0a84a" stroke="#7a4a16" stroke-width=".8"/>
+<path d="M140 46 H174 L184 118 Q184 122 180 122 H134 Q130 122 130 118 Z" fill="#d6a64e" stroke="#7a4a16" stroke-width="1"/>
+<path d="M144 50 L136 116" stroke="#fff0c4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M173 50 L181 116" stroke="#8f5a22" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="139" y="72" width="36" height="20" rx="2" fill="#fbf4e1" stroke="#b3722f" stroke-width=".9"/>
+<text x="157" y="86.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#2a1c0e">¼ kg</text></g><g><ellipse cx="216" cy="124" rx="29" ry="3.5" fill="#000" opacity=".18"/>
+<rect x="211" y="34" width="10" height="9" rx="3" fill="#c88a35" stroke="#7a4a16" stroke-width=".8"/>
+<circle cx="216" cy="38" r="7" fill="#e0a84a" stroke="#7a4a16" stroke-width=".8"/>
+<path d="M199 46 H233 L243 118 Q243 122 239 122 H193 Q189 122 189 118 Z" fill="#d6a64e" stroke="#7a4a16" stroke-width="1"/>
+<path d="M203 50 L195 116" stroke="#fff0c4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M232 50 L240 116" stroke="#8f5a22" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="198" y="72" width="36" height="20" rx="2" fill="#fbf4e1" stroke="#b3722f" stroke-width=".9"/>
+<text x="216" y="86.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#2a1c0e">¼ kg</text></g><rect x="12" y="125" width="234" height="6" rx="3" fill="#b3722f" stroke="#7a4a16" stroke-width=".6"/><path d="M16 126.5 H242" stroke="#fff0c4" stroke-width=".8" opacity=".7"/><g><ellipse cx="68.5" cy="250" rx="29" ry="3.5" fill="#000" opacity=".18"/>
+<rect x="63.5" y="160" width="10" height="9" rx="3" fill="#c88a35" stroke="#7a4a16" stroke-width=".8"/>
+<circle cx="68.5" cy="164" r="7" fill="#e0a84a" stroke="#7a4a16" stroke-width=".8"/>
+<path d="M51.5 172 H85.5 L95.5 244 Q95.5 248 91.5 248 H45.5 Q41.5 248 41.5 244 Z" fill="#d6a64e" stroke="#7a4a16" stroke-width="1"/>
+<path d="M55.5 176 L47.5 242" stroke="#fff0c4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M84.5 176 L92.5 242" stroke="#8f5a22" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="50.5" y="198" width="36" height="20" rx="2" fill="#fbf4e1" stroke="#b3722f" stroke-width=".9"/>
+<text x="68.5" y="212.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#2a1c0e">¼ kg</text></g><g><ellipse cx="127.5" cy="250" rx="29" ry="3.5" fill="#000" opacity=".18"/>
+<rect x="122.5" y="160" width="10" height="9" rx="3" fill="#c88a35" stroke="#7a4a16" stroke-width=".8"/>
+<circle cx="127.5" cy="164" r="7" fill="#e0a84a" stroke="#7a4a16" stroke-width=".8"/>
+<path d="M110.5 172 H144.5 L154.5 244 Q154.5 248 150.5 248 H104.5 Q100.5 248 100.5 244 Z" fill="#d6a64e" stroke="#7a4a16" stroke-width="1"/>
+<path d="M114.5 176 L106.5 242" stroke="#fff0c4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M143.5 176 L151.5 242" stroke="#8f5a22" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="109.5" y="198" width="36" height="20" rx="2" fill="#fbf4e1" stroke="#b3722f" stroke-width=".9"/>
+<text x="127.5" y="212.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#2a1c0e">¼ kg</text></g><g><ellipse cx="186.5" cy="250" rx="29" ry="3.5" fill="#000" opacity=".18"/>
+<rect x="181.5" y="160" width="10" height="9" rx="3" fill="#c88a35" stroke="#7a4a16" stroke-width=".8"/>
+<circle cx="186.5" cy="164" r="7" fill="#e0a84a" stroke="#7a4a16" stroke-width=".8"/>
+<path d="M169.5 172 H203.5 L213.5 244 Q213.5 248 209.5 248 H163.5 Q159.5 248 159.5 244 Z" fill="#d6a64e" stroke="#7a4a16" stroke-width="1"/>
+<path d="M173.5 176 L165.5 242" stroke="#fff0c4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+<path d="M202.5 176 L210.5 242" stroke="#8f5a22" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="168.5" y="198" width="36" height="20" rx="2" fill="#fbf4e1" stroke="#b3722f" stroke-width=".9"/>
+<text x="186.5" y="212.5" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#2a1c0e">¼ kg</text></g><rect x="12" y="251" width="234" height="6" rx="3" fill="#b3722f" stroke="#7a4a16" stroke-width=".6"/><path d="M16 252.5 H242" stroke="#fff0c4" stroke-width=".8" opacity=".7"/></svg></div><div class="pn" id="P025-3" style="left:290pt;top:332pt;width:550pt;height:286pt;--edge:rgba(25,100,110,.95)"><img src="assets/img/P025-3.jpg" alt="" style="left:-0.0pt;width:550.0pt;height:366.7pt;top:-40.3pt"><div class="tbox" style="left:8pt;top:6pt;width:200pt">Ahana lifts away the 5/4-kilogram card.</div><div class="cd" style="left:411.0pt;top:112.7pt;width:58pt;height:24pt;font-size:11pt;transform:rotate(-8deg)"><span data-math="5/4 = 5/4"><span class="fr" style="font-size:11.6pt"><i>5</i><i>4</i></span><b>kg</b></span></div></div>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
