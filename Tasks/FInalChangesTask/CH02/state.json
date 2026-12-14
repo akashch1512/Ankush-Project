@@ -1839,9 +1839,10 @@
    ]
   },
   "P044-2": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P044-3": {
    "status": "approved",
