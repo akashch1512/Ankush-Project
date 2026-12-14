@@ -1,0 +1,374 @@
+{
+ "name": "ch06-w1",
+ "created": "2026-12-14T08:01:07",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S42",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "211bc0444169",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "Reference/Chap6/Old blue gate, frontal night view.png"
+   ],
+   "instruction": null,
+   "custom_id": "S42~gen~1"
+  },
+  {
+   "rid": "S39",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "218f6b8df222",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+   ],
+   "instruction": null,
+   "custom_id": "S39~gen~1"
+  },
+  {
+   "rid": "S38",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "57ffb9c0567a",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "BagroundGenTask/ch06/refs/glove-only.png"
+   ],
+   "instruction": null,
+   "custom_id": "S38~gen~1"
+  },
+  {
+   "rid": "S37",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "4b7d8108bd16",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "Reference/Chap6/Old blue gate, frontal night view.png"
+   ],
+   "instruction": null,
+   "custom_id": "S37~gen~1"
+  },
+  {
+   "rid": "S36",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "d2713c974923",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "BagroundGenTask/ch06/refs/glove-only.png"
+   ],
+   "instruction": null,
+   "custom_id": "S36~gen~1"
+  },
+  {
+   "rid": "S35",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "129490778d91",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "BagroundGenTask/ch06/refs/glove-only.png"
+   ],
+   "instruction": null,
+   "custom_id": "S35~gen~1"
+  },
+  {
+   "rid": "S34",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "80aa047487e1",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "BagroundGenTask/ch06/refs/glove-only.png"
+   ],
+   "instruction": null,
+   "custom_id": "S34~gen~1"
+  },
+  {
+   "rid": "S33",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "efd3283f2aec",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "Reference/Chap6/Secured equipment passage door hardware.png",
+    "BagroundGenTask/ch06/refs/glove-only.png"
+   ],
+   "instruction": null,
+   "custom_id": "S33~gen~1"
+  },
+  {
+   "rid": "S31",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "300366b95d4f",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S31~gen~1"
+  },
+  {
+   "rid": "S30",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "12712810f21f",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S30~gen~1"
+  },
+  {
+   "rid": "S29",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "9beb165b568f",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+   ],
+   "instruction": null,
+   "custom_id": "S29~gen~1"
+  },
+  {
+   "rid": "S28",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "6eae55177759",
+   "refs": [
+    "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+   ],
+   "instruction": null,
+   "custom_id": "S28~gen~1"
+  },
+  {
+   "rid": "S27",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "baf6477de73b",
+   "refs": [
+    "Reference/Chap6/Old blue gate, frontal night view.png",
+    "BagroundGenTask/out/plates/M02-D01.png"
+   ],
+   "instruction": null,
+   "custom_id": "S27~gen~1"
+  },
+  {
+   "rid": "S26",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "cc9ac827f2bd",
+   "refs": [
+    "Reference/Chap6/Old blue gate, frontal night view.png",
+    "BagroundGenTask/out/plates/M02-D01.png"
+   ],
+   "instruction": null,
+   "custom_id": "S26~gen~1"
+  },
+  {
+   "rid": "S25",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "c089843ab0a5",
+   "refs": [
+    "Reference/Chap6/Old blue gate, frontal night view.png",
+    "BagroundGenTask/out/plates/M02-D01.png"
+   ],
+   "instruction": null,
+   "custom_id": "S25~gen~1"
+  },
+  {
+   "rid": "S24",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "e6530e9d3a4e",
+   "refs": [
+    "Reference/Chap6/Secured equipment passage door hardware.png"
+   ],
+   "instruction": null,
+   "custom_id": "S24~gen~1"
+  },
+  {
+   "rid": "S23",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "e22497b47250",
+   "refs": [
+    "Reference/Chap6/Secured equipment passage door hardware.png"
+   ],
+   "instruction": null,
+   "custom_id": "S23~gen~1"
+  },
+  {
+   "rid": "S22",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "94320bb02f58",
+   "refs": [
+    "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+   ],
+   "instruction": null,
+   "custom_id": "S22~gen~1"
+  },
+  {
+   "rid": "S11",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "2e660697c5c2",
+   "refs": [
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S11~gen~1"
+  },
+  {
+   "rid": "S08",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "68942421fa84",
+   "refs": [
+    "Reference/Chap6/Moon Square’s raised bench and screen.png",
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S08~gen~1"
+  },
+  {
+   "rid": "S06",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "6e178b1c18ab",
+   "refs": [
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S06~gen~1"
+  },
+  {
+   "rid": "S05",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "d634939bcf2e",
+   "refs": [
+    "Reference/Chap6/Moon Square’s raised bench and screen.png",
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S05~gen~1"
+  },
+  {
+   "rid": "S04",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "d78b2d9c01df",
+   "refs": [
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S04~gen~1"
+  },
+  {
+   "rid": "S03",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "fd66077b32ae",
+   "refs": [
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S03~gen~1"
+  },
+  {
+   "rid": "S02",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "6bbe355d880b",
+   "refs": [
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S02~gen~1"
+  },
+  {
+   "rid": "S01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "5023ad1d160b",
+   "refs": [
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S01~gen~1"
+  },
+  {
+   "rid": "M02",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "c47e29259216",
+   "refs": [
+    "Reference/Chap6/Secured equipment passage door hardware.png",
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+   ],
+   "instruction": null,
+   "custom_id": "M02~gen~1"
+  },
+  {
+   "rid": "M01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "510b9efe43db",
+   "refs": [
+    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+    "Reference/Chap6/Old blue gate, frontal night view.png"
+   ],
+   "instruction": null,
+   "custom_id": "M01~gen~1"
+  },
+  {
+   "rid": "MAP01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "74c093ee96d8",
+   "refs": [
+    "BagroundGenTask/ch06/refs/ch06-spatial-map-1.png",
+    "BagroundGenTask/ch05/out/plates/MAP01.png"
+   ],
+   "instruction": null,
+   "custom_id": "MAP01~gen~1"
+  }
+ ],
+ "bytes": 27059503
+}

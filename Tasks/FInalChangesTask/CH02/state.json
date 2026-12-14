@@ -1560,7 +1560,7 @@
    ]
   },
   "P038-1": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1589,7 +1589,8 @@
      "verdict": "pass",
      "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "P038-2": {
    "status": "approved",
@@ -1622,7 +1623,7 @@
    ]
   },
   "P038-3": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1650,10 +1651,11 @@
      "verdict": "pass",
      "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "P038-4": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1682,7 +1684,8 @@
      "verdict": "pass",
      "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "V-VIHAAN-P042": {
    "status": "approved",
@@ -1778,7 +1781,7 @@
    ]
   },
   "P043-3": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1805,10 +1808,11 @@
      "verdict": "pass",
      "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "P044-1": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1836,10 +1840,11 @@
      "verdict": "pass",
      "note": "contact-sheet QC: cast/count/reserve/blank labels ok"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "P044-2": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -1868,7 +1873,8 @@
      "verdict": "pass",
      "note": "Tara calm, helper wooden, tap/bowl state ok"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "P044-3": {
    "status": "approved",

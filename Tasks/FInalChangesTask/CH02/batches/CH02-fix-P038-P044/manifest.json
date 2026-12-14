@@ -1,0 +1,80 @@
+{
+ "name": "CH02-fix-P038-P044",
+ "created": "2026-12-14T08:02:03",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P038-3",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "dd2a1182697a",
+   "refs": [
+    "item:P038-3"
+   ],
+   "instruction": "Repaint the small red heater lamp at the base of the dispenser as unlit: dark, dull, no red glow. Keep everything else in the frame identical (same camera, characters, poses, lighting, empty space for later lettering). No text or numerals.",
+   "custom_id": "P038-3~fix~2"
+  },
+  {
+   "rid": "P038-4",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "defca8a992db",
+   "refs": [
+    "item:P038-4"
+   ],
+   "instruction": "Show exactly five identical trays in the row, same size and spacing, each with a blank label plate, clear of hands and heads (currently only four are visible). Keep everything else in the frame identical (same camera, characters, poses, lighting, empty space for later lettering). No text or numerals.",
+   "custom_id": "P038-4~fix~2"
+  },
+  {
+   "rid": "P038-1",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "8c5592484436",
+   "refs": [
+    "item:P038-1"
+   ],
+   "instruction": "Remove the sixth small unlabelled brass bowl at the back right beyond the five trays; leave the counter clear there so exactly five trays read. Keep everything else in the frame identical (same camera, characters, poses, lighting, empty space for later lettering). No text or numerals.",
+   "custom_id": "P038-1~fix~2"
+  },
+  {
+   "rid": "P043-3",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "7b8cbc80beb8",
+   "refs": [
+    "item:P043-3"
+   ],
+   "instruction": "Remove the small empty brass bowl beyond the fifth tray at the far right; leave the counter clear so exactly five trays read. Keep everything else in the frame identical (same camera, characters, poses, lighting, empty space for later lettering). No text or numerals.",
+   "custom_id": "P043-3~fix~2"
+  },
+  {
+   "rid": "P044-1",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "58340a97b8bc",
+   "refs": [
+    "item:P044-1"
+   ],
+   "instruction": "Repaint the red heater lamp at the dispenser base as unlit: dark, dull, no red glow, like the dark lamp in the other panels. Keep everything else in the frame identical (same camera, characters, poses, lighting, empty space for later lettering). No text or numerals.",
+   "custom_id": "P044-1~fix~2"
+  },
+  {
+   "rid": "P044-2",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "107ba7e94992",
+   "refs": [
+    "item:P044-2"
+   ],
+   "instruction": "Repaint the red heater lamp at the dispenser base as unlit: dark, dull, no red glow, like the dark lamp in the other panels. Keep everything else in the frame identical (same camera, characters, poses, lighting, empty space for later lettering). No text or numerals.",
+   "custom_id": "P044-2~fix~2"
+  }
+ ],
+ "bytes": 3654350
+}
