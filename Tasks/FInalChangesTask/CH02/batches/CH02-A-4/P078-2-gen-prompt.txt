@@ -1,0 +1,19 @@
+Use case: ChandRush CH02 comic panel P078-2: the drink assistant tops up the second jug to the recipe line.
+Asset: one 1024x1536 portrait graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_A. Keep its architecture, materials, light and every fixed object exactly; only the camera and the listed states change. Any printed card or amount on it is painted BLANK.
+- Image 2: size chart. Use ONLY for relative heights: the wooden carrying helper is about 0.89 of Tara's height; other wooden helpers as drawn. Ignore its layout, labels and any text.
+- Image 3: Wooden Fair Helpers reference sheet. The drink assistant is a saffron wooden helper drawn exactly in this wooden style, made of wood with painted details; never a robot, never metal. Ignore the sheet's layout, labels and text.
+- Image 4: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: previous approved panel P078-1, for continuity only (same camera, jugs, helper, outfits); copy no text.
+Frame and camera: SAME high three-quarter camera as the previous panel, tighter on the left (second) jug. The saffron wooden assistant pours from its brass pot with BOTH hands into the LEFT jug; freeze the instant the juice reaches the recipe line and the pot tilts back to stop (a last thin stream ending, no splash). The right (first) jug at the right edge, untouched, at the same line. Navya's sleeve, hand and pencil rest on the blank record card at the lower-left edge, clear of the pour (no face). No lettering or numerals anywhere in the painting: every label, card, tag, record and gauge is painted BLANK (HTML overlays carry the values).
+Characters (every character not listed is absent or out of frame):
+1. Drink assistant (saffron wooden helper per Image 3, never a robot or metal): behind the counter, centre; pours with both hands; gaze the recipe line; careful; head below 24% of frame height.
+2. Navya: lower-left edge, hand, sleeve and pencil only, resting on the blank card; no face.
+Props and states at this moment (exact):
+1. Left jug juice reaches the recipe line now; right jug untouched at the same line (equal levels)
+2. Blank record card at lower-left
+3. Urn and bottle not foregrounded; bottle (if its shelf shows) stays capped on the low shelf
+Reserved empty areas for lettering (calm, low-detail; no face, hand or key prop inside): the upper 20% across the full width (blue wall).
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone. Tara, if present, is a calm composed wise old lady: serene closed-mouth face, relaxed brows, no animated expression.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.
