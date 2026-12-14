@@ -1,187 +1,810 @@
 {
  "items": {
   "S42": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "211bc0444169",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "Reference/Chap6/Old blue gate, frontal night view.png"
+     ],
+     "instruction": null,
+     "usd": 0.0331
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S41": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "b196d4e6aecc",
+     "refs": [
+      "item:S39"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S40": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "709355a19d08",
+     "refs": [
+      "item:S39"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S39": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "218f6b8df222",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+     ],
+     "instruction": null,
+     "usd": 0.0272
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S38": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "57ffb9c0567a",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "BagroundGenTask/ch06/refs/glove-only.png"
+     ],
+     "instruction": null,
+     "usd": 0.0298
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S37": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "4b7d8108bd16",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "Reference/Chap6/Old blue gate, frontal night view.png"
+     ],
+     "instruction": null,
+     "usd": 0.0327
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S36": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "d2713c974923",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "BagroundGenTask/ch06/refs/glove-only.png"
+     ],
+     "instruction": null,
+     "usd": 0.0295
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S35": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "129490778d91",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "BagroundGenTask/ch06/refs/glove-only.png"
+     ],
+     "instruction": null,
+     "usd": 0.0297
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S34": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "80aa047487e1",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "BagroundGenTask/ch06/refs/glove-only.png"
+     ],
+     "instruction": null,
+     "usd": 0.0297
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S33": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "efd3283f2aec",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "Reference/Chap6/Secured equipment passage door hardware.png",
+      "BagroundGenTask/ch06/refs/glove-only.png"
+     ],
+     "instruction": null,
+     "usd": 0.0357
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S32": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "8d75b1bad2aa",
+     "refs": [
+      "item:S31",
+      "BagroundGenTask/ch06/refs/glove-only.png"
+     ],
+     "instruction": null,
+     "usd": 0.0259
+    }
+   ],
    "note": ""
   },
   "S31": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "300366b95d4f",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0333
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S30": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "12712810f21f",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0335
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:41",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S29": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "9beb165b568f",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+     ],
+     "instruction": null,
+     "usd": 0.0274
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S28": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "6eae55177759",
+     "refs": [
+      "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+     ],
+     "instruction": null,
+     "usd": 0.0269
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S27": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "baf6477de73b",
+     "refs": [
+      "Reference/Chap6/Old blue gate, frontal night view.png",
+      "BagroundGenTask/out/plates/M02-D01.png"
+     ],
+     "instruction": null,
+     "usd": 0.0298
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S26": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "cc9ac827f2bd",
+     "refs": [
+      "Reference/Chap6/Old blue gate, frontal night view.png",
+      "BagroundGenTask/out/plates/M02-D01.png"
+     ],
+     "instruction": null,
+     "usd": 0.0299
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S25": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "c089843ab0a5",
+     "refs": [
+      "Reference/Chap6/Old blue gate, frontal night view.png",
+      "BagroundGenTask/out/plates/M02-D01.png"
+     ],
+     "instruction": null,
+     "usd": 0.0301
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S24": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "e6530e9d3a4e",
+     "refs": [
+      "Reference/Chap6/Secured equipment passage door hardware.png"
+     ],
+     "instruction": null,
+     "usd": 0.0269
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S23": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "e22497b47250",
+     "refs": [
+      "Reference/Chap6/Secured equipment passage door hardware.png"
+     ],
+     "instruction": null,
+     "usd": 0.0269
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S22": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "94320bb02f58",
+     "refs": [
+      "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+     ],
+     "instruction": null,
+     "usd": 0.027
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S21": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "c5be9feff7f9",
+     "refs": [
+      "item:S04"
+     ],
+     "instruction": null,
+     "usd": 0.0245
+    }
+   ],
    "note": ""
   },
   "S20": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "12e0ddccbf94",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S19": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "0abde793aca0",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S18": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "6f25ff3ae1ff",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S17": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "970da70f51e8",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0239
+    }
+   ],
    "note": ""
   },
   "S16": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "79cf52baa3a8",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S15": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "d2e998e89df5",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S14": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "90d30054fb4b",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S13": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "a2dfe3cdec98",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0238
+    }
+   ],
    "note": ""
   },
   "S12": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "099aa3b8cf72",
+     "refs": [
+      "item:S11"
+     ],
+     "instruction": null,
+     "usd": 0.0239
+    }
+   ],
    "note": ""
   },
   "S11": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "2e660697c5c2",
+     "refs": [
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0272
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S10": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "72474312c01c",
+     "refs": [
+      "item:S01"
+     ],
+     "instruction": null,
+     "usd": 0.0243
+    }
+   ],
    "note": ""
   },
   "S09": {
@@ -197,69 +820,300 @@
    ]
   },
   "S08": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "68942421fa84",
+     "refs": [
+      "Reference/Chap6/Moon Square’s raised bench and screen.png",
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0331
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S07": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w2",
+     "at": "2026-12-14T08:32:53",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "c26840b2f3e1",
+     "refs": [
+      "item:S06",
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0301
+    }
+   ],
    "note": ""
   },
   "S06": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "6e178b1c18ab",
+     "refs": [
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0273
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S05": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "d634939bcf2e",
+     "refs": [
+      "Reference/Chap6/Moon Square’s raised bench and screen.png",
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0337
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:40",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S04": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "d78b2d9c01df",
+     "refs": [
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0279
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:39",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S03": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "fd66077b32ae",
+     "refs": [
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0273
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:39",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S02": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "6bbe355d880b",
+     "refs": [
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0272
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:39",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "S01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "5023ad1d160b",
+     "refs": [
+      "Reference/Chap6/Report court arcade.png"
+     ],
+     "instruction": null,
+     "usd": 0.0282
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:39",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "M02": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "c47e29259216",
+     "refs": [
+      "Reference/Chap6/Secured equipment passage door hardware.png",
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+     ],
+     "instruction": null,
+     "usd": 0.0333
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:39",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "M01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "510b9efe43db",
+     "refs": [
+      "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+      "Reference/Chap6/Old blue gate, frontal night view.png"
+     ],
+     "instruction": null,
+     "usd": 0.0334
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:39",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   },
   "MAP01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch06-w1",
+     "at": "2026-12-14T08:18:23",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "74c093ee96d8",
+     "refs": [
+      "BagroundGenTask/ch06/refs/ch06-spatial-map-1.png",
+      "BagroundGenTask/ch05/out/plates/MAP01.png"
+     ],
+     "instruction": null,
+     "usd": 0.0307
+    }
+   ],
+   "note": "contact-sheet QC: states, sides, no lettering/people verified",
+   "qc": [
+    {
+     "at": "2026-12-14T08:18:39",
+     "verdict": "pass",
+     "note": "contact-sheet QC: states, sides, no lettering/people verified"
+    }
+   ]
   }
  },
  "fix_queue": {}

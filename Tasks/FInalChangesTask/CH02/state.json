@@ -2014,10 +2014,9 @@
    "prev_status": "todo"
   },
   "P054-3": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}"
   },
   "P055-1": {
    "status": "queued",
@@ -2092,7 +2091,7 @@
    "prev_status": "todo"
   },
   "P059-1": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2114,7 +2113,7 @@
      "usd": 0.0531
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
@@ -2124,7 +2123,7 @@
    ]
   },
   "P059-2": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2144,7 +2143,7 @@
      "usd": 0.0405
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
@@ -2154,7 +2153,7 @@
    ]
   },
   "P060-1": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2174,7 +2173,7 @@
      "usd": 0.046
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
@@ -2184,7 +2183,7 @@
    ]
   },
   "P060-2": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2205,7 +2204,7 @@
      "usd": 0.0464
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
@@ -2215,7 +2214,7 @@
    ]
   },
   "P060-3": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2235,7 +2234,7 @@
      "usd": 0.0404
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
@@ -2276,7 +2275,7 @@
    ]
   },
   "P061-1": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2298,7 +2297,7 @@
      "usd": 0.0533
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
@@ -2308,7 +2307,7 @@
    ]
   },
   "P061-2": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2327,7 +2326,7 @@
      "usd": 0.0345
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:03",
@@ -2337,7 +2336,7 @@
    ]
   },
   "P061-3": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2357,7 +2356,7 @@
      "usd": 0.0408
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",
@@ -2367,7 +2366,7 @@
    ]
   },
   "V-TARA-P066": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2386,7 +2385,7 @@
      "usd": 0.0343
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",
@@ -2396,7 +2395,7 @@
    ]
   },
   "P069-1": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2415,7 +2414,7 @@
      "usd": 0.0347
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",
@@ -2425,7 +2424,7 @@
    ]
   },
   "P069-2": {
-   "status": "approved",
+   "status": "todo",
    "attempts": [
     {
      "n": 1,
@@ -2445,7 +2444,7 @@
      "usd": 0.0406
     }
    ],
-   "note": "contact-sheet QC: cast, blank cards, empty reserves, jug levels (right higher) ok",
+   "note": "batch CH02-P054-3-fix failed: {\"code\": \"batch_cancelled\", \"message\": \"This request was not executed because the batch was cancelled.\"}",
    "qc": [
     {
      "at": "2026-12-14T08:09:04",

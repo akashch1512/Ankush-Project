@@ -1,0 +1,27 @@
+Use case: ChandRush Chapter 06 location plate S32, same-camera state change of S31: one empty tan glove hangs from the handle's passage-side bend.
+Asset: one 4:3 landscape scenic image of an empty location, no characters, no hands, no animals.
+Input images:
+- Image 1: the approved plate S31 (the empty braked handcart against the stone edge). Keep its camera, framing, perspective, architecture, materials, colours, lighting and every unchanged object exactly.
+- Image 2: a plain studio crop of one empty tan costume glove with an open stitched cuff. Use it for: the glove only: its tan colour, stitched cuff rim, flat limp fingers and scale. Ignore: everything else, any hand, background or text; do not draw any hand.
+Camera and framing: identical to Image 1.
+Place and construction: identical to Image 1.
+State at this moment (exact):
+1. Change only: hang one empty tan glove (matching Image 2: tan fabric, stitched open cuff rim, limp flat fingers) by its open cuff over the cart handle's passage-side bend, where the blue cross-grip meets the brass upright; the cuff is caught on the bend and the fingers hang flat and limp downward.
+2. The cart stays braked; both decks stay empty.
+3. Everything else stays exactly as in Image 1, including the stone edge, the passage mouth and the lighting.
+4. No hand is inside the glove.
+Physical inscriptions: none. No lettering, no digits and no numerals anywhere; every card, sign, plate, label, notebook page, sheet and screen is painted completely blank.
+Keep clear and visible: the glove's cuff and the handle bend; the gap to the stone edge.
+Light: unchanged.
+Do not show: people, hands, a second glove, a crescent on the deck, any other change.
+
+Production rules (apply to every plate):
+- Frame: one 4:3 landscape scenic image filling the whole canvas edge to edge. No border, title band, panel frame, vignette box or blank margin.
+- Lettering: the only lettering allowed is the physical inscriptions listed above, rendered exactly as written, letter for letter, with each minus sign as a true minus sign. No other words, numbers or symbols anywhere. No title, caption, callout, label box, leader line, arrow, legend, watermark or signature: titles and callouts are added later by the production team.
+- Reference images: their titles, annotation words, label boxes and arrows only identify places for you. Reproduce none of them.
+- Empty location: no people, children, helpers, animals, hands, shadows of figures or silhouettes, and no standing or seated figure of any kind. The only figure permitted is one that the prompt itself describes as a flat painted picture on a stand. The place waits, ready for characters to be added later.
+- Counts and states are exact as stated. Add no extra copies of any counted object and no extra devices, cards, lamps or tiles.
+- Unlit means unlit: clear or smoky glass with no flame, no inner glow and no bloom. Lit lamps glow only at their own glass.
+- Avoid: haze, fog, mist, bloom halos, soft focus, a low-contrast or milky wash, modern signage, plastic, neon, sci-fi screens, crowds, text on fabric or banners, mirrored or garbled lettering, duplicated objects, warped or melted geometry, a second moon in the sky, a crescent moon.
+
+Look and finish (same for every ChandRush location plate): premium semi-realistic painterly 2.5D graphic-novel illustration that matches the supplied ChandRush masters, a blend of illustration and reality. It is painterly in finish but crisp and precise in drawing. Materials and light have near-photographic conviction while forms stay clean, idealised and orderly, like a high-end storybook. ChandRush is an ancient travelling fair with grand, mystic, magical scale and real architectural detailing: dimensional deep-indigo and ultramarine painted timber with visible grain, joinery, rivets and edge banding; warm polished and cast brass with bright specular edges and a light patina; pale cream stone worktops and pale irregular stone paving with a light wet sheen and crisp reflections; layered fabric canopies; restrained circular celestial ornament (full-moon discs, rings, small eight-point stars) in gold and brass. Palette: ultramarine, cobalt, indigo and navy against amber, honey-gold and brass, with strong warm-cool contrast, saturated but natural, never neon. Light: fixed amber task lamps cast clean, well-defined warm pools, their glow held tight around the lamp glass with no spreading halo; cool full-moon light edges roofs, canopy gaps, stone and brass; deep, rich shadows that keep readable detail. Clarity: clear, dry night air with no haze, fog, mist, smoke or airborne dust. Crisp edges and high micro-contrast. Sharp, clean textures in wood grain, brass and stone, as in a high-resolution photograph. True deep darks and clean colours, never a milky, washed-out or glowing veil over the image, never soft focus. The background stays crisp and only slightly darker with distance. Ornament is dense above eye level and on frames; floors, worktops and mechanisms stay open, clean and readable.

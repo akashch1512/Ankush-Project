@@ -1,0 +1,190 @@
+{
+ "name": "ch06-w2",
+ "created": "2026-12-14T08:18:42",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S41",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "b196d4e6aecc",
+   "refs": [
+    "item:S39"
+   ],
+   "instruction": null,
+   "custom_id": "S41~gen~1"
+  },
+  {
+   "rid": "S40",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "709355a19d08",
+   "refs": [
+    "item:S39"
+   ],
+   "instruction": null,
+   "custom_id": "S40~gen~1"
+  },
+  {
+   "rid": "S32",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "8d75b1bad2aa",
+   "refs": [
+    "item:S31",
+    "BagroundGenTask/ch06/refs/glove-only.png"
+   ],
+   "instruction": null,
+   "custom_id": "S32~gen~1"
+  },
+  {
+   "rid": "S21",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "c5be9feff7f9",
+   "refs": [
+    "item:S04"
+   ],
+   "instruction": null,
+   "custom_id": "S21~gen~1"
+  },
+  {
+   "rid": "S20",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "12e0ddccbf94",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S20~gen~1"
+  },
+  {
+   "rid": "S19",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "0abde793aca0",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S19~gen~1"
+  },
+  {
+   "rid": "S18",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "6f25ff3ae1ff",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S18~gen~1"
+  },
+  {
+   "rid": "S17",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "970da70f51e8",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S17~gen~1"
+  },
+  {
+   "rid": "S16",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "79cf52baa3a8",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S16~gen~1"
+  },
+  {
+   "rid": "S15",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "d2e998e89df5",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S15~gen~1"
+  },
+  {
+   "rid": "S14",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "90d30054fb4b",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S14~gen~1"
+  },
+  {
+   "rid": "S13",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "a2dfe3cdec98",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S13~gen~1"
+  },
+  {
+   "rid": "S12",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "099aa3b8cf72",
+   "refs": [
+    "item:S11"
+   ],
+   "instruction": null,
+   "custom_id": "S12~gen~1"
+  },
+  {
+   "rid": "S10",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "72474312c01c",
+   "refs": [
+    "item:S01"
+   ],
+   "instruction": null,
+   "custom_id": "S10~gen~1"
+  },
+  {
+   "rid": "S07",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "c26840b2f3e1",
+   "refs": [
+    "item:S06",
+    "Reference/Chap6/Report court arcade.png"
+   ],
+   "instruction": null,
+   "custom_id": "S07~gen~1"
+  }
+ ],
+ "bytes": 6326302
+}
