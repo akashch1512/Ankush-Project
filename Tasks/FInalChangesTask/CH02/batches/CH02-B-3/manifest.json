@@ -1,0 +1,24 @@
+{
+ "name": "CH02-B-3",
+ "created": "2026-12-14T17:50:26",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P088-4",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1024",
+   "prompt_sha": "26c9f815c855",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_A.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+    "item:P088-2"
+   ],
+   "instruction": null,
+   "custom_id": "P088-4~gen~1"
+  }
+ ],
+ "bytes": 2112316
+}

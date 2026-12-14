@@ -7,20 +7,140 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 5pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 5pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 20pt; line-height: 24pt; }
+  .ledger .sh.nr::after { display: none; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger b.m { font-weight: 600; white-space: nowrap; }
+  .ledger p.dl { font-size: 17pt; line-height: 23pt; font-weight: 600; margin: 0 0 3pt; white-space: nowrap; }
+  .qcard { background: #FBF7EE; border: .8pt solid #b3722f; padding: 6pt 12pt 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .qcard p { margin: 0; font-family: "Source Serif 4", Georgia, serif; }
+  .qrow { display: flex; align-items: center; gap: 14pt; margin: 0 0 8pt; }
+  .qrow .sh { margin: 0; }
+  .qrow .qcard { flex: 0 0 auto; }
+  .tag { background: #EFE6D2; border: .8pt solid #b3722f; border-left: 5pt solid #1F6F6B; padding: 5pt 10pt 3pt; margin: 4pt 0 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .tag p { margin: 0 0 2pt; }
+  .note { background: #FBF7EE; border: .8pt solid #b3722f; border-left: 5pt solid #b3722f; padding: 5pt 10pt 3pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .note p { margin: 0 0 2pt; }
+  /* the separable check flap: hinge on top, dashed cut edges */
+  .flap { position: absolute; background: #EFE6D2; border: .9pt dashed #b3722f; border-top: 0; padding: 12pt 14pt 6pt; box-shadow: 0 4pt 7pt rgba(60,40,10,.28); }
+  .flap::before { content: ""; position: absolute; left: -1pt; right: -1pt; top: 0; height: 14pt; background: linear-gradient(#cdb98f, #EFE6D2); }
+  .flap .hinge { position: absolute; left: -3pt; right: -3pt; top: -5pt; height: 8pt; background: #b3722f; border-radius: 2pt; border-bottom: 1pt solid #6e4318; }
+  .flap .hinge i { position: absolute; top: -1.5pt; width: 26pt; height: 11pt; background: #d7a256; border: .6pt solid #6e4318; border-radius: 2pt; }
+  .flap > * { position: relative; }
+  .flap p { margin: 0 0 8pt; }
+  .ledger .lc p { margin: 0 0 8pt; }
+  .ledger .lc p.dl { margin: 0 0 4pt; }
+  .flap .sh { margin-top: 2pt; }
+  .eqgrid { display: grid; grid-template-columns: auto; margin: 0 0 4pt; }
+  .pair { position: absolute; background: #FBF7EE; border: .8pt solid #b3722f; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); display: flex; align-items: center; padding-left: 12pt; gap: 10pt; }
+  .pair .lt { font-weight: 700; font-size: 14pt; color: #122A45; width: 22pt; }
+  .pair .ov { font-size: 0; position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1pt solid #b3722f; border-radius: 50%; padding: 4pt 15pt; min-width: 72pt; height: 50pt; background: #FFFDF6; box-shadow: inset 0 0 0 2pt #FFFDF6, inset 0 0 0 2.5pt rgba(179,114,47,.35); }
+  .pair .frac { font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 18pt; line-height: 1.1; }
+  .pair .c1::after { content: ","; position: absolute; right: -8pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .cmx { position: absolute; right: -7pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .stud { position: absolute; width: 5pt; height: 5pt; border-radius: 50%; background: #c98f45; border: .5pt solid #6e4318; }
+
+  .frac, .mixed { white-space: nowrap; }
+  .ledger b.m { white-space: nowrap;
+  } .ledger b.m.w { white-space: normal; font-weight: 600; }
+  .ledger b.m .frac { font-size: .92em; }
+  .ledger .eqd { font-size: 17pt; line-height: 24pt; font-weight: 600; margin: 0 0 4pt; white-space: nowrap; }
+  .ledger .eqd .frac { font-size: .88em; }
+  .ledger .tbox { font-family: "Source Serif 4", Georgia, serif; --tb-bg: #FBF7EE; --tb-line: #1F6F6B; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .ledger .figcap { font-family: "Source Serif 4", Georgia, serif; font-style: italic; font-size: 14pt; line-height: 18pt; margin: 4pt 0 0; color: #122A45; }
+  .ledger .slate { background: #E4E9E5; border: 1pt solid #b3722f; border-left: 5pt solid #1F6F6B; padding: 7pt 12pt 5pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .ledger .slate p { margin: 0 0 5pt; }
+  .ledger .plaque { background: #FBF7EE; border: 1.2pt solid #b3722f; outline: .6pt solid #c9a24a; outline-offset: 2.5pt; padding: 8pt 16pt 6pt; box-shadow: 0 2pt 5pt rgba(60,40,10,.3); }
+  .ledger .plaque p { margin: 0 0 3pt; }
+
+
+ .tk { flex: 1 1 0; position: relative; background: #FBF7EE; border: .9pt solid #b3722f; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.28); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8pt; padding: 6pt 12pt; font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 28pt; color: #1F6F6B; white-space: nowrap; }
+ .tk .row { display: flex; align-items: center; gap: 10pt; }
+ .tk .lt { font-size: 14pt; font-weight: 700; color: #122A45; width: 32pt; height: 22pt; line-height: 22pt; text-align: center; border: 1pt solid #b3722f; border-radius: 11pt; background: #FFFDF6; }
+ .tk .frac { font-size: .9em; margin: 0 1pt; }
+ .tk .slot { width: 130pt; height: 30pt; border: 1pt dashed #b3722f; border-radius: 4pt; background: #FFFDF6; }
+ .wk p { margin: 0 0 3pt; }
+ .wk .eqd { font-size: 20pt; line-height: 30pt; display: block; margin: 0; font-weight: 600; white-space: normal; } .wk .eqd > span { display: block; white-space: nowrap; }
+ .wk p.lab { float: left; margin: 0 8pt 0 0; line-height: 30pt; } .wk .col { min-width: 0; display: flex; flex-direction: column; }
+ .wk .col + .col { border-left: .8pt dashed #b3722f; padding-left: 12pt; }
+ .ledger b.q { font-weight: 400; } .ledger b.q.w { white-space: normal; }
+
+
+.ledger .ch{display:block;font-weight:600;font-size:18pt;line-height:24pt;margin:0 0 5pt;white-space:normal;color:#1d2433}
+.ledger .ch>span{display:block;white-space:nowrap}
+.ledger .ch .frac{font-size:.88em}
+.ledger .tx{font-style:normal;font-weight:400;font-size:14pt}
+.u1{font-style:normal;display:inline-block;border-bottom:2.4pt solid rgba(181,96,58,.72);padding-bottom:1pt;line-height:1.1}
+.ledger i.nw{font-style:normal;white-space:nowrap}
+.ledger b.q{font-weight:400}
+.ledger b.m{font-weight:600}
+.ledger .mn{font-style:normal;color:#3b5f9e;font-weight:700}
+.ledger .flap p{margin:0 0 6pt}
+.ledger .flap .sh{margin:0 0 5pt}
+.ledger .tg{display:inline-block;background:#E4EFEA;border:.8pt solid #1F6F6B;border-radius:9pt;padding:0 7pt;font-weight:600;color:#0b3a38;white-space:nowrap;line-height:17pt}
+.ledger .tg.r{background:#F3E2D6;border-color:#B5603A;color:#6e2e14}
+
+.p64 p{margin:0}
+.it{flex:1 1 0;display:flex;align-items:center;gap:8pt;justify-content:center;font-size:38pt;font-weight:600;color:#1F6F6B;white-space:nowrap;background:#FFFDF6;border:1pt solid #b3722f;border-radius:5pt;padding:10pt 6pt}
+.it .lt{font-size:14pt;font-weight:700;color:#122A45;width:32pt;height:22pt;line-height:22pt;text-align:center;border:1pt solid #b3722f;border-radius:11pt;background:#FBF7EE}
+.it .frac{font-size:.85em}
+.qc2{background:#FBF7EE;border:.8pt solid #b3722f;border-left:5pt solid #1F6F6B;padding:8pt 12pt 12pt;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25)}
+.qc2 p{font-family:"Source Serif 4",Georgia,serif;margin:0 0 6pt}
+.pq{background:#FBF7EE;border:1.2pt solid #b3722f;outline:.6pt solid #c9a24a;outline-offset:2.5pt;box-shadow:0 2pt 5pt rgba(60,40,10,.3);padding:10pt 16pt 8pt;font-size:24pt;line-height:34pt;font-weight:600;text-align:center}
+.pq .frac{font-size:.88em}
+.strip{background:#E4E9E5;border:1pt solid #b3722f;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25);padding:8pt 12pt 7pt}
+.strip p{margin:0}
+.rowe{display:flex;align-items:center;justify-content:space-between;gap:10pt}
+.rowe .ch{margin:0;flex:0 0 auto;font-size:23pt;line-height:30pt}
+.conv{position:relative;flex:0 0 28pt}
+.conv svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.conv i{position:absolute;right:0;top:50%;margin-top:-6pt;width:12pt;height:12pt;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0c4,#c98f45 55%,#6e4318);border:.6pt solid #5a3510;box-shadow:0 1pt 1.5pt rgba(60,40,10,.4)}
+
+.ledger i.nw{font-style:normal;white-space:nowrap}
+.frac,.mixed{white-space:nowrap}
+.ledger b.m{font-weight:600;white-space:nowrap}
+.ledger b.m.w{white-space:normal}
+.ledger b.m .frac{font-size:.92em}
+.ledger .mr{color:#B5603A;font-weight:700}
+.ledger .slate p:last-child,.ledger .tag p:last-child{margin-bottom:0}
+.col{display:flex;flex-direction:column}
+.tkg{display:grid;gap:10pt 12pt}
+.tk2{background:#FBF7EE;border:.9pt solid #b3722f;border-left:5pt solid #1F6F6B;box-shadow:0 1.5pt 4pt rgba(60,40,10,.28);display:flex;align-items:center;justify-content:center;gap:10pt;font-size:28pt;font-weight:600;color:#1F6F6B;white-space:nowrap}
+.tk2 .lt{font-size:15pt;font-weight:700;color:#122A45;width:34pt;height:24pt;line-height:24pt;text-align:center;border:1pt solid #b3722f;border-radius:12pt;background:#FFFDF6}
+.tk2 .frac{font-size:.8em}
+.tk2 .fr{display:inline-flex;align-items:center;gap:6pt}
+.tk2 .box{width:40pt;height:40pt;border:1.4pt solid #b3722f;border-radius:3pt;background:#FFFDF6;box-shadow:inset 0 1pt 3pt rgba(60,40,10,.25)}
+.tk2 .slot{width:78pt;height:34pt;border:1.2pt dashed #b3722f;border-radius:4pt;background:#FFFDF6}
+.tk2.col2{border-left:.9pt solid #b3722f;border-top:5pt solid #1F6F6B;flex-direction:column;gap:8pt;font-size:24pt}
+.col{display:flex;flex-direction:column}
+.qc2{background:#FBF7EE;border:.8pt solid #b3722f;border-left:5pt solid #1F6F6B;padding:6pt 12pt 6pt;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25)}
+.qc2.t{border-left-color:#B5603A}
+.qc2 p{font-family:"Source Serif 4",Georgia,serif;margin:0 0 2pt;font-size:15pt;line-height:20pt}
+.page .figcap{font-size:14pt;line-height:18pt;margin:3pt 0 0}
+.ledger .flap p{margin:0 0 5pt}
+.ledger .cell p{margin:0 0 3pt}
+.rw{display:grid;gap:0}
+.cl{padding:3pt 10pt;border-left:.8pt dashed #b3722f}
+.cl:first-child{border-left:0;padding-left:0}
+.cl p{margin:0 0 2pt}
+.rw+.rw,.rwb{border-top:.8pt dashed #b3722f}
+.ledger .note.t{border-left-color:#1F6F6B}
+.ledger .slate p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH02" data-page="P071">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<svg class="blk" style="left:0;top:0;width:864pt;height:648pt" viewBox="0 0 864 648" aria-hidden="true"><defs><linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e4318"/><stop offset=".55" stop-color="#b3722f"/><stop offset="1" stop-color="#e0b25e"/></linearGradient><linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b3a38"/><stop offset=".55" stop-color="#1F6F6B"/><stop offset="1" stop-color="#3a9a92"/></linearGradient><linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".55" stop-color="#b3722f"/><stop offset="1" stop-color="#e0b25e"/></linearGradient><linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c9b890"/><stop offset=".55" stop-color="#e4d8bb"/><stop offset="1" stop-color="#f1e8d1"/></linearGradient><radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".75"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient></defs><polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/><polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/><polygon points="816,648 864,648 848,632 816,632" fill="url(#gB)"/><polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/><polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/><path d="M0 0 L16 16 M864 0 L848 16 M0 648 L16 632" stroke="#0a1730" stroke-width=".5" stroke-opacity=".7" fill="none"/><path d="M20 638 C120 633 200 644 300 637 S470 641 546 636" stroke="#9a8a68" stroke-width=".6" fill="none" opacity=".6"/><rect x="5" y="40" width="6" height="560" rx="3" fill="#8ee0d2" opacity=".4"/><circle cx="8" cy="320" r="30" fill="url(#glow)" opacity=".5"/><path d="M16 8 H848" stroke="#f3d58f" stroke-width=".5" opacity=".5"/><rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".4" stroke-width=".6"/><rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/><path fill="none" stroke="#c9a24a" stroke-width=".8" d="M852 636 V12 H12 V636 H546"/><path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/><rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/><circle cx="578" cy="637" r="6.4" fill="url(#moonG)" stroke="#a8702c" stroke-width=".4"/><clipPath id="mc"><circle cx="578" cy="637" r="6.4"/></clipPath><circle cx="580" cy="637" r="6.4" fill="#F7F1E3" clip-path="url(#mc)"/><circle cx="578" cy="637" r="8.6" fill="none" stroke="#c9a24a" stroke-width=".5"/><circle cx="24" cy="24" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="24" cy="24" r="12.5" fill="#c98f45" stroke="#6e4318" stroke-width=".5"/><circle cx="24" cy="24" r="8.0" fill="none" stroke="#f3d58f" stroke-width=".6"/><circle cx="24" cy="24" r="3.0" fill="#8a5a22"/><path d="M14.0 20.0 A11.0 11.0 0 0 1 21.0 13.0" stroke="#fff6d0" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="17.0" cy="17.0" r="1.6" fill="#fff"/><circle cx="840" cy="24" r="7" fill="#b3722f" stroke="#5a3510" stroke-width=".5"/><circle cx="838.5" cy="22.5" r="1.8" fill="#fff0c4"/><circle cx="24" cy="624" r="7" fill="#b3722f" stroke="#5a3510" stroke-width=".5"/><circle cx="22.5" cy="622.5" r="1.8" fill="#fff0c4"/><circle cx="840" cy="624" r="7" fill="#b3722f" stroke="#5a3510" stroke-width=".5"/><circle cx="838.5" cy="622.5" r="1.8" fill="#fff0c4"/><path d="M20 60 L20 600" stroke="#f3d58f" stroke-width=".4" opacity=".4"/></svg>
+<div class="blk " style="left:44pt;top:34pt;width:372pt;height:326pt;"><div class="sh nr" style="font-size:22pt;line-height:27pt;margin:0 0 4pt;white-space:normal;margin-bottom:6pt">Let’s work it through</div><p style="margin:0 0 7pt;font-size:15.5pt;line-height:21pt">First mark 8.1, 8.2, 8.3, 8.4 and 8.5 at equal spaces. Each large space is 0.1. Divide each large space into 10 equal small spaces; each small space is 0.01.<span data-math="0.1 ÷ 10 = 0.01"></span></p><p style="margin:0 0 7pt;font-size:15.5pt;line-height:21pt">Mark 8.1 and 8.4 on their labelled ticks. For 8.15, start at 8.10 and move 5 small spaces: <b class="m w" data-math="8.10 + 0.05 = 8.15"><i class="nw">8.10 + 0.05</i> <i class="nw">= 8.15</i></b>. This is halfway between 8.1 and 8.2.</p><p style="margin:0 0 7pt;font-size:15.5pt;line-height:21pt">For 8.32, start at 8.30 and move 2 small spaces: <b class="m w" data-math="8.30 + 0.02 = 8.32"><i class="nw">8.30 + 0.02</i> <i class="nw">= 8.32</i></b>. The completed number line shows all four points.</p><p style="margin:0 0 7pt;font-size:15.5pt;line-height:21pt">Reading left to right gives <b class="m w" data-math="8.1 &lt; 8.15 &lt; 8.32 &lt; 8.4"><i class="nw">8.1</i> <i class="nw">&lt; 8.15</i> <i class="nw">&lt; 8.32</i> <i class="nw">&lt; 8.4</i></b>.</p><div class="tag" style="margin:4pt 0 0;padding:6pt 10pt 4pt"><p style="margin:0;font-weight:600;font-size:15.5pt;line-height:21pt">Ascending order: 8.1, 8.15, 8.32, 8.4.</p></div></div><div class="blk slate col" style="left:432pt;top:34pt;width:400pt;height:326pt;box-sizing:border-box;justify-content:center;padding:8pt 10pt"><svg viewBox="0 0 404 236" width="100%" style="display:block" aria-hidden="true"><rect x="6" y="126" width="396" height="8" rx="2.5" fill="#1b2a63" stroke="#0c1033" stroke-width=".6"/><rect x="6" y="126" width="396" height="2.4" rx="1" fill="#d7a256"/><path d="M14.0 136 V154" stroke="#122A45" stroke-width="2"/><text x="14.0" y="200" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#122A45">8.1</text><path d="M23.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M32.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M42.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M51.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M61.0 136 V146" stroke="#6b5a3a" stroke-width="1.2"/><path d="M70.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M79.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M89.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M98.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M108.0 136 V154" stroke="#122A45" stroke-width="2"/><text x="108.0" y="200" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#122A45">8.2</text><path d="M117.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M126.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M136.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M145.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M155.0 136 V146" stroke="#6b5a3a" stroke-width="1.2"/><path d="M164.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M173.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M183.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M192.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M202.0 136 V154" stroke="#122A45" stroke-width="2"/><text x="202.0" y="200" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#122A45">8.3</text><path d="M211.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M220.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M230.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M239.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M249.0 136 V146" stroke="#6b5a3a" stroke-width="1.2"/><path d="M258.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M267.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M277.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M286.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M296.0 136 V154" stroke="#122A45" stroke-width="2"/><text x="296.0" y="200" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#122A45">8.4</text><path d="M305.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M314.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M324.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M333.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M343.0 136 V146" stroke="#6b5a3a" stroke-width="1.2"/><path d="M352.4 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M361.8 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M371.2 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M380.6 136 V142" stroke="#6b5a3a" stroke-width="0.8"/><path d="M390.0 136 V154" stroke="#122A45" stroke-width="2"/><text x="390.0" y="200" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#122A45">8.5</text><path d="M14.0 163 V170 H61.0 V163" fill="none" stroke="#B5603A" stroke-width="1.6"/><text x="37.5" y="184" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#B5603A">0.05</text><path d="M202.0 163 V170 H220.8 V163" fill="none" stroke="#B5603A" stroke-width="1.6"/><text x="223.4" y="184" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="13" fill="#B5603A">0.02</text><path d="M14.0 80 V124" stroke="#1F6F6B" stroke-width="1.4" stroke-dasharray="2 2"/><circle cx="14.0" cy="130" r="7.5" fill="#1F6F6B" stroke="#0b3a38" stroke-width=".9"/><circle cx="12.0" cy="127.5" r="1.8" fill="#fff0c4"/><text x="14.0" y="74" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#1F6F6B">8.1</text><path d="M61.0 56 V124" stroke="#1F6F6B" stroke-width="1.4" stroke-dasharray="2 2"/><circle cx="61.0" cy="130" r="7.5" fill="#1F6F6B" stroke="#0b3a38" stroke-width=".9"/><circle cx="59.0" cy="127.5" r="1.8" fill="#fff0c4"/><text x="61.0" y="50" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#1F6F6B">8.15</text><path d="M220.8 80 V124" stroke="#1F6F6B" stroke-width="1.4" stroke-dasharray="2 2"/><circle cx="220.8" cy="130" r="7.5" fill="#1F6F6B" stroke="#0b3a38" stroke-width=".9"/><circle cx="218.8" cy="127.5" r="1.8" fill="#fff0c4"/><text x="220.8" y="74" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#1F6F6B">8.32</text><path d="M296.0 56 V124" stroke="#1F6F6B" stroke-width="1.4" stroke-dasharray="2 2"/><circle cx="296.0" cy="130" r="7.5" fill="#1F6F6B" stroke="#0b3a38" stroke-width=".9"/><circle cx="294.0" cy="127.5" r="1.8" fill="#fff0c4"/><text x="296.0" y="50" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="19" fill="#1F6F6B">8.4</text><path d="M296.0 108 L314.8 108" stroke="#B5603A" stroke-width="0"/></svg><p class="figcap" style="text-align:center;margin:6pt 0 0">Read the marked values from left to right.</p></div><svg class="blk" style="left:36pt;top:366pt;width:796pt;height:6pt" viewBox="0 0 796 6" aria-hidden="true"><path d="M0 3 H796" stroke="#b3722f" stroke-width=".7"/><circle cx="398" cy="3" r="3" fill="#c98f45" stroke="#6e4318" stroke-width=".5"/></svg><div class="blk col" style="left:44pt;top:380pt;width:266pt;height:236pt;"><div class="qc2 t" style="margin:0 0 8pt"><div class="sh nr" style="font-size:19pt;line-height:23pt;white-space:normal;margin:0 0 4pt">Your turn after Example 13</div><p style="font-size:17pt;line-height:24pt">Show 7.1, 7.10, 7.23, 7.095 and 7.16 on a number line. Arrange them in ascending order.</p></div><div class="plaque" style="padding:6pt 12pt 4pt;margin-top:auto"><p style="margin:0;font-size:15pt;line-height:20pt;font-weight:600">Pause here. Complete the question before turning to the worked answer.</p></div></div><div class="blk slate col" style="left:328pt;top:380pt;width:504pt;height:236pt;box-sizing:border-box;justify-content:center;padding:8pt 10pt"><svg viewBox="0 0 496 170" width="100%" style="display:block" aria-hidden="true"><rect x="2" y="34" width="492" height="96" rx="4" fill="#F7F1E3" stroke="#b3722f" stroke-width="1"/><rect x="4" y="36" width="488" height="3" fill="#fff6dc" opacity=".8"/><rect x="6" y="48" width="484" height="8" rx="2.5" fill="#1b2a63" stroke="#0c1033" stroke-width=".6"/><rect x="6" y="48" width="484" height="2.4" rx="1" fill="#d7a256"/><path d="M16.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="16.0" y="124" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.09</text><path d="M31.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M47.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="47.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.10</text><path d="M62.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M78.0 58 V80" stroke="#122A45" stroke-width="1.5"/><path d="M93.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M109.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="109.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.12</text><path d="M124.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M140.0 58 V80" stroke="#122A45" stroke-width="1.5"/><path d="M155.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M171.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="171.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.14</text><path d="M186.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M202.0 58 V80" stroke="#122A45" stroke-width="1.5"/><path d="M217.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M233.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="233.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.16</text><path d="M248.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M264.0 58 V80" stroke="#122A45" stroke-width="1.5"/><path d="M279.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M295.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="295.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.18</text><path d="M310.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M326.0 58 V80" stroke="#122A45" stroke-width="1.5"/><path d="M341.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M357.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="357.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.20</text><path d="M372.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M388.0 58 V80" stroke="#122A45" stroke-width="1.5"/><path d="M403.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M419.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="419.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.22</text><path d="M434.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M450.0 58 V80" stroke="#122A45" stroke-width="1.5"/><path d="M465.5 58 V70" stroke="#6b5a3a" stroke-width="1"/><path d="M481.0 58 V96" stroke="#122A45" stroke-width="2.2"/><text x="481.0" y="118" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="14.5" fill="#122A45">7.24</text></svg><p class="figcap" style="text-align:center;margin:8pt 0 0">Use the scale carefully.</p></div>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 02 · FRACTIONS, DECIMALS AND PERCENTAGE · PG 71</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {

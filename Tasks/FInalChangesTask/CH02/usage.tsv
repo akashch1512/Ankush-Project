@@ -120,3 +120,15 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-14T08:15:10	chandrush-ch02-panels	P060-4	gen	batch:CH02-P059-P069-w2	807	5976	1372	0.0465
 2026-12-14T08:15:10	chandrush-ch02-panels	P069-3	gen	batch:CH02-P059-P069-w2	925	5976	1372	0.0468
 2026-12-14T13:39:12	chandrush-ch02-panels	P054-3	gen	batch:CH02-P054-3-regen	1099	4440	1756	0.0468
+2026-12-14T17:50:13	chandrush-ch02-panels	P087-1	gen	batch:CH02-B-1	847	5976	1372	0.0466
+2026-12-14T17:50:13	chandrush-ch02-panels	P087-2	gen	batch:CH02-B-1	655	4524	1756	0.0461
+2026-12-14T17:50:13	chandrush-ch02-panels	P087-3	gen	batch:CH02-B-1	938	7428	1372	0.0526
+2026-12-14T17:50:13	chandrush-ch02-panels	P088-1	gen	batch:CH02-B-1	771	5976	1372	0.0464
+2026-12-14T17:50:13	chandrush-ch02-panels	P088-2	gen	batch:CH02-B-1	671	4524	1372	0.0404
+2026-12-14T17:50:13	chandrush-ch02-panels	P089-1	gen	batch:CH02-B-1	750	4524	1372	0.0406
+2026-12-14T17:50:13	chandrush-ch02-panels	P089-2	gen	batch:CH02-B-1	721	4524	1372	0.0405
+2026-12-14T17:50:13	chandrush-ch02-panels	P089-3	gen	batch:CH02-B-1	619	3072	1372	0.0344
+2026-12-14T17:50:13	chandrush-ch02-panels	P093-1	gen	batch:CH02-B-1	700	4524	1372	0.0404
+2026-12-14T17:50:13	chandrush-ch02-panels	P093-2	gen	batch:CH02-B-1	654	4524	1372	0.0403
+2026-12-14T17:50:13	chandrush-ch02-panels	P093-3	gen	batch:CH02-B-1	754	5976	1372	0.0464
+2026-12-14T17:50:13	chandrush-ch02-panels	P093-4	gen	batch:CH02-B-1	483	1536	1372	0.0279

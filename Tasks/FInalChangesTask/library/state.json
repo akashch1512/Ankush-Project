@@ -1,10 +1,33 @@
 {
  "items": {
   "V-AHANA-P092": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-B-2",
+     "at": "2026-12-14T17:50:10",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "1e4a6c4914fa",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0343
+    }
+   ],
+   "note": "Ahana on sheet, one index finger up, no text, wall reserve top; head near 28% (balloon must sit tight)",
+   "qc": [
+    {
+     "at": "2026-12-14T17:50:15",
+     "verdict": "pass",
+     "note": "Ahana on sheet, one index finger up, no text, wall reserve top; head near 28% (balloon must sit tight)"
+    }
+   ]
   }
  },
  "fix_queue": {}
