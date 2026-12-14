@@ -1104,6 +1104,179 @@
      "note": "contact QC: Navya open palm, blank book"
     }
    ]
+  },
+  "P025-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P025-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P025-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P026-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P026-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P026-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P026-4": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P026-5": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P027-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P027-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P027-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "V-TEZ-P033": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P037-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P037-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P037-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P038-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P038-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P038-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P038-4": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "V-VIHAAN-P042": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P043-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P043-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P043-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P044-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P044-2": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P044-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P045-1": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P045-2": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P045-3": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": {}

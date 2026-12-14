@@ -1,0 +1,30 @@
+Use case: ChandRush CH02 comic panel P043-2, visual beat CH02 05B B.
+Asset: one 1024x1536 portrait graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L02_C. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every label, card, weight face, tag and book page on it must be painted BLANK (no numerals, no words).
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez about 0.22 of Tara's height (head below her knee). Ignore its layout, labels and text.
+- Image 3: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: wooden helpers reference sheet. The food helper is a WOODEN helper from this sheet (never a robot, never metal); copy its look exactly. Ignore the sheet's layout, labels and text.
+Frame and camera: medium at the cool working edge between the filling area and the dispenser (L02_C, right half of the plate; brass tank at the right edge). Two separate bowls stand apart on the pale slab in the foreground centre: a larger one of wrap filling and a small one of batter, each with a BLANK cream label facing camera. The wooden food helper stands behind the counter, both wooden hands resting at the bowls' dry rims, still. Navya (left) and Vihaan (right-centre) on the cool side in the near foreground, three-quarter back, looking down at the labels. Tara at the right by the tank's shut-off end, staff in her right hand, left hand relaxed, watching. A calm band of blue wall at y 0.17–0.33 stays EMPTY for the caption; every head below 0.36. The two masses never touch or merge. No lettering or numerals anywhere in the painting; every label, card and book page is painted BLANK.
+Characters and action (every character not listed is absent):
+1. The wooden food helper (as on the wooden helpers sheet; wooden, never a robot or metal): behind the counter, centre; hands rest at the two bowls' dry rims; gaze: the bowls; expression: calm; holding: nothing.
+2. Tara: right, at the accessible shut-off end by the tank; stands, staff in her right hand, left hand relaxed; gaze: the bowls; expression: calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no raised eyebrows, no head tilt, small slow gestures, upright posture; holding: bell staff (right hand).
+3. Navya: near foreground left, cool side, three-quarter back; looks at the labels; gaze: the bowl labels; expression: attentive; holding: nothing.
+4. Vihaan: near foreground right-centre, cool side, three-quarter back; looks at the labels; gaze: the bowl labels; expression: attentive; holding: nothing.
+Tara is a wise old lady and is always calm and composed: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, no grin, no open-mouth laugh, no raised eyebrows, no head tilt, small slow gestures, upright posture.
+Props and states at this moment (exact):
+1. two separate measured bowls: wrap filling (larger) and trial batter (small), each with a blank label
+2. the mixing bowl with the remaining filling stays behind at the filling area; no new food
+3. five trays still empty (filled in P043-3)
+4. original book, balance and fractional weights on the cool dry counter (entrance end); book pages blank in the art
+5. wrap filling and batter are separate foods in separate vessels; nothing merges
+6. dosa heat OFF; cooking plate cold; nobody reaches over the plate
+7. Ahana's lamp on the near packing bench (off-frame); sketchbook packed; Tara's evidence sleeve in her sash pocket
+8. plate's painted labels (1¾ kg, 2½ kg bowl labels) unreadable: blank or turned away
+Not in frame / absent: Ahana and Tez (left of the crop; 6-image cap).
+Physical inscriptions: none. Paint every sign, card, label, weight, tag, plaque, page and paper BLANK.
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): caption: upper band over the blue wall (inside the crop) (about 90% wide x 16% high).
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.

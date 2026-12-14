@@ -1,0 +1,24 @@
+Use case: ChandRush CH02 comic panel P026-4, visual beat CH02 03D D.
+Asset: one 1536x768 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L02_B. Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Every label, card, weight face, tag and book page on it must be painted BLANK (no numerals, no words).
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez about 0.22 of Tara's height (head below her knee). Ignore its layout, labels and text.
+- Image 3: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: wooden helpers reference sheet. The food helper is a WOODEN helper from this sheet (never a robot, never metal); copy its look exactly. Ignore the sheet's layout, labels and text.
+Frame and camera: medium of Navya at the dry entrance end of the counter (L02_B as painted; camera lower, child eye height, from the aisle at the entrance end looking diagonally along the slab, as P011-2): the original recipe book (the recipe pile) lies on the slab at lower-left; Navya stands on the customer side at centre-right, waist up, three-quarter front, face and mouth clearly visible; the wooden food helper stands behind the counter in the background at the upper-right (head right of 76% of the width), beside the tray with its attached blank label; the balance with its seven unmarked weights between them. Upper-left x 0.04-0.50, y 0.04-0.36 (blue wall) empty for the bubble; Navya's head right of 0.55. Navya's right index finger points down at the recipe book; her empty left hand rests on clear counter space at the front edge; she looks off-frame right towards Tara, serious.
+Characters and action (every character not listed is absent):
+1. Navya: customer side, centre-right, waist up, three-quarter front; right index finger indicates the original-book pile; empty left hand rests on clear counter space; gaze: Tara (off-frame right); expression: serious; holding: nothing.
+2. The wooden food helper (as on the wooden helpers sheet; wooden, never a robot or metal): behind the counter, background upper-right, beside the labelled tray; stands still; gaze: Navya; expression: calm; holding: nothing.
+Props and states at this moment (exact):
+1. L02_B plate layout, nothing moved or added: open original recipe book (the recipe pile) at the dry entrance end, two-pan beam balance centre with the SEVEN equal unmarked brass weights now on its weight pan (beam level, as left on P025), the weighed batter tray (batter in it) back on the dry counter right of the balance with its small brass stock-card clip on the front rim facing the customer side, closed blue-lidded box at back-left, brass tank base at the right edge
+2. NO NUMERALS OR WORDS PAINTED: the book's page, every card and the tray label are blank cream; the weights carry no marks (plate L02_B paints '1¾ kg', '7/4 kg', '5/4 kg', '¼ kg': paint all of them blank)
+3. Ahana's lamp rests on the near packing bench and her sketchbook is packed (neither in her hands); supply tap closed; portion stop unchanged; no one reaches over the hot plate
+4. batter and wrap filling are separate foods in separate vessels; no total 4¼ kg anywhere
+5. measured label attached to the tray (blank, HTML '1¾ kg' only if legible)
+6. false card gone (in Tara's pocketed evidence sleeve); the recipe pile holds only the original book
+Not in frame / absent: Tara (off-frame right in the aisle, evidence sleeve pocketed); Ahana and Vihaan; Tez.
+Physical inscriptions: none. Paint every sign, card, label, weight, tag, plaque, page and paper BLANK.
+Surfaces to leave painted BLANK (text is added later): the tray's blank label, only if legible
+Reserved empty areas for lettering (calm, low-detail background; no face, head, hair, hand or key prop inside): bubble: upper-left over the blue wall (about 46% wide x 32% high).
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; a robot or metal helper; any state from another beat.
