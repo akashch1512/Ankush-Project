@@ -1,0 +1,2008 @@
+{
+ "pages": [
+  {
+   "page": "P101",
+   "category": "practice-set",
+   "pattern": "two tall columns: LEFT Q2 (sums and differences of three decimals) as an 'estimate | exact' two-lane ticket over its separable Check flap; RIGHT Q3 (×/÷) as a six-row ticket (a)–(f) over its flap; vary from P100's single-column practice layout (other planner) and the P021 stepped columns",
+   "theme": "b1 ledger plate; border from L05_C dry weighing end: pale marble slab edge as the bottom rail, royal-blue lacquer stiles with brass corner straps, the scale's brass pan rim as corner arcs (no dial ticks near the evidence)",
+   "title": "Practice 2G",
+   "purpose": "teaching (practice set, T2.7B): Practice 2G Question 2 (estimate then evaluate three-term decimal sums/differences) and Question 3 (estimate then evaluate decimal × and ÷), each with a separable 'Check your method'.",
+   "beats": [
+    "CH02-PAGE101-PANEL01 Practice 2G Questions 2–3"
+   ],
+   "panels": [
+    {
+     "id": "P101-1",
+     "beat": "CH02-PAGE101-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Q2 column (x 24–420): question card with (a)–(d) and blank estimate/exact slots, then 'Check your method' flap; Q3 column (x 432–840): question card (a)–(f), then its flap. Questions print before their flaps; flaps visually separable (fold line)."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 10C at the drink counter's dry end; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 2",
+     "questions": [
+      "Estimate without a calculator, then evaluate.",
+      "(a)  13.9 + 3.42 + 1.08",
+      "(b)  123.4 + 30.2 + 2",
+      "(c)  165.27 − 38.9 − 57.3",
+      "(d)  79.154 − 3.857 − 12.24"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  Estimate: 14 + 3 + 1 = 18. Exact: 13.90 + 3.42 = 17.32; 17.32 + 1.08 = 18.40.",
+      "(b)  Estimate: 123 + 30 + 2 = 155. Exact: 123.4 + 30.2 = 153.6; 153.6 + 2 = 155.6.",
+      "(c)  Estimate: 165 − 39 − 57 = 69. Exact: 165.27 − 38.90 = 126.37; 126.37 − 57.30 = 69.07.",
+      "(d)  Estimate: 79 − 4 − 12 = 63. Exact: 79.154 − 3.857 = 75.297; 75.297 − 12.240 = 63.057."
+     ],
+     "equations": [
+      "14 + 3 + 1 = 18",
+      "13.90 + 3.42 = 17.32",
+      "17.32 + 1.08 = 18.40",
+      "123 + 30 + 2 = 155",
+      "123.4 + 30.2 = 153.6",
+      "153.6 + 2 = 155.6",
+      "165 − 39 − 57 = 69",
+      "165.27 − 38.90 = 126.37",
+      "126.37 − 57.30 = 69.07",
+      "79 − 4 − 12 = 63",
+      "79.154 − 3.857 = 75.297",
+      "75.297 − 12.240 = 63.057"
+     ],
+     "diagrams": [
+      {
+       "type": "optional exact column ledger (HTML/SVG)",
+       "constraints": [
+        "for (c) and (d) only: the two subtractions stacked with decimal points aligned and the manuscript's padding zeros (38.90, 57.30, 12.240) shown",
+        "only numbers from the text; no new results; inside the Check flap, never on the question card"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 3",
+     "questions": [
+      "Estimate without a calculator, then evaluate.",
+      "(a)  149.37 × 2",
+      "(b)  28.34 × 11",
+      "(c)  9.876 × 4 × 100",
+      "(d)  4.9 ÷ 2",
+      "(e)  20.58 ÷ 6",
+      "(f)  42.3 ÷ 60"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Estimate: 150 × 2 = 300. Exact: 149.37 × 2 = 149.37 + 149.37 = 298.74.",
+      "(b)  Estimate: 30 × 10 = 300. Exact: 28.34 × 10 + 28.34 = 283.4 + 28.34 = 311.74.",
+      "(c)  Estimate: 10 × 4 × 100 = 4000. Exact: 9.876 × 4 = 39.504; 39.504 × 100 = 3950.4.",
+      "(d)  Estimate: 5 ÷ 2 = 2.5. Exact: 4.90 ÷ 2 = 2.45. Check: 2.45 × 2 = 4.90.",
+      "(e) Estimate: 18 ÷ 6 = 3. For the exact answer, count hundredths: 20.58 is 2058 hundredths. Share them equally: 2058 ÷ 6 = 343 hundredths. So 20.58 ÷ 6 = 3.43.",
+      "(f) Estimate: 42 ÷ 60 = 0.7. Since 60 = 6 × 10, divide by 6, then by 10: 42.3 ÷ 6 = 7.05; 7.05 ÷ 10 = 0.705. So 42.3 ÷ 60 = 0.705."
+     ],
+     "equations": [
+      "150 × 2 = 300",
+      "149.37 × 2 = 149.37 + 149.37 = 298.74",
+      "30 × 10 = 300",
+      "28.34 × 10 + 28.34 = 283.4 + 28.34 = 311.74",
+      "10 × 4 × 100 = 4000",
+      "9.876 × 4 = 39.504",
+      "39.504 × 100 = 3950.4",
+      "5 ÷ 2 = 2.5",
+      "4.90 ÷ 2 = 2.45",
+      "2.45 × 2 = 4.90",
+      "18 ÷ 6 = 3",
+      "2058 ÷ 6 = 343",
+      "20.58 ÷ 6 = 3.43",
+      "42 ÷ 60 = 0.7",
+      "60 = 6 × 10",
+      "42.3 ÷ 6 = 7.05",
+      "7.05 ÷ 10 = 0.705",
+      "42.3 ÷ 60 = 0.705"
+     ],
+     "diagrams": [
+      {
+       "type": "optional two-step divide strip (SVG)",
+       "constraints": [
+        "(f) only, inside the Check flap: 42.3 → ÷ 6 → 7.05 → ÷ 10 → 0.705",
+        "no other numbers"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Continues Practice 2G from P100 ('Practice 2G' printed as the running head, verbatim from P100's '## Practice 2G'). No companion (no manuscript quote on P101), no characters, no scenic background (teaching pause; story resumes P104). Question cards show no estimates or answers. Q3 (e) '20.58 is 2058 hundredths' prints as words; Q3 (f) '60 = 6 × 10' is tagged. data-math notation: decimals exact; money is tagged without '$' and lengths/volumes/temperatures without units (e.g. '$3.50 + $4.10 = $7.60' → '3.50 + 4.10 = 7.60'); '10 000' is tagged '10000'; '0.024533…' is tagged with ≈; keep the trailing zeros the manuscript prints (13.90, 38.90, 12.240). Every entry in teaching[].equations was recomputed exactly (mathcheck.evaluate, Fraction) at planning."
+  },
+  {
+   "page": "P102",
+   "category": "practice-set",
+   "pattern": "left ~57%: Q4 (brackets and signed decimals) as a tall ticket + long separable flap whose (b) is the hero, with the optional sign-move strip; right ~40%: Q5 (powers of ten) as a compact ticket with the ÷10 staircase for (f) in its flap; vary from P101's equal columns",
+   "theme": "b1 ledger plate; border from L05_A drink counter: royal-blue lacquer panels with the gold moon medallion as corner caps, the brass urn's riveted band as the top rail, cream marble bottom rail",
+   "title": "Practice 2G",
+   "purpose": "teaching (practice set, T2.7B): Practice 2G Question 4 (brackets; subtracting a negative: 194.2 − (3.8 − 8.51) = 198.91, −3.15 − 36.49 = −39.64) and Question 5 (× and ÷ by powers of ten), each with a separable Check.",
+   "beats": [
+    "CH02-PAGE102-PANEL01 Practice 2G Question 4",
+    "CH02-PAGE102-PANEL02 Practice 2G Question 5"
+   ],
+   "panels": [
+    {
+     "id": "P102-1",
+     "beat": "CH02-PAGE102-PANEL01",
+     "box": [
+      24,
+      24,
+      468,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Q4: question card (a)–(d), then 'Check your method' flap; (b) is the longest (five steps + check): give it the most room and the optional sign-move strip."
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 10C at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P102-2",
+     "beat": "CH02-PAGE102-PANEL02",
+     "box": [
+      500,
+      24,
+      340,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Q5: question card (a)–(f) with powers printed as superscripts, then the flap; (f) as the ÷10 staircase."
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 10C at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 4",
+     "questions": [
+      "Estimate without a calculator, then evaluate. Keep the brackets.",
+      "(a)  484.7 + 200.18 − 50.6",
+      "(b)  194.2 − (3.8 − 8.51)",
+      "(c)  −3.15 − (1.79 + 34.7)",
+      "(d)  (14.99 + 36.17) − (3.98 + 5.49)"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  A convenient estimate is 480 + 200 − 50 = 630. Exact: 484.70 + 200.18 = 684.88; 684.88 − 50.60 = 634.28.",
+      "(b) First work inside the brackets. For an estimate, use 190 − (4 − 9). Since 4 − 9 = −5, we have 190 − (−5).",
+      "Subtracting −5 means adding 5. Think of removing a debt of $5: your balance increases by $5. So our estimate is 190 + 5 = 195.",
+      "Now use the original numbers. Inside the brackets, 3.80 − 8.51 goes below zero. The difference in size is 8.51 − 3.80 = 4.71, so 3.80 − 8.51 = −4.71.",
+      "Put −4.71 in place of the brackets: 194.2 − (3.8 − 8.51) = 194.20 − (−4.71).",
+      "Subtracting −4.71 means adding 4.71. Thus 194.20 − (−4.71) = 194.20 + 4.71 = 198.91. Check: 198.91 + (−4.71) = 194.20.",
+      "(c) Estimate: −3 − (2 + 35) = −3 − 37 = −40. For the exact answer, first find 1.79 + 34.70 = 36.49.",
+      "Now subtract 36.49 from −3.15. We are already 3.15 below zero and go another 36.49 below zero. Add those distances: 3.15 + 36.49 = 39.64. Therefore −3.15 − (1.79 + 34.7) = −3.15 − 36.49 = −39.64.",
+      "(d) Estimate: (15 + 36) − (4 + 5) = 51 − 9 = 42. For the exact answer, calculate both brackets: 14.99 + 36.17 = 51.16, and 3.98 + 5.49 = 9.47.",
+      "So (14.99 + 36.17) − (3.98 + 5.49) = 51.16 − 9.47 = 41.69."
+     ],
+     "equations": [
+      "480 + 200 − 50 = 630",
+      "484.70 + 200.18 = 684.88",
+      "684.88 − 50.60 = 634.28",
+      "4 − 9 = −5",
+      "190 + 5 = 195",
+      "8.51 − 3.80 = 4.71",
+      "3.80 − 8.51 = −4.71",
+      "194.2 − (3.8 − 8.51) = 194.20 − (−4.71)",
+      "194.20 − (−4.71) = 194.20 + 4.71 = 198.91",
+      "198.91 + (−4.71) = 194.20",
+      "−3 − (2 + 35) = −3 − 37 = −40",
+      "1.79 + 34.70 = 36.49",
+      "3.15 + 36.49 = 39.64",
+      "−3.15 − (1.79 + 34.7) = −3.15 − 36.49 = −39.64",
+      "(15 + 36) − (4 + 5) = 51 − 9 = 42",
+      "14.99 + 36.17 = 51.16",
+      "3.98 + 5.49 = 9.47",
+      "(14.99 + 36.17) − (3.98 + 5.49) = 51.16 − 9.47 = 41.69"
+     ],
+     "diagrams": [
+      {
+       "type": "optional sign-move strip (SVG, not to scale)",
+       "constraints": [
+        "(b) only, inside the Check flap: 3.80 − 8.51 lands at −4.71 below zero; then 194.20 − (−4.71) moves UP to 198.91",
+        "label only −4.71, 0, 194.20, 198.91; break marks show the line is not to scale",
+        "the '$5 debt removed' idea may be a small ledger tag with '−5' crossed to '+5' (words from the text only)"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 5",
+     "questions": [
+      "Evaluate.",
+      "(a)  2.5 × 10²",
+      "(b)  25.2 × 10⁴",
+      "(c)  0.017 × 10⁵",
+      "(d)  8 ÷ 10²",
+      "(e)  285.3 ÷ 10³",
+      "(f)  0.05 ÷ 10⁴"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  10² = 100, so 2.5 × 100 = 250.",
+      "(b)  10⁴ = 10 000, so 25.2 × 10 000 = 252 000.",
+      "(c)  10⁵ = 100 000, so 0.017 × 100 000 = 1700.",
+      "(d)  8 ÷ 100 = 0.08.",
+      "(e)  285.3 ÷ 1000 = 0.2853.",
+      "(f) Since 10⁴ = 10 × 10 × 10 × 10, divide by 10 four times. Watch the zeros:",
+      "0.05 ÷ 10 = 0.005; 0.005 ÷ 10 = 0.0005; 0.0005 ÷ 10 = 0.00005; 0.00005 ÷ 10 = 0.000005.",
+      "So 0.05 ÷ 10 000 = 0.000005. Check: 0.000005 × 10 000 = 0.05."
+     ],
+     "equations": [
+      "10² = 100",
+      "2.5 × 100 = 250",
+      "10⁴ = 10000",
+      "25.2 × 10000 = 252000",
+      "10⁵ = 100000",
+      "0.017 × 100000 = 1700",
+      "8 ÷ 100 = 0.08",
+      "285.3 ÷ 1000 = 0.2853",
+      "10⁴ = 10 × 10 × 10 × 10",
+      "0.05 ÷ 10 = 0.005",
+      "0.005 ÷ 10 = 0.0005",
+      "0.0005 ÷ 10 = 0.00005",
+      "0.00005 ÷ 10 = 0.000005",
+      "0.05 ÷ 10000 = 0.000005",
+      "0.000005 × 10000 = 0.05"
+     ],
+     "diagrams": [
+      {
+       "type": "optional ÷10 staircase (SVG/HTML)",
+       "constraints": [
+        "(f) only, inside the Check flap: four steps down 0.05 → 0.005 → 0.0005 → 0.00005 → 0.000005, each step labelled ÷ 10",
+        "digits aligned on a fixed decimal point so the 5 visibly moves one place right per step"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "No companion (no quote), no characters. Q4 (b) uses a '$5 debt' image in words only: no money graphics with numerals beyond the text. Negative signs print as true minus (−), brackets kept exactly. Q5 (b)/(c)/(f) '10 000', '252 000', '100 000' print with the manuscript's thin space and are tagged without it. data-math notation: decimals exact; money is tagged without '$' and lengths/volumes/temperatures without units (e.g. '$3.50 + $4.10 = $7.60' → '3.50 + 4.10 = 7.60'); '10 000' is tagged '10000'; '0.024533…' is tagged with ≈; keep the trailing zeros the manuscript prints (13.90, 38.90, 12.240). Every entry in teaching[].equations was recomputed exactly (mathcheck.evaluate, Fraction) at planning."
+  },
+  {
+   "page": "P103",
+   "category": "practice-set",
+   "pattern": "a 'market errands' board: six question tickets (Q6–Q11) in two columns, each a compact card with its object (receipt, price tags, scale display, paper stack) and its own small separable Check flap directly below it; left column Q6–Q8 (money totals), right column Q9–Q11 (compare, ÷ and rounding); vary from P101/P102's two-ticket columns",
+   "theme": "b1 ledger plate; border from L05_C dry end: the dry record cards' cream paper edges with brass clip corners, royal-blue lacquer side rails, marble bottom rail; last page of T2.7B, so the foot carries a quiet 'story resumes' brass rule",
+   "title": "Practice 2G",
+   "purpose": "teaching (practice set, T2.7B): Practice 2G Questions 6–11, decimal money and measurement problems (adding a receipt, judging an estimate, change from $3000, comparing shops, cost per kg rounded, thickness of one sheet to 3 d.p.), each with a separable Check.",
+   "beats": [
+    "CH02-PAGE103-PANEL01 Practice 2G Questions 6–8",
+    "CH02-PAGE103-PANEL02 Practice 2G Questions 9–11"
+   ],
+   "panels": [
+    {
+     "id": "P103-1",
+     "beat": "CH02-PAGE103-PANEL01",
+     "box": [
+      24,
+      24,
+      404,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Q6 (receipt card), Q7 (Jasmine's estimate; the flap explains, never the card), Q8 (party costs and change), each question card above its own flap."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 10C at the drink counter's dry end; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P103-2",
+     "beat": "CH02-PAGE103-PANEL02",
+     "box": [
+      436,
+      24,
+      404,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Q9 (two shop tags; (a) and (b) on one card), Q10 (scale display), Q11 (paper stack), each card above its own flap."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 10C at the drink counter's dry end; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 6",
+     "questions": [
+      "Ali takes his brother to Yumz Café. The receipt lists a fruit bowl $3.50, a slice of cake $4.10, tea $2.10 and a soft drink $1.25. How much does he spend?"
+     ],
+     "text": [
+      "Check your method",
+      "Add all four prices, lining up dollars and cents: $3.50 + $4.10 = $7.60.",
+      "$7.60 + $2.10 = $9.70; $9.70 + $1.25 = $10.95. Ali spends $10.95."
+     ],
+     "equations": [
+      "3.50 + 4.10 = 7.60",
+      "7.60 + 2.10 = 9.70",
+      "9.70 + 1.25 = 10.95"
+     ],
+     "diagrams": [
+      {
+       "type": "receipt card (HTML)",
+       "constraints": [
+        "Yumz Café receipt with exactly the four lines: fruit bowl $3.50, slice of cake $4.10, tea $2.10, soft drink $1.25",
+        "TOTAL line left BLANK on the question side (answer only in the flap)"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 7",
+     "questions": [
+      "Jasmine buys 6 pieces of cake at $3.25 each. She estimates a total of $25.20. Explain why that estimate is not accurate and suggest a better estimate without calculating the exact total."
+     ],
+     "text": [
+      "Check your method",
+      "One piece costs $3.25, which is less than $4. Six pieces must therefore cost less than 6 × $4 = $24. Jasmine’s estimate, $25.20, is greater than $24, so it is too high.",
+      "Try the nearby price $3.50: 6 × $3.50 = 6 × $3 + 6 × $0.50 = $18 + $3 = $21. That is a better estimate than $25.20, and we have not needed the exact bill."
+     ],
+     "equations": [
+      "3.25 < 4",
+      "6 × 4 = 24",
+      "25.20 > 24",
+      "6 × 3.50 = 6 × 3 + 6 × 0.50 = 18 + 3 = 21"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 8",
+     "questions": [
+      "Bernard’s party costs $725.80 for equipment, $978.50 for food and $750 for the hall. He pays $3000. How much change should he receive?"
+     ],
+     "text": [
+      "Check your method",
+      "Total cost: $725.80 + $978.50 = $1704.30; $1704.30 + $750.00 = $2454.30.",
+      "Change: $3000.00 − $2454.30 = $545.70. Check: $2454.30 + $545.70 = $3000.00."
+     ],
+     "equations": [
+      "725.80 + 978.50 = 1704.30",
+      "1704.30 + 750.00 = 2454.30",
+      "3000.00 − 2454.30 = 545.70",
+      "2454.30 + 545.70 = 3000.00"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 9",
+     "questions": [
+      "Shop A sells notebooks for $1.55 each. Alvin buys 3.",
+      "(a)  How much does he spend?",
+      "(b)  Shop B sells 3 similar notebooks for $4.80. Which shop should you choose for 3 notebooks?"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  3 × $1.55 = $4.65. Alvin spends $4.65.",
+      "(b) Compare the cost of 3 notebooks at each shop: Shop A costs $4.65; Shop B costs $4.80. Since $4.65 < $4.80, choose Shop A. The saving is $4.80 − $4.65 = $0.15."
+     ],
+     "equations": [
+      "3 × 1.55 = 4.65",
+      "4.65 < 4.80",
+      "4.80 − 4.65 = 0.15"
+     ],
+     "diagrams": [
+      {
+       "type": "two price tags (HTML)",
+       "constraints": [
+        "Shop A: $1.55 each; Shop B: 3 notebooks for $4.80",
+        "no totals or ticks on the tags"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 10",
+     "questions": [
+      "A scale shows that 3 kg of fish costs $22.65. Find the cost of 1 kg, rounded to the nearest whole dollar."
+     ],
+     "text": [
+      "Check your method",
+      "The cost of 3 kg is $22.65. To find the cost of 1 kg, split $22.65 into 3 equal amounts: $22.65 ÷ 3 = $7.55.",
+      "Round $7.55 to the nearest whole dollar. It lies between $7 and $8 and is above the halfway value, $7.50. So the rounded cost is approximately $8 per kg.",
+      "Check the cost before rounding: 3 × $7.55 = $22.65."
+     ],
+     "equations": [
+      "22.65 ÷ 3 = 7.55",
+      "7.55 > 7.50",
+      "7.55 ≈ 8",
+      "3 × 7.55 = 22.65"
+     ],
+     "diagrams": [
+      {
+       "type": "scale display (SVG, the instrument the question names)",
+       "constraints": [
+        "a weighing-scale display reading 3 kg with a price window $22.65",
+        "no per-kg value shown outside the flap"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7B",
+     "heading": "Practice 2G Question 11",
+     "questions": [
+      "150 sheets of paper have a total thickness of 3.68 cm. Find the thickness of one sheet, to 3 decimal places."
+     ],
+     "text": [
+      "Check your method",
+      "Assume all 150 sheets are equally thick. Share the total thickness, 3.68 cm, equally among 150 sheets: thickness of 1 sheet = 3.68 ÷ 150 = 0.024533… cm.",
+      "For 3 decimal places, keep 0.024. The next digit is 5, so add 0.001: 0.024 + 0.001 = 0.025. One sheet is approximately 0.025 cm thick."
+     ],
+     "equations": [
+      "3.68 ÷ 150 ≈ 0.024533",
+      "0.024 + 0.001 = 0.025",
+      "3.68 ÷ 150 ≈ 0.025"
+     ],
+     "diagrams": [
+      {
+       "type": "optional paper-stack sketch (SVG)",
+       "constraints": [
+        "a stack labelled 150 sheets with a height bracket 3.68 cm",
+        "no per-sheet value outside the flap"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Text-dense page (six questions): use 14/18 body throughout; flaps may run at 13/17 only if the manual's minimum allows — otherwise tighten object sizes, never drop text. The manuscript's names (Ali, Yumz Café, Jasmine, Bernard, Alvin, Shop A/B) print exactly; no portraits of them (no sheets; not ChandRush cast). Q7: no exact total (6 × $3.25) may appear anywhere. Q10: '7.55 ≈ 8' is the rounding to the nearest whole dollar. Q11: 0.024533… prints with the ellipsis. Last page of T2.7B: P104 resumes the story at the drink counter (manuscript 'STORY RESUMES BELOW'). data-math notation: decimals exact; money is tagged without '$' and lengths/volumes/temperatures without units (e.g. '$3.50 + $4.10 = $7.60' → '3.50 + 4.10 = 7.60'); '10 000' is tagged '10000'; '0.024533…' is tagged with ≈; keep the trailing zeros the manuscript prints (13.90, 38.90, 12.240). Every entry in teaching[].equations was recomputed exactly (mathcheck.evaluate, Fraction) at planning."
+  },
+  {
+   "page": "P104",
+   "category": "story-maths",
+   "pattern": "wide establishing band across the top (P104-1: Vihaan's independent check at the urn and carrier, caption upper-left over the blue wall); below, a wide action panel (P104-2: the assistant fills cups, caption upper-left) beside a tall silent result insert (P104-3: the complete 4 × 4 carrier); vary from P069 (tall insert left + stacked pair right)",
+   "theme": "a4 story; Food Street drink-counter family: royal-blue lacquer gutters with gold pinstripe, brass corner caps from the counter's corner straps, the urn's brass as the accent, a teal-glaze sliver from the recipe jugs",
+   "title": "",
+   "purpose": "story + maths, Scene CH02 10D Fill all sixteen cups (L05): Vihaan confirms 16 × 0.25 L = 4 L on the order record; the drink assistant fills the sixteen equal ¼ L cups while Ahana and Vihaan clear the counter; silent result: the carrier complete, urn's first 4 L dispensed, reserve bottle still 0.50 L.",
+   "beats": [
+    "CH02 10D A",
+    "CH02 10D B",
+    "CH02 10D C"
+   ],
+   "panels": [
+    {
+     "id": "P104-1",
+     "beat": "CH02 10D A",
+     "box": [
+      24,
+      24,
+      816,
+      300
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P104-1",
+      "aspect": "landscape 1536x1024 (shown as a 2.72:1 crop: keep heads, hands, the record and the carrier inside the middle 56% band)",
+      "frame": "Medium-wide of the drink counter from the customer aisle (L05_A as painted, camera a little closer and shifted right so the brass urn sits right of centre and the clear pale slab to its LEFT holds the empty 4 × 4 cup carrier (sixteen empty equal cups in four rows of four) and, at the slab's front-right edge, a flat blank cream order record). The two teal recipe jugs at the far left on the back of the slab; the small brass jug and the fixed work lamp above-left (lit). Behind the urn, the saffron wooden drink assistant waits with both hands clear, resting at its sides. On the near side, at the front edge: Vihaan right of centre, three-quarter front, his RIGHT index finger touching the record just below its written line, his empty LEFT hand resting flat beside it; Ahana and Navya beside him on his right (screen-left of him), three-quarter view, both reading the record. The capped reserve bottle stands upright on the slab at the urn's right side (wet end), well away from the record. The upper-left 40% x 34% (blue timber wall, left of the lamp bracket's glow) stays EMPTY for the caption; every head below 38% of the panel height. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara and Tez (not named in Scene 10D)",
+       "Ahana's portable lamp (stays at the packing bench, L03)",
+       "the ingredient scale and dry packet (dry end, L05_C, beyond the left edge)"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "slightly closer and shifted right; urn right of centre, clear slab left of it holds the carrier and order record; same eye height as the plate"
+     },
+     "characters": [
+      {
+       "name": "Vihaan",
+       "position": "front edge, right of centre, three-quarter front",
+       "action": "right index finger on the order record beside the written check; left hand flat, empty, beside it",
+       "gaze": "the record",
+       "expression": "focused, quietly sure",
+       "holding": "nothing"
+      },
+      {
+       "name": "Ahana",
+       "position": "front edge, left of Vihaan, three-quarter view",
+       "action": "leans in to read, hands clear on the slab edge",
+       "gaze": "the record",
+       "expression": "attentive",
+       "holding": "nothing"
+      },
+      {
+       "name": "Navya",
+       "position": "beside Ahana, a half step back, three-quarter view",
+       "action": "reads over Vihaan's shoulder, hands clear",
+       "gaze": "the record",
+       "expression": "checking, calm",
+       "holding": "nothing"
+      },
+      {
+       "name": "Drink assistant (the smaller saffron wooden assistant per the Wooden Fair Helpers sheet, as painted in P069-2; never a robot, never metal)",
+       "position": "behind the urn, right",
+       "action": "waits, both hands clear at its sides",
+       "gaze": "the children",
+       "expression": "patient",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "urn holds exactly 4 L before filling, tap closed (level window blank)",
+      "4 × 4 carrier: sixteen EQUAL empty cups in four rows of four",
+      "order record flat on the dry part of the slab, blank (HTML overlay)",
+      "capped one-litre reserve bottle at 0.50 L, upright at the urn's wet end",
+      "equal recipe jugs on the far counter, unchanged",
+      "fixed work lamp above-left lit; no two-dial siphon, no extra pour"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "16 × 0.25 L = 4 L",
+       "on": "the blank order record, just ABOVE Vihaan's fingertip (never under it), pencil handwriting, readable"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left over the blue wall (93 chars at ~290 pt text width = 3 lines = 72 pt)",
+       "w": 0.4,
+       "h": 0.3,
+       "heads_below": 0.38
+      }
+     ],
+     "captions": [
+      "Vihaan checks the drink order by multiplying sixteen by 0.25 litre. It comes to four litres."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P104-2",
+     "beat": "CH02 10D B",
+     "box": [
+      24,
+      332,
+      520,
+      292
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P104-2",
+      "aspect": "landscape 1536x1024 (the 1.78:1 panel crops ~8% top and bottom)",
+      "frame": "Medium on the urn and carrier, SAME axis as P104-1 but closer (L05_A as painted). Behind the counter the saffron wooden drink assistant works the urn tap with its RIGHT hand and holds one quarter-litre cup under the spout with its LEFT; a short steady stream into that cup. In the 4 × 4 carrier on the slab: some cups already full, the rest empty (no exact count needed). In front at the counter edge, Ahana (left, three-quarter view) and Vihaan (centre-left, three-quarter view, a little behind her) lift spare DRY utensils (an empty ladle, a dry tray) away from the wet end with both hands, moving them off frame-left. The order record lies flat at the slab's front-right, blank. Capped reserve bottle at the urn's right side. The upper-left 50% x 30% (blue wall) stays EMPTY for the caption; heads below 34%. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Navya (manuscript: stays at the dry packet end, beyond the left edge)",
+       "Tara and Tez"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "closer on the urn and carrier, same axis as P104-1"
+     },
+     "characters": [
+      {
+       "name": "Drink assistant (the smaller saffron wooden assistant per the Wooden Fair Helpers sheet, as painted in P069-2; never a robot, never metal)",
+       "position": "behind the counter at the urn tap",
+       "action": "right hand on the tap, left hand holding one cup under the spout",
+       "gaze": "the cup",
+       "expression": "steady, careful",
+       "holding": "one quarter-litre cup (left hand)"
+      },
+      {
+       "name": "Ahana",
+       "position": "front edge, screen-left, three-quarter view",
+       "action": "lifts a dry spare tray away with both hands",
+       "gaze": "the counter",
+       "expression": "busy, focused",
+       "holding": "dry spare tray (both hands)"
+      },
+      {
+       "name": "Vihaan",
+       "position": "front edge, centre-left, three-quarter view",
+       "action": "lifts a dry empty ladle and small dry bowl away with both hands",
+       "gaze": "the counter",
+       "expression": "busy",
+       "holding": "dry ladle and bowl (both hands)"
+      }
+     ],
+     "props_state": [
+      "carrier part-filled (some cups full, the rest empty; no exact count)",
+      "urn level window blank",
+      "order record flat and blank at front-right",
+      "reserve bottle capped at 0.50 L",
+      "no two-dial siphon, no extra pour"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left over the blue wall (81 chars at ~240 pt = 3 lines = 72 pt)",
+       "w": 0.5,
+       "h": 0.28,
+       "heads_below": 0.34
+      }
+     ],
+     "captions": [
+      "The helper fills the cups while the others clear the counter for the next batch."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P104-3",
+     "beat": "CH02 10D C",
+     "box": [
+      552,
+      332,
+      288,
+      292
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P104-3",
+      "aspect": "square 1024x1024 (the ~0.99:1 panel shows almost all of it)",
+      "frame": "Silent close result insert, slightly high three-quarter view down onto the pale marble slab (L05_A as painted, camera much closer): the 4 × 4 carrier with EXACTLY sixteen equal cups, all FULL of juice, in four rows of four, filling the lower-centre. Behind it, the brass urn with its tap SHUT and no stream or drips (its level window blank or showing a low/empty level only). The capped reserve bottle stands upright at the urn's right side, about half full (0.50 L), cap on. At the frame's right edge only the drink assistant's wooden hands, withdrawn and clear of the cups. Lamp glow from above-left. No faces. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_A.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+      ],
+      "out_of_frame": [
+       "all faces (hands only of the drink assistant)"
+      ]
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "much closer and a little higher, looking down at the carrier in front of the urn"
+     },
+     "characters": [
+      {
+       "name": "Drink assistant (the smaller saffron wooden assistant per the Wooden Fair Helpers sheet, as painted in P069-2; never a robot, never metal)",
+       "position": "frame-right edge, hands only",
+       "action": "hands withdrawn, clear of the cups",
+       "gaze": "n/a (hands only)",
+       "expression": "n/a",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "sixteen full ¼ L cups, four rows of four, all equal",
+      "urn tap shut; the first 4 L dispensed (level low/empty if visible)",
+      "reserve bottle capped at 0.50 L",
+      "cups NOT capped yet (capping is Scene CH02 12C)"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "story overlay (P104-1 order record)",
+     "heading": "",
+     "questions": [],
+     "text": [],
+     "equations": [
+      "16 × 0.25 = 4"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "render": "NO teaching pane: prints only as the handwritten overlay '16 × 0.25 L = 4 L' in P104-1; data-math tag '16 × 0.25 = 4'"
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Story resumes after T2.7B (P095–P103). Continuity from P093/P094: urn at 4.00 L, reserve bottle 0.50 L capped, measuring jug empty; the 0.6 kg packet and gram scale are at the dry end (L05_C) and belong to P105. Cast in 10D: Ahana, Navya, Vihaan and the drink assistant only (Tara and Tez out of frame; next seen P106). P104-3 is silent: no text. Later views (P105–P106, P112) must not show a full 4 L urn beside these sixteen full cups. Cups stay uncapped. All numbers are HTML overlays; nothing painted."
+  },
+  {
+   "page": "P105",
+   "category": "story-maths",
+   "pattern": "staggered 2 × 2: top row a narrower P105-1 (unit check) beside a wider P105-2 (Navya writes both units, the record as the hero insert); bottom row a wider P105-3 (zero the bowl) beside a narrower P105-4 (600 g, long caption across its top); all four on the dry end with ONE camera family so the scale stays in the same place; vary from P104's band + pair",
+   "theme": "a4 story; L05 dry weighing end: royal-blue lacquer gutters, brass corner straps, the scale's brass pan rim echoed as round corner caps, cream record-card paper as the caption ground",
+   "title": "",
+   "purpose": "story + maths, Scene CH02 10E Six hundred grams of the same food (L05_C dry end): Navya checks the scale reads grams; writes 0.6 kg = 600 g (1 kg = 1,000 g = 10³ g); the food helper tares the empty bowl to 0 g, empties the packet in and the display shows 600 g — the unit changed, not the amount.",
+   "beats": [
+    "CH02 10E A",
+    "CH02 10E B",
+    "CH02 10E C",
+    "CH02 10E D"
+   ],
+   "panels": [
+    {
+     "id": "P105-1",
+     "beat": "CH02 10E A",
+     "box": [
+      24,
+      24,
+      338,
+      296
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P105-1",
+      "aspect": "portrait 1024x1536 (the 1.14:1 panel shows the middle ~58%: keep heads, hands, packet and scale in the central band)",
+      "frame": "Close at the dry end of the counter (L05_C as painted, camera at child eye height, scale left of centre). Navya at frame-right, three-quarter front, holds the SEALED refill packet upright in her LEFT hand (its label blank, facing the reader) and points with her RIGHT index finger at the small unit window beside the scale's blank display. The pear-faced wooden food helper stands behind the counter beside the EMPTY scale (no bowl on it), both wooden hands clear at its sides. Wet vessels (urn, jugs, cups, the plate's glass measuring jug) cropped OUT or turned into soft out-of-focus shapes beyond the right edge. The top 32% (blue wall and the fixed lamp's glow) stays EMPTY for the caption; heads below 36%. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Vihaan, Tara and Tez (close crop)",
+       "the drink assistant and the wet end"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "child eye height, scale left of centre; % card and measuring jug cropped out"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "frame-right, three-quarter front",
+       "action": "holds the sealed packet upright (left hand); right index finger points at the scale's unit window",
+       "gaze": "the unit window",
+       "expression": "careful, checking",
+       "holding": "sealed refill packet (left hand)"
+      },
+      {
+       "name": "Food helper (wooden helper per the Wooden Fair Helpers sheet + pear-shaped kitchen helper face, as in P043-2; never a robot, never metal)",
+       "position": "behind the counter beside the empty scale",
+       "action": "waits, both hands clear",
+       "gaze": "the packet",
+       "expression": "patient",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "gram scale empty, display blank",
+      "packet sealed",
+      "no bowl on the scale yet",
+      "no wet vessels in this crop"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "0.6 kg",
+       "on": "the packet's blank label, readable"
+      },
+      {
+       "text": "g",
+       "on": "the scale's small blank unit window under Navya's fingertip (beside, never under the finger)"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top band over the blue wall (95 chars at ~300 pt = 3 lines = 72 pt)",
+       "w": 0.95,
+       "h": 0.28,
+       "heads_below": 0.36
+      }
+     ],
+     "captions": [
+      "At the dry end of the counter, Navya checks the refill packet against the scale’s gram setting."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P105-2",
+     "beat": "CH02 10E B",
+     "box": [
+      370,
+      24,
+      470,
+      296
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P105-2",
+      "aspect": "landscape 1536x1024 (the 1.59:1 panel crops ~3% top and bottom)",
+      "frame": "Closer on the dry record area (L05_C as painted, camera at slab height, slightly high, record in the lower-centre). Navya at frame-left, three-quarter front, writes on a large BLANK cream record card with a pencil in her RIGHT hand while her LEFT steadies the card. The sealed packet rests upright on the dry slab beside the scale, clear of the weighing platform and of the record. The scale stands empty at frame-right, display blank; the brass bowl sits EMPTY to one side (no food in it). The upper-right 55% x 32% (blue wall) stays EMPTY for the caption; Navya's head at the left, below 34%. The record card is big enough for two HTML lines. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "the food helper (just beyond the right edge)",
+       "Ahana, Vihaan, Tara, Tez"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "closer on the record area at slab height, slightly high"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "frame-left, three-quarter front",
+       "action": "writes with the pencil in her right hand; left hand steadies the record",
+       "gaze": "the record",
+       "expression": "concentrating",
+       "holding": "pencil (right hand)"
+      }
+     ],
+     "props_state": [
+      "packet sealed, resting on the dry slab beside the scale",
+      "scale empty, display blank",
+      "bowl empty, not on the scale",
+      "record card blank (HTML)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "1 kg = 1,000 g = 10³ g",
+       "on": "the record card's top line, neat print (dedicated insert line)"
+      },
+      {
+       "text": "0.6 kg = 600 g",
+       "on": "the record card's second line just above Navya's pencil tip, pencil handwriting"
+      },
+      {
+       "text": "0.6 kg",
+       "on": "the packet's blank label, only if legible"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-right over the blue wall (130 chars at ~240 pt = 4 lines = 90 pt)",
+       "w": 0.55,
+       "h": 0.33,
+       "heads_below": 0.34
+      }
+     ],
+     "captions": [
+      "One kilogram is 1,000 grams, or 10³ grams. The packet therefore contains 0.6 × 1,000 = 600 grams. Navya writes both units together."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P105-3",
+     "beat": "CH02 10E C",
+     "box": [
+      24,
+      328,
+      470,
+      290
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P105-3",
+      "aspect": "landscape 1536x1024 (the 1.62:1 panel crops ~4% top and bottom)",
+      "frame": "Medium-close of the scale (L05_C as painted, same camera family as P105-1, a little wider). The pear-faced wooden food helper, centre, has just set the EMPTY brass bowl on the scale's pan: its RIGHT wooden finger presses the scale's tare button, its LEFT hand lifting away from the bowl's rim. The display window is blank (HTML '0 g'). Navya at frame-right, three-quarter view, her pencil resting on the record card on the slab, both hands clear; she watches the display. The sealed packet stands beside the record. The upper-left 45% x 28% (blue wall, lamp glow) stays EMPTY for the caption; heads below 32%. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Vihaan, Tara, Tez",
+       "wet vessels"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "as P105-1, a little wider"
+     },
+     "characters": [
+      {
+       "name": "Food helper (wooden helper per the Wooden Fair Helpers sheet + pear-shaped kitchen helper face, as in P043-2; never a robot, never metal)",
+       "position": "centre, behind the scale",
+       "action": "right finger presses tare; left hand releases the empty bowl's rim",
+       "gaze": "the display",
+       "expression": "precise",
+       "holding": "nothing (just released the bowl)"
+      },
+      {
+       "name": "Navya",
+       "position": "frame-right, three-quarter view",
+       "action": "pencil resting on the record card; hands clear",
+       "gaze": "the display",
+       "expression": "watchful",
+       "holding": "pencil (resting on the card)"
+      }
+     ],
+     "props_state": [
+      "empty bowl ON the scale",
+      "display blank (HTML 0 g)",
+      "packet still sealed beside the record",
+      "record card blank in paint (HTML lines optional, unreadable at this size)"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "0 g",
+       "on": "the scale's blank display window, digital style"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "upper-left over the blue wall (75 chars at ~190 pt = 3 lines = 72 pt)",
+       "w": 0.45,
+       "h": 0.28,
+       "heads_below": 0.32
+      }
+     ],
+     "captions": [
+      "The helper sets an empty bowl on the scale and resets its reading to zero."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P105-4",
+     "beat": "CH02 10E D",
+     "box": [
+      502,
+      328,
+      338,
+      290
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P105-4",
+      "aspect": "portrait 1024x1536 (the 1.17:1 panel shows the middle ~57%)",
+      "frame": "Close on the scale (L05_C as painted, same camera family as P105-3, closer). The bowl on the scale is now filled with the dry pale granular ingredient (a neat mound, no spill). The pear-faced wooden food helper holds the EMPTY, opened packet in its RIGHT hand away from the scale (to the right), its LEFT hand relaxed at its side. Display window blank (HTML '600 g'). No second quantity of food anywhere. Navya's hand only, resting with the pencil on the record at the lower-left edge (or out of frame). The top 33% (blue wall) stays EMPTY for the long caption; the helper's head below 36%. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+      ],
+      "out_of_frame": [
+       "Navya's face (hand only at the lower-left edge, or out of frame)",
+       "Ahana, Vihaan, Tara, Tez"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "closer on the scale, same family as P105-3"
+     },
+     "characters": [
+      {
+       "name": "Food helper (wooden helper per the Wooden Fair Helpers sheet + pear-shaped kitchen helper face, as in P043-2; never a robot, never metal)",
+       "position": "behind the scale, centre-right",
+       "action": "right hand holds the empty packet away from the scale; left hand relaxed",
+       "gaze": "the display",
+       "expression": "satisfied, calm",
+       "holding": "empty packet (right hand)"
+      }
+     ],
+     "props_state": [
+      "bowl on the scale filled with the packet's contents",
+      "display blank (HTML 600 g)",
+      "packet empty, held away",
+      "no second 600 g quantity anywhere"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "600 g",
+       "on": "the scale's blank display window, digital style"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top band (157 chars at ~290 pt = 4 lines = 90 pt)",
+       "w": 0.92,
+       "h": 0.33,
+       "heads_below": 0.36
+      }
+     ],
+     "captions": [
+      "It empties the packet into the bowl, checks that the contents weigh six hundred grams and uses them in the next batch. The unit change has not changed the amount of food."
+     ],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "story overlay (P105-2 record, caption P105-2)",
+     "heading": "",
+     "questions": [],
+     "text": [],
+     "equations": [
+      "0.6 × 1000 = 600",
+      "1000 = 10³"
+     ],
+     "diagrams": [],
+     "answers_on_page": true,
+     "render": "NO teaching pane: the caption of P105-2 prints '0.6 × 1,000 = 600' (tag '0.6 × 1000 = 600') and '10³' (tag '1000 = 10³'); the record overlays '1 kg = 1,000 g = 10³ g' and '0.6 kg = 600 g' carry units, so tag them as data-math '1000 = 10³' and '0.6 × 1000 = 600'"
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Continuity: P094-3 (planned elsewhere) set the sealed 0.6 kg packet and the empty gram scale at the dry end (L05_C); P104 was at the urn. The plate's painted '0 g', '1 L', '¾ OF CAPACITY' and '%' card must be painted blank (crop the measuring jug and % card where possible). Scale display values are HTML only: blank (P105-1, P105-2), 0 g (P105-3), 600 g (P105-4). Ingredient is unnamed in the manuscript: paint a neutral dry pale granular mix, never liquid. Food stays at the dry end: no utensil moves between food and juice. Cast: Navya and the food helper only; Ahana, Vihaan, Tara, Tez out of frame."
+  },
+  {
+   "page": "P106",
+   "category": "dialogue-story",
+   "pattern": "tall portrait P106-1 at the left (high close on the two records laid side by side, the helper's wooden hands, Navya looking down; caption across the top); right: a stacked matched pair on ONE locked camera (P106-2 Navya gestures between the lines and looks to Tara; P106-3 she turns, open palm, to the drink assistant), each with a short balloon; vary from P104 (band + pair) and P105 (staggered grid)",
+   "theme": "a4 story; L05 dry record end: cream record-paper panes with copper hairlines, royal-blue lacquer gutters, the reserve bottle's amber as a sliver accent (the bottle is the subject)",
+   "title": "",
+   "purpose": "story set-up for T2.7C, Sequence 11 Scene CH02 11A (L05 dry record area): the helper lays the bottle's earlier record (−0.25 L) beside the new transfer (another 0.10 L); Navya asks how to combine the two decreases — one clear total for the next helper. Question only: NO combined total on this page (−0.35 L is P112).",
+   "beats": [
+    "CH02 11A A",
+    "CH02 11A B",
+    "CH02 11A C"
+   ],
+   "panels": [
+    {
+     "id": "P106-1",
+     "beat": "CH02 11A A",
+     "box": [
+      24,
+      24,
+      330,
+      594
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P106-1",
+      "aspect": "portrait 1024x1536 (the 0.56:1 panel crops ~8% each side)",
+      "frame": "High three-quarter close on the dry record area of the counter (L05_C as painted, camera above slab height looking down; the scale pushed to the upper-left edge, bowl gone to the next batch). The pear-faced wooden food helper's two wooden hands lay an older blank record card beside a newer blank transfer card on the pale marble slab (both cards upright to the reader, each with a blank line for its signed change and a blank boxed 'combined' area). The CAPPED reserve bottle (one-litre, about half full, 0.50 L) stands upright just beside the cards. Navya at the lower-right, three-quarter, looking DOWN at the cards: pencil held at rest in her RIGHT hand, LEFT hand on the clear dry edge. The helper's face is visible at the upper-right, looking down. The top 16% (blue wall) stays EMPTY for the caption; heads below 20%. No urn tap or pour in view. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Tara (just beyond the right edge; seen in P106-2)",
+       "Ahana, Vihaan, Tez",
+       "the drink assistant (seen in P106-3)",
+       "the urn and its spent tap"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "high three-quarter close on the record area; scale at the upper-left edge; measuring jug and % card cropped out"
+     },
+     "characters": [
+      {
+       "name": "Food helper (wooden helper per the Wooden Fair Helpers sheet + pear-shaped kitchen helper face, as in P043-2; never a robot, never metal)",
+       "position": "behind the slab, upper-right",
+       "action": "lays the earlier record beside the new transfer with both wooden hands",
+       "gaze": "the records",
+       "expression": "orderly, calm",
+       "holding": "the earlier record card (both hands, setting it down)"
+      },
+      {
+       "name": "Navya",
+       "position": "lower-right, three-quarter, looking down",
+       "action": "pencil at rest in her right hand; left hand on the clear dry edge",
+       "gaze": "the two records",
+       "expression": "thinking",
+       "holding": "pencil (right hand)"
+      }
+     ],
+     "props_state": [
+      "two records side by side: earlier preparation record and new transfer record; both decreases readable (HTML); combined-change box BLANK",
+      "reserve bottle capped, 0.50 L, beside the records",
+      "no pour, urn tap out of view",
+      "bowl of 600 g already gone to the next batch"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "−0.25 L",
+       "on": "the earlier record card's change line, readable"
+      },
+      {
+       "text": "−0.10 L",
+       "on": "the new transfer card's change line, readable"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "caption",
+       "where": "top band over the blue wall (122 chars at ~290 pt = 3 lines = 72 pt)",
+       "w": 0.94,
+       "h": 0.15,
+       "heads_below": 0.2
+      }
+     ],
+     "captions": [
+      "The helper puts the reserve bottle’s earlier record beside the new transfer. Its first change was −0.25 L. They have now taken another 0.10 L."
+     ],
+     "bubbles": []
+    },
+    {
+     "id": "P106-2",
+     "beat": "CH02 11A B",
+     "box": [
+      362,
+      24,
+      478,
+      293
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P106-2",
+      "aspect": "landscape 1536x1024 (the 1.63:1 panel crops ~4% top and bottom)",
+      "frame": "Medium at the dry end (L05_C as painted, camera at child eye height, pulled back so the two records and capped bottle sit on the slab at the lower-centre). Navya centre-left, three-quarter front: her LEFT hand gestures between the two record lines (open hand hovering, not touching), her RIGHT holds the pencil above clear paper, NOT writing; her head turned to Tara. Tara stands at frame-right behind the slab's end, calm and upright, staff in her RIGHT hand, serene closed-mouth near-smile, relaxed brows, listening (never animated). The pear-faced food helper stands behind the slab at the left, hands clear. The upper-left 42% x 22% (blue wall) stays EMPTY for the balloon, close to Navya's head so the tail is short; all heads below 28%. LOCKED camera for P106-3. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana and Vihaan (just beyond the left edge: 'the crew stays around the dry end')",
+       "the drink assistant (just beyond the right edge; turns into view in P106-3)",
+       "Tez"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "child eye height, pulled back; LOCKED for P106-3"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre-left, three-quarter front",
+       "action": "left hand gestures between the two withdrawal lines; right holds the pencil above clear paper without writing",
+       "gaze": "Tara",
+       "expression": "questioning, thoughtful",
+       "holding": "pencil (right hand)"
+      },
+      {
+       "name": "Tara",
+       "position": "frame-right, behind the slab's end",
+       "action": "stands upright, staff in her right hand, left hand relaxed",
+       "gaze": "Navya",
+       "expression": "calm, serene closed-mouth near-smile (always calm)",
+       "holding": "staff (right hand)"
+      },
+      {
+       "name": "Food helper (wooden helper per the Wooden Fair Helpers sheet + pear-shaped kitchen helper face, as in P043-2; never a robot, never metal)",
+       "position": "behind the slab, left",
+       "action": "waits, hands clear",
+       "gaze": "the records",
+       "expression": "patient",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "records side by side, combined box blank",
+      "reserve bottle capped at 0.50 L",
+      "no result written"
+     ],
+     "painted_text": [],
+     "overlay_text": [
+      {
+       "text": "−0.25 L",
+       "on": "earlier record's change line, only if legible at panel size"
+      },
+      {
+       "text": "−0.10 L",
+       "on": "new transfer card's change line, only if legible"
+      }
+     ],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left near Navya's head (39 chars at ~170 pt = 2 lines = 54 pt)",
+       "w": 0.42,
+       "h": 0.22,
+       "heads_below": 0.28
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "How do we combine those two decreases?",
+       "where": "upper-left",
+       "tail_to": "Navya's mouth (tip 2–6 pt short of the face)"
+      }
+     ]
+    },
+    {
+     "id": "P106-3",
+     "beat": "CH02 11A C",
+     "box": [
+      362,
+      325,
+      478,
+      293
+     ],
+     "art": {
+      "kind": "new",
+      "item": "P106-3",
+      "aspect": "landscape 1536x1024 (same crop as P106-2)",
+      "frame": "SAME locked camera, background and character positions as P106-2 (generate after P106-2 is accepted and match it). Navya now turns her head to the right towards the saffron wooden drink assistant, who has stepped in at the right edge of the slab (between Navya and Tara, slightly behind), and offers it an OPEN LEFT PALM; her RIGHT pencil still hovers above the blank combined box. Tara unchanged, calm, staff in her right hand. Capped bottle unchanged at 0.50 L. The upper-left 46% x 26% (blue wall) stays EMPTY for the balloon; heads below 30%. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Ahana, Vihaan, Tez"
+      ]
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "identical to P106-2"
+     },
+     "characters": [
+      {
+       "name": "Navya",
+       "position": "centre-left, as P106-2",
+       "action": "open left palm towards the drink assistant; right pencil above the blank total",
+       "gaze": "the drink assistant",
+       "expression": "earnest, practical",
+       "holding": "pencil (right hand)"
+      },
+      {
+       "name": "Drink assistant (the smaller saffron wooden assistant per the Wooden Fair Helpers sheet, as painted in P069-2; never a robot, never metal)",
+       "position": "right edge of the slab, between Navya and Tara, slightly behind",
+       "action": "listens, hands clear",
+       "gaze": "Navya",
+       "expression": "attentive",
+       "holding": "nothing"
+      },
+      {
+       "name": "Tara",
+       "position": "frame-right, as P106-2",
+       "action": "unchanged, staff in her right hand",
+       "gaze": "Navya",
+       "expression": "calm, serene (always calm)",
+       "holding": "staff (right hand)"
+      },
+      {
+       "name": "Food helper (wooden helper per the Wooden Fair Helpers sheet + pear-shaped kitchen helper face, as in P043-2; never a robot, never metal)",
+       "position": "behind the slab, left, as P106-2",
+       "action": "waits, hands clear",
+       "gaze": "Navya",
+       "expression": "patient",
+       "holding": "nothing"
+      }
+     ],
+     "props_state": [
+      "combined box still blank",
+      "reserve bottle capped at 0.50 L, unchanged"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "upper-left near Navya's head (70 chars at ~200 pt = 3 lines = 72 pt)",
+       "w": 0.46,
+       "h": 0.27,
+       "heads_below": 0.3
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Navya",
+       "text": "The next helper needs one clear total for what has left this bottle.",
+       "where": "upper-left",
+       "tail_to": "Navya's mouth (tip 2–6 pt short of the face)"
+      }
+     ]
+    }
+   ],
+   "teaching": [],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Reserve-bottle arithmetic (P089/P093/P112, checked): 0.85 − 0.25 = 0.60 L, then the 0.10 L transfer → 0.50 L now; this page shows only the two separate decreases (−0.25 L, −0.10 L) and asks the question; the combined −0.35 L and its record appear on P112 after T2.7C (P107–P111). The bottle is capped at 0.50 L throughout and sits by the dry records, away from the spent urn tap. Wooden helpers: food helper (pear face) and drink assistant (saffron) are both from the Wooden Fair Helpers sheet. Tara is always calm. 6-ref cap: P106-3 shows the drink assistant from the same Wooden Fair Helpers sheet (no extra ref needed); the wooden-helpers size chart is dropped on P106-2/3 (heights as in P104/P105)."
+  },
+  {
+   "page": "P107",
+   "category": "concept",
+   "pattern": "teacher-bridge note (.tbox) across the top under the 'Negative Decimals' title band; left column: the opening paragraph, the V29 number line with its caption, the ordering paragraph and the bank/sea-bed paragraph beside the separate vertical sea-level diagram; right column: the two 'moves' paragraphs (optional integer move strip), then the calculator paragraph with the drawn calculator (sign key vs subtraction key) as the closing hero",
+   "theme": "b1 ledger plate (calm cream #F7F1E3 field); border from L05_C dry record end: cream record-card edges with brass clips, royal-blue lacquer stiles, a cool moonlight-blue sliver on the left (below-zero side) and lamp-gold on the right (above zero)",
+   "title": "Negative Decimals",
+   "purpose": "teaching (concept, T2.7C opener): decimals below zero (−15.8°C, −$0.80, −1.38 km); ordering on the line (−0.5 < −0.1); adding a negative moves left (−2 + (−3) = −5), subtracting a negative moves right (−2 − (−3) = 1); the calculator's change-sign key.",
+   "beats": [
+    "CH02-PAGE107-PANEL01 Teaching block T2.7C"
+   ],
+   "panels": [
+    {
+     "id": "P107-1",
+     "beat": "CH02-PAGE107-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "bridge note first, then the title and paragraphs in source order; V29 line + caption after the first paragraph; vertical sea-level figure beside the bank/sea-bed paragraph; calculator figure beside the last paragraph."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 11A at the dry record end (Navya's question about the two decreases is pending); no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7C",
+     "heading": "Negative Decimals",
+     "questions": [],
+     "text": [
+      "Both withdrawals wear minus signs. Let’s get to know negative decimals, then see how they add together.",
+      "So far, most of our decimals have been above zero. Decimals can also describe positions below zero. Think of a thermometer: −15.8°C is 15.8 degrees below zero. The minus sign belongs to the number; it tells us which side of zero the value lies on.",
+      "Negative decimals lie left of zero; positive decimals lie right of zero.",
+      "On the number line, −0.5 lies to the left of −0.1, so −0.5 < −0.1. Positive numbers lie to the right of 0; negative numbers lie to the left of 0. Zero itself is neither positive nor negative.",
+      "A bank balance of −$0.80 means $0.80 is owed. A sea bed 1.38 km below sea level has height −1.38 km when sea level is labelled 0 km. In both cases, the minus sign tells us the value is below the chosen zero.",
+      "Adding a negative number moves us left. For example, start at −2 and add −3: move 3 places left to −5. We write −2 + (−3) = −5.",
+      "Subtracting a negative number moves us right. For −2 − (−3), move 3 places right from −2: pass −1, then 0, then reach 1. So −2 − (−3) = −2 + 3 = 1. The decimal examples below use these same directions.",
+      "On a calculator, the key that makes a number negative, often (−) or +/−, may differ from the subtraction key. For −2.03 − (−5.92), you must enter both negative numbers and the subtraction between them. Check the full expression on the display."
+     ],
+     "equations": [
+      "−0.5 < −0.1",
+      "−2 + (−3) = −5",
+      "−2 − (−3) = −2 + 3 = 1"
+     ],
+     "diagrams": [
+      {
+       "type": "number line (exact SVG, production note V29)",
+       "id": "V29-a",
+       "constraints": [
+        "uniform line from −0.5 to 0.5 in 0.1 steps (11 ticks: −0.5, −0.4, …, 0.4, 0.5), zero visually distinct",
+        "negative side and positive side may carry two quiet tints; −0.5 and −0.1 may be marked to show −0.5 < −0.1",
+        "caption 'Negative decimals lie left of zero; positive decimals lie right of zero.' directly under the figure"
+       ]
+      },
+      {
+       "type": "vertical reference diagram (exact SVG, production note V29)",
+       "id": "V29-b",
+       "constraints": [
+        "clearly SEPARATE from the horizontal line: a vertical scale with sea level labelled 0 km and a sea bed at −1.38 km",
+        "preserve sign and unit; do NOT use the horizontal line's ticks to measure kilometres"
+       ]
+      },
+      {
+       "type": "calculator keys (exact SVG; LESSONS 2026-11-26 'draw the instrument the text names')",
+       "constraints": [
+        "a calculator with a change-sign key labelled (−) (or +/−) visibly DIFFERENT from the subtraction key −",
+        "display showing the full expression −2.03 − (−5.92) with NO result (the answer belongs to Example 26 on P108)"
+       ]
+      },
+      {
+       "type": "optional integer move strip (SVG)",
+       "constraints": [
+        "−6 to 2 in whole steps: −2 + (−3) as an arrow 3 left to −5; −2 − (−3) as an arrow 3 right through −1 and 0 to 1",
+        "only if space allows; omit before shrinking text"
+       ]
+      }
+     ],
+     "answers_on_page": false
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "Teacher bridge ('Both withdrawals wear minus signs…') prints first as a friendly .tbox, not as speech; no companion figure (no manuscript quote on P107). Do NOT show the combined bottle change (−0.35 L) anywhere: it is revealed on P112. The calculator display shows the expression only, no answer (Example 26 on P108 works it). '−15.8°C' and '−$0.80' print with units; only the ordering and the two integer moves are tagged. data-math notation: decimals exact; money is tagged without '$' and lengths/volumes/temperatures without units (e.g. '$3.50 + $4.10 = $7.60' → '3.50 + 4.10 = 7.60'); '10 000' is tagged '10000'; '0.024533…' is tagged with ≈; keep the trailing zeros the manuscript prints (13.90, 38.90, 12.240). Every entry in teaching[].equations was recomputed exactly (mathcheck.evaluate, Fraction) at planning."
+  },
+  {
+   "page": "P108",
+   "category": "worked-example",
+   "pattern": "left ~62%: Example 26 question card, 'Let’s work it through' ledger with (a) and (b) as two ledger sections, the V30-R double number line as the hero under (b) with its caption, the reverse check and the −(−3) note on a small slate; right ~36%: 'Your turn after Example 26' card over its separable Check flap, and the Vihaan companion inset (P108-2) at the bottom-right, read last",
+   "theme": "b1 ledger plate; border from L05_C dry end: royal-blue lacquer with gold pinstripe, the brass scale-pan rim as round corner caps, marble bottom rail; cool blue sliver at the left (below zero), lamp-gold at the right",
+   "title": "Example 26",
+   "purpose": "teaching (worked example, T2.7C): Example 26 (a) −7.86 + (−1.13) = −8.99, (b) −2.03 − (−5.92) = 3.89 with the V30-R number lines; −(−3) = 3; Your turn 2.6 + (−8.7) = −6.1, −8.3 − (−2.67) = −5.63 with separable Check; companion inset CH02 Q10 (Vihaan).",
+   "beats": [
+    "CH02-PAGE108-PANEL01 Example 26 and Your turn",
+    "CH02-PAGE108-PANEL02 Companion inset CH02 Q10"
+   ],
+   "panels": [
+    {
+     "id": "P108-1",
+     "beat": "CH02-PAGE108-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Example 26 + V30-R + −(−3) note in the left ~62% (x 24–530); Your turn card + flap in the right column (x 540–840, y 24–390). The companion inset P108-2 occupies x 620–840, y 400–618 and is read last; keep the flap clear of it."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 11A at the dry record end; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    },
+    {
+     "id": "P108-2",
+     "beat": "CH02-PAGE108-PANEL02 Companion inset CH02 Q10",
+     "box": [
+      620,
+      400,
+      220,
+      218
+     ],
+     "art": {
+      "kind": "new",
+      "item": "V-VIHAAN-P108",
+      "aspect": "portrait 1024x1536 (cropped to ~1:1 inset; keep the head and raised finger in the middle band)",
+      "as": "companion inset opening in the blue lacquer border, soft edges into the cream page; the balloon is the panel bubble",
+      "frame": "Medium-close, child eye height, at the dry record end of the L05 counter (L05_C as painted, camera turned so a clean strip of royal-blue timber wall fills the upper half). Vihaan stands at frame-centre, waist up, three-quarter front, his RIGHT index finger raised near shoulder height, his LEFT hand empty, holding his backpack strap; amused but attentive half-smile, looking at the reader. The pale marble slab edge runs along the lower frame with only blank record-card edges visible (no writing, NO combined result: keep the cards' faces out of the crop). The top 32% is clean blue wall for the balloon; his head top below 36%. No lettering or numerals anywhere in the painting: record cards, the packet label, tags, the scale display and every sight-window scale are painted BLANK (plates L05_A/L05_C paint '¾ L', '0 g', '1 L' and '%' marks: paint them blank); HTML overlays carry the values.",
+      "refs": [
+       "BagroundGenTask/ch02/out/plates/L05_C.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+      ],
+      "out_of_frame": [
+       "Navya, Ahana, Tara, Tez and both wooden helpers (independent companion moment)"
+      ],
+      "reuse_checked": "V-VIHAAN-P042 (L02 cool counter, open right palm, hand on the counter corner) does not fit: the manuscript stages Q10 at the dry records with a raised right index finger and the left hand on the backpack strap, against a clean blue wall. LESSONS 2026-11-28 bans traced cut-outs. New vignette (1 image)."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "child eye height at the dry record end; clean blue wall strip extended above; record faces cropped out"
+     },
+     "characters": [
+      {
+       "name": "Vihaan",
+       "position": "centre of the inset, three-quarter front",
+       "action": "right index finger raised near shoulder height; left hand on his backpack strap",
+       "gaze": "the reader",
+       "expression": "amused but attentive",
+       "holding": "backpack strap (left hand)"
+      }
+     ],
+     "props_state": [
+      "no readable record, no combined-withdrawal result in the crop",
+      "fixed lamp glow above-left, soft"
+     ],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "bubble",
+       "where": "top of the inset over the blue wall, tail down to Vihaan's mouth from the open side (37 chars at ~180 pt = 2 lines = 54 pt)",
+       "w": 0.9,
+       "h": 0.3,
+       "heads_below": 0.36
+      }
+     ],
+     "captions": [],
+     "bubbles": [
+      {
+       "speaker": "Vihaan",
+       "text": "Two minus signs deserve a second look.",
+       "where": "top of the inset",
+       "tail_to": "Vihaan's mouth (tip 2–6 pt short of the face)",
+       "role": "companion remark: .say.aside"
+      }
+     ]
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7C",
+     "heading": "Example 26",
+     "questions": [
+      "Evaluate.",
+      "(a)  −7.86 + (−1.13)",
+      "(b)  −2.03 − (−5.92)"
+     ],
+     "text": [
+      "Let’s work it through",
+      "(a)  Start at −7.86. Adding −1.13 moves us 1.13 farther left. Add the distances below zero: hundredths 6 + 3 = 9, tenths 8 + 1 = 9, whole parts 7 + 1 = 8. That is 8.99 below zero.",
+      "−7.86 + (−1.13) = −(7.86 + 1.13) = −8.99.",
+      "(b) We need −2.03 − (−5.92). Subtracting the negative number −5.92 means adding 5.92: −2.03 − (−5.92) = −2.03 + 5.92.",
+      "Start at −2.03 on the number line and move 5.92 to the right. The first 2.03 of that move takes us from −2.03 to 0. There is 5.92 − 2.03 = 3.89 still to move, so we finish at 3.89.",
+      "Answer: −2.03 − (−5.92) = 3.89. The diagram shows the starting number −2.03, the crossing at 0 and the finish at 3.89.",
+      "Add −1.13: move left. Subtract −5.92: move right.",
+      "Check by reversing the last operation: 3.89 + (−5.92) = −2.03. We return to the starting number.",
+      "Try the smaller sign question −(−3). The outside minus asks for the opposite of the number inside, −3. The opposite of −3 is +3, so −(−3) = 3. You can check this on a calculator by entering −3, then using the change-sign key."
+     ],
+     "equations": [
+      "6 + 3 = 9",
+      "8 + 1 = 9",
+      "7 + 1 = 8",
+      "−7.86 + (−1.13) = −(7.86 + 1.13) = −8.99",
+      "−2.03 − (−5.92) = −2.03 + 5.92",
+      "5.92 − 2.03 = 3.89",
+      "−2.03 − (−5.92) = 3.89",
+      "3.89 + (−5.92) = −2.03",
+      "−(−3) = 3"
+     ],
+     "diagrams": [
+      {
+       "type": "two number lines (exact SVG, production note V30-R)",
+       "id": "V30-R",
+       "constraints": [
+        "line 1 drawn to scale: start −7.86, arrow 1.13 LEFT to −8.99",
+        "line 2 drawn to scale: start −2.03, arrow 5.92 RIGHT crossing 0 to 3.89",
+        "label start, end, zero and the arrows; each line has its own independent scale; do not imply equal distances between labels across the two lines",
+        "caption 'Add −1.13: move left. Subtract −5.92: move right.' directly under the figure"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7C",
+     "heading": "Your turn after Example 26",
+     "questions": [
+      "Evaluate.",
+      "(a)  2.6 + (−8.7)",
+      "(b)  −8.3 − (−2.67)"
+     ],
+     "text": [
+      "Check your method",
+      "(a)  2.6 + (−8.7) means start at 2.6 and move 8.7 left. The first 2.6 takes us to zero; 8.7 − 2.6 = 6.1 remains. So we finish at −6.1.",
+      "Answer: 2.6 + (−8.7) = −6.1. Check: −6.1 + 8.7 = 2.6.",
+      "(b)  Subtracting −2.67 means adding 2.67: −8.3 − (−2.67) = −8.30 + 2.67. The move is too short to reach zero. The distance still below zero is 8.30 − 2.67 = 5.63, so the answer is −5.63."
+     ],
+     "equations": [
+      "2.6 + (−8.7) = −6.1",
+      "8.7 − 2.6 = 6.1",
+      "−6.1 + 8.7 = 2.6",
+      "−8.3 − (−2.67) = −8.30 + 2.67",
+      "8.30 − 2.67 = 5.63",
+      "−8.3 − (−2.67) = −5.63"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [
+    {
+     "item": "V-VIHAAN-P108",
+     "kind": "vignette",
+     "desc": "Vihaan (pack sheet) at the L05 dry record end, right index finger raised near shoulder height, left hand on his backpack strap, amused-attentive; clean blue wall above, record faces cropped out"
+    }
+   ],
+   "notes": "Example 26 question card prints before 'Let’s work it through'; the Your turn card before its 'Check your method' flap. The unlabelled line 'Answer: 2.6 + (−8.7) = −6.1. Check: −6.1 + 8.7 = 2.6.' belongs inside the Your turn flap after (a). The −(−3) paragraph prints after the Example's reverse check and before the Your turn card (source order). The companion inset is read last and must not show the combined bottle total (−0.35 L, P112). data-math notation: decimals exact; money is tagged without '$' and lengths/volumes/temperatures without units (e.g. '$3.50 + $4.10 = $7.60' → '3.50 + 4.10 = 7.60'); '10 000' is tagged '10000'; '0.024533…' is tagged with ≈; keep the trailing zeros the manuscript prints (13.90, 38.90, 12.240). Every entry in teaching[].equations was recomputed exactly (mathcheck.evaluate, Fraction) at planning."
+  },
+  {
+   "page": "P109",
+   "category": "practice-set",
+   "pattern": "section band 'Practice 2H' across the top; left ~55%: Q1 (six signed-decimal evaluations) as a 3 × 2 grid of item tickets over one wide separable Check flap; right ~43%: Q2 with the given fact on a slate, (a)–(d) tickets and its flap with the optional part-whole bar; vary from P101–P103 (Practice 2G columns/board)",
+   "theme": "b1 ledger plate; border from L05_A drink counter: royal-blue lacquer panels, the gold moon medallion corner caps, the urn's brass band as top rail; cool blue/lamp-gold slivers echo below/above zero",
+   "title": "Practice 2H",
+   "purpose": "teaching (practice set, T2.7C): Practice 2H Question 1 (adding/subtracting negative decimals, brackets) and Question 2 (using 1.7587 + 2.5879 = 4.3466 to find four signed results), each with a separable Check.",
+   "beats": [
+    "CH02-PAGE109-PANEL01 Practice 2H Questions 1–2"
+   ],
+   "panels": [
+    {
+     "id": "P109-1",
+     "beat": "CH02-PAGE109-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "'Practice 2H' set band at the top; Q1 card + flap left; Q2 card (given-fact slate) + flap right. Questions before flaps."
+     },
+     "background": {
+      "record": "L05_A",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 11A at the drink counter; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7C",
+     "heading": "Practice 2H Question 1",
+     "questions": [
+      "Evaluate.",
+      "(a)  −2.81 + (−54.6)",
+      "(b)  −106.26 − (−8.33)",
+      "(c)  (−3 + 41) + 40.1",
+      "(d)  8.76 − (−2.14)",
+      "(e)  60.2 − 29.4 + (−10.3)",
+      "(f)  15.98 − (−1.61) + (−3.6)"
+     ],
+     "text": [
+      "Check your method",
+      "(a) Both added numbers are negative. Add their distances below zero and keep the minus sign: −2.81 + (−54.6) = −(2.81 + 54.60) = −57.41.",
+      "(b) Change subtraction of −8.33 to addition of 8.33: −106.26 − (−8.33) = −106.26 + 8.33 = −97.93. We are still below zero because 8.33 < 106.26.",
+      "(c) Calculate the brackets: −3 + 41 = 38. So (−3 + 41) + 40.1 = 38 + 40.1 = 78.1.",
+      "(d) Subtracting −2.14 means adding 2.14: 8.76 − (−2.14) = 8.76 + 2.14 = 10.90 = 10.9.",
+      "(e) First find 60.2 − 29.4 = 30.8. Then add −10.3, which means subtract 10.3: 30.8 + (−10.3) = 30.8 − 10.3 = 20.5.",
+      "(f) Subtracting −1.61 adds 1.61; adding −3.6 subtracts 3.6. So 15.98 − (−1.61) + (−3.6) = 15.98 + 1.61 − 3.60 = 17.59 − 3.60 = 13.99."
+     ],
+     "equations": [
+      "−2.81 + (−54.6) = −(2.81 + 54.60) = −57.41",
+      "−106.26 − (−8.33) = −106.26 + 8.33 = −97.93",
+      "8.33 < 106.26",
+      "−3 + 41 = 38",
+      "(−3 + 41) + 40.1 = 38 + 40.1 = 78.1",
+      "8.76 − (−2.14) = 8.76 + 2.14 = 10.90 = 10.9",
+      "60.2 − 29.4 = 30.8",
+      "30.8 + (−10.3) = 30.8 − 10.3 = 20.5",
+      "15.98 − (−1.61) + (−3.6) = 15.98 + 1.61 − 3.60 = 17.59 − 3.60 = 13.99"
+     ],
+     "diagrams": [],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7C",
+     "heading": "Practice 2H Question 2",
+     "questions": [
+      "Use 1.7587 + 2.5879 = 4.3466 to find each value.",
+      "(a)  −1.7587 + (−2.5879)",
+      "(b)  1.7587 − (−2.5879)",
+      "(c)  4.3466 + (−2.5879)",
+      "(d)  −4.3466 − (−1.7587)"
+     ],
+     "text": [
+      "Check your method",
+      "(a) The question gives 1.7587 + 2.5879 = 4.3466. Both numbers in this part are negative, so −1.7587 + (−2.5879) = −(1.7587 + 2.5879) = −4.3466.",
+      "(b) Subtracting −2.5879 means adding 2.5879: 1.7587 − (−2.5879) = 1.7587 + 2.5879 = 4.3466. That is exactly the sum given in the question.",
+      "(c) The total 4.3466 contains 1.7587 and 2.5879. Remove 2.5879 and 1.7587 remains: 4.3466 + (−2.5879) = 4.3466 − 2.5879 = 1.7587.",
+      "(d) First change subtraction of −1.7587 to addition: −4.3466 − (−1.7587) = −4.3466 + 1.7587. Since 4.3466 − 1.7587 = 2.5879, the result is still 2.5879 below zero: −2.5879."
+     ],
+     "equations": [
+      "1.7587 + 2.5879 = 4.3466",
+      "−1.7587 + (−2.5879) = −(1.7587 + 2.5879) = −4.3466",
+      "1.7587 − (−2.5879) = 1.7587 + 2.5879 = 4.3466",
+      "4.3466 + (−2.5879) = 4.3466 − 2.5879 = 1.7587",
+      "−4.3466 − (−1.7587) = −4.3466 + 1.7587",
+      "4.3466 − 1.7587 = 2.5879",
+      "−4.3466 − (−1.7587) = −2.5879"
+     ],
+     "diagrams": [
+      {
+       "type": "given-fact slate (HTML)",
+       "constraints": [
+        "the question's given 1.7587 + 2.5879 = 4.3466 on a small brass-edged slate at the top of the Q2 card (it is part of the question, not an answer)",
+        "optional part-whole bar 4.3466 = 1.7587 | 2.5879 inside the flap only"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "'Practice 2H' is the set's verbatim heading (manuscript '## Practice 2H'), printed as the page title / section band. No companion (no quote), no characters. Q2's given sum is part of the question and may print on the card; no other result leaks onto the cards. 10.90 = 10.9 is printed as the manuscript gives it. data-math notation: decimals exact; money is tagged without '$' and lengths/volumes/temperatures without units (e.g. '$3.50 + $4.10 = $7.60' → '3.50 + 4.10 = 7.60'); '10 000' is tagged '10000'; '0.024533…' is tagged with ≈; keep the trailing zeros the manuscript prints (13.90, 38.90, 12.240). Every entry in teaching[].equations was recomputed exactly (mathcheck.evaluate, Fraction) at planning."
+  },
+  {
+   "page": "P110",
+   "category": "practice-set",
+   "pattern": "three word-problem tickets in a row-and-column mix: TOP-LEFT Q3 (Muthu's claim on a pinned slip, flap below), TOP-RIGHT Q4 (Beijing temperatures with the optional thermometer, flap below), BOTTOM band Q5 (Sherry's travel card reader as the hero at the left, question + three-line flap to its right); vary from P109's two columns",
+   "theme": "b1 ledger plate; border from L05_C dry record end: cream record-card edges with brass clips, royal-blue lacquer stiles, a cool moonlight-blue sliver (cold Beijing day) on the left",
+   "title": "Practice 2H",
+   "purpose": "teaching (practice set, T2.7C): Practice 2H Q3 (spotting the error in 8.76 − (−3.14) = 8.76 − 3.14; correct value 11.9), Q4 (temperature drop from −11.7°C to −19.2°C is 7.5°C), Q5 (travel card: Monday's balance $4.45 from −$0.80 after 5 × $1.05), each with a separable Check.",
+   "beats": [
+    "CH02-PAGE110-PANEL01 Practice 2H Questions 3–5"
+   ],
+   "panels": [
+    {
+     "id": "P110-1",
+     "beat": "CH02-PAGE110-PANEL01",
+     "box": [
+      24,
+      24,
+      816,
+      594
+     ],
+     "art": {
+      "kind": "none",
+      "note": "Q3 ticket top-left (x 24–426, y 24–330), Q4 ticket top-right (x 438–840, y 24–330), Q5 band across the bottom (y 340–618) with the travel-card reader at its left. Each question card sits above or before its own flap."
+     },
+     "background": {
+      "record": "L05_C",
+      "plate": "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "camera": "none in the panel: border/material source only (teaching pause; paused story state of Scene CH02 11A at the dry record end; no scenic background behind the maths)"
+     },
+     "characters": [],
+     "props_state": [],
+     "painted_text": [],
+     "overlay_text": [],
+     "reserve": [
+      {
+       "for": "teaching",
+       "where": "whole panel (light reading pane)",
+       "w": 1.0,
+       "h": 1.0
+      }
+     ],
+     "captions": [],
+     "bubbles": []
+    }
+   ],
+   "teaching": [
+    {
+     "block": "T2.7C",
+     "heading": "Practice 2H Question 3",
+     "questions": [
+      "Muthu claims that 8.76 − (−3.14) = 8.76 − 3.14. Is he correct? If not, explain how to calculate it."
+     ],
+     "text": [
+      "Check your method",
+      "Muthu is not correct. In 8.76 − (−3.14), subtracting −3.14 means adding 3.14:",
+      "8.76 − (−3.14) = 8.76 + 3.14 = 11.90 = 11.9.",
+      "His calculation, 8.76 − 3.14 = 5.62, moves down by 3.14. The original calculation moves up by 3.14, so it cannot have that answer."
+     ],
+     "equations": [
+      "8.76 − (−3.14) ≠ 8.76 − 3.14",
+      "8.76 − (−3.14) = 8.76 + 3.14 = 11.90 = 11.9",
+      "8.76 − 3.14 = 5.62"
+     ],
+     "diagrams": [
+      {
+       "type": "claim slip (HTML)",
+       "constraints": [
+        "Muthu's claim '8.76 − (−3.14) = 8.76 − 3.14' quoted exactly inside the question text on a pinned slip; no tick, cross or strike on the slip (the flap answers)"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7C",
+     "heading": "Practice 2H Question 4",
+     "questions": [
+      "The average temperature in Beijing is −11.7°C on one day and drops to −19.2°C the next day. Find the difference."
+     ],
+     "text": [
+      "Check your method",
+      "The first temperature, −11.7°C, is 11.7°C below zero. The next temperature, −19.2°C, is 19.2°C below zero. Find how much farther below zero it is: 19.2 − 11.7 = 7.5.",
+      "The temperature drops by 7.5°C. Check: −11.7 − 7.5 = −19.2. If we write the change with a sign, it is −7.5°C; the minus sign shows the drop."
+     ],
+     "equations": [
+      "19.2 − 11.7 = 7.5",
+      "−11.7 − 7.5 = −19.2"
+     ],
+     "diagrams": [
+      {
+       "type": "optional thermometer pair (exact SVG; the question's own instrument)",
+       "constraints": [
+        "two thermometers or one scale with marks at −11.7°C and −19.2°C on a uniform scale, both below 0",
+        "NO difference value outside the flap (7.5 only inside the Check)"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    },
+    {
+     "block": "T2.7C",
+     "heading": "Practice 2H Question 5",
+     "questions": [
+      "Sherry’s travel card shows −$0.80 at the end of Friday. She uses it only for travel between home and school, costing $1.05 each day. What was the balance at the start of Monday?"
+     ],
+     "text": [
+      "Check your method",
+      "There are five school days from Monday to Friday. Total fares = 5 × $1.05 = $5.25.",
+      "The card has lost $5.25 in fares by Friday. To find Monday’s starting balance, add those fares back to Friday’s balance: −$0.80 + $5.25 = $4.45.",
+      "Check forwards: $4.45 − $5.25 = −$0.80. The $1.05 is the fare for a whole day of travel, so we use 5 × $1.05, not 10 × $1.05."
+     ],
+     "equations": [
+      "5 × 1.05 = 5.25",
+      "−0.80 + 5.25 = 4.45",
+      "4.45 − 5.25 = −0.80"
+     ],
+     "diagrams": [
+      {
+       "type": "travel-card reader (HTML/SVG)",
+       "constraints": [
+        "a card display reading −$0.80 (end of Friday) with a 'fare $1.05 per day' tag",
+        "Monday's balance left blank on the card (answer only in the flap)",
+        "optional Mon–Fri strip of five day-boxes inside the flap only"
+       ]
+      }
+     ],
+     "answers_on_page": true
+    }
+   ],
+   "asides": [],
+   "spot_art": [],
+   "notes": "DELIBERATE WRONG CLAIM (chapter.json maths notes: 'P110' deliberate): Muthu's '8.76 − (−3.14) = 8.76 − 3.14' prints exactly inside the question and is NEVER tagged as a true equality: tag it data-math-expect=\"false\" or as the ≠ form above. No companion (no quote), no characters. Q5 '5 × $1.05, not 10 × $1.05' is words: do not tag '10 × 1.05'. The temperature change may print as −7.5°C exactly as the flap words it. data-math notation: decimals exact; money is tagged without '$' and lengths/volumes/temperatures without units (e.g. '$3.50 + $4.10 = $7.60' → '3.50 + 4.10 = 7.60'); '10 000' is tagged '10000'; '0.024533…' is tagged with ≈; keep the trailing zeros the manuscript prints (13.90, 38.90, 12.240). Every entry in teaching[].equations was recomputed exactly (mathcheck.evaluate, Fraction) at planning."
+  }
+ ]
+}
