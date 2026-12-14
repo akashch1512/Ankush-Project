@@ -1,0 +1,34 @@
+{
+ "name": "ch06-fix1",
+ "created": "2026-12-14T15:13:18",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S09",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "3853abe09129",
+   "refs": [
+    "Reference/Chap6/Moon Square’s raised bench and screen.png",
+    "Reference/Chap6/Report court arcade.png",
+    "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+   ],
+   "instruction": null,
+   "custom_id": "S09~gen~1"
+  },
+  {
+   "rid": "S10",
+   "kind": "fix",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "9caa76514edb",
+   "refs": [
+    "item:S10"
+   ],
+   "instruction": "Add one plain wooden chair with indigo seat and brass fittings (Navya's chair), empty, standing on the paving beside the near edge of the table in the clear floor at lower right of the table, facing the table. Change nothing else; no person, nothing on the table.",
+   "custom_id": "S10~fix~2"
+  }
+ ],
+ "bytes": 2679663
+}

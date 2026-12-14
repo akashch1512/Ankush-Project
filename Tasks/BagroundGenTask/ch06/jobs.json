@@ -1,345 +1,346 @@
 {
- "project": "chandrush-ch06-bg",
- "model": "gpt-image-2.5-sunburst",
- "quality": "high",
- "size": "1024x768",
- "max_calls": 3,
- "items": {
-  "S42": {
-   "prompt": "prompts/S42.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "Reference/Chap6/Old blue gate, frontal night view.png"
-   ],
-   "note": "master: "
-  },
-  "S41": {
-   "prompt": "prompts/S41.md",
-   "refs": [
-    "item:S39"
-   ],
-   "note": "master: "
-  },
-  "S40": {
-   "prompt": "prompts/S40.md",
-   "refs": [
-    "item:S39"
-   ],
-   "note": "master: "
-  },
-  "S39": {
-   "prompt": "prompts/S39.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
-   ],
-   "note": "master: "
-  },
-  "S38": {
-   "prompt": "prompts/S38.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "BagroundGenTask/ch06/refs/glove-only.png"
-   ],
-   "note": "master: "
-  },
-  "S37": {
-   "prompt": "prompts/S37.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "Reference/Chap6/Old blue gate, frontal night view.png"
-   ],
-   "note": "master: "
-  },
-  "S36": {
-   "prompt": "prompts/S36.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "BagroundGenTask/ch06/refs/glove-only.png"
-   ],
-   "note": "master: "
-  },
-  "S35": {
-   "prompt": "prompts/S35.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "BagroundGenTask/ch06/refs/glove-only.png"
-   ],
-   "note": "master: "
-  },
-  "S34": {
-   "prompt": "prompts/S34.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "BagroundGenTask/ch06/refs/glove-only.png"
-   ],
-   "note": "master: "
-  },
-  "S33": {
-   "prompt": "prompts/S33.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "Reference/Chap6/Secured equipment passage door hardware.png",
-    "BagroundGenTask/ch06/refs/glove-only.png"
-   ],
-   "note": "master: "
-  },
-  "S32": {
-   "prompt": "prompts/S32.md",
-   "refs": [
-    "item:S31",
-    "BagroundGenTask/ch06/refs/glove-only.png"
-   ],
-   "note": "master: "
-  },
-  "S31": {
-   "prompt": "prompts/S31.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S30": {
-   "prompt": "prompts/S30.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S29": {
-   "prompt": "prompts/S29.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
-   ],
-   "note": "master: "
-  },
-  "S28": {
-   "prompt": "prompts/S28.md",
-   "refs": [
-    "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
-   ],
-   "note": "master: "
-  },
-  "S27": {
-   "prompt": "prompts/S27.md",
-   "refs": [
-    "Reference/Chap6/Old blue gate, frontal night view.png",
-    "BagroundGenTask/out/plates/M02-D01.png"
-   ],
-   "note": "master: "
-  },
-  "S26": {
-   "prompt": "prompts/S26.md",
-   "refs": [
-    "Reference/Chap6/Old blue gate, frontal night view.png",
-    "BagroundGenTask/out/plates/M02-D01.png"
-   ],
-   "note": "master: "
-  },
-  "S25": {
-   "prompt": "prompts/S25.md",
-   "refs": [
-    "Reference/Chap6/Old blue gate, frontal night view.png",
-    "BagroundGenTask/out/plates/M02-D01.png"
-   ],
-   "note": "master: "
-  },
-  "S24": {
-   "prompt": "prompts/S24.md",
-   "refs": [
-    "Reference/Chap6/Secured equipment passage door hardware.png"
-   ],
-   "note": "master: "
-  },
-  "S23": {
-   "prompt": "prompts/S23.md",
-   "refs": [
-    "Reference/Chap6/Secured equipment passage door hardware.png"
-   ],
-   "note": "master: "
-  },
-  "S22": {
-   "prompt": "prompts/S22.md",
-   "refs": [
-    "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
-   ],
-   "note": "master: "
-  },
-  "S21": {
-   "prompt": "prompts/S21.md",
-   "refs": [
-    "item:S04"
-   ],
-   "note": "master: "
-  },
-  "S20": {
-   "prompt": "prompts/S20.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S19": {
-   "prompt": "prompts/S19.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S18": {
-   "prompt": "prompts/S18.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S17": {
-   "prompt": "prompts/S17.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S16": {
-   "prompt": "prompts/S16.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S15": {
-   "prompt": "prompts/S15.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S14": {
-   "prompt": "prompts/S14.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S13": {
-   "prompt": "prompts/S13.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S12": {
-   "prompt": "prompts/S12.md",
-   "refs": [
-    "item:S11"
-   ],
-   "note": "master: "
-  },
-  "S11": {
-   "prompt": "prompts/S11.md",
-   "refs": [
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S10": {
-   "prompt": "prompts/S10.md",
-   "refs": [
-    "item:S01"
-   ],
-   "note": "master: "
-  },
-  "S09": {
-   "prompt": "prompts/S09.md",
-   "refs": [
-    "Reference/Chap6/Moon Square’s raised bench and screen.png",
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S08": {
-   "prompt": "prompts/S08.md",
-   "refs": [
-    "Reference/Chap6/Moon Square’s raised bench and screen.png",
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S07": {
-   "prompt": "prompts/S07.md",
-   "refs": [
-    "item:S06",
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S06": {
-   "prompt": "prompts/S06.md",
-   "refs": [
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S05": {
-   "prompt": "prompts/S05.md",
-   "refs": [
-    "Reference/Chap6/Moon Square’s raised bench and screen.png",
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S04": {
-   "prompt": "prompts/S04.md",
-   "refs": [
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S03": {
-   "prompt": "prompts/S03.md",
-   "refs": [
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S02": {
-   "prompt": "prompts/S02.md",
-   "refs": [
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "S01": {
-   "prompt": "prompts/S01.md",
-   "refs": [
-    "Reference/Chap6/Report court arcade.png"
-   ],
-   "note": "master: "
-  },
-  "M02": {
-   "prompt": "prompts/M02.md",
-   "refs": [
-    "Reference/Chap6/Secured equipment passage door hardware.png",
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
-   ],
-   "note": "master: "
-  },
-  "M01": {
-   "prompt": "prompts/M01.md",
-   "refs": [
-    "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
-    "Reference/Chap6/Old blue gate, frontal night view.png"
-   ],
-   "note": "master: "
-  },
-  "MAP01": {
-   "prompt": "prompts/MAP01.md",
-   "refs": [
-    "BagroundGenTask/ch06/refs/ch06-spatial-map-1.png",
-    "BagroundGenTask/ch05/out/plates/MAP01.png"
-   ],
-   "note": "master: "
+  "project": "chandrush-ch06-bg",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "high",
+  "size": "1024x768",
+  "max_calls": 3,
+  "items": {
+    "S42": {
+      "prompt": "prompts/S42.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "Reference/Chap6/Old blue gate, frontal night view.png"
+      ],
+      "note": "master: "
+    },
+    "S41": {
+      "prompt": "prompts/S41.md",
+      "refs": [
+        "item:S39"
+      ],
+      "note": "master: "
+    },
+    "S40": {
+      "prompt": "prompts/S40.md",
+      "refs": [
+        "item:S39"
+      ],
+      "note": "master: "
+    },
+    "S39": {
+      "prompt": "prompts/S39.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+      ],
+      "note": "master: "
+    },
+    "S38": {
+      "prompt": "prompts/S38.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "BagroundGenTask/ch06/refs/glove-only.png"
+      ],
+      "note": "master: "
+    },
+    "S37": {
+      "prompt": "prompts/S37.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "Reference/Chap6/Old blue gate, frontal night view.png"
+      ],
+      "note": "master: "
+    },
+    "S36": {
+      "prompt": "prompts/S36.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "BagroundGenTask/ch06/refs/glove-only.png"
+      ],
+      "note": "master: "
+    },
+    "S35": {
+      "prompt": "prompts/S35.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "BagroundGenTask/ch06/refs/glove-only.png"
+      ],
+      "note": "master: "
+    },
+    "S34": {
+      "prompt": "prompts/S34.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "BagroundGenTask/ch06/refs/glove-only.png"
+      ],
+      "note": "master: "
+    },
+    "S33": {
+      "prompt": "prompts/S33.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "Reference/Chap6/Secured equipment passage door hardware.png",
+        "BagroundGenTask/ch06/refs/glove-only.png"
+      ],
+      "note": "master: "
+    },
+    "S32": {
+      "prompt": "prompts/S32.md",
+      "refs": [
+        "item:S31",
+        "BagroundGenTask/ch06/refs/glove-only.png"
+      ],
+      "note": "master: "
+    },
+    "S31": {
+      "prompt": "prompts/S31.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S30": {
+      "prompt": "prompts/S30.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S29": {
+      "prompt": "prompts/S29.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+      ],
+      "note": "master: "
+    },
+    "S28": {
+      "prompt": "prompts/S28.md",
+      "refs": [
+        "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+      ],
+      "note": "master: "
+    },
+    "S27": {
+      "prompt": "prompts/S27.md",
+      "refs": [
+        "Reference/Chap6/Old blue gate, frontal night view.png",
+        "BagroundGenTask/out/plates/M02-D01.png"
+      ],
+      "note": "master: "
+    },
+    "S26": {
+      "prompt": "prompts/S26.md",
+      "refs": [
+        "Reference/Chap6/Old blue gate, frontal night view.png",
+        "BagroundGenTask/out/plates/M02-D01.png"
+      ],
+      "note": "master: "
+    },
+    "S25": {
+      "prompt": "prompts/S25.md",
+      "refs": [
+        "Reference/Chap6/Old blue gate, frontal night view.png",
+        "BagroundGenTask/out/plates/M02-D01.png"
+      ],
+      "note": "master: "
+    },
+    "S24": {
+      "prompt": "prompts/S24.md",
+      "refs": [
+        "Reference/Chap6/Secured equipment passage door hardware.png"
+      ],
+      "note": "master: "
+    },
+    "S23": {
+      "prompt": "prompts/S23.md",
+      "refs": [
+        "Reference/Chap6/Secured equipment passage door hardware.png"
+      ],
+      "note": "master: "
+    },
+    "S22": {
+      "prompt": "prompts/S22.md",
+      "refs": [
+        "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+      ],
+      "note": "master: "
+    },
+    "S21": {
+      "prompt": "prompts/S21.md",
+      "refs": [
+        "item:S04"
+      ],
+      "note": "master: "
+    },
+    "S20": {
+      "prompt": "prompts/S20.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S19": {
+      "prompt": "prompts/S19.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S18": {
+      "prompt": "prompts/S18.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S17": {
+      "prompt": "prompts/S17.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S16": {
+      "prompt": "prompts/S16.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S15": {
+      "prompt": "prompts/S15.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S14": {
+      "prompt": "prompts/S14.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S13": {
+      "prompt": "prompts/S13.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S12": {
+      "prompt": "prompts/S12.md",
+      "refs": [
+        "item:S11"
+      ],
+      "note": "master: "
+    },
+    "S11": {
+      "prompt": "prompts/S11.md",
+      "refs": [
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S10": {
+      "prompt": "prompts/S10.md",
+      "refs": [
+        "item:S01"
+      ],
+      "note": "master: "
+    },
+    "S09": {
+      "prompt": "prompts/S09.md",
+      "refs": [
+        "Reference/Chap6/Moon Square’s raised bench and screen.png",
+        "Reference/Chap6/Report court arcade.png",
+        "Reference/Chap6/Moonlit Covered Walkway to Entry Court.png"
+      ],
+      "note": "master: "
+    },
+    "S08": {
+      "prompt": "prompts/S08.md",
+      "refs": [
+        "Reference/Chap6/Moon Square’s raised bench and screen.png",
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S07": {
+      "prompt": "prompts/S07.md",
+      "refs": [
+        "item:S06",
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S06": {
+      "prompt": "prompts/S06.md",
+      "refs": [
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S05": {
+      "prompt": "prompts/S05.md",
+      "refs": [
+        "Reference/Chap6/Moon Square’s raised bench and screen.png",
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S04": {
+      "prompt": "prompts/S04.md",
+      "refs": [
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S03": {
+      "prompt": "prompts/S03.md",
+      "refs": [
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S02": {
+      "prompt": "prompts/S02.md",
+      "refs": [
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "S01": {
+      "prompt": "prompts/S01.md",
+      "refs": [
+        "Reference/Chap6/Report court arcade.png"
+      ],
+      "note": "master: "
+    },
+    "M02": {
+      "prompt": "prompts/M02.md",
+      "refs": [
+        "Reference/Chap6/Secured equipment passage door hardware.png",
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png"
+      ],
+      "note": "master: "
+    },
+    "M01": {
+      "prompt": "prompts/M01.md",
+      "refs": [
+        "Reference/Chap6/Crooked Blue Gate with Floor Guide.png",
+        "Reference/Chap6/Old blue gate, frontal night view.png"
+      ],
+      "note": "master: "
+    },
+    "MAP01": {
+      "prompt": "prompts/MAP01.md",
+      "refs": [
+        "BagroundGenTask/ch06/refs/ch06-spatial-map-1.png",
+        "BagroundGenTask/ch05/out/plates/MAP01.png"
+      ],
+      "note": "master: "
+    }
   }
- }
 }

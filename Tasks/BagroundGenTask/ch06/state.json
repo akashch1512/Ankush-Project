@@ -879,7 +879,7 @@
    ]
   },
   "S10": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -903,19 +903,26 @@
      "verdict": "pass",
      "note": "contact-sheet QC: state, bare surfaces, no lettering/people"
     }
-   ]
+   ],
+   "prev_status": "fixq"
   },
   "S09": {
-   "status": "approved",
+   "status": "queued",
    "attempts": [],
-   "note": "reused CH04 S15 Return Walk junction plate (register: check earlier artwork)",
+   "note": "reuse lacks Report Court table",
    "qc": [
     {
      "at": "2026-12-14T08:01:04",
      "verdict": "pass",
      "note": "reused CH04 S15 Return Walk junction plate (register: check earlier artwork)"
+    },
+    {
+     "at": "2026-12-14T15:13:17",
+     "verdict": "fail",
+     "note": "reuse lacks Report Court table"
     }
-   ]
+   ],
+   "prev_status": "regen"
   },
   "S08": {
    "status": "approved",
