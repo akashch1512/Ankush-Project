@@ -72,3 +72,7 @@ First open a pr to master branch and then write strong instructions to use this 
 - 2026-12-13 · "Now do next 10 pages too" (CH02 P011–P020, straight through to published pages)
 - 2026-12-14 · "do next 50 pages, you can do the task sequentially to reduce the uses all at once still keep atleast 4 works a time / Create full pages" (CH02 P021–P070; chunks in sequence, at least 4 workers running at a time)
 - 2026-12-14 · user: "i want to create the background images of chapter 06. first check if you have the data to perform this task. if you need anything please ask me." → checked: all data present; bg-artist started on all 45 CH06 records.
+
+## 2026-12-14 · author answers
+- "i have provided single pictures of kabir and veer in combined sheet." → Kabir from `size reference children + tara.png`; Veer, Veer in Clown Disguise, Young Veer from `size reference characters + tara.png`. Crops in `FInalChangesTask/CH06/refs/cast/`.
+- "yes chapter 02 is fractions, decimals and percentage" → CH02 page mark `CH 02 · FRACTIONS, DECIMALS AND PERCENTAGE · PG n`.
