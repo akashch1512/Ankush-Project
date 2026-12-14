@@ -158,5 +158,165 @@
   "pdf": "Output/CH02/CH02-P020.pdf",
   "version": "1797187202-94e8",
   "note": "2026-12-13 v1 after review fixes"
+ },
+ "P021": {
+  "url": "https://claude.ai/artifact/6LCorgMaX74JzMBNvwcrwb",
+  "file_path": "PdfSheetsGenTask/CH02/P021/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P021.pdf",
+  "version": "1797234971-889e",
+  "note": "2026-12-14 v1"
+ },
+ "P022": {
+  "url": "https://claude.ai/artifact/2LCiEeDu6cxyQKPuQ8ZB87",
+  "file_path": "PdfSheetsGenTask/CH02/P022/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P022.pdf",
+  "version": "1797235026-5d07",
+  "note": "2026-12-14 v1"
+ },
+ "P023": {
+  "url": "https://claude.ai/artifact/5ctkpfPjVGPcu34CGdwSQR",
+  "file_path": "PdfSheetsGenTask/CH02/P023/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P023.pdf",
+  "version": "1797235027-5973",
+  "note": "2026-12-14 v1"
+ },
+ "P024": {
+  "url": "https://claude.ai/artifact/TwWeFgqm1Jub9V75q2vnBL",
+  "file_path": "PdfSheetsGenTask/CH02/P024/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P024.pdf",
+  "version": "1797235029-1759",
+  "note": "2026-12-14 v1"
+ },
+ "P025": {
+  "url": "https://claude.ai/artifact/HzDEuPea5cHzei1Qa1h2q1",
+  "file_path": "PdfSheetsGenTask/CH02/P025/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P025.pdf",
+  "version": "1797235047-8187",
+  "note": "2026-12-14 v1"
+ },
+ "P026": {
+  "url": "https://claude.ai/artifact/3QMYuehCThJcrSFHbSbfYA",
+  "file_path": "PdfSheetsGenTask/CH02/P026/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P026.pdf",
+  "version": "1797235048-8f1e",
+  "note": "2026-12-14 v1"
+ },
+ "P027": {
+  "url": "https://claude.ai/artifact/SkARKpprGdTAX38Nncnhqx",
+  "file_path": "PdfSheetsGenTask/CH02/P027/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P027.pdf",
+  "version": "1797235049-1116",
+  "note": "2026-12-14 v1"
+ },
+ "P028": {
+  "url": "https://claude.ai/artifact/A425UB8JvftGrL6mY4Etot",
+  "file_path": "PdfSheetsGenTask/CH02/P028/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P028.pdf",
+  "version": "1797234972-29d1",
+  "note": "2026-12-14 v1"
+ },
+ "P029": {
+  "url": "https://claude.ai/artifact/8C14W46RCy6PuKeGziqrRE",
+  "file_path": "PdfSheetsGenTask/CH02/P029/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P029.pdf",
+  "version": "1797235030-5ba3",
+  "note": "2026-12-14 v1"
+ },
+ "P030": {
+  "url": "https://claude.ai/artifact/Heepmx4ByPSCmHfPDZahnR",
+  "file_path": "PdfSheetsGenTask/CH02/P030/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P030.pdf",
+  "version": "1797234973-1c62",
+  "note": "2026-12-14 v1"
+ },
+ "P031": {
+  "url": "https://claude.ai/artifact/QtoR6xs5tuFjxmxZHhAYF4",
+  "file_path": "PdfSheetsGenTask/CH02/P031/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P031.pdf",
+  "version": "1797235031-bb0f",
+  "note": "2026-12-14 v1"
+ },
+ "P032": {
+  "url": "https://claude.ai/artifact/LBLrn3D1ufvib9XNtKHcPw",
+  "file_path": "PdfSheetsGenTask/CH02/P032/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P032.pdf",
+  "version": "1797234974-8925",
+  "note": "2026-12-14 v1"
+ },
+ "P033": {
+  "url": "https://claude.ai/artifact/Ku88T77WQquU4oU1P86BSD",
+  "file_path": "PdfSheetsGenTask/CH02/P033/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P033.pdf",
+  "version": "1797235050-ea51",
+  "note": "2026-12-14 v1"
+ },
+ "P034": {
+  "url": "https://claude.ai/artifact/JpmnJ6imbnVpArYp25nWSc",
+  "file_path": "PdfSheetsGenTask/CH02/P034/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P034.pdf",
+  "version": "1797234981-bb49",
+  "note": "2026-12-14 v1"
+ },
+ "P035": {
+  "url": "https://claude.ai/artifact/2W15zkwk8mapBHtNMFVUsG",
+  "file_path": "PdfSheetsGenTask/CH02/P035/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P035.pdf",
+  "version": "1797234982-ebb3",
+  "note": "2026-12-14 v1"
+ },
+ "P036": {
+  "url": "https://claude.ai/artifact/APhPohdFQjrjxjh8kNrDDM",
+  "file_path": "PdfSheetsGenTask/CH02/P036/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P036.pdf",
+  "version": "1797234983-45b4",
+  "note": "2026-12-14 v1"
+ },
+ "P037": {
+  "url": "https://claude.ai/artifact/UQHJhknAmRJUG2vEgn4Uk3",
+  "file_path": "PdfSheetsGenTask/CH02/P037/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P037.pdf",
+  "version": "1797235052-f6af",
+  "note": "2026-12-14 v1"
+ },
+ "P039": {
+  "url": "https://claude.ai/artifact/PZ9pZm3ef2XCMcKcRdYHJS",
+  "file_path": "PdfSheetsGenTask/CH02/P039/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P039.pdf",
+  "version": "1797235032-63ba",
+  "note": "2026-12-14 v1"
+ },
+ "P040": {
+  "url": "https://claude.ai/artifact/BcVuZrNFHgFjP3YtDVRV9N",
+  "file_path": "PdfSheetsGenTask/CH02/P040/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P040.pdf",
+  "version": "1797234985-f15c",
+  "note": "2026-12-14 v1"
+ },
+ "P041": {
+  "url": "https://claude.ai/artifact/YZhyVQsLTmpqhccF6yvt3E",
+  "file_path": "PdfSheetsGenTask/CH02/P041/artifact.html",
+  "math": "math-checker PASS 2026-12-14",
+  "pdf": "Output/CH02/CH02-P041.pdf",
+  "version": "1797235033-944c",
+  "note": "2026-12-14 v1"
  }
 }
