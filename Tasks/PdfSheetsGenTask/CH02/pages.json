@@ -10140,7 +10140,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T2.3B, friendly teacher narrator. Manuscript: teaching pause; paused story equipment only, no scenic background behind the maths; no companion quote on this page, so no companion figure (LESSONS 2026-11-26): the space goes to V12. text[0] is the [TeacherBridge]: print it as the bridge note before the lesson (a .tbox), not as body prose. text[4] is the V12 figure [Caption]: print it directly under the figure. Do NOT show or hint how many 1/6 kg portions the 2/3 kg batch makes (the story answer comes later); the 'four plates' are words only. Apples are a textbook example, never drawn as story props. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Teaching block T2.3B, friendly teacher narrator. Manuscript: teaching pause; paused story equipment only, no scenic background behind the maths; no companion quote on this page, so no companion figure (LESSONS 2026-11-26): the space goes to V12. text[0] is the [TeacherBridge]: print it as the bridge note before the lesson (a .tbox), not as body prose. text[4] is the V12 figure [Caption]: print it directly under the figure. Do NOT show or hint how many 1/6 kg portions the 2/3 kg batch makes (the story answer comes later); the 'four plates' are words only. Apples are a textbook example, never drawn as story props. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Four plates are waiting: division counts groups. Three apple rows show 6 / 2 = 3, 6 / 1/2 = 12, 6 / 2/3 = 9.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_A/L02_G",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "indigo cupboard timber down both sides with brass corner plates, the gold moon medallion as the entry cap at top-left, the pale dry-shelf slab edge as the bottom rail (L02_A/L02_G); no countable decoration near the figure"
+    },
+    "hero": "V12 three-row apple strip across the right column's upper half, caption directly under it",
+    "panes": {
+     "bridge": ".tbox note across the top, first",
+     "prose": "two-column cream field, 14/18",
+     "check": "slate for 2/3 x 3/2 = (2x3)/(3x2) = 6/6 = 1 at lower right",
+     "key": "closing 6 / 2/3 = 6 x 3/2 plaque, last"
+    },
+    "illustrate": "V12 exact: three equal bars of the same 6 wholes. Row 1 braces of 2 (3 groups), row 2 groups of 1/2 (12), row 3 groups of 2/3 (9, built from 18 thirds in pairs). Alternate teal/terracotta group fills, no lost pieces, no answers painted beyond manuscript labels; all numerals HTML/SVG text",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal tracks the whole 6 and the group size; terracotta marks the reciprocal 3/2 (second role); gold only on the medallion",
+    "delights": [
+     "the gold moon medallion sits in a cupboard-door recess like the plate's",
+     "a brass ring pull catches a lamp glint at the lower-left rail",
+     "the slab edge shows one faint chip of wear, far from the maths"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Opener: tall-timber sides plus medallion; first of the T2.3B pages",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P047",
@@ -10251,7 +10280,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Example 9 spans P047–P048: P047 prints the three questions and solves (a) only; (b) and (c) are worked on P048, so P047 must not leak 1/6 or 1/2. 'Let’s work it through' is the ledger's subhead. The ribbon is a textbook model, not a story prop: no painted ribbon, figure only. No companion quote on this page: no companion figure. Vary from the previous worked-example pages (P019, and any P041–P045 worked-example): ribbon-measure ledger device, different hero position. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Example 9 spans P047–P048: P047 prints the three questions and solves (a) only; (b) and (c) are worked on P048, so P047 must not leak 1/6 or 1/2. 'Let’s work it through' is the ledger's subhead. The ribbon is a textbook model, not a story prop: no painted ribbon, figure only. No companion quote on this page: no companion figure. Vary from the previous worked-example pages (P019, and any P041–P045 worked-example): ribbon-measure ledger device, different hero position. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "A ribbon cut into 40 equal cells: how many 4/5-m groups fit in 3/8 m? Answer 15/32 of a group.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_B",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "cream stone slab edge with brass trim as the bottom rail, blue lacquer cupboard timber with brass corner caps, a blank measuring-tape/ribbon rule along the top edge (tick marks are unnumbered, irregular and never near the figure) (L02_B)"
+    },
+    "hero": "V13-R two 1 m ribbon bars of exactly 40 cells, full width",
+    "panes": {
+     "band": "heading band + intro paragraph first",
+     "question": "Example 9 card with all three parts (a)-(c) before any working",
+     "ledger": "3/8 / 4/5 working and reciprocal shortcut after",
+     "flap": "length check last"
+    },
+    "illustrate": "V13-R exact: two equal-width bars each 40 equal cells; 15 cells blue, 32 cells gold; braces labelled 15/40 m and 32/40 m per the production note; brace only the 32 cells for one group; cells countable, no hidden cells",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Blue = available 15/40 m, gold = one group 32/40 m (tracked pair), terracotta only for the final 15/32",
+    "delights": [
+     "a brass ribbon clip pins the tape rule at the top-left corner",
+     "the tape's folded tail curls out of the border at the bottom-right, away from the pagemark",
+     "a thread of blue ribbon lies across the slab edge"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Ribbon/tape motif vs P046's cupboard medallion; horizontal bars vs P046's strip",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P048",
@@ -10447,7 +10505,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Continues Example 9 from P047 ((a) solved there). The P048-1 running tag 'Example 9' is the manuscript heading repeated as a continuation marker. Your turn: questions print before the separable Check flap. The size claims in words ('greater than 6', 'smaller than 6', 'a positive fraction below 1', 'greater than 1') are tagged with the comparison entries listed. The last paragraph sets up 'full bottles' for Example 10 (P049); show no bottle art here. No companion quote on this page: no companion figure. Dense page (about 1,900 characters): keep 14/18 text, two columns, no shrinking. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Continues Example 9 from P047 ((a) solved there). The P048-1 running tag 'Example 9' is the manuscript heading repeated as a continuation marker. Your turn: questions print before the separable Check flap. The size claims in words ('greater than 6', 'smaller than 6', 'a positive fraction below 1', 'greater than 1') are tagged with the comparison entries listed. The last paragraph sets up 'full bottles' for Example 10 (P049); show no bottle art here. No companion quote on this page: no companion figure. Dense page (about 1,900 characters): keep 14/18 text, two columns, no shrinking. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Three size checks, 6 / 1/2, 6 / 3/2, 6 / 2/2: does the share get bigger or smaller? A bridge to full bottles.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_C",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "pale slab edge with brass trim, blue timber with the brass bowl-rim curve as quarter-arc corner pieces (L02_C cool filling area)"
+    },
+    "hero": "the three equal '6 / ...' tags in a row across the lower panel",
+    "panes": {
+     "tag": "P048-1 small running tag 'Example 9' continuing P047, first",
+     "card": "P048-2 'Your turn' card, then separable Check strip",
+     "tags": "P048-3 intro line then three equal brass-edged tags, printing only the divisions"
+    },
+    "illustrate": "no new figure; the drawing is the three equal tags (identical size, even spacing) so the reader compares them; no answers on the tags",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal tag edges for the divisor, terracotta only inside the Check strip",
+    "delights": [
+     "one batter drop sits on the slab edge below the tags (a single drop, nowhere near a count)",
+     "a spoon-shaped specular glint across the bowl-rim corner",
+     "the slab shows the faint ring of a bowl base"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Three-panel split vs P047's single field; bowl-rim arcs vs ribbon rule",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P049",
@@ -10637,7 +10723,40 @@
      "desc": "Ahana (pack sheet) leaning lightly at the L02 dry plate shelf, both hands empty on the edge, thoughtful look to the reader; plates, dosas and bottles out of frame; cold dispenser and saffron awning soft behind"
     }
    ],
-   "notes": "Companion inset Q04 is printed because the manuscript gives Ahana's quote; it follows the completed teaching passage (Example 10 and its Your turn), so it sits bottom-right and is read last. Location CH02 L02, paused state of Scene 06A (2/3 kg batch loaded, outlet closed, four empty plates on the dry shelf): the inset shows no plates, bottles or values and changes nothing. '27 ÷ 5 = 5 remainder 2' is tagged '27 = 5 × 5 + 2' (division with remainder); '27/5 = 5 2/5' is tagged '27/5 = 5 + 2/5'; '6 × 1/6 = 1 L, more than our 9/10 L' is tagged '1 > 9/10'. Units (L, kg) are dropped from the tags. Rina and Mr Li are textbook names, not cast: never draw them. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Companion inset Q04 is printed because the manuscript gives Ahana's quote; it follows the completed teaching passage (Example 10 and its Your turn), so it sits bottom-right and is read last. Location CH02 L02, paused state of Scene 06A (2/3 kg batch loaded, outlet closed, four empty plates on the dry shelf): the inset shows no plates, bottles or values and changes nothing. '27 ÷ 5 = 5 remainder 2' is tagged '27 = 5 × 5 + 2' (division with remainder); '27/5 = 5 2/5' is tagged '27/5 = 5 + 2/5'; '6 × 1/6 = 1 L, more than our 9/10 L' is tagged '1 > 9/10'. Units (L, kg) are dropped from the tags. Rina and Mr Li are textbook names, not cast: never draw them. data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Example 10: 9/10 L of juice into 1/6 L bottles gives 27/5 = 5 2/5, so 5 full bottles and 1/15 L left.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_G",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "pale dry-shelf slab as the bottom rail, blue timber cupboards with brass corner plates, a sliver of saffron/teal awning colour at the top-left corner (L02_G low shelf view)"
+    },
+    "hero": "V14 six bottle bars, five full and the sixth exactly two-fifths full, in the right column (x548-840, y24-220), caption under it",
+    "panes": {
+     "ticket": "Example 10 question ticket first",
+     "ledger": "'Let's work it through' 9 steps, result tag from the step text",
+     "figure": "V14 + caption right column",
+     "yourturn": "Your turn card then separable Check flap (right column y228-380)",
+     "inset": "P049-2 companion inset read last, x620-840 y388-618, soft edges opening in the blue timber, balloon is HTML"
+    },
+    "illustrate": "V14 exact: six equal-capacity bottle bars (1/6 L each), five fully filled, the sixth exactly 2/5 filled; leftover marked 1/15 L (not 2/5 L); fills sampled from plate juice amber; countable, no extra bottle",
+    "cast": "Ahana inset V-AHANA-P049 (new art, quote 'A part-filled bottle still isn't a full bottle.'), shelf-end reverse view, hands empty on the slab edge",
+    "colour": "Amber juice fills against teal bottle outlines; terracotta only on the leftover 1/15 L",
+    "delights": [
+     "the sixth bottle's meniscus catches a single lamp highlight",
+     "Ahana steps in from the dry-shelf end with soft edges, leaning on the slab (entry: reverse view from the shelf end)",
+     "saffron awning colour bleeds into the top-left corner only"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Bottle-bar figure + shelf-end inset vs P048's tags",
+    "needs_new_art": true,
+    "new_art_items": [
+     "V-AHANA-P049"
+    ]
+   }
   },
   {
    "page": "P050",
@@ -10729,7 +10848,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Practice 2C starts here; Question 2 (division) is on P051, so do not print it here. Questions print before the separable Check. All eight answers are in simplest form (2/7, 12/49, 21/40, 7/16, 4/39, 25/77, 2/7, 1/15). No companion quote on this page: no companion figure; use the room for generous cards, not decoration. Vary from the last practice-set pages (P020, P036). data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Practice 2C starts here; Question 2 (division) is on P051, so do not print it here. Questions print before the separable Check. All eight answers are in simplest form (2/7, 12/49, 21/40, 7/16, 4/39, 25/77, 2/7, 1/15). No companion quote on this page: no companion figure; use the room for generous cards, not decoration. Vary from the last practice-set pages (P020, P036). data-math notation: every fraction that is divided by, or that is an operand next to ÷, is bracketed in the tag (mathcheck reads a/b ÷ c/d left to right), e.g. the printed '3/8 ÷ 4/5' is tagged '(3/8) ÷ (4/5)'. Print the fractions stacked as the manuscript shows them; only the data-math attribute carries the brackets. Mixed numbers print as '1 1/2' and are tagged '1 + 1/2'. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Practice 2C Q1: eight multiplications, cancel before multiplying.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_A",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "indigo cupboard doors with brass ring pulls as the corner motif, a row of brass weights as a repeated BLANK (unmarked) rail along the top (L02_A working view); no numerals on the weights"
+    },
+    "hero": "the eight question tickets in a 2 x 4 grid (a)-(h), equal size",
+    "panes": {
+     "band": "title band then 'Practice 2C Question 1' subhead and instruction",
+     "tickets": "eight tickets printing only the products, stacked fractions",
+     "check": "separable 'Check your method' flap last"
+    },
+    "illustrate": "tickets only; optional small terracotta cancel-stroke sample inside the Check flap for one pair, exact factors from the manuscript",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal fractions, terracotta cancellation strokes (second role, flap only)",
+    "delights": [
+     "one ring pull hangs slightly open, a thread of warm light from the cupboard",
+     "the weights row dims toward the pagemark break",
+     "a brass hinge shadow along the left rail"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Eight-ticket grid vs P049's ledger+inset",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P051",
@@ -10810,7 +10957,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Practice 2C continues from P050 (Question 1); the heading 'Practice 2C' is kept as the page title, as P035 did for 2B. Question 3 follows on P052. No companion (no manuscript quote on this page): use any spare space for calm paper, not a figure. Question tickets must not leak answers (no reciprocal, no result). Cancellation steps such as ((4 ÷ 2) × 3)/(5 × (2 ÷ 2)) are typeset as stacked fractions with the ÷ inside numerator and denominator exactly as written. (d)'s '4/15 < 4/9' is the check that dividing by 5/3 made 4/9 smaller (the manuscript says it in words; tag only, print nothing extra). data-math notation: the manuscript prints mixed numbers as '1 1/2'; tag them as '1 + 1/2' and typeset them as a whole number plus a stacked fraction, never '11/2'. pipeline/mathcheck.py reads ÷ as '/' left to right, so every fraction in a division is bracketed in its data-math tag: '(1/2) ÷ (1/3)' (print it without the brackets, stacked fractions). Every entry in teaching[].equations was recomputed exactly (Fraction, mathcheck.evaluate) at planning."
+   "notes": "Practice 2C continues from P050 (Question 1); the heading 'Practice 2C' is kept as the page title, as P035 did for 2B. Question 3 follows on P052. No companion (no manuscript quote on this page): use any spare space for calm paper, not a figure. Question tickets must not leak answers (no reciprocal, no result). Cancellation steps such as ((4 ÷ 2) × 3)/(5 × (2 ÷ 2)) are typeset as stacked fractions with the ÷ inside numerator and denominator exactly as written. (d)'s '4/15 < 4/9' is the check that dividing by 5/3 made 4/9 smaller (the manuscript says it in words; tag only, print nothing extra). data-math notation: the manuscript prints mixed numbers as '1 1/2'; tag them as '1 + 1/2' and typeset them as a whole number plus a stacked fraction, never '11/2'. pipeline/mathcheck.py reads ÷ as '/' left to right, so every fraction in a division is bracketed in its data-math tag: '(1/2) ÷ (1/3)' (print it without the brackets, stacked fractions). Every entry in teaching[].equations was recomputed exactly (Fraction, mathcheck.evaluate) at planning.",
+   "art": {
+    "idea": "Practice 2C Q2: four divisions, multiply by the reciprocal; answers in simplest form.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_F",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "the dispenser's long serving handle (dark turned-wood grip on a brass rod) as the top rule ending in a brass finial at the right; thin teal tank sliver at the left (L02_F)"
+    },
+    "hero": "the heading band with a small hinged-card flip (a fraction card turning to its reciprocal) beside the four tickets",
+    "panes": {
+     "band": "heading band first",
+     "tickets": "four tickets (a)-(d) printing only the divisions",
+     "check": "separable Check strip last"
+    },
+    "illustrate": "hinge figure exact: one card 2/3 and its flipped face 3/2 on a brass hinge (the P046 example, no new maths); no answers",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal for the divisor card, terracotta for its flipped reciprocal",
+    "delights": [
+     "wood grain highlight sweeps along the handle",
+     "a lamp glint sits on the brass finial",
+     "the handle's shadow falls faintly onto the cream field's top edge"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Long horizontal handle rule vs P050's door rings",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P052",
@@ -10904,7 +11079,34 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Practice 2C Question 3; Questions 4–6 follow on P053. No companion (no manuscript quote). Question cards print '3/7 × 2/3 + 4/7' and '4/5 − 2/3 ÷ 4/8' only (a faint underline under the operation done first is allowed, no result). The manuscript writes '(12 - 20)/15' with a hyphen: print a true minus sign (−), same text. −8/15 is a negative fraction: typeset the minus sign at the fraction bar's height, never as a hyphen. The number line uses the manuscript's 'taking away 12/15 gets us to 0, 8/15 still to take away' and nothing else. data-math notation: the manuscript prints mixed numbers as '1 1/2'; tag them as '1 + 1/2' and typeset them as a whole number plus a stacked fraction, never '11/2'. pipeline/mathcheck.py reads ÷ as '/' left to right, so every fraction in a division is bracketed in its data-math tag: '(1/2) ÷ (1/3)' (print it without the brackets, stacked fractions). Every entry in teaching[].equations was recomputed exactly (Fraction, mathcheck.evaluate) at planning."
+   "notes": "Practice 2C Question 3; Questions 4–6 follow on P053. No companion (no manuscript quote). Question cards print '3/7 × 2/3 + 4/7' and '4/5 − 2/3 ÷ 4/8' only (a faint underline under the operation done first is allowed, no result). The manuscript writes '(12 - 20)/15' with a hyphen: print a true minus sign (−), same text. −8/15 is a negative fraction: typeset the minus sign at the fraction bar's height, never as a hyphen. The number line uses the manuscript's 'taking away 12/15 gets us to 0, 8/15 still to take away' and nothing else. data-math notation: the manuscript prints mixed numbers as '1 1/2'; tag them as '1 + 1/2' and typeset them as a whole number plus a stacked fraction, never '11/2'. pipeline/mathcheck.py reads ÷ as '/' left to right, so every fraction in a division is bracketed in its data-math tag: '(1/2) ÷ (1/3)' (print it without the brackets, stacked fractions). Every entry in teaching[].equations was recomputed exactly (Fraction, mathcheck.evaluate) at planning.",
+   "art": {
+    "idea": "Practice 2C Q3: order of operations with fractions; (b) goes negative.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_A",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "indigo cupboard-front panels with brass corner plates and ring pulls as the side rails, the cream stone counter slab as the bottom rail (L02_A)"
+    },
+    "hero": "two large stacked question cards (a) and (b), stacked fractions, generous cream",
+    "panes": {
+     "cards": "(a) then (b) expressions only",
+     "check": "separable Check flap last with working"
+    },
+    "illustrate": "the Check flap shows the order of operations with a terracotta first-operation underline; (b)'s negative result gets a cool blue left tag in the flap only",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal expressions, terracotta first operation, cool moon-blue for the negative result",
+    "delights": [
+     "a brass level-line hairline along the stone slab",
+     "one lamp reflection streak on the slab edge",
+     "a ring pull casts a tiny shadow on the rail"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Two big cards vs P051's four tickets",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P053",
@@ -11066,7 +11268,34 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Last page of T2.3B: the story resumes on P054 (manuscript: 'END TEACHING BLOCK T2.3B — STORY RESUMES BELOW'). No companion (no manuscript quote). DELIBERATE WRONG CLAIMS (chapter.json notes: 'P053 x2'): Sarah's '2/5 × 3/8 = 6/4' and Ali's '6/7 ÷ 3/5 = 2/15' are printed exactly as the manuscript questions give them, inside the claim text, and are NEVER tagged as true equalities (the tags are the ≠ forms above); give them no tick, cross or strike on the slips. Q4 is answered without calculating the product: print no product value for Q4 anywhere. Q6 question card shows no bag count. data-math notation: the manuscript prints mixed numbers as '1 1/2'; tag them as '1 + 1/2' and typeset them as a whole number plus a stacked fraction, never '11/2'. pipeline/mathcheck.py reads ÷ as '/' left to right, so every fraction in a division is bracketed in its data-math tag: '(1/2) ÷ (1/3)' (print it without the brackets, stacked fractions). Every entry in teaching[].equations was recomputed exactly (Fraction, mathcheck.evaluate) at planning."
+   "notes": "Last page of T2.3B: the story resumes on P054 (manuscript: 'END TEACHING BLOCK T2.3B — STORY RESUMES BELOW'). No companion (no manuscript quote). DELIBERATE WRONG CLAIMS (chapter.json notes: 'P053 x2'): Sarah's '2/5 × 3/8 = 6/4' and Ali's '6/7 ÷ 3/5 = 2/15' are printed exactly as the manuscript questions give them, inside the claim text, and are NEVER tagged as true equalities (the tags are the ≠ forms above); give them no tick, cross or strike on the slips. Q4 is answered without calculating the product: print no product value for Q4 anywhere. Q6 question card shows no bag count. data-math notation: the manuscript prints mixed numbers as '1 1/2'; tag them as '1 + 1/2' and typeset them as a whole number plus a stacked fraction, never '11/2'. pipeline/mathcheck.py reads ÷ as '/' left to right, so every fraction in a division is bracketed in its data-math tag: '(1/2) ÷ (1/3)' (print it without the brackets, stacked fractions). Every entry in teaching[].equations was recomputed exactly (Fraction, mathcheck.evaluate) at planning.",
+   "art": {
+    "idea": "Q4/Q5 reject a wrong claim by size sense, then Q6 shares 3/7 tonne into 3/112-tonne bags.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L02_E",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "the measuring cup's brass cleaning hinge and support arm as the two upper corner brackets, a thin brass pipe along the bottom edge (L02_E)"
+    },
+    "hero": "the Q4 slip and the Q6 docket card",
+    "panes": {
+     "left": "P053-1 Q4 slip with Sarah's claim verbatim, then Q5",
+     "right": "P053-2 Q6 docket (question only), Check flap below with 4 lines"
+    },
+    "illustrate": "no bag count painted; optional exact docket stub drawn blank; Check flap holds the working only",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal claim ink, terracotta correction in Check, brass hardware",
+    "delights": [
+     "docket has a perforated edge notch",
+     "a brass hinge pin glints at the top-left bracket",
+     "a paper spike stub under the docket"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Two-column slips vs P052's stacked cards",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P054",
@@ -11321,7 +11550,40 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Story resumes after T2.3B (last story page P045: helper loaded the ⅔ kg batch, Ahana set four empty plates, stop still above the lower unlabelled tick). Answering P045's question here is correct: T2.3B has now shown 2/3 ÷ 1/6 = 4. Heat OFF and supply tap closed on the whole page (plate L02_D paints them on/open). The stop moves ONLY in P054-3. The cup's ticks stay unlabelled in the painting (no '⅙ kg' on the cup: plate L02_F's inscription is not used); the caption names the position. The larger mark is never given a value. No character reaches over the cooking plate. Tara is calm. Ahana, Tez and the food helper are out of frame on this page (Ahana returns in P055-3 and takes the handle on P056). Overlay text sits beside fingertips, never under a finger or on a face."
+   "notes": "Story resumes after T2.3B (last story page P045: helper loaded the ⅔ kg batch, Ahana set four empty plates, stop still above the lower unlabelled tick). Answering P045's question here is correct: T2.3B has now shown 2/3 ÷ 1/6 = 4. Heat OFF and supply tap closed on the whole page (plate L02_D paints them on/open). The stop moves ONLY in P054-3. The cup's ticks stay unlabelled in the painting (no '⅙ kg' on the cup: plate L02_F's inscription is not used); the caption names the position. The larger mark is never given a value. No character reaches over the cooking plate. Tara is calm. Ahana, Tez and the food helper are out of frame on this page (Ahana returns in P055-3 and takes the handle on P056). Overlay text sits beside fingertips, never under a finger or on a face.",
+   "art": {
+    "idea": "The stop moved to a larger mark: Navya fastens the cup's stop back at one sixth.",
+    "scene": {
+     "plate": "L02_D (P054-1..3 new art)",
+     "grade": "cold indigo, heat OFF, warm lamp glow crossing the top gutter",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P054-1 wide insert band, P054-2/-3 matched three-quarter pair",
+     "border": "deep graded indigo ground, 8 pt gutters; the dispenser's long serving handle (turned wood on brass rod) as the top rule, the cup's brass grip bracket as corner ornaments (no scale ticks)"
+    },
+    "hero": "Navya's right hand fastening the stop (P054-3)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear",
+     "note": "P054-1 caption sits on the empty counter strip; Vihaan's finger on the blank record line"
+    },
+    "illustrate": "none painted; HTML text only; blank record line, blank book pages",
+    "cast": "Vihaan (P054-1 hand), Navya + Tara in P054-2/-3 (pack sheets, Tara calm)",
+    "colour": "Cool indigo vs one warm lamp line",
+    "delights": [
+     "a brass screw glints as the stop slides down",
+     "dew on the closed tap",
+     "the lamp line crosses the top gutter"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Before/after matched pair vs P053's teaching page",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P054-1",
+     "P054-2",
+     "P054-3"
+    ]
+   }
   },
   {
    "page": "P055",
@@ -11566,7 +11828,39 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Continues P054-3 (stop fastened at one sixth). Heat OFF in P055-1 and P055-2; ON only in P055-3. Two bowls, never confused: the ORIGINAL trial bowl with the recovered 2/15 kg stays on the dry back shelf all page; the SECOND clean check bowl is weighed (P055-1), emptied back into the tank (P055-2) and rests empty on the dry back shelf (P055-3). The balance is the original two-pan beam balance with its tare slider (zeroed for the empty bowl) and exactly one weight; never a gram scale or display. '1/6 kg' is HTML on the weight's blank face; nothing else is labelled. The release into the check bowl and the tap/handle steps happen between panels (manuscript: 'Draw only the result'). Reading order: P055-1, P055-2 (left column) then P055-3; the builder keeps the left column's vertical gutter continuous so the N-path reads. Six-reference cap: P055-3 drops the pear-face sheet and keeps Vihaan just out of frame (the manuscript's 'trio' are all on the cool side; two are shown). Tara is calm. No child reaches over the plate. No numerals painted anywhere."
+   "notes": "Continues P054-3 (stop fastened at one sixth). Heat OFF in P055-1 and P055-2; ON only in P055-3. Two bowls, never confused: the ORIGINAL trial bowl with the recovered 2/15 kg stays on the dry back shelf all page; the SECOND clean check bowl is weighed (P055-1), emptied back into the tank (P055-2) and rests empty on the dry back shelf (P055-3). The balance is the original two-pan beam balance with its tare slider (zeroed for the empty bowl) and exactly one weight; never a gram scale or display. '1/6 kg' is HTML on the weight's blank face; nothing else is labelled. The release into the check bowl and the tap/handle steps happen between panels (manuscript: 'Draw only the result'). Reading order: P055-1, P055-2 (left column) then P055-3; the builder keeps the left column's vertical gutter continuous so the N-path reads. Six-reference cap: P055-3 drops the pear-face sheet and keeps Vihaan just out of frame (the manuscript's 'trio' are all on the cool side; two are shown). Tara is calm. No child reaches over the plate. No numerals painted anywhere.",
+   "art": {
+    "idea": "One cold serving weighs exactly 1/6 kg; the batch is returned; heat goes ON.",
+    "scene": {
+     "plate": "L02_B / L02_F (P055-1..3 new art)",
+     "grade": "navy with a teal sliver; ember warm only in P055-3",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P055-1 medium, P055-2 silent closer, P055-3 tall portrait",
+     "border": "deep navy ground, 8 pt gutters; the beam balance's brass beam as the top rule, a hanging pan as each upper corner ornament, cream slab edge at the bottom, one ember glow at the foot of the tall panel's gutter (decoration only)"
+    },
+    "hero": "the level beam balance (P055-1)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "beam drawn level with one 1/6 kg weight painted BLANK; HTML tag only per manuscript",
+    "cast": "Navya + Tara (P055-1), helper silent (P055-2), helper + Tara + Navya + Ahana (P055-3)",
+    "colour": "Cool teal against one ember",
+    "delights": [
+     "the beam pointer stops dead centre",
+     "dew on the closed tap",
+     "the heater switch indicator warms last"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Silent middle panel vs P054's insert band",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P055-1",
+     "P055-2",
+     "P055-3"
+    ]
+   }
   },
   {
    "page": "P056",
@@ -11848,7 +12142,39 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scene CH02 06D, Location CH02 L02, plate L02_F (corrected serving configuration). Continues P055 (heat ON, cup charged to the 1/6 kg stop, trio behind the cool guard). No batter is released until P057. Ahana's worry is real, not comic. The plate L02_F paints the cup tag and a lit heater: keep the heater ON and paint the tag BLANK; never paint 1/6 or any number. Characters follow the plate's geography: the long handle reaches the cool front left of the tank, the plate shelf is at the right. No maths printed on this page."
+   "notes": "Scene CH02 06D, Location CH02 L02, plate L02_F (corrected serving configuration). Continues P055 (heat ON, cup charged to the 1/6 kg stop, trio behind the cool guard). No batter is released until P057. Ahana's worry is real, not comic. The plate L02_F paints the cup tag and a lit heater: keep the heater ON and paint the tag BLANK; never paint 1/6 or any number. Characters follow the plate's geography: the long handle reaches the cool front left of the tank, the plate shelf is at the right. No maths printed on this page.",
+   "art": {
+    "idea": "Heat is ON; Ahana fears another oversized pour and Navya says the amount is checked.",
+    "scene": {
+     "plate": "L02_F (P056-1..3 new art)",
+     "grade": "ember warm at the plate side against cool street teal",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P056-1 wide, P056-2/-3 matched two-shot",
+     "border": "charcoal-navy ground, 8 pt gutters; the cool brass guard rail as the top rule with a tiny ember pip at the heat end; brass corner caps"
+    },
+    "hero": "Ahana's grip on the raised handle (P056-1)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "none painted",
+    "cast": "Ahana, Navya, Tara (calm, staff right hand)",
+    "colour": "Ember vs cool teal split",
+    "delights": [
+     "the handle stays at rest",
+     "the shut-off tap's red pip",
+     "ember reflected only on the tank brass"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Dialogue two-shot vs P055's silent beats",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P056-1",
+     "P056-2",
+     "P056-3"
+    ]
+   }
   },
   {
    "page": "P057",
@@ -12119,7 +12445,39 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scene CH02 06E, plate L02_F. Distinct supervision, pour and stopped-flow moments: never show the handle raised and lowered, or the cup full and empty, in one image. Lowering the handle isolates the tank feed and opens only the cup outlet. Only the food helper handles the hot surface (it stands back out of frame here). No numbers painted; the captions carry no numbers either. No maths printed on this page."
+   "notes": "Scene CH02 06E, plate L02_F. Distinct supervision, pour and stopped-flow moments: never show the handle raised and lowered, or the cup full and empty, in one image. Lowering the handle isolates the tank feed and opens only the cup outlet. Only the food helper handles the hot surface (it stands back out of frame here). No numbers painted; the captions carry no numbers either. No maths printed on this page.",
+   "art": {
+    "idea": "One controlled pour: Tara at the shut-off, Vihaan reads the mark, Ahana lowers the handle.",
+    "scene": {
+     "plate": "L02_F (P057-1..3 new art)",
+     "grade": "near-black blue with an ember rim at the bottom",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P057-1 wide, P057-2 close handle/cup/plate, P057-3 stopped pool",
+     "border": "dark ground, brass diagonal rule from the long handle across the top-left corner, brass caps"
+    },
+    "hero": "the single measured stream falling from the cup (P057-2)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "none painted",
+    "cast": "Tara, Ahana, Vihaan, Navya",
+    "colour": "Ember pool vs cool blue handle",
+    "delights": [
+     "the thin stream is lamplit",
+     "steam curl rising",
+     "the pool settles round"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Action sequence of three, stream/stop vs P056's talk",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P057-1",
+     "P057-2",
+     "P057-3"
+    ]
+   }
   },
   {
    "page": "P058",
@@ -12388,7 +12746,39 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scene CH02 06F, plates L02_F (P058-1) and L02_G (P058-2, P058-3). One of four equal portions is served; three stay in the dispenser as batter (manuscript: total unserved batter 1/2 kg; not printed). The old oversized and tiny dosas stay unchanged. The handle returns to rest only after the measured pour. Only the helper touches the hot food. P058-3: six refs are used (plate, chart, Ahana, Navya, Vihaan, Tara), so Tez is from behind. No maths printed."
+   "notes": "Scene CH02 06F, plates L02_F (P058-1) and L02_G (P058-2, P058-3). One of four equal portions is served; three stay in the dispenser as batter (manuscript: total unserved batter 1/2 kg; not printed). The old oversized and tiny dosas stay unchanged. The handle returns to rest only after the measured pour. Only the helper touches the hot food. P058-3: six refs are used (plate, chart, Ahana, Navya, Vihaan, Tara), so Tez is from behind. No maths printed.",
+   "art": {
+    "idea": "The finished dosa fits its plate; three equal portions remain; Ahana grins.",
+    "scene": {
+     "plate": "L02_F / L02_G (P058-1..3 new art)",
+     "grade": "warm gold payoff",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P058-1 silent over-shoulder, P058-2 close plate, P058-3 group closer",
+     "border": "warm deep indigo, brass pinstripe with corner caps from the blue timber; cream slab as bottom rail; no countable decoration (four plates stay in-panel only)"
+    },
+    "hero": "the golden dosa on the first of four plates (P058-2)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "exactly four plates in P058-2, one with the dosa, three empty",
+    "cast": "Ahana, Navya, Vihaan, Tara, Tez, food helper",
+    "colour": "Gold payoff vs the earlier embers",
+    "delights": [
+     "warm steam",
+     "the dosa edge crisp gold",
+     "Tez peeks at the plate"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Payoff gold vs P057's ember/black",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P058-1",
+     "P058-2",
+     "P058-3"
+    ]
+   }
   },
   {
    "page": "P059",
@@ -12670,7 +13060,39 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scene CH02 07A. P059-1 L02_A (left cooking counter), P059-2 and P059-3 L03_A (packing bench / Return Walk doorway). The trio and Tara move to the packing area between P059-1 and P059-3 off-panel; no character appears twice in one image. P059-2 shows ONE departure only (never the same assistant entering and leaving); the caption covers the later return. Food trays leave before any drink trolley; the sixteen-cup trolley stays empty of drinks. P059-3 reuses P007-2 (same note close-up); the SURFACE TEXT is HTML on the blank sheet, printed exactly once, and NOT repeated on P060. Folding and flight happen between P059 and P060; no Pip dialogue. No maths printed."
+   "notes": "Scene CH02 07A. P059-1 L02_A (left cooking counter), P059-2 and P059-3 L03_A (packing bench / Return Walk doorway). The trio and Tara move to the packing area between P059-1 and P059-3 off-panel; no character appears twice in one image. P059-2 shows ONE departure only (never the same assistant entering and leaving); the caption covers the later return. Food trays leave before any drink trolley; the sixteen-cup trolley stays empty of drinks. P059-3 reuses P007-2 (same note close-up); the SURFACE TEXT is HTML on the blank sheet, printed exactly once, and NOT repeated on P060. Folding and flight happen between P059 and P060; no Pip dialogue. No maths printed.",
+   "art": {
+    "idea": "The checked portions keep coming; wrap trays go out; Pip carries Ahana's update to Ira.",
+    "scene": {
+     "plate": "L02_A / L03_A; P059-3 reuse P007-2",
+     "grade": "moonlit dusk, cool",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P059-1 wide frontal, P059-2 low wide, P059-3 reuse crop 1.3:1",
+     "border": "indigo ground, brass border from L02_A cupboard fronts and the L03_A packing bench"
+    },
+    "hero": "the saffron assistants carrying trays out (P059-2)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "the note on P059-3 is HTML over a BLANK sheet",
+    "cast": "food helper, Ahana trio + Tara + Tez (backs), saffron assistants, Ahana + Pip (P007-2)",
+    "colour": "Cool moon + one warm clip",
+    "delights": [
+     "Pip's clip empty then holds the note",
+     "tray steam",
+     "Tez glances"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Hand-off sequence vs P058",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P059-1",
+     "P059-2"
+    ],
+    "reuse": "P059-3 reuses FInalChangesTask/CH02/out/P007-2.png, plan crop 1.3:1"
+   }
   },
   {
    "page": "P060",
@@ -13068,7 +13490,40 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scene CH02 07B, Location CH02 L04 (P060-1 L04_B, P060-2..4 L04_A). Do not print the update a second time: its words are on P059 only. Kabir has no pack sheet (back / lost profile only). The girl in green has no sheet: she drives P060-3/4, so she is staged three-quarter back with her gaze read from her head turn, while Ira (sheet) carries the readable face. Main Gate leaves stay closed; food delivery uses the small service doorway. No drinks appear yet (they come later from the sixteen-cup trolley). No maths printed."
+   "notes": "Scene CH02 07B, Location CH02 L04 (P060-1 L04_B, P060-2..4 L04_A). Do not print the update a second time: its words are on P059 only. Kabir has no pack sheet (back / lost profile only). The girl in green has no sheet: she drives P060-3/4, so she is staged three-quarter back with her gaze read from her head turn, while Ira (sheet) carries the readable face. Main Gate leaves stay closed; food delivery uses the small service doorway. No drinks appear yet (they come later from the sixteen-cup trolley). No maths printed.",
+   "art": {
+    "idea": "At the Old Blue Gate Ira reads the update and reassures the girl in green.",
+    "scene": {
+     "plate": "L04_A / L04_B (P060-1..4 new art)",
+     "grade": "gate blue hour with lamp amber",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P060-1 small, P060-2 wide, P060-3/-4 matched pair",
+     "border": "gate-blue plank border with brass studs and strap-hinge corners, gold pinstripe"
+    },
+    "hero": "Ira's open-palm reassurance (P060-4)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "folded note unreadable",
+    "cast": "Ira, Pip, Kabir (no pack sheet), girl in green, saffron assistant, gate helper",
+    "colour": "Blue against amber",
+    "delights": [
+     "the tray steam",
+     "the gate studs glint",
+     "Pip on the bench arm"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Gate exterior vs the cooking counters",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P060-1",
+     "P060-2",
+     "P060-3",
+     "P060-4"
+    ]
+   }
   },
   {
    "page": "P061",
@@ -13163,7 +13618,7 @@
      ],
      "props_state": [
       "assistant's empty tray flat on the dry back edge (frame-left dry end)",
-      "recipe jugs as the plate: first (left) jug liquid at its 0.75 L line, second (right) jug a little lower at 0.7 L; no numerals",
+      "recipe jugs as the plate: first (RIGHT, beside the recipe card) jug liquid at its 0.75 L line, second (LEFT) jug a little lower at 0.7 L; no numerals",
       "brass urn tap closed; capped reserve bottle on the low shelf as the plate; small transfer jug empty",
       "no two-dial siphon, no extra pour, no pouring in progress (manuscript)",
       "fixed work lamp above-left lit amber; cool full-moon light; plate lighting otherwise unchanged",
@@ -13202,7 +13657,7 @@
       "kind": "new",
       "item": "P061-2",
       "aspect": "landscape 1536x1024",
-      "frame": "close insert on the slab (L05_A, much closer, camera at slab height): the fixed work-lamp bracket in the upper-left corner, the pale counter edge across the bottom. The first (left) teal recipe jug fills the centre-left with its aisle-facing sight window showing the liquid exactly at a level tick, a small BLANK level tag beside that tick; the BLANK recipe card stands just right of the jug. Ahana's right index fingertip points to the jug's level mark (almost touching, not covering it); her empty left hand rests flat on the clear pale edge at the bottom. Only her hands and teal cuffs are in view, no face. The upper-right 56% x 30% (plain indigo backdrop wall) stays EMPTY for the caption. No equality sign or any mark linking the card and the jug. No lettering or numerals anywhere in the painting: the recipe card, every tag and the jugs' and urn's sight-window scales are painted BLANK or as plain unnumbered ticks (the plates paint '¾ L' and other marks: paint them blank).",
+      "frame": "close insert on the slab (L05_A, much closer, camera at slab height): the fixed work-lamp bracket in the upper-left corner, the pale counter edge across the bottom. The first (RIGHT, beside the recipe card) teal recipe jug fills the centre with its aisle-facing sight window showing the liquid exactly at a level tick, a small BLANK level tag beside that tick; the BLANK recipe card stands beside it as on the plate; the second (left) jug is only a soft edge. Ahana's right index fingertip points to the jug's level mark (almost touching, not covering it); her empty left hand rests flat on the clear pale edge at the bottom. Only her hands and teal cuffs are in view, no face. The upper-right 56% x 30% (plain indigo backdrop wall) stays EMPTY for the caption. No equality sign or any mark linking the card and the jug. No lettering or numerals anywhere in the painting: the recipe card, every tag and the jugs' and urn's sight-window scales are painted BLANK or as plain unnumbered ticks (the plates paint '¾ L' and other marks: paint them blank).",
       "refs": [
        "BagroundGenTask/ch02/out/plates/L05_A.png",
        "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
@@ -13306,7 +13761,7 @@
       }
      ],
      "props_state": [
-      "recipe jugs as the plate: first (left) jug liquid at its 0.75 L line, second (right) jug a little lower at 0.7 L; no numerals",
+      "recipe jugs as the plate: first (RIGHT, beside the recipe card) jug liquid at its 0.75 L line, second (LEFT) jug a little lower at 0.7 L; no numerals",
       "brass urn tap closed; capped reserve bottle on the low shelf as the plate; small transfer jug empty",
       "no two-dial siphon, no extra pour, no pouring in progress (manuscript)",
       "fixed work lamp above-left lit amber; cool full-moon light; plate lighting otherwise unchanged",
@@ -13336,7 +13791,39 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Continuity: P060 ends at the Gate (Ira, the girl in green); P061 cuts back across Food Street to the right-hand drink counter (L05), the opposite side of the lane from the L02 cooking counter (never behind it). The returning assistant is the saffron assistant that carried the wrap tray in P060. Tez was at Food Street on P059 but is not named in Scene 08A: keep him out of frame (L05_B's small-animal place stays empty). Jug state for the whole sequence: first jug 0.75 L, second jug 0.7 L (later pages confirm 'The next jug holds 0.7 litre'). Do NOT print or imply ¾ = 0.75 yet (manuscript: 'Do not add an equality sign yet'); P062 teaches it. The ¾ L and 0.75 L labels are HTML on blank painted surfaces; they are labels, not equations (no data-math). Plate L05_A paints a '¾ L' card and L05_B paints '0.75 L' check tags: the panel art paints them blank. Text reserves sized: caption 1 ≈ 300 chars at 0.5 x 816 pt → 6 lines (126 pt ≈ 0.37 of 340); caption 2 ≈ 85 chars → 3 lines (72 pt ≈ 0.29 of 252); bubble 36 chars → 2 lines."
+   "notes": "Continuity: P060 ends at the Gate (Ira, the girl in green); P061 cuts back across Food Street to the right-hand drink counter (L05), the opposite side of the lane from the L02 cooking counter (never behind it). The returning assistant is the saffron assistant that carried the wrap tray in P060. Tez was at Food Street on P059 but is not named in Scene 08A: keep him out of frame (L05_B's small-animal place stays empty). Jug state for the whole sequence: first jug 0.75 L, second jug 0.7 L (later pages confirm 'The next jug holds 0.7 litre'). Do NOT print or imply ¾ = 0.75 yet (manuscript: 'Do not add an equality sign yet'); P062 teaches it. The ¾ L and 0.75 L labels are HTML on blank painted surfaces; they are labels, not equations (no data-math). Plate L05_A paints a '¾ L' card and L05_B paints '0.75 L' check tags: the panel art paints them blank. Text reserves sized: caption 1 ≈ 300 chars at 0.5 x 816 pt → 6 lines (126 pt ≈ 0.37 of 340); caption 2 ≈ 85 chars → 3 lines (72 pt ≈ 0.29 of 252); bubble 36 chars → 2 lines.",
+   "art": {
+    "idea": "A returning assistant cannot match 3/4 L to a jug marked 0.75 L.",
+    "scene": {
+     "plate": "L05_A / L05_B (P061-1..3 new art)",
+     "grade": "amber lamp against teal glaze",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P061-1 wide, P061-2 close slab insert, P061-3 medium Ahana",
+     "border": "indigo timber panels with brass trim and the gold moon medallion as corner pieces, cream slab edge as bottom rail, a teal-glaze sliver from the recipe jugs"
+    },
+    "hero": "the two jugs at different levels (P061-1)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "jug scales blank; the first (0.75 L) jug is the RIGHT jug beside the recipe card, the second (0.7 L) is the LEFT jug",
+    "cast": "drink assistant, Ahana, Navya, Vihaan (back), Tara",
+    "colour": "Teal glaze against amber",
+    "delights": [
+     "lamp bracket glow",
+     "the urn's cap",
+     "levels differ"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "New location L05 vs L02/L03",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P061-1",
+     "P061-2",
+     "P061-3"
+    ]
+   }
   },
   {
    "page": "P062",
@@ -13520,7 +14007,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T2.4 opens here (story paused at the drink counter, Scene 08A). text[0] of the first block is the [TeacherBridge]: print it as the bridge note, not as body prose. The two [Caption] lines (first block text[3], second block text[3]) print directly under V15 and V16. The last line of the second block is the expanded form: a key-result plaque, tagged. '4 tenths = 4/10' etc. are tagged as 4 × (1/10) = 4/10 = 0.4; '1 hundred = 100' as 1 × 100 = 100. The V16 statements 'each new part is 1/100 of the original whole' are tagged as (1/10) ÷ 10 = 1/100 = 0.01 etc. No companion quote on this page: no companion figure; the space goes to V15/V16. Do not show the juice ¾ = 0.75 link here (it arrives with Example 11 on P063). Vary from the last concept pages (P046 and the earlier T2.3 concept pages). data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Teaching block T2.4 opens here (story paused at the drink counter, Scene 08A). text[0] of the first block is the [TeacherBridge]: print it as the bridge note, not as body prose. The two [Caption] lines (first block text[3], second block text[3]) print directly under V15 and V16. The last line of the second block is the expanded form: a key-result plaque, tagged. '4 tenths = 4/10' etc. are tagged as 4 × (1/10) = 4/10 = 0.4; '1 hundred = 100' as 1 × 100 = 100. The V16 statements 'each new part is 1/100 of the original whole' are tagged as (1/10) ÷ 10 = 1/100 = 0.01 etc. No companion quote on this page: no companion figure; the space goes to V15/V16. Do not show the juice ¾ = 0.75 link here (it arrives with Example 11 on P063). Vary from the last concept pages (P046 and the earlier T2.3 concept pages). data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Tenths, hundredths and thousandths as decimals: place value of 123.456 and the zoom strip.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_A",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "indigo timber panel with brass trim, the gold moon medallion as corner caps, cream marble slab bottom rail, thin teal-glaze sliver at top-left (L05_A drink counter)"
+    },
+    "hero": "V16 staged strip-zoom figure (1 -> one tenth -> one hundredth -> thousandths) filling the right panel",
+    "panes": {
+     "bridge": ".tbox note first (left column)",
+     "left": "P062-1 section title, intro, V15 place-value table",
+     "right": "P062-2 V16 + its caption, the three paragraphs, expanded form of 123.456 last"
+    },
+    "illustrate": "V15 table of 123.456 with a visible decimal-point marker between ones and tenths, digits aligned with their values; V16 exact: bar of 1, one of ten parts blue (0.1), zoom bracket to ten hundredths, further zoom of one hundredth into ten thousandths; each zoom explicitly labelled as a zoom",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal for tenths, terracotta for hundredths, gold for thousandths on the strips (tracked trio)",
+    "delights": [
+     "a brass decimal-point pin sits on the table's rail like a drink-counter rivet",
+     "a lamp glint travels across the medallion",
+     "the teal glaze sliver brightens where the zoom bracket points"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Opens L05; vertical zoom ladder vs V12 horizontal rows",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P063",
@@ -13690,7 +14205,34 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Question before solution: the Example 11 question card ((a)–(c)) prints first in panel 2; only (a) is solved here, (b) and (c) are solved on P064, so P063 must not show 1.5 or 2.1. The 1 ÷ 3 text says '10 ÷ 3 = 3 remainder 1': tagged '10 = 3 × 3 + 1'; 'Each person gets 0.3, with 1 tenth left' tagged '1 = 3 × 0.3 + 0.1' (and the hundredths step likewise). '1/3 = 0.333…' prints exactly with the ellipsis and is tagged '1/3 ≈ 0.333'. '30 ÷ 4 gives 7 tenths … 2 left' tagged '30 = 7 × 4 + 2'. The second block's text[5] is the V17-R8 [Caption]: print it directly under the long division. The juice link (¾ L recipe vs 0.75 L jug, P061) can be echoed by colour only (the teal jug tint on the 0.75 result), no new words or art. No companion quote: no companion figure. Dense page (about 2,000 characters): keep 14/18 body, no shrinking; the left column is the longer one. data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Question before solution: the Example 11 question card ((a)–(c)) prints first in panel 2; only (a) is solved here, (b) and (c) are solved on P064, so P063 must not show 1.5 or 2.1. The 1 ÷ 3 text says '10 ÷ 3 = 3 remainder 1': tagged '10 = 3 × 3 + 1'; 'Each person gets 0.3, with 1 tenth left' tagged '1 = 3 × 0.3 + 0.1' (and the hundredths step likewise). '1/3 = 0.333…' prints exactly with the ellipsis and is tagged '1/3 ≈ 0.333'. '30 ÷ 4 gives 7 tenths … 2 left' tagged '30 = 7 × 4 + 2'. The second block's text[5] is the V17-R8 [Caption]: print it directly under the long division. The juice link (¾ L recipe vs 0.75 L jug, P061) can be echoed by colour only (the teal jug tint on the 0.75 result), no new words or art. No companion quote: no companion figure. Dense page (about 2,000 characters): keep 14/18 body, no shrinking; the left column is the longer one. data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "The fraction bar is division: 19/100 = 0.19, 1/3 = 0.333..., and Example 11 begins with 3/4 = 0.75.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_C",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "cream slab edge with brass trim, the brass scale platform's rim and the bowl curve as corner pieces, indigo front panels (L05_C dry weighing end)"
+    },
+    "hero": "V17-R8 long division of 3.00 by 4 as a ledger on the right",
+    "panes": {
+     "left": "P063-1 subhead and seven concept paragraphs, optional exact ledger",
+     "right": "P063-2 Example 11 question card FIRST, then 3/4 worked by long division (V17-R8)"
+    },
+    "illustrate": "V17-R8 exact: 3.00 / 4 with aligned decimal points; 30 - 28 = 2 tenths, exchange to 20 hundredths, 20 - 20 = 0; quotient 0.75; optional 1/3 repeated exchange ledger",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal quotient digits, terracotta remainders (second role)",
+    "delights": [
+     "a brass scale pan rim curves into the top-right corner",
+     "a tiny balance pointer rests at centre on the bottom rail, no numbers",
+     "the slab edge has a thin lamp reflection"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Long-division ledger vs P062's strip zoom",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P064",
@@ -13804,7 +14346,34 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Continues Example 11 from P063 ((a) solved there): print a small 'Example 11' continuation tag. Your turn: the three questions print on their card BEFORE the separable 'Check your method' flap; no answer on the card or in any figure near it. '3 wholes between 2 … 1 whole left' tagged '3 = 1 × 2 + 1'. Mixed numbers 2 1/10 and 5 1/4 print as mixed numbers and are tagged 2 + 1/10, 5 + 1/4. No companion quote on this page: no companion figure; the space goes to the share bar. Vary from P063 (long-division hero) and P048 (worked-example + your-turn). data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Continues Example 11 from P063 ((a) solved there): print a small 'Example 11' continuation tag. Your turn: the three questions print on their card BEFORE the separable 'Check your method' flap; no answer on the card or in any figure near it. '3 wholes between 2 … 1 whole left' tagged '3 = 1 × 2 + 1'. Mixed numbers 2 1/10 and 5 1/4 print as mixed numbers and are tagged 2 + 1/10, 5 + 1/4. No companion quote on this page: no companion figure; the space goes to the share bar. Vary from P063 (long-division hero) and P048 (worked-example + your-turn). data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Example 11 (b) 3/2 = 1.5 by sharing, (c) 2 1/10 = 2.1; Your turn 1/2, 7/5, 5 1/4.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_B",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "indigo support posts with brass corner plates and the gold moon-and-stars medallion, the stone lip as the top rule (L05_B low counter view)"
+    },
+    "hero": "an optional exact share-bar SVG beside Example 11 (b)",
+    "panes": {
+     "left": "Example 11 (b)(c) with the share bar",
+     "right": "Your turn card then separable Check flap"
+    },
+    "illustrate": "share bar exact: 3 halves shared into 10 equal parts per whole where needed, 15 tenths shaded for 1.5; equivalent tenths/hundredths strips for the Your turn only in Check",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal tenths, terracotta hundredths",
+    "delights": [
+     "the moon-and-stars medallion catches a lamp glint",
+     "the stone lip carries one chipped corner",
+     "a post shadow crosses the rail"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Share-bar figure vs P063's ledger",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P065",
@@ -13912,7 +14481,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Example 12 question card prints before 'Let’s work it through'. '.35 means 35 hundredths' is words only. Mixed number 1 7/20 prints as a mixed number and is tagged 1 + 7/20. 'Your turn after Example 12' (0.42, 12.5) is on P066: do not print it here. No companion quote on this page (Tara's Q05 quote belongs to P066): no companion figure. data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning."
+   "notes": "Example 12 question card prints before 'Let’s work it through'. '.35 means 35 hundredths' is words only. Mixed number 1 7/20 prints as a mixed number and is tagged 1 + 7/20. 'Your turn after Example 12' (0.42, 12.5) is on P066: do not print it here. No companion quote on this page (Tara's Q05 quote belongs to P066): no companion figure. data-math notation: decimals are exact; a mixed number prints as '2 1/10' and is tagged '2 + 1/10'; 'n ÷ d = q remainder r' is tagged 'n = q × d + r'; a recurring decimal printed '0.333…' is tagged with ≈ ('1/3 ≈ 0.333'); fractions next to ÷ are bracketed only inside data-math. Print fractions stacked as the manuscript shows them. Every entry in teaching[].equations was recomputed exactly (Fraction) at planning.",
+   "art": {
+    "idea": "Decimals back to fractions by the place of the last digit: 0.6 = 3/5, 1.35 = 27/20.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_A",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "brass urn bands and its calibrated sight tube as a vertical side rail (unnumbered, no ticks near the evidence), indigo timber with brass corner caps (L05_A urn end)"
+    },
+    "hero": "the exact place strip for 0.6 and 0.35 (optional) and the Example 12 working",
+    "panes": {
+     "rules": "rule paragraphs first",
+     "strip": "place strip",
+     "example": "Example 12 card then working"
+    },
+    "illustrate": "place strip exact: 0.6 as 6 tenths, 0.35 as 35 hundredths = 7/20 plus 1 whole; simplifying shown by terracotta cancel",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal place, terracotta simplifying",
+    "delights": [
+     "the urn's sight tube glows warm",
+     "a brass band reflects the tube",
+     "a tap handle outline at the lower-left rail"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Urn tube side rail vs P064's posts",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P066",
@@ -14079,7 +14676,38 @@
      "desc": "Tara (pack sheet, always calm) at the cool L05 drink-counter end, staff in her right hand, left palm open to the reader, warm closed-mouth near-smile; fixed lamp glow and pale counter edge only, no jugs or levels"
     }
    ],
-   "notes": "Your turn after Example 12 (T2.4) and companion inset Q05: Tara's quote is the manuscript's, so the inset is printed, read last (bottom-right). The Check flap is separable (answers_on_page true, but covered/folded). Tags: '12 1/2' prints as a mixed number and is tagged '12 + 1/2'; '12.5 = 12 1/2' → '12.5 = 12 + 1/2'; the calculator line '3 ÷ 4 … 0.75' → '3 ÷ 4 = 0.75'; the toggle '3/4 and 0.75' → '3/4 = 0.75'. Paused story state of Scene 08A at L05: first jug 0.75 L, second jug not yet compared (0.7 L) — the inset shows neither. Every equation was recomputed exactly at planning."
+   "notes": "Your turn after Example 12 (T2.4) and companion inset Q05: Tara's quote is the manuscript's, so the inset is printed, read last (bottom-right). The Check flap is separable (answers_on_page true, but covered/folded). Tags: '12 1/2' prints as a mixed number and is tagged '12 + 1/2'; '12.5 = 12 1/2' → '12.5 = 12 + 1/2'; the calculator line '3 ÷ 4 … 0.75' → '3 ÷ 4 = 0.75'; the toggle '3/4 and 0.75' → '3/4 = 0.75'. Paused story state of Scene 08A at L05: first jug 0.75 L, second jug not yet compared (0.7 L) — the inset shows neither. Every equation was recomputed exactly at planning.",
+   "art": {
+    "idea": "Your turn 0.42 = 21/50, 12.5 = 25/2, then a calculator checks 3/4 = 0.75; Tara's quote reads last.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_A",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "royal-blue lacquered counter panels with the gold moon medallion as corner caps, a pale marble counter-edge bottom rail, thin teal-glaze sliver at top-left (L05_A)"
+    },
+    "hero": "V18 calculator figure showing 3 / 4 then 0.75 and a separate toggle to 3/4",
+    "panes": {
+     "left": "Your turn card (x24-500) then separable Check flap",
+     "right": "V18 calculator (x512-840,y24-370), its two steps and caption",
+     "inset": "P066-2 Tara inset x620-840,y380-618, read last, balloon is HTML"
+    },
+    "illustrate": "V18 exact generic scientific calculator: display, digits, decimal point, divide, equals and a labelled fraction/decimal key; 3 / 4 = shows 0.75; keys drawn as SVG per production note",
+    "cast": "Tara inset V-TARA-P066 (new art, calm, staff in right hand, left palm open); quote 'The number looks different. The amount hasn't changed.'",
+    "colour": "Teal key press order, terracotta the fraction/decimal toggle",
+    "delights": [
+     "Tara steps in from the drink-counter end with soft edges, lamp glow behind her",
+     "calculator display glows warm gold (not cyan)",
+     "the marble counter edge bottom rail catches the lamp"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Calculator figure + Tara inset vs P065's strip",
+    "needs_new_art": true,
+    "new_art_items": [
+     "V-TARA-P066"
+    ]
+   }
   },
   {
    "page": "P067",
@@ -14164,7 +14792,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Practice 2D Question 1 (T2.4). The page title is the section heading 'Practice 2D'. Mixed numbers print as '1 12/60' and '3 9/25' and are tagged '1 + 12/60' and '3 + 9/25'. Answers sit on the separable Check strip, never in the ticket slots. No art. Every equation was recomputed exactly at planning."
+   "notes": "Practice 2D Question 1 (T2.4). The page title is the section heading 'Practice 2D'. Mixed numbers print as '1 12/60' and '3 9/25' and are tagged '1 + 12/60' and '3 + 9/25'. Answers sit on the separable Check strip, never in the ticket slots. No art. Every equation was recomputed exactly at planning.",
+   "art": {
+    "idea": "Practice 2D Q1: six fractions to decimals.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_C",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "cream marble slab as the bottom rail, brass scale-pan discs as corner caps, blue lacquer wall as the side bands (L05_C)"
+    },
+    "hero": "the six question tickets in a 3 x 2 grid",
+    "panes": {
+     "band": "heading band + Question 1 instruction (y24-90)",
+     "tickets": "six tickets printing the fractions only",
+     "check": "separable Check strip last"
+    },
+    "illustrate": "tickets only; scale-pan discs are blank and uncountable",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal fractions, terracotta in the Check strip only",
+    "delights": [
+     "a brass pan disc catches the light at top-left",
+     "a blank balance arm crosses the heading band",
+     "the marble slab vein runs under the pagemark break"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Six-ticket grid vs P066's figure page",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P068",
@@ -14348,7 +15004,34 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Practice 2D Q2–Q4 (end of T2.4: 'STORY RESUMES BELOW' after this page). Mixed numbers '7 11/50', '100 3/5', '25 7/20' are tagged whole + fraction. Q4's question sentence contains Joseph's FALSE claim '7.105 > 7.20' (and the true '105 > 20'): print it verbatim but do NOT tag it data-math (it is a quoted wrong argument); the tagged comparison is '7.105 < 7.20' from the Check. '105 thousandths is less than 200 thousandths' is tagged '105/1000 < 200/1000'. 5.13 = 513/100 is already simplest (513 = 3³ × 19, 100 = 2² × 5²). Joseph is a textbook name: never draw him. Every equation was recomputed exactly at planning."
+   "notes": "Practice 2D Q2–Q4 (end of T2.4: 'STORY RESUMES BELOW' after this page). Mixed numbers '7 11/50', '100 3/5', '25 7/20' are tagged whole + fraction. Q4's question sentence contains Joseph's FALSE claim '7.105 > 7.20' (and the true '105 > 20'): print it verbatim but do NOT tag it data-math (it is a quoted wrong argument); the tagged comparison is '7.105 < 7.20' from the Check. '105 thousandths is less than 200 thousandths' is tagged '105/1000 < 200/1000'. 5.13 = 513/100 is already simplest (513 = 3³ × 19, 100 = 2² × 5²). Joseph is a textbook name: never draw him. Every equation was recomputed exactly at planning.",
+   "art": {
+    "idea": "Practice 2D Q2-Q4: decimals to simplest fractions, improper fractions, and Joseph's error 7.105 vs 7.20.",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_B",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "blue lacquer panel with brass corner straps and rivets, a gold star medallion only at the entry (L05_B low counter view)"
+    },
+    "hero": "the small place-value strip for 7.105 and 7.20 beside Q4's claim slip",
+    "panes": {
+     "left": "P068-1 Q2 and Q3 with separable Check flaps (densest page)",
+     "right": "P068-2 Q4 claim slip + Check flap + the place-value strip"
+    },
+    "illustrate": "place-value strip exact: 7.105 and 7.20 aligned by place, so 7.105 < 7.20 shows in the Check only",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal first number, terracotta second",
+    "delights": [
+     "a brass rivet sparkles at the corner strap",
+     "the star medallion gleams once, at the entry",
+     "the stone lip chip repeats P064 sparingly"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Dense two-column practice vs P067's grid",
+    "needs_new_art": false
+   }
   },
   {
    "page": "P069",
@@ -14608,7 +15291,39 @@
    "teaching": [],
    "asides": [],
    "spot_art": [],
-   "notes": "Scene CH02 08B at L05 (all panels L05_A). Jug identity: the RIGHT teal jug (beside the plate's recipe card) is the FIRST, verified 0.75 L jug; the LEFT teal jug is the SECOND, 0.7 L jug — master: align P061-2 (the ¾ L / 0.75 L insert) with this. Cast places per Scene 08A/08B: Ahana nearest the measuring jug (left), Navya at the dry record end (far left), Vihaan between them one step back, Tara behind Ahana, Tez on the paving; P069-2/3 frame only the recipe-jug area, so Ahana, Vihaan, Tara and Tez are out of frame (≤6 refs). The drink assistant is the saffron wooden assistant (Wooden Fair Helpers sheet + wooden helpers size chart), never a robot. Do NOT print or show the comparison (0.7 < 0.75), a top-up or a percentage: the second jug stays at 0.7 L until T2.5 is complete. The fixed lamp is above-left and lit. All values (¾ L, 0.75 L, 0.7 L) are HTML over blank painted tags; no maths painted. No teaching equations on this page."
+   "notes": "Scene CH02 08B at L05 (all panels L05_A). Jug identity: the RIGHT teal jug (beside the plate's recipe card) is the FIRST, verified 0.75 L jug; the LEFT teal jug is the SECOND, 0.7 L jug — master: align P061-2 (the ¾ L / 0.75 L insert) with this. Cast places per Scene 08A/08B: Ahana nearest the measuring jug (left), Navya at the dry record end (far left), Vihaan between them one step back, Tara behind Ahana, Tez on the paving; P069-2/3 frame only the recipe-jug area, so Ahana, Vihaan, Tara and Tez are out of frame (≤6 refs). The drink assistant is the saffron wooden assistant (Wooden Fair Helpers sheet + wooden helpers size chart), never a robot. Do NOT print or show the comparison (0.7 < 0.75), a top-up or a percentage: the second jug stays at 0.7 L until T2.5 is complete. The fixed lamp is above-left and lit. All values (¾ L, 0.75 L, 0.7 L) are HTML over blank painted tags; no maths painted. No teaching equations on this page.",
+   "art": {
+    "idea": "The first jug confirms 3/4 L = 0.75 L; the helper pauses over the second jug (0.7 L) and asks if it is short or too much.",
+    "scene": {
+     "plate": "L05_A (P069-1..3 new art)",
+     "grade": "warm lamp gold over teal glaze",
+     "mirror": false,
+     "blank": "every label, card, tag, book page and scale painted BLANK; HTML adds all text",
+     "crop": "P069-1 tall close, P069-2/-3 locked matched pair",
+     "border": "royal-blue lacquer gutters with gold pinstripe, brass corner caps from the counter's corner straps, the fixed lamp's warm gold as the accent, teal jug glaze as a sliver"
+    },
+    "hero": "the two jugs at 0.75 L (right, first) and 0.7 L (left, second) and the helper's paused pot (P069-2)",
+    "panes": {
+     "captions": ".tbox captions (cream #F7F1E3, copper hairline, 14/18) on calm painted areas",
+     "balloons": "white sans balloons, short tail 2-6 pt short of the face, approach from the open side; never over a head, 12 pt clear"
+    },
+    "illustrate": "jugs equal capacity; RIGHT jug beside the recipe card = first jug 0.75 L; LEFT jug = second jug 0.7 L; scales and tags blank; HTML only supplies values",
+    "cast": "Ahana (P069-1), saffron drink assistant + Navya (P069-2/-3)",
+    "colour": "Amber lamp against teal glaze",
+    "delights": [
+     "the pot hangs unmoved",
+     "the drop on the spout",
+     "lamp glow on the brass tag"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Tall close + locked matched pair vs P068's teaching",
+    "needs_new_art": true,
+    "new_art_items": [
+     "P069-1",
+     "P069-2",
+     "P069-3"
+    ]
+   }
   },
   {
    "page": "P070",
@@ -14771,7 +15486,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching block T2.5 opens (Scene 08B paused: second jug at 0.7 L, NOT compared yet; no companion quote, no art). Example 13's question is printed here WITHOUT its answer: the worked answer and the completed figure V21 are on P071 (answers_on_page false; the pause line ends the page). Tags: 'move 3 spaces … That adds 0.1 + 0.1 + 0.1 = 0.3' → '0.1 + 0.1 + 0.1 = 0.3' and '3.0 + 0.3 = 3.3'; '3.3 = 3.30 > 3.21' → '3.3 = 3.30' and '3.30 > 3.21'. The arrow chain '3.0 → 3.1 → 3.2 → 3.3' is not an equation (no tag). Every equation was recomputed exactly at planning."
+   "notes": "Teaching block T2.5 opens (Scene 08B paused: second jug at 0.7 L, NOT compared yet; no companion quote, no art). Example 13's question is printed here WITHOUT its answer: the worked answer and the completed figure V21 are on P071 (answers_on_page false; the pause line ends the page). Tags: 'move 3 spaces … That adds 0.1 + 0.1 + 0.1 = 0.3' → '0.1 + 0.1 + 0.1 = 0.3' and '3.0 + 0.3 = 3.3'; '3.3 = 3.30 > 3.21' → '3.3 = 3.30' and '3.30 > 3.21'. The arrow chain '3.0 → 3.1 → 3.2 → 3.3' is not an equation (no tag). Every equation was recomputed exactly at planning.",
+   "art": {
+    "idea": "Comparing decimals on number lines: interval size matters (V19 two scales), then Example 13 on an unmarked line (V20).",
+    "scene": {
+     "plate": "none behind text (calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text); border materials from L05_A",
+     "grade": "calm light field #F7F1E3, B1 P039 markup, V09 type; no plate behind text",
+     "mirror": false,
+     "blank": [],
+     "crop": null,
+     "border": "teal-glaze gauge-window strips as side bands with fine brass tick marks (unnumbered decorative), brass urn cap at the entry corner (L05_A recipe jugs)"
+    },
+    "hero": "V19 double number line across 60% width with a zoom bracket",
+    "panes": {
+     "band": "2.5 heading band + intro",
+     "top": "P070-1 V19 and caption, three paragraphs",
+     "bottom": "P070-2 Example 13 card, unmarked V20, 'Mark the values before checking.'"
+    },
+    "illustrate": "V19 exact: line 1 3.0-3.9 step 0.1 with 3.1, 3.3, 3.6, 3.7 marked; line 2 3.20-3.30 step 0.01 with 3.21, 3.22, 3.25, 3.30 marked, labelled as a zoom; V20 equal tenths 8.1 to 8.5 with ten subdivisions each, requested points unmarked",
+    "cast": "none: teaching page, no manuscript companion quote",
+    "colour": "Teal first scale, terracotta second (zoom) scale",
+    "delights": [
+     "the side gauge window fills with teal glow",
+     "an urn cap gleams at the entry corner",
+     "a zoom bracket glints like a lens"
+    ],
+    "folio": "moon phase page/last page; bottom-right pagemark x560-820,y624-648 kept clear, every rail breaks >=8pt around it",
+    "varies": "Double-line hero across the page vs P069 story",
+    "needs_new_art": false
+   }
   }
  ]
 }

@@ -1839,7 +1839,7 @@
    ]
   },
   "P044-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -1861,7 +1861,14 @@
      "usd": 0.051
     }
    ],
-   "note": ""
+   "note": "Tara calm, helper wooden, tap/bowl state ok",
+   "qc": [
+    {
+     "at": "2026-12-14T07:52:31",
+     "verdict": "pass",
+     "note": "Tara calm, helper wooden, tap/bowl state ok"
+    }
+   ]
   },
   "P044-3": {
    "status": "approved",
