@@ -4724,12 +4724,17 @@
      "usd": 0.0448
     }
    ],
-   "note": "master QC 2026-12-15",
+   "note": "faces ok, 2 blank cards, no digits, red off; top band is controller top; Ahana head top y~0.28",
    "qc": [
     {
      "at": "2026-12-15T11:35:15",
      "verdict": "pass",
      "note": "master QC 2026-12-15"
+    },
+    {
+     "at": "2026-12-15T11:35:28",
+     "verdict": "pass",
+     "note": "faces ok, 2 blank cards, no digits, red off; top band is controller top; Ahana head top y~0.28"
     }
    ]
   },
@@ -4784,12 +4789,17 @@
      "usd": 0.0383
     }
    ],
-   "note": "master QC 2026-12-15",
+   "note": "hand on top button, 1 card in first slot, 1 on shelf, blank; forearm long, accepted",
    "qc": [
     {
      "at": "2026-12-15T11:35:15",
      "verdict": "pass",
      "note": "master QC 2026-12-15"
+    },
+    {
+     "at": "2026-12-15T11:35:28",
+     "verdict": "pass",
+     "note": "hand on top button, 1 card in first slot, 1 on shelf, blank; forearm long, accepted"
     }
    ]
   }
