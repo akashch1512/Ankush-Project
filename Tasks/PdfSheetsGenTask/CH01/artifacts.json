@@ -2,9 +2,9 @@
  "P001": {
   "url": "https://claude.ai/artifact/42dYAVfdgvs8JsoP6YTifS",
   "file_path": "PdfSheetsGenTask/CH01/P001/artifact.html",
-  "math": "no maths",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P001.pdf",
-  "design": "category reference: opener (P107 story family)",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 5,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -12,9 +12,9 @@
  "P002": {
   "url": "https://claude.ai/artifact/GKcpnNyRV6FG7jWbbwS5LC",
   "file_path": "PdfSheetsGenTask/CH01/P002/artifact.html",
-  "math": "no maths",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P002.pdf",
-  "design": "category reference: action-story (P107 story family)",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 5,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -22,9 +22,9 @@
  "P003": {
   "url": "https://claude.ai/artifact/8E8NEiAWrDUFZr9BfELyY9",
   "file_path": "PdfSheetsGenTask/CH01/P003/artifact.html",
-  "math": "PASS 2026-11-25 (s2 panels 3-4; strip +2..-8)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P003.pdf",
-  "design": "lift shaft: aubergine→amber, brass gate border (from art-direction-a1, client-approved)",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 6,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -32,9 +32,9 @@
  "P004": {
   "url": "https://claude.ai/artifact/U8DAo2iEJ2h2unbKN87p7D",
   "file_path": "PdfSheetsGenTask/CH01/P004/artifact.html",
-  "math": "PASS 2026-11-26 (no equations; captions 0, −8 checked)",
+  "math": "PASS 2026-12-15 (V12; math-checker, after fixes)",
   "pdf": "Output/CH01/CH01-P004.pdf",
-  "design": "category reference: dialogue-story (P107 story family)",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 5,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -42,9 +42,9 @@
  "P005": {
   "url": "https://claude.ai/artifact/58DKypPxPLNDExB9NwQrYM",
   "file_path": "PdfSheetsGenTask/CH01/P005/artifact.html",
-  "math": "PASS 2026-11-25 (Two Towns redesign; maths unchanged 2026-11-26, mathcheck 4/4)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P005.pdf",
-  "design": "book-design: Two Towns, One Line (from branch art-direction-a1)",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 9,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -52,9 +52,9 @@
  "P006": {
   "url": "https://claude.ai/artifact/Ef9URbxoAtFvqj1BiW1jxk",
   "file_path": "PdfSheetsGenTask/CH01/P006/artifact.html",
-  "math": "PASS 2026-11-28 (T1.1A)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P006.pdf",
-  "design": "concept: lift buttons + −10…10 line",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -62,9 +62,9 @@
  "P007": {
   "url": "https://claude.ai/artifact/PbQagA4tS8hKZ2ed93xSNC",
   "file_path": "PdfSheetsGenTask/CH01/P007/artifact.html",
-  "math": "PASS 2026-11-28 (T1.1A)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P007.pdf",
-  "design": "diagram-led: lift-shaft gauges",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -72,9 +72,9 @@
  "P008": {
   "url": "https://claude.ai/artifact/NkvTXJaQ4Xzgnv88RL3AUC",
   "file_path": "PdfSheetsGenTask/CH01/P008/artifact.html",
-  "math": "PASS 2026-11-28 (T1.1A)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P008.pdf",
-  "design": "worked-example: drum-window counter + Vihaan Q01",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -82,9 +82,9 @@
  "P009": {
   "url": "https://claude.ai/artifact/BCgo6yG3ctmFYiD1fp6vjB",
   "file_path": "PdfSheetsGenTask/CH01/P009/artifact.html",
-  "math": "PASS 2026-11-28 (T1.1A)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P009.pdf",
-  "design": "diagram-led: twin pattern ledgers",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -92,9 +92,9 @@
  "P010": {
   "url": "https://claude.ai/artifact/GR3hyMcuFLdUAPqXmePfnY",
   "file_path": "PdfSheetsGenTask/CH01/P010/artifact.html",
-  "math": "PASS 2026-11-28 (T1.1A)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P010.pdf",
-  "design": "worked-example: moonlit hop strips + calculator (−) key",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -102,9 +102,9 @@
  "P011": {
   "url": "https://claude.ai/artifact/CnUXhNnVZ95zsH22ZfuYCg",
   "file_path": "PdfSheetsGenTask/CH01/P011/artifact.html",
-  "math": "PASS 2026-11-28 (story numbers)",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P011.pdf",
-  "design": "dialogue-story: card choice",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -112,9 +112,9 @@
  "P012": {
   "url": "https://claude.ai/artifact/ASbxBtWusqzeRkC1SAVvcb",
   "file_path": "PdfSheetsGenTask/CH01/P012/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-15 (V12; math-checker)",
   "pdf": "Output/CH01/CH01-P012.pdf",
-  "design": "action-story: store landing",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
@@ -122,9 +122,9 @@
  "P013": {
   "url": "https://claude.ai/artifact/SvUBdEMsV2oHJrbWFH4sds",
   "file_path": "PdfSheetsGenTask/CH01/P013/artifact.html",
-  "math": "PASS 2026-11-28 (story numbers)",
+  "math": "PASS 2026-12-15 (V12; math-checker, after fixes)",
   "pdf": "Output/CH01/CH01-P013.pdf",
-  "design": "action-story: rise, drop, hidden card",
+  "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
   "version": 4,
   "note": "2026-12-15 V12 rebuild (manuscript V12)",
   "updated": "2026-12-15"
