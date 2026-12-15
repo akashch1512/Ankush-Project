@@ -1,0 +1,23 @@
+Use case: ChandRush CH02 comic panel P094-2, visual beat CH02 10C B.
+Asset: one 1536x1024 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate L05_A (Food Street drink and weighing counter). Keep its architecture, materials, light and every fixed object exactly; only the camera moves as described. Ignore any text on it: nothing readable may appear.
+- Image 2: size chart. Use ONLY for relative heights: Ahana, Navya and Vihaan stand about three-quarters of Tara's height; Tez is about 0.22 of Tara's height. Ignore its layout, labels and any text.
+- Image 3: character sheet of Vihaan. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: character sheet of Navya. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours; copy exactly. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 6: the accepted previous panel P094-1: staging reference ONLY (camera, positions, props); never a face source.
+Frame, camera and staging (follow exactly): The SAME camera, background and character positions as P094-1 (give P094-1's accepted art as a staging reference only, never for a face, in place of the L01_B trolley reference). Vihaan now opens his RIGHT palm towards the blank order card on the trolley's end rail and turns his gaze to Navya (frame-right); his LEFT hand stays on the rail. Ahana and Navya as before; Navya meets his look. No cup fills. The upper-left 50% x 30% stays EMPTY for his balloon; every head below 0.34. No lettering or numerals anywhere in the painting: every tag, label, card and sight-window scale is painted BLANK or as plain unnumbered ticks (HTML overlays carry any values).
+REVISION: pull the camera back so all three heads have the top of hair at about 40% of the frame height or lower; the upper 40% is empty indigo wall and lamp glow. Keep the same positions as the staging reference.
+Characters and action (every character not listed is absent; none may be cut off or turned away unless stated):
+1. Vihaan: as P094-1; opens his right palm towards the order card; left hand on the rail; gaze: Navya; expression: curious, asking; holding: nothing.
+2. Ahana: as P094-1; listens; gaze: Vihaan; expression: interested; holding: nothing.
+3. Navya: as P094-1; turns to Vihaan; gaze: Vihaan; expression: thinking; holding: nothing.
+Props and states at this moment (exact):
+1. as P094-1; no cups fill during this question
+2. order card blank (no amounts)
+Absent / out of frame: Tara, Tez and the helpers.
+Physical inscriptions: none. Paint every sign, card, label, plaque, page, packet and scale display blank.
+Reserved empty areas for lettering (keep calm, low-detail background; no face, head, hair, hand or key prop inside): upper-left over the indigo wall, tail to Vihaan's mouth (53 chars at ~180 pt = 2 lines = 60 pt): width 50% x height 28%, heads below 34% from the top.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by the scene's lamps and moonlight. Royal-blue timber, antique brass, cream stone.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature, letters, numerals or writing of any kind; extra characters; duplicate or missing limbs; mirrored outfits; robots or metal helpers; any state from another beat.

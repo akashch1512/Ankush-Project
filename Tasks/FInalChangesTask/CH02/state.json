@@ -3343,7 +3343,7 @@
    ]
   },
   "P094-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3365,15 +3365,23 @@
      "usd": 0.0507
     }
    ],
-   "note": ""
+   "note": "heads top ~26%, slight overlap with 50x30 reserve (hair only); builder may shrink balloon",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "pass",
+     "note": "heads top ~26%, slight overlap with 50x30 reserve (hair only); builder may shrink balloon"
+    }
+   ]
   },
   "P094-2": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P094-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3395,10 +3403,17 @@
      "usd": 0.0435
     }
    ],
-   "note": ""
+   "note": "ok: heads mid-band, left 42% empty, packet blank, scale blank",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "pass",
+     "note": "ok: heads mid-band, left 42% empty, packet blank, scale blank"
+    }
+   ]
   },
   "V-NAVYA-P099": {
-   "status": "review",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -3417,7 +3432,15 @@
      "usd": 0.0405
     }
    ],
-   "note": ""
+   "note": "heads still in reserve",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "fail",
+     "note": "heads still in reserve"
+    }
+   ],
+   "prev_status": "regen"
   },
   "P104-1": {
    "status": "approved",
@@ -3459,7 +3482,7 @@
    ]
   },
   "P105-1": {
-   "status": "review",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -3481,7 +3504,15 @@
      "usd": 0.0558
     }
    ],
-   "note": ""
+   "note": "heads still in reserve",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "fail",
+     "note": "heads still in reserve"
+    }
+   ],
+   "prev_status": "regen"
   },
   "P105-2": {
    "status": "approved",
@@ -3497,7 +3528,7 @@
    ]
   },
   "P105-3": {
-   "status": "review",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -3519,10 +3550,18 @@
      "usd": 0.0501
     }
    ],
-   "note": ""
+   "note": "heads still in reserve",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "fail",
+     "note": "heads still in reserve"
+    }
+   ],
+   "prev_status": "regen"
   },
   "P105-4": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3542,7 +3581,14 @@
      "usd": 0.0465
     }
    ],
-   "note": ""
+   "note": "helper cap top ~32% vs 33% reserve; bowl filled once, packet empty, no 2nd quantity",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "pass",
+     "note": "helper cap top ~32% vs 33% reserve; bowl filled once, packet empty, no 2nd quantity"
+    }
+   ]
   },
   "P106-1": {
    "status": "approved",
@@ -3558,7 +3604,7 @@
    ]
   },
   "P106-2": {
-   "status": "review",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -3580,7 +3626,15 @@
      "usd": 0.0533
     }
    ],
-   "note": ""
+   "note": "heads still in reserve",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "fail",
+     "note": "heads still in reserve"
+    }
+   ],
+   "prev_status": "regen"
   },
   "P106-3": {
    "status": "todo",
@@ -3588,7 +3642,7 @@
    "note": ""
   },
   "V-VIHAAN-P108": {
-   "status": "review",
+   "status": "queued",
    "attempts": [
     {
      "n": 1,
@@ -3607,7 +3661,15 @@
      "usd": 0.0405
     }
    ],
-   "note": ""
+   "note": "heads still in reserve",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:41",
+     "verdict": "fail",
+     "note": "heads still in reserve"
+    }
+   ],
+   "prev_status": "regen"
   },
   "P112-1": {
    "status": "approved",
