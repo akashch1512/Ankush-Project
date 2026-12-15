@@ -1,0 +1,6 @@
+time	project	item	kind	via	text_in	image_in	output	est_usd
+2026-12-15T12:09:13	chandrush-ch07-bg	S01	gen	batch:ch07-w1-bgB	1306	6324	1204	0.0466
+2026-12-15T12:09:13	chandrush-ch07-bg	S14	gen	batch:ch07-w1-bgB	1554	1452	1204	0.0278
+2026-12-15T12:09:13	chandrush-ch07-bg	S15	gen	batch:ch07-w1-bgB	1410	1452	1204	0.0274
+2026-12-15T12:09:13	chandrush-ch07-bg	S16	gen	batch:ch07-w1-bgB	1448	4356	1204	0.0391
+2026-12-15T12:09:13	chandrush-ch07-bg	S17	gen	batch:ch07-w1-bgB	1310	4356	1204	0.0388

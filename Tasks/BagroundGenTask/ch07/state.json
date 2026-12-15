@@ -16,10 +16,35 @@
    "note": ""
   },
   "S01": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-w1-bgB",
+     "at": "2026-12-15T12:09:13",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "a0ffd963db59",
+     "refs": [
+      "Reference/Chap7/Moon Square master view.png",
+      "Reference/Chap7/Covered Return Walk towards Entry Court.png",
+      "Reference/Chap7/Report Court Arcade.png",
+      "BagroundGenTask/ch06/out/plates/S28.png",
+      "BagroundGenTask/ch06/out/plates/S09.png"
+     ],
+     "instruction": null,
+     "usd": 0.0466
+    }
+   ],
+   "note": "wall left, colonnade right, lanterns lit, clear approach, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-15T12:09:24",
+     "verdict": "pass",
+     "note": "wall left, colonnade right, lanterns lit, clear approach, no lettering/people"
+    }
+   ]
   },
   "S02": {
    "status": "todo",
@@ -27,100 +52,176 @@
    "note": ""
   },
   "S03": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S04": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S05": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S06": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S07": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S08": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S09": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S10": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S11": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S12": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "S14": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-w1-bgB",
+     "at": "2026-12-15T12:09:13",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "934f4e6f9002",
+     "refs": [
+      "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+     ],
+     "instruction": null,
+     "usd": 0.0278
+    }
+   ],
+   "note": "two blue flats, store door hidden, mirror left, brass line, no lettering/people",
+   "qc": [
+    {
+     "at": "2026-12-15T12:09:24",
+     "verdict": "pass",
+     "note": "two blue flats, store door hidden, mirror left, brass line, no lettering/people"
+    }
+   ]
   },
   "S15": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-w1-bgB",
+     "at": "2026-12-15T12:09:13",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "06c97c547f21",
+     "refs": [
+      "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+     ],
+     "instruction": null,
+     "usd": 0.0274
+    }
+   ],
+   "note": "flat leaning on door wall, fixed mirror, post, no sleeve/people",
+   "qc": [
+    {
+     "at": "2026-12-15T12:09:24",
+     "verdict": "pass",
+     "note": "flat leaning on door wall, fixed mirror, post, no sleeve/people"
+    }
+   ]
   },
   "S16": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-w1-bgB",
+     "at": "2026-12-15T12:09:13",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "742e43d431ad",
+     "refs": [
+      "Reference/Chap7/Moon Square master view.png",
+      "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
+      "Reference/Chap7/Games Lane shared counter.png"
+     ],
+     "instruction": null,
+     "usd": 0.0391
+    }
+   ],
+   "note": "steps left, smooth incline right to one landing, magenta canopy right margin",
+   "qc": [
+    {
+     "at": "2026-12-15T12:09:24",
+     "verdict": "pass",
+     "note": "steps left, smooth incline right to one landing, magenta canopy right margin"
+    }
+   ]
   },
   "S17": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-w1-bgB",
+     "at": "2026-12-15T12:09:13",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "2e988ffb5963",
+     "refs": [
+      "Reference/Chap7/Moon Square master view.png",
+      "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
+      "Reference/Chap7/Games Lane shared counter.png"
+     ],
+     "instruction": null,
+     "usd": 0.0388
+    }
+   ],
+   "note": "reverse view, incline left of steps, Games Lane canopy screen-left, entrance clear",
+   "qc": [
+    {
+     "at": "2026-12-15T12:09:24",
+     "verdict": "pass",
+     "note": "reverse view, incline left of steps, Games Lane canopy screen-left, entrance clear"
+    }
+   ]
   },
   "S18": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   }
  },
  "fix_queue": {}
