@@ -1,0 +1,67 @@
+[PGHeading] The Game That Blamed the Players — PAGE 036
+[PGMeta] CH07-PAGE036 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.2     •     One result or two?
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: CH07-T006   Your letter tally
+Applies to: CH07-T006 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question table: six letter columns in E L N R S T order. Leave the tally cells empty.
+[PGMeta] Source: CH07-T007   Your probabilities
+Applies to: CH07-T007 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question table: same six letters, blank probability row; the denominator is the count of ALL letters in the 50 words.
+[PGMeta] Source: CH07-T008   Real-world examples • My level: _____
+Applies to: CH07-T008 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Activity rubric: four levels, one to four points. Each level counts examples the learner both finds and explains. This is separate from the 19-mark revision.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE036-PANEL01
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE036-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE036-PANEL01
+[PNCopy] No story machinery belongs in the teaching art.
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE036-PANEL01
+[PNCopy] Leave the question grids empty until their worked responses.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE036-PANEL01
+[PNMeta] SOURCE: CH07-T006    /    APPLIES TO: CH07-PAGE036-PANEL01 / CH07-T006 / T7.2
+[PNCopy] Question table: six letter columns in E L N R S T order. Leave the tally cells empty.
+[PNMeta] SOURCE: CH07-T007    /    APPLIES TO: CH07-PAGE036-PANEL01 / CH07-T007 / T7.2
+[PNCopy] Question table: same six letters, blank probability row; the denominator is the count of ALL letters in the 50 words.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE036-PANEL01
+[PNCopy] In the 50-word task, the textbook labels the second response row “Tally” although it asks for probabilities. This draft labels it “Probability”. Each denominator counts every letter in the sample.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 1. Choose a passage of 50 words from something you wrote recently. How many letters are there altogether? Mark off each group of ten words first so that you stop in the right place.
+[Question] 2. E is usually the most frequent letter in large samples of written English. Imagine picking one letter at random from your whole passage. Every letter position has the same chance. Tally each E, L, N, R, S and T, then find the chance of picking each one. Which of the six has the highest chance? If any tie for first place, name them all.
+[Tablecap] Your letter tally.   CH07-T006
+| Letter | E | L | N | R | S | T |
+| Tally |  |  |  |  |  |  |
+[Tablecap] Your probabilities.   CH07-T007
+| Letter | E | L | N | R | S | T |
+| Probability |  |  |  |  |  |  |
+[Question] 3. Compare the chances for all six letters with a partner. Which are similar? Which are different? Which letter was most frequent in each passage? Why might the results differ?
+[PNEnd] END PANEL CH07-PAGE036-PANEL01
+[PNHeading] PANEL CH07-PAGE036-PANEL02
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE036-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE036-PANEL02
+[PNCopy] No story machinery belongs in the teaching art.
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE036-PANEL02
+[PNCopy] Leave the question grids empty until their worked responses.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE036-PANEL02
+[PNMeta] SOURCE: CH07-T008    /    APPLIES TO: CH07-PAGE036-PANEL02 / CH07-T008 / T7.2
+[PNCopy] Activity rubric: four levels, one to four points. Each level counts examples the learner both finds and explains. This is separate from the 19-mark revision.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 4. Where could knowing a probability help someone make a decision? Give examples and explain how the chance helps in each one. Use the highest level you reach in the table below.
+[Tablecap] Real-world examples • My level: _____.   CH07-T008
+| Score | What I can do |
+| 1 point • Level 1 | Find and explain at least one real-world example. |
+| 2 points • Level 2 | Find and explain at least two examples. |
+| 3 points • Level 3 | Find and explain at least three examples. |
+| 4 points • Level 4 | Find and explain at least four examples. |
+[PNEnd] END PANEL CH07-PAGE036-PANEL02

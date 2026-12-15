@@ -1,0 +1,27 @@
+[PGHeading] The Game That Blamed the Players — PAGE 041
+[PGMeta] CH07-PAGE041 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.2     •     One result or two?
+Applies to: T7.2 / assigned teaching material only
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE041-PANEL01
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE041-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE041-PANEL01
+[PNCopy] No story machinery belongs in the teaching art.
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE041-PANEL01
+[PNCopy] Preserve the distinction between outcomes that cannot coincide and a complete set of outcomes.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE041-PANEL01
+[PNCopy] Practice 7B, 7(b): a win chance above one half does not, by itself, establish unfair rules or a nonzero chance of a draw.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 7. In a game of chess, p is your chance of winning and q is your chance of losing. What does each statement tell you about the game? (a) p + q = 1. (b) p > 1/2. (c) p + q < 1. (d) p = 1/2. Treat each part as a fresh question.
+[Answertag] ▸  Worked answer • 7
+(a) Add p and q to find the chance that somebody wins. Here their sum is 1. That leaves a chance of 0 for a draw.
+(b) You are more likely to win than to lose or draw combined. For example, a win chance of 0.6 leaves 0.4 for the other results. That 0.4 could all go to losses, or some could go to draws. A stronger chess player can have a higher chance of winning under the same rules.
+(c) Here p + q leaves some chance for a draw. For example, if p = 0.5 and q = 0.3, the chance of a win or a loss is 0.5 + 0.3 = 0.8. That leaves 1 − 0.8 = 0.2 for a draw. With any values of p and q in this part, the chance of a draw is 1 − (p + q).
+(d) You have a 50% chance of winning. Losses and draws together account for the other 50%. Either one could account for all of it.
+[PNEnd] END PANEL CH07-PAGE041-PANEL01

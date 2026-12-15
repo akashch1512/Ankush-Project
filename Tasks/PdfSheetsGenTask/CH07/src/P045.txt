@@ -1,0 +1,39 @@
+[PGHeading] The Game That Blamed the Players — PAGE 045
+[PGMeta] CH07-PAGE045 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T010   Arun’s 60 rolls
+Applies to: CH07-T010 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Given data. Two rows. Headings are faces 1 to 6, then Total. Directly underneath put 8, 14, 9, 12, 10, 7 and 60. Keep each count under its face.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE045-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE045-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE045-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE045-PANEL01
+[PNMeta] SOURCE: CH07-T010    /    APPLIES TO: CH07-PAGE045-PANEL01 / CH07-T010 / T7.3
+[PNCopy] Given data. Two rows. Headings are faces 1 to 6, then Total. Directly underneath put 8, 14, 9, 12, 10, 7 and 60. Keep each count under its face.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### What did 60 rolls of a die show?
+Arun rolls a fair six-sided die 60 times. He gives it a fresh roll each time, so one result has no effect on the next. Read down each column to see how often that face came up.
+[Tablecap] Arun’s 60 rolls.   CH07-T010
+| Face showing | 1 | 2 | 3 | 4 | 5 | 6 | Total |
+| Times it appeared | 8 | 14 | 9 | 12 | 10 | 7 | 60 |
+[Question] Use Arun’s results to estimate the probability of rolling a 1 and of rolling a 2.
+[Answertag] ▸  Worked answer
+To estimate the chance of a 1, read down its column. You find 8 rolls that gave a 1. Put 8 over the total of 60 rolls. For a 2, use its count of 14, with the same total of 60.
+[Formula] Estimated P(rolling a 1) = 8/60 = 2/15
+[Formula] Estimated P(rolling a 2) = 14/60 = 7/30
+The chance of a 1 on the next roll of this fair die is still 1/6. The fraction 8/60 tells us exactly how often a 1 appeared in Arun’s record. It also gives us an estimate of the chance from his results.
+A count such as 8 is a frequency. When we divide it by the total number of trials, we get its relative frequency.
+[Formula] Relative frequency = frequency of the event ÷ total frequency
+[Question] Think about it. How are relative frequency and experimental probability connected?
+[Answertag] ▸  Worked answer
+For each outcome, the relative frequency in the record is its experimental probability. You can use that fraction to estimate the chance on another trial under the same conditions.
+[PNEnd] END PANEL CH07-PAGE045-PANEL01

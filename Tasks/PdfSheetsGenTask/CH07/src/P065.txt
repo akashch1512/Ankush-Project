@@ -1,0 +1,48 @@
+[PGHeading] The Game That Blamed the Players — PAGE 065
+[PGMeta] CH07-PAGE065 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    R07     •     Chapter review
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: CH07-T021   Three routes to a probability
+Applies to: CH07-T021 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Key Ideas method table. Retain three rows, one each for counting equally likely outcomes, using a complement and estimating from recorded trials. Worked entries are 3/6 = 1/2, 1 − 0.3 = 0.7 and 9/20. Use three columns with the method beside its example.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE065-PANEL01
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE065-PANEL01
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE065-PANEL01
+[PNMeta] SOURCE: CH07-T021    /    APPLIES TO: CH07-PAGE065-PANEL01 / CH07-T021 / R07
+[PNCopy] Key Ideas method table. Retain three rows, one each for counting equally likely outcomes, using a complement and estimating from recorded trials. Worked entries are 3/6 = 1/2, 1 − 0.3 = 0.7 and 9/20. Use three columns with the method beside its example.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Which method fits the question?
+[Tablecap] Three routes to a probability.   CH07-T021
+| What the question gives you | How to find the chance | Example |
+| Equally likely outcomes | Theoretical probability = number of outcomes that fit ÷ total number of possible outcomes. | A fair die has 3 even faces out of 6. P(even) = 3/6 = 1/2. |
+| The chance of the opposite event | Use the complement. P(not A) = 1 − P(A). | If P(rain) = 0.3, then P(no rain) = 1 − 0.3 = 0.7. |
+| Results from repeated trials | Experimental probability = number of trials in which the event happened ÷ total number of trials. This fraction is the relative frequency. | 9 heads in 20 tosses gives an estimate of 9/20 for heads. |
+When two events cannot happen together, they are mutually exclusive. Think of a game that must end in a win, a loss or a draw. These three events cover every possible result exactly once. Their probabilities add up to 1, so if you know two chances you can work out the third.
+[Formula] P(A) + P(B) + P(C) = 1 when exactly one of A, B and C must happen.
+Imagine tossing a fair coin again and again. If each toss is independent of the ones before it, the fraction of heads tends to settle near 1/2. A run of tails can still take the fraction farther away for a while.
+[PNEnd] END PANEL CH07-PAGE065-PANEL01
+[PNHeading] PANEL CH07-PAGE065-PANEL02
+[PNSource] SOURCE: R07 / COMPANION  05
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE065-PANEL02
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE065-PANEL02
+[PNMeta] SOURCE: CH07-05    /    APPLIES TO: CH07-PAGE065-PANEL02 / lamplight
+[PNCopy] The cover rests on the rear shelf beside the lit lamp.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Insetname] COMPANION  05     /     After Key Ideas, before revision
+[Insetstage] Ahana sits near the edge of the clear platform. Her shoulders have relaxed. She looks towards the reader with a quiet smile, palms open. Let a narrow strip of lamplit wood fade into the margin. No new action at the hatch.
+[Voicelabel] PRINT COMPANION SPEECH    /    Ahana
+[Speech] Asking for help doesn’t make the discovery any less yours.
+[PNEnd] END PANEL CH07-PAGE065-PANEL02

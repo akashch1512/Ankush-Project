@@ -1,0 +1,9 @@
+# manuscript maths pre-scan: 86 statements hold. FAIL = evaluates false: a manuscript error, a deliberate mistake shown to students, or a scan artefact (words cut the statement). Read each in src/Pxxx.txt. SKIP = not evaluable
+P013	SKIP	0 = 0% (
+P013	SKIP	1 = 100% (
+P032	SKIP	1) = 1/6
+P037	FAIL	26 ÷ 191 × 100 ≈ 13.6%
+P037	FAIL	30 ÷ 200 × 100 = 15%
+P039	SKIP	10/35 = 2/7. (
+P045	SKIP	1) = 8/60 = 2/15
+P045	SKIP	2) = 14/60 = 7/30

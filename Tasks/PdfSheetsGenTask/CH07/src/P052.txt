@@ -1,0 +1,39 @@
+[PGHeading] The Game That Blamed the Players — PAGE 052
+[PGMeta] CH07-PAGE052 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T019   Class test scores
+Applies to: CH07-T019 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question data. Vertical two-column table. Pair score bands 0–9, 10–19, 20–29, 30–39 and 40–50 with 2, 13, 18, 5 and 2 students. The final band includes 50.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE052-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE052-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE052-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE052-PANEL01
+[PNMeta] SOURCE: CH07-T019    /    APPLIES TO: CH07-PAGE052-PANEL01 / CH07-T019 / T7.3
+[PNCopy] Question data. Vertical two-column table. Pair score bands 0–9, 10–19, 20–29, 30–39 and 40–50 with 2, 13, 18, 5 and 2 students. The final band includes 50.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE052-PANEL01 / limits of trial evidence
+[PNCopy] Results from trials estimate chances; they do not establish fairness, bias, the difficulty of a test, or the original contents of a partly emptied prize box with certainty.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 3. A class test
+These are the scores of all 40 students who took a class test.
+[Tablecap] Class test scores.   CH07-T019
+| Score in marks | Number of students |
+| 0–9 | 2 |
+| 10–19 | 13 |
+| 20–29 | 18 |
+| 30–39 | 5 |
+| 40–50 | 2 |
+[Question] Choose one of these students at random. What is the probability that the student scored (a) 10–19 marks and (b) fewer than 30 marks? What can you conclude about the test?
+[Answertag] ▸  Worked answer
+(a) The group from 10 to 19 includes both 10 and 19. It contains 13 of the 40 students. The chance is 13/40.
+(b) Count every group below 30 and stop before the 30–39 group. The first three groups give 2 + 13 + 18 = 33 students, so the chance is 33/40.
+Seven of the 40 students scored 30 marks or more. The scores suggest that many in this class may have found the test difficult. To judge that, it would help to know what scores the teacher expected.
+[PNEnd] END PANEL CH07-PAGE052-PANEL01

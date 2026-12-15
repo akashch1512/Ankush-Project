@@ -1,0 +1,46 @@
+[PGHeading] The Game That Blamed the Players — PAGE 016
+[PGMeta] CH07-PAGE016 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F006   Each box stands for 10 shares of the chance
+Applies to: CH07-F006 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Solution model for Example 2. Draw one horizontal strip of ten equal boxes, each labelled 10. Bracket the first three teal boxes as “30 shares for a win” and the seven light boxes as “70 shares for any other result”. Centre “100 shares altogether” below. The pieces must total exactly ten.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE016-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE016-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE016-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE016-PANEL01
+[PNMeta] SOURCE: CH07-F006    /    APPLIES TO: CH07-PAGE016-PANEL01 / CH07-F006 / T7.1
+[PNCopy] Solution model for Example 2. Draw one horizontal strip of ten equal boxes, each labelled 10. Bracket the first three teal boxes as “30 shares for a win” and the seven light boxes as “70 shares for any other result”. Centre “100 shares altogether” below. The pieces must total exactly ten.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 2 • A game of chess
+[Question] The odds in favour of Siya winning one game of chess against her father are 30:70. What is the probability that Siya wins?
+[Answertag] ▸  Worked answer
+You may also see these odds written as a “30–70 chance”. Imagine dividing the whole chance into equal parts. The first number gives 30 parts for a win. The second gives 70 for all the other results together, including a draw.
+[Figurecap] Each box stands for 10 shares of the chance.   CH07-F006
+The total is 30 + 70 = 100 parts. Use all 100 on the bottom of the fraction and the 30 winning parts on top. Then divide both numbers by 10.
+[Formula] Probability of a win = 30/100 = 3/10.
+Siya has less than an even chance of winning. Read the two numbers in order. For example, if the odds for a win are 3:2, you get 3 winning parts and 2 other parts. There are 5 parts in all, so the chance of a win is 3/5.
+[PNEnd] END PANEL CH07-PAGE016-PANEL01
+[PNHeading] PANEL CH07-PAGE016-PANEL02
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE016-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE016-PANEL02
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Now you try • A card game
+[Question] In a card game, the odds for losing are 60:40. What is the probability of losing? Give the fraction in its lowest terms.
+[Answertag] ▸  Check your method
+In this question the 60 parts stand for losing. The probability of losing is 60/(60 + 40) = 60/100 = 3/5.
+[PNEnd] END PANEL CH07-PAGE016-PANEL02

@@ -1,0 +1,46 @@
+[PGHeading] The Game That Blamed the Players — PAGE 017
+[PGMeta] CH07-PAGE017 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F007   Each label stands for one runner on the team
+Applies to: CH07-F007 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Solution figure for Example 3. Show five equally sized runner labels in one row: Girl 1, Girl 2, Boy 1, Boy 2, Boy 3. Bracket the first two as “2 girls” and the last three as “3 boys”. Give the groups distinct outlines and retain the text labels. Each runner must appear once.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE017-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE017-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE017-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Theoretical probability
+Can you find a chance before you toss a coin? If the coin is fair, heads and tails have equal chances. Just one of those two outcomes gives heads, so the chance of heads is 1/2.
+You just worked out a theoretical probability from the possible results of the toss. When each individual outcome has the same chance, list every possible outcome once. Count how many are on your list, then how many fit the event you want.
+[Formula] For equally likely outcomes, probability = number of outcomes that fit the event ÷ total number of outcomes.
+A fair six-sided die gives each face a chance of 1/6. A die that favours some faces is biased. It still has six faces, but we would need more information to find each face’s chance.
+[PNEnd] END PANEL CH07-PAGE017-PANEL01
+[PNHeading] PANEL CH07-PAGE017-PANEL02
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE017-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE017-PANEL02
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE017-PANEL02
+[PNMeta] SOURCE: CH07-F007    /    APPLIES TO: CH07-PAGE017-PANEL02 / CH07-F007 / T7.1
+[PNCopy] Solution figure for Example 3. Show five equally sized runner labels in one row: Girl 1, Girl 2, Boy 1, Boy 2, Boy 3. Bracket the first two as “2 girls” and the last three as “3 boys”. Give the groups distinct outlines and retain the text labels. Each runner must appear once.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 3 • Choosing a relay runner
+[Question] At a sports meet, a relay team has 2 girls and 3 boys. One team member is chosen at random. Find the probability of choosing (a) a boy and (b) a girl.
+[Answertag] ▸  Worked answer
+Imagine folding five matching slips of paper, one with each runner’s name, mixing them well and drawing one without looking. Each runner has the same chance. How many of the five slips give you a boy?
+[Figurecap] Each label stands for one runner on the team.   CH07-F007
+(a) Three of the five slips give a boy. The probability is 3/5.
+(b) Two give a girl, so the probability is 2/5. With the same total of five, 3/5 is greater than 2/5. A boy is more likely to be chosen.
+[PNEnd] END PANEL CH07-PAGE017-PANEL02

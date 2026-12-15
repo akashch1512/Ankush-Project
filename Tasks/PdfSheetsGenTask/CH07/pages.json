@@ -1,0 +1,11 @@
+{
+  "chapter": "CH07",
+  "book": "ChandRush: The Midnight Mela",
+  "chapter_label": "Chapter 7",
+  "sources": {
+    "manuscript": "Reference/Chap7/CH07-PANELIZED-MANUSCRIPT-V03.docx",
+    "register": "Reference/Chap7/CH07-LOCATION-IMAGE-REGISTER-V03.docx",
+    "plates": "BagroundGenTask/ch07/out/plates/"
+  },
+  "pages": []
+}

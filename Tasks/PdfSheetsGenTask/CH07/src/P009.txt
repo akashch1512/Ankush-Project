@@ -1,0 +1,43 @@
+[PGHeading] The Game That Blamed the Players — PAGE 009
+[PGMeta] CH07-PAGE009 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F003   Snakes and Ladders. Use one coin and one counter
+Applies to: CH07-F003 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question artwork, unsolved route. Bottom row from left START, LOSE, 1, 2, 3. Right column from bottom 3, 4, 5, 6, 7, 8. Top row from left WIN, 12, 11, 10, 9, 8. Ladder links 4 to 8 on the far right, 6 to WIN diagonally across the board, and 9 to WIN above the board. The three snakes connect 5, 10 and 12 to LOSE. Distinguish their paths by shape as well as colour. Keep labels clear and do not draw a successful sample route.
+[PGMeta] Source: CH07-T001   Your games
+Applies to: CH07-T001 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question table for the activity. Keep exactly three columns in this order and one blank writing row. Each entry is a count of completed games.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE009-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE009-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE009-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE009-PANEL01
+[PNMeta] SOURCE: CH07-F003    /    APPLIES TO: CH07-PAGE009-PANEL01 / CH07-F003 / T7.1
+[PNCopy] Question artwork, unsolved route. Bottom row from left START, LOSE, 1, 2, 3. Right column from bottom 3, 4, 5, 6, 7, 8. Top row from left WIN, 12, 11, 10, 9, 8. Ladder links 4 to 8 on the far right, 6 to WIN diagonally across the board, and 9 to WIN above the board. The three snakes connect 5, 10 and 12 to LOSE. Distinguish their paths by shape as well as colour. Keep labels clear and do not draw a successful sample route.
+[PNMeta] SOURCE: CH07-T001    /    APPLIES TO: CH07-PAGE009-PANEL01 / CH07-T001 / T7.1
+[PNCopy] Question table for the activity. Keep exactly three columns in this order and one blank writing row. Each entry is a count of completed games.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE009-PANEL01 / starting rule and tosses
+[PNCopy] This draft defines START as the marker before 1, the first forward step as 1 and any move below 1 as LOSE. Use fresh, independent fair-coin tosses.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Knowledge-building task 1 • A coin and a game board
+Set a counter on START. Find square 1, then follow the numbers up the right-hand side and along the top. Before you toss the coin, look for a route to WIN. Where might you lose along the way?
+[Figurecap] Snakes and Ladders. Use one coin and one counter.   CH07-F003
+Use this start rule so you and your partner play the same game. START is the place before square 1. Your first forward step takes you straight to 1. If a backward move would take you below 1, go to LOSE.
+[Question] 1. Toss a fair coin. Heads and tails have the same chance on every toss, whatever came up before. On heads, move forward one numbered step. On tails, move back two steps.
+[Question] 2. If you land on 4, 6 or 9, climb its ladder. If you land on 5, 10 or 12, follow its snake to LOSE. Keep tossing from the square you reach until you get to WIN or LOSE. Return to START and play at least 10 games in all.
+[Question] (a) Copy the table. How many games did you win? How many did you lose? Record both counts and the total number of games.
+[Tablecap] Your games.   CH07-T001
+| Win | Lose | Number of games |
+|  |  |  |
+[Question] (b) From your results, would you say your chance of winning is high or low? Explain using your results or the moves on the board.
+[PNShort] END PANEL CH07-PAGE009-PANEL01

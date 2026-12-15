@@ -1,0 +1,413 @@
+# Location image register
+The Game That Blamed the Players
+Source   CH07-PANELIZED-MANUSCRIPT-V03(2).docx
+2 new masters  /  17 derived views  /  1 map  =  20 outputs, plus S01 if needed
+## Master locations and references
+| ID | File | Use |
+| R1 | Moon Square’s raised bench and screen.webp | Square geometry and Pavilion frontage. Use the completed seating. |
+| R2 | Moonlit Covered Walkway to Entry Court(3).png | Walk construction. Face the square from inside the walk. |
+| R3 | Report court arcade.png | Tower-foot arcade and open edge of the square. |
+| R4 | Tall trolley alcove beside store.webp | Enclosed Pavilion, stage, wall finishes and store identity. Change the obstruction state. |
+| MAP01 | CH07_MAP01_Games_Lane.png | Create first. Include the hall sightline. |
+| M01 | CH07_M01_Shared_Counter.png | Create the stall and service platform. |
+| M02 | CH07_M02_Prize_Space.png | Create the shallow space under M01. |
+## The route through the square
+From the Parade Arch, the Clock Tower and Report Court are left, Games Lane right and the Grand Pavilion straight ahead. The walk ends on paving beside the arcade. Pass the low stage on the open lane to Games Lane. Continue from the stall to the incline on the right of the Pavilion steps. Keep the landing flush.
+Returning views   All benches are down. Keep the row guides installed and the rope secured back. Keep the original 30 places, two rows of six and two rows of ten, with the screen entrance clear. Retain 40 if the visitor board enters frame. Keep distant clock digits unreadable.
+## Visual direction
+Use a 4:3 landscape scene beneath a slim ivory band. Centre the exact view title in navy serif type. Keep leaders in the margins and off working contacts. Leave people, animals and hands out of scenic plates. Flat game symbols remain visible.
+Paint dimensional indigo wood, brushed brass and pale textured paving in layered, semi-realistic 2.5D. Use restrained magenta at the games, warm local lantern light and cool moonlit roof edges. Keep contact shadows clear and saturation and bloom controlled.
+PRODUCTION LIST   /   01
+# Image index
+The title in each brief is the exact band text. R1–R4 refer to the four existing files on page 1. M01 and M02 are planned masters. MAP01 applies to every new view.
+| ID | Output filename | Visual references |
+| M01 | CH07_M01_Shared_Counter.png | R1 + MAP01 |
+| M02 | CH07_M02_Prize_Space.png | M01 + MAP01 |
+| S01 | CH07_S01_Walk_Mouth.png | R1 + R2 + R3 + MAP01 |
+| S02 | CH07_S02_Platform.png | M01 + MAP01 |
+| S03 | CH07_S03_First_Opening.png | M01 + M02 + MAP01 |
+| S04 | CH07_S04_False_Signal.png | M01 + MAP01 |
+| S05 | CH07_S05_Bolt_Seated.png | M01 + M02 + MAP01 |
+| S06 | CH07_S06_Locked_Platform.png | M01 + M02 + MAP01 |
+| S07 | CH07_S07_Book_Ledge.png | M01 + MAP01 |
+| S08 | CH07_S08_Taut_Loop.png | M01 + M02 + MAP01 |
+| S09 | CH07_S09_Loop_Clear.png | M01 + M02 + MAP01 |
+| S10 | CH07_S10_Keeper_Clear.png | M01 + M02 + MAP01 |
+| S11 | CH07_S11_Rescue.png | M01 + M02 + MAP01 |
+| S12 | CH07_S12_Drawer_Restored.png | M01 + M02 + MAP01 |
+| S13 | CH07_S13_One_Light.png | M01 + MAP01 |
+| S14 | CH07_S14_Blocked_Aisle.png | R4 + MAP01 |
+| S15 | CH07_S15_Apparent_Opening.png | R4 + MAP01 |
+| S16 | CH07_S16_Pavilion_Approach.png | R1 + R4 + M01 + MAP01 |
+| S17 | CH07_S17_Landing_Reverse.png | R1 + R4 + M01 + MAP01 |
+| S18 | CH07_S18_Grille_From_Below.png | M01 + M02 + MAP01 |
+## Reuse check before generation
+S01   Check CH06_S28_Return_Walk_Towards_Moon_Square.png for travel direction. Check CH06_S09_Square_Return_Walk_Arrival.png and CH04_S15_Return_Walk_junction.png for the square end. Use the finished view if it gives the correct outward sightline. Generate S01 only if the actual artwork is absent or the junction cannot be framed.
+Order   Prepare MAP01, then M01 and M02. Check both masters against the map before producing the service views. Attach the files named in each row. Hold only views with missing inputs. Recheck dependent views if a master changes.
+Panel use   Use the manuscript panel for the precise instant. Page and panel references use 028.01 for PAGE028-PANEL01. The physical setting stays fixed when the camera turns. Apply lettering to the designated surfaces from the manuscript.
+MASTER LOCATIONS   /   SPATIAL REFERENCE
+# MAP01   Games Lane and its approaches
+Output   CH07_MAP01_Games_Lane.png
+Inputs   CH04_MAP01_Spatial_Authority_Map_V02.png and CH05_MAP01_Spatial_Map_Extension_V03.png for public geography. R1–R4 for thresholds and landmarks. Use the Chapter 07 service layout below for the new construction.
+Layout   Landscape 4:3. Top title “Chapter 07 spatial map”. Use a flat ivory field, navy lines, muted blue footprints, gold hardware and a small “Schematic · not to scale” key. Use solid green for walking routes, dashed amber for sightlines and fine dotted arcs for travel. Keep all labels clear of the drawing.
+## 01    Square route  /  upper strip
+Put Parade Arch below, Pavilion above, Tower and Report Court left, Games Lane right. Draw the walk ending beside the arcade, solid wall on the left when returning. Trace the clear path past the low stage and seating footprints, with the curved screen behind the arriving party. Continue from the stall across paving to the incline right of the steps and through the level landing.
+## 02    Counter plan  /  largest field
+Rope at bottom, visitor positions outside opposite wheel. Run a clear strip inside the rope to both ends. Mark the staff entry around the left wheel post and the exit to drum-end paving at right. Draw one diagonal display face with sightlines to rope and drum-side strip. The rope cannot see the floor lid.
+Behind the wheel place post, book ledge, pencil groove and short start lever. Put the locking lever between games. Behind the drum show the square lid against the cabinet. Mark handle near front left, keeper aligned below, cover above, far hinge at rail. Draw free standing strips on both sides and behind the swing. Keep the book visible across the grille. Reserve separate surfaces for lamp and board, tools and weight.
+## 03    Hatch section  /  lower left
+Cut from cabinet to back rail through the shallow prize space. Mark the handle edge, sliding bolt, keeper, drawer eye and cover. Plot the hinge arc to upright, short ladder below hinge and grille sightline to bottom step. Show the shelf under the drum and the fixed outer wall. Keep the drum weight separate from the cord path.
+## 04    Hall sightline  /  lower right
+Entrance below, stage ahead. Plot the left aisle, post, pivot sweep, second wheeled flat and fixed mirror beyond the sweep. Trace the view from the post via the mirror to the gap above the real store door near the stage. Mark the third flat against that door as concealed. Keep the square-facing window separate. This inset is for staging only.
+MASTER LOCATIONS   /   PRODUCTION INPUTS
+# Checks before the first batch
+## Continue from Chapter 06
+Use the last approved frame of CH06-PAGE159-PANEL02 when available. Move ahead to the last bay. Keep the same light spacing, post profiles, roof pattern and paving joints. Facing Moon Square the wall runs left and the colonnade right. The reverse walk view from Entry Court sets direction. It does not establish the far junction by itself.
+001.01   Tara leads with staff in her right hand and Pavilion note in her left. The second message stays tucked away. Ahana and Tez follow, then Vihaan and Navya with the lit lamp. Keep the Chapter 06 scale of Tez. Gate, handcart, Ira and Kabir remain behind. Omit the old warning display and any spare bracket from distant Court views.
+## Register the fixed details on MAP01
+Service area   Give the stall plan a small matching construction strip. Draw the hinge axis and outer corners of the raised lid in section. Mark bar spacing, bolt stroke, fixed keeper, drawer attachment and strap position on the side of the drum. Align the closed grille with the bottom tread. Leave a clear handhold opposite the handle and landing space beside the drum. No second chamber.
+Pavilion   Trace one entrance axis between the wheel-end view and the hall. Mark the width of the smooth incline on the same landing in both directions. Confirm that the near flat masks the real door but leaves a narrow sightline from the post to the top of the ivory surround.
+## Prepare reusable details
+Games   Take one checked crop of the wheel and one of the angled drum from M01. Lock the six nameplates, a single tiger graphic and fixed rim text. Keep overlay positions identical across S04 and S13. A dark version of the same face serves 027.04, 031.04 and 042.01.
+Mechanism   Match the hinge, bars, ladder and cabinet foot to M02 and MAP01. Check S02 against MAP01 before the hatch views. Compare S02 with S03, S05 with S10 and S08 with S09 and S12 before releasing those groups. Reject a moved keeper, reversed ladder, second cord or independent hatch.
+Assembly   Use the same single lamp throughout. Shelf empty until 025.03 and again from 078.02. Keep the paper, cloth, pencil, staff and trays movable. Resolve each panel against its current manuscript instructions and the last approved frame. Strip titles, labels and arrows from reader artwork.
+MASTER LOCATIONS
+# The shared counter
+## M01    Games Lane · shared counter
+File   CH07_M01_Shared_Counter.png     /     R1 + MAP01
+Panel use   001.04–003.02, 024, 075–079
+Camera   From the public rope, slightly elevated, see the full frontage, both open ends, staff entrance at the wheel and paving beyond the drum. The counter hides the platform floor. Leave room outside the rope opposite the wheel and a continuous walking strip inside it.
+Visible state   Under a magenta canopy on indigo posts, give one long counter a brass lip. Left, four equal quadrants clockwise from twelve are gold, teal, red, blue. One central pointer rests inside red. Put “GOLD     1 IN 4” on the fixed rim. Right, angle one projecting six-face drum towards both rope and open end. Show a sliver of rotating surface and a partial picture in one square window. Six dark nameplates run MOON, TIGER, LANTERN, STAR, ELEPHANT, BELL. Drawer shut. Conceal workings. Keep canopy lanterns warm. Provide a flat ledge at the open drum end for a tray and unfolded cloth, clear of the drawer and sightline. Leave hand room at its outer edge.
+Annotations   Centre “Games Lane · shared counter” in the ivory top band. Lower left “Boy and escort” to paving outside rope. Left “Staff entry” around wheel post. Right “Drum-end route” to clear paving.
+## M02    Games Lane · below the hatch
+File   CH07_M02_Prize_Space.png     /     M01 + MAP01
+Panel use   026.02–03, 027.03, 061.01–02
+Camera   Inside the shallow compartment from the prize shelf, looking diagonally up the short ladder. Include the top rung, open square rim, upright lid and fixed drum-side landing. Allow a reverse view past the rung to the shelf under the drum.
+Visible state   The ladder starts under the back-rail hinge. Its bottom step sits under the grille sightline when shut. Opposite, the keeper is at the cabinet foot. Keep the outer wall fixed, the shelf beside the drum housing and the landing close above. Warm shelf light reaches the rungs. Leave the shelf edge clear for one small silver corner, added only while the weight is attached. Hide its fastener.
+Annotations   Centre “Games Lane · below the hatch” in the ivory top band. Left “Bottom step” to the lowest tread. Right “Landing” to fixed boards beside the top rung.
+## Continuity check
+Use the same post spacing and drum cabinet depth above and below. From the corner, a kneeling child must see the angled display in profile and still reach the grille. Use the approved Tez scale to check the ladder opening and the width of the landing. Never shrink Tez to fit.
+SUBLOCATIONS   /   S01 – S02
+# Arrival and access
+## S01    Covered Return Walk · Moon Square end
+File   CH07_S01_Walk_Mouth.png     /     R1 + R2 + R3 + MAP01
+Panel use   001.01 only • conditional
+Camera   From inside the last bay looking out between indigo posts towards open paving beside Report Court. Keep the solid boundary on the left and open colonnade on the right.
+Visible state   Carry the roof beams and lantern spacing to the last post. Let the level stone floor join the outer lane in cool light. Show the arcade off to one side, leaving the approach clear. No gateway, bend or cut through the message table.
+Annotations   Centre “Covered Return Walk · Moon Square end” in the ivory top band. Bottom “Into Moon Square” along the clear paving.
+## S02    Games Lane · service platform
+File   CH07_S02_Platform.png     /     M01 + MAP01
+Panel use   025.02–03 • layout only for 028.03, 059.01, 073–074 and 078.02
+Camera   High overhead with the rope below. Wheel left, drum right. Look under the canopy without drawing a cut roof. Show the step onto the platform, both ends, fixed side strips and standing room behind the hinge.
+Visible state   One flush square lid touches the drum cabinet. Put the inset handle near the wheel corner of that edge, grille over the bottom step and hinge opposite. A separate screwed board faces the platform above the keeper. Large lever up between games. Put the short start lever beside the low book ledge and staff post behind the wheel. Reserve a rear shelf for lamp and removed board, clear of the lid. At entry the drum runs and the lever is up. Keep the lamp shelf empty until 025.03.
+Annotations   Centre “Games Lane · service platform” in the ivory top band. Left “Crew entry” around post. Right “Fixed floor” beside lid. Top “Helper” behind swing.
+## Continuity check
+Check the hatch in both directions. With the rope at the bottom of the plan the handle is at the lower left of the lid and the hinge at the top. From the back rail the handle appears at the upper right. The floor lid and the vertical cover are separate pieces.
+SUBLOCATIONS   /   S03 – S04
+# The trap closes
+## S03    Games Lane · first opening
+File   CH07_S03_First_Opening.png     /     M01 + M02 + MAP01
+Panel use   026.01–027.05
+Camera   Match the overhead orientation, with the wheel at left. Look down the opening past the grille now vertical in the upright lid. Keep a view along both side strips.
+Visible state   Raise the lid towards the back rail. Expose the ladder under its hinge, free bolt below the handle and empty keeper at the opposite lip. Keep the screwed cover fitted, power up, book ledge accessible and work light on the rungs. The cabinet hides the cord and weight. Keep the lamp shelf outside the arc.
+Annotations   Centre “Games Lane · first opening” in the ivory top band. Left “Tara” to wheel strip. Right “Ahana and Tez” to drum strip. Top “Descent” to top rung.
+## S04    Games Lane · two lights
+File   CH07_S04_False_Signal.png     /     M01 + MAP01
+Panel use   028.01
+Camera   Square to the angled drum face. Fill the view with the one window and full row above it. Keep a sliver of brass counter and the closed prize drawer.
+Visible state   One flat tiger fills the square. From left, MOON and TIGER glow together. LANTERN, STAR, ELEPHANT and BELL stay dark. Separate each pool of light so both names read. The other five pictures stay hidden. No extra display on the rear.
+Annotations   Centre “Games Lane · two lights” in the ivory top band. No callouts. Keep the six names on the plates.
+## Continuity check
+Use one checked flat tiger picture and one six-name strip for the turning, two-light, dark and one-light views. Attach them to the M01 display in perspective. The turning drum shows only part of a picture. The upper edge of the housing must never become a second window.
+SUBLOCATIONS   /   S05 – S06
+# The locked hatch
+## S05    Games Lane · bolt seated
+File   CH07_S05_Bolt_Seated.png     /     M01 + M02 + MAP01
+Panel use   028.02, 029.04, 058.01 and 058.03
+Camera   From beside the ladder under the flat lid, look towards the handle edge. Keep the bottom tread in the foreground and room to turn the camera up through the grille.
+Visible state   One bolt under the handle enters the cabinet keeper fully. Crop the mechanism immediately beyond this contact. No loop, weight or visible cause. Let a narrow patch of shelf light through the bars onto the bottom step. The handle can travel above while the bolt stays put.
+Annotations   Centre “Games Lane · bolt seated” in the ivory top band. Right “Bolt seated” to the metal entering the keeper. Left “Tez” beside the bottom step.
+## S06    Games Lane · power locked off
+File   CH07_S06_Locked_Platform.png     /     M01 + M02 + MAP01
+Panel use   028.04–031, 042–055
+Camera   From the open drum end across the flush grille towards the wheel ledge. Keep the rear casing towards us, the service board above the keeper and the short start lever beyond.
+Visible state   Lock the tall lever down between games. Keep the cover seated, screws accessible from both fixed strips. Leave the handle clear and the sightline from the drum strip across the lid to the book unobstructed. No weight on the hatch. Work lamp lit on back shelf, canopy lit. Game lights dark. Where seen in profile the single window retains tiger.
+Annotations   Centre “Games Lane · power locked off” in the ivory top band. Near margin “Ahana” beside grille. Far margin “Navya” to handle-side fixed boards. Upper left “Cover access” beside lower screw.
+## Continuity check
+Compare the handle above with the bolt below. The handle moves even on the unsuccessful pull. Keep the keeper fixed to the cabinet and the sliding part on the lid. The face of the cover remains reachable without stepping on the lid.
+SUBLOCATIONS   /   S07 – S08
+# Evidence behind the cover
+## S07    Games Lane · test book ledge
+File   CH07_S07_Book_Ledge.png     /     M01 + MAP01
+Panel use   030.01–02, 031.02, 042–055, 063.02, 073.02
+Camera   From above the wheel end, show the full low desk surface nearest the hinge. Include the post, short lever, pencil groove and a narrow edge of platform. Keep the hatch beyond the crop.
+Visible state   Leave room for a stiff-backed open book, both leaves visible, plus a separate slip. Keep its near edge low enough to tilt towards the drum-side strip. The small lever stands clear of paper and hands. Use warm side light from the rail shelf. Keep the repair and its changing state outside this view.
+Annotations   Centre “Games Lane · test book ledge” in the ivory top band. Left “Start lever” to short control. Leave the reading area unmarked.
+## S08    Games Lane · open recess
+File   CH07_S08_Taut_Loop.png     /     M01 + M02 + MAP01
+Panel use   056.01–057.01
+Camera   From the wheel-side strip look down behind the removed board. Frame the drawer attachment and bolt centrally. Let a wider crop to the drum side reveal the separate weight.
+Visible state   Power locked down. The board lies flat beside the lit lamp on the rear shelf. Above the closed lid one taut cord bypasses a bare drawer attachment and ends in a loop on the seated bolt. To one side a single strap holds one metal weight wrapped in silver cloth against the stopped drum. A torn corner hangs towards the prize shelf. Hide every mark inside the fold. Use raking light to separate cord, metal and cloth.
+Annotations   Centre “Games Lane · open recess” in the ivory top band. Left “Bare attachment” beside drawer eye. Bottom “Taut loop” to bolt. Right “Strap” beside the weight.
+## Continuity check
+The book tilts towards the drum end, then lies flat without changing ledges. The cover goes on the rail shelf, never on the book. Reserve enough shelf length for the full cover beside the lamp. Keep its screws and driver together on a separate tool tray.
+SUBLOCATIONS   /   S09 – S10
+# The release
+## S09    Games Lane · loop clear, bolt seated
+File   CH07_S09_Loop_Clear.png     /     M01 + M02 + MAP01
+Panel use   057.02–059.02
+Camera   Look into the open recess from the wheel corner. Concentrate on the keeper and bare drawer attachment, with the strap just outside this detail. Widen towards the drum for 057.02–03 to show the helper supporting the weight and then the separate tray.
+Visible state   The lid is still flat. The bolt remains fully home. One loose loop now clears it with a visible gap. Lead the slack cord out of view towards Tara’s hold. Keep it off the bare drawer attachment. Work lamp on, power locked down. Keep the removed board on the shelf. Allow working space beside the handle.
+Annotations   Centre “Games Lane · loop clear, bolt seated” in the ivory top band. Lower left “Free loop” beside the separated loop. Right “Still seated” to bolt tip in keeper.
+## S10    Games Lane · empty keeper
+File   CH07_S10_Keeper_Clear.png     /     M01 + M02 + MAP01
+Panel use   060.02
+Camera   From beside the ladder match the underside axis of the failed pull. Frame the cabinet foot and underside of the handle edge at the same scale, lid still horizontal.
+Visible state   The handle is held back. Retract the same bolt until a thin lit gap separates its end from the empty keeper. The cord is clear, the drawer still disconnected. Keep the removed weight out of sight. Light through the grille still strikes the bottom step. Power remains locked off.
+Annotations   Centre “Games Lane · empty keeper” in the ivory top band. Right “Clearance” beside the gap. Leave the sliver of light visible.
+## Continuity check
+The loose loop and the withdrawn bolt occur at different times. Retain identical bolt length, keeper depth and hinge position. The first visible separation at the keeper comes in 060.02, while the lid is still flush.
+SUBLOCATIONS   /   S11 – S12
+# Rescue and reconnection
+## S11    Games Lane · rescue opening
+File   CH07_S11_Rescue.png     /     M01 + M02 + MAP01
+Panel use   061.01–063.02 • tray detail only for 057.03
+Camera   Low across the open drum end. Include fixed landing, top rung, wheel-side strip, hinge, clear floor behind it and the open recess. Leave room for a low reverse from the shelf.
+Visible state   Lid upright towards rail. Cover off beside lit lamp, controls locked down. The loop is off the bolt and still held clear of the drawer. Leave the strap seat empty. Put one wrapped weight on its own drum-end tray apart from the screw tray. Leave one torn silver corner protruding. Hide the drawing and lettering inside the folds. Navya peels back the corner in 076.03. Reveal the drawing and label only in 077.01. Warm light now fills the empty opening.
+Annotations   Centre “Games Lane · rescue opening” in the ivory top band. Right “Tez lands” on fixed boards. Top “Helper” behind hinge. Left “Vihaan” beside hinge outside swing.
+## S12    Games Lane · cord on drawer
+File   CH07_S12_Drawer_Restored.png     /     M01 + M02 + MAP01
+Panel use   073.01–02
+Camera   From the wheel-side strip frame the open recess, the drawer eye and the free edge of the upright lid. Keep the empty ladder visible below the hinge.
+Visible state   Fasten the single cord to the original prize drawer point. It ends there, wholly clear of the bolt and its travel. Show the handle linkage under the raised edge, keeper empty, no load attached to the drum. The weight remains wrapped on its tray. The rear cover is off. Keep the work light on and game power locked down.
+Annotations   Centre “Games Lane · cord on drawer” in the ivory top band. Left “Drawer connection” beside the eye. Right “Free travel” along the bolt’s axis.
+## Continuity check
+The lid stays up across the review. Keep the line from the drum strip to the book clear across the opening in front of the upright lid. The cord returns to the drawer only in 073.01, after the ladder is clear. The removed weight never goes back.
+SUBLOCATIONS   /   S13 – S14
+# Tests and thresholds
+## S13    Games Lane · one light
+File   CH07_S13_One_Light.png     /     M01 + MAP01
+Panel use   074.02
+Camera   Head-on to the diagonal drum face. Centre the single square, full bank of six names and shut drawer. Use the same tiger artwork and nameplate spacing as the original test.
+Visible state   One tiger fills the window. Read MOON, TIGER, LANTERN, STAR, ELEPHANT, BELL from left to right. Illuminate TIGER alone. Keep the other five names legible on unlit plates. No light spill into MOON. Retain the brass lip and canopy light.
+Annotations   Centre “Games Lane · one light” in the ivory top band. No callouts. Leave the single result clear.
+## S14    Grand Pavilion · blocked left aisle
+File   CH07_S14_Blocked_Aisle.png     /     R4 + MAP01
+Panel use   081.01–02
+Camera   From just inside the flush entrance look towards the low round stage at the closed far end. Keep the open hall side of the left aisle in frame from the threshold to the indigo post.
+Visible state   Retain the arched indigo beams, hanging lamps, pale floor and brass trim. Place the near blue scenery flat diagonally on its floor pivot beside the post. Retain small support wheels and stop. Keep the parking diagram unreadable. A second blue flat stands across the aisle farther on, on wheels. A straight brass line leads past the post towards an ivory surround on the left wall beyond the swing. Mask the real door and its obstruction completely. Keep the entrance side clear. No sleeve. Retain the celestial blue and gold scene painting on both flats.
+Annotations   Centre “Grand Pavilion · blocked left aisle” in the ivory top band. Left “First pivot” to floor pin. Bottom “Approach” along clear hall side up to post.
+## Continuity check
+For the 080.02 reverse use the paired threshold in R1 and R4. Looking out, Games Lane is now to the left across the square. Once the camera faces the stage again the blocked aisle is on the left. Keep the earlier open-store view out of the approach.
+SUBLOCATIONS   /   S15 – S16
+# The final sightline
+## S15    Grand Pavilion · apparent opening
+File   CH07_S15_Apparent_Opening.png     /     R4 + MAP01
+Panel use   082.01–02
+Camera   Child eye level beside the indigo post, looking past the first stationary blue flat to the upper part of the ivory surround. Hold a sliver of post and the near panel edge. Crop above the sill.
+Visible state   The surface reads like an opening in warm hall light. Leave a high clear area inside it for a single sleeve. Conceal the real doorway, the lower brass edge and every glass reflection that would give away the surface. Keep the floor pivot and both panels unmoved. No visible space to walk through.
+Annotations   Centre “Grand Pavilion · apparent opening” in the ivory top band. Right “Sightline” to the upper inner edge of the surround, clear of the sleeve area.
+## S16    Moon Square · approach from Games Lane
+File   CH07_S16_Pavilion_Approach.png     /     R1 + R4 + M01 + MAP01
+Panel use   001.02–04, 080.01
+Camera   At the stall corner looking towards the Pavilion. Keep one edge of magenta canopy and the wheel post at the margin. Beyond the open paving show the entrance and the full length of the incline. Allow a wider view from the Arch side for the arrival.
+Visible state   Keep the low stage and completed benches outside the path. The curved blue screen lies back towards the seats. Place a smooth, uninterrupted incline immediately right of the steps as seen facing the hall. Both end at one level landing. Match the width and jambs of the hall entrance. Keep the high side window out of frame. Warm doorway light meets cool paving.
+Annotations   Centre “Moon Square · approach from Games Lane” in the ivory top band. Bottom “To the hall” along clear paving. Right “Level landing” at the top of the incline.
+## S15   ·   The last two panels
+082.01   Add only one blue sleeve high in the opening. Keep the work lamp at chest height, away from the lower edge. The visible sleeve is an image of the one at the gap above the real door. Keep its source hidden.
+082.02   Turn towards the children at the post. Crop out the sleeve. Hold the lamp still.
+Chapter boundary   Keep the mirror reveal and moving flats for Chapter 08.
+SUBLOCATIONS   /   S17 – S18
+# Two reverse views
+## S17    Grand Pavilion · looking back to Games Lane
+File   CH07_S17_Landing_Reverse.png     /     R1 + R4 + M01 + MAP01
+Panel use   080.02
+Camera   From just inside the open hall doors look out across the level landing at child eye height. Include inner jambs and the straight floor joint at the threshold, with enough depth for five arrivals.
+Visible state   Facing out, put the incline on the left of the steps. Show Games Lane at a distance on the left of the square with its magenta canopy. Retain the screen and completed seating off the approach. Keep the entrance free of carts, scenery flats and barriers. Warm hall light on the sill fades into blue night.
+Annotations   Centre “Grand Pavilion · looking back to Games Lane” in the ivory top band. Lower margin “First step inside” to flush flooring clear of the door swing.
+## S18    Games Lane · looking up through the grille
+File   CH07_S18_Grille_From_Below.png     /     M01 + M02 + MAP01
+Panel use   029.02, 058.01–03, 059.02
+Camera   From bottom-step eye height, aim straight up through the bars of the closed floor lid. Include a close rung edge, underside boards and a sliver of the back-rail beam. The cabinet end lies opposite the hinge.
+Visible state   Keep the sightline short and the space shallow. Match the spacing of the fixed bars to the lid plan. Leave room above the grille for a face leaning in from either fixed strip. Shelf light through the slots makes a narrow band on the lowest step. Hide the cover, bolt, cord and rear work area so both phases of the rescue can share the view.
+Annotations   Centre “Games Lane · looking up through the grille” in the ivory top band. Side “Drum side” to the rim nearest Ahana. Keep the central slots clear.
+PAGE APPLICATION   /   01
+# From the walk to the rescue
+Read each range in sequence. Use the manuscript camera and framing and current state when borrowing a crop. Maintain the powered game light separately from lanterns and the work lamp.
+| Pages | References | Continuity |
+| 001.01–04 | S01, R1, S16, M01 | Look out of the walk, then across from the Arch. At the wheel post frame the folded note against the entrance. Exclude the side window and anyone there. |
+| 002–003, 024 | M01 | One test already running. Pointer red. Six faces carry one each of moon, tiger, lantern, star, elephant and bell. Plates dark. Boy and escort outside. Book closed through handoff. |
+| 025–026 | M01, S02–03, M02 | Staff rests at wheel post and lamp reaches shelf in 025.03. Open lid in 026.01. Reverse below. First torn silver corner in 026.03. No lettering. |
+| 027.01–05 | S03, M02, M01 | Book set down. Tez descends. Tiger settles in 027.04. Back brushes raised lid in 027.05 with paws and tail clear. Power still up. |
+| 028.01–04 | S02, S04–06 | Flash and bolt catch are simultaneous. Keep both lamps outside 028.03. Lock power down in 028.04. Tiger stays, all six lights go dark. |
+| 029–030 | S05–07, S18 | Match views through grille in both directions. Handle travels in 029.03 but bolt stays fully seated in 029.04. Handle returns to rest. Short lever untouched. |
+| 031, 042 | S06–07, M01 | First screw, book open but unreadable. At 031.04 see past the display edge to the grille. Use the tiger with every plate dark. Hold at last screw. Pointer red. |
+| 043, 054, 055 | S07, S06 | Keep sightline over lid. Final screw out in 055.01. Raised board still masks the recess in 055.02. |
+| 056.01–03 | S08 | Show bare eye and taut loop first. Crop out drum side until 056.03. Then show one strapped weight and the earlier silver corner. |
+| 057.01–03 | S08–09, S11 tray | Tara takes tension. Navya frees loop. Helper supports weight, then sets it on its own tray. Torn corner visible, printing hidden. Bolt seated. |
+| 058–059 | S02, S05–06, S09, S18 | 058 uses the grille and step. In 059.01 seat Ahana on the drum strip, Tara at keeper, Navya at handle, Vihaan beside wheel-side hinge and helper behind it. Keep knees clear. Fingers outside bars in 059.02. |
+| 060–062 | S09–11, M02 | Match 029.03 at handle and 029.04 below. Bolt clears in 060.02. First lift in 060.03. Tez climbs unaided in 061. Reunion on fixed floor in 062. |
+| 063 | S11, S07 | Helper holds lid, Tara holds cord clear. Ladder empty. Weight wrapped. Slip on results leaf. Hold throughout review. |
+PAGE APPLICATION   /   02
+# Retests and departure
+| Pages | References | Continuity |
+| 073.01–04 | S12, S02 | Restore drawer cord, check bolt and close book over slip. From drum end show rope and clear exit as lid lowers, then final screw. Power locked off. |
+| 074.01–04 | S02–03, M01, S13 | Release power lock. Only TIGER lights. Lid stays shut until helper locks off and lifts slightly by hand. Weight still wrapped on separate tray. |
+| 075–076.01 | M01 | Lid closed. Unlock for one wheel turn. Change pointer from red to inside teal only in 075.02. Switch off by 075.03. No prize. Keep Tez beside Ahana. |
+| 076.02–077 | M01, tray detail | Tray to end ledge. Peel protruding corner. First reveal in 077.01. Bare weight stays on tray. |
+| 078–079 | M01, S02 | Navya hands cloth to Ahana. Staff and lamp retrieved in 078.02. Pack cloth in 078.03. Leave the book and bare weight with the helper. Games off, both covers shut. |
+| 080.01–02 | S16, S17 | Look from receding magenta canopy towards the incline. Reverse at the open doors. Same level landing, canopy distant. In reverse, incline appears left of steps. |
+| 081–082 | S14, S15 | Stay on entrance side. Two knocks in caption only. Keep both panels fixed and the sleeve confined to 082.01. |
+## Exact surfaces
+Test book   043.01 shows only FAULT NOTES on the facing leaf. In 043.02 head the results columns RESULT RECORDED / TIMES SEEN / TURNS. Rows read “Wheel · gold” | 28 | 120 and “Drum window · moon” | 30 | 60. Count pictures, never false lights. Exclude all three live stops.
+Loose slip   Blank between rows in 043.05. In 054.01 place beside them, in this order.
+Gold     28/120     a little under     1/4
+Moon     30/60 = 1/2     more than     1/6
+Fault entry   054.03 first shows “The hatch locked whenever the false MOON light came on.” No added tally.
+Silver cloth   077.01 first shows “GRAND PAVILION — TRANSPORT RECORDS” on the cloth. Run partial wheel and frame lines off the torn edge. No workshop name.
+## Companion crops
+010.02 tabletop, resting coin and untouched board. 019.02 pale garden step, pencil and leaf. 038.02 and 047.02 use S07 with figures hidden. 065.02 use a clear strip of S11. Fade each edge into the teaching area. All five sit outside story time. Teaching diagrams retain their own designs.
+PANEL LOOKUP   /   01
+# Story panels   ·   001–028
+The manuscript sets camera position, framing, action, equipment state and reveal timing. Select files by exact panel ID. Reframe the first reference for the setting. Use the second only for the specified detail.
+| Manuscript address | Reference | Beat or state adjustment |
+| CH07-PAGE001-PANEL01 | S01 | Out of the covered walk |
+| CH07-PAGE001-PANEL02 | R1+S16 | Two stops on the same route |
+| CH07-PAGE001-PANEL03 | S16 | News from the window |
+| CH07-PAGE001-PANEL04 | M01+S16 | Someone is answering |
+| CH07-PAGE002-PANEL01 | M01 | The detour |
+| CH07-PAGE002-PANEL02 | M01 | The whole counter |
+| CH07-PAGE002-PANEL03 | M01 | Around the drum |
+| CH07-PAGE002-PANEL04 | M01 | One window |
+| CH07-PAGE003-PANEL01 | M01 | Three choices |
+| CH07-PAGE003-PANEL02 | M01 | What did the wheel promise? |
+| CH07-PAGE024-PANEL01 | M01 | No fourth spin |
+| CH07-PAGE024-PANEL02 | M01 | A little less certain |
+| CH07-PAGE024-PANEL03 | M01 | Room for doubt |
+| CH07-PAGE024-PANEL04 | M01 | A better record |
+| CH07-PAGE024-PANEL05 | M01 | The handoff |
+| CH07-PAGE025-PANEL01 | M01 | Looking for the paper |
+| CH07-PAGE025-PANEL02 | S02 | The way round |
+| CH07-PAGE025-PANEL03 | S02 | Hands free |
+| CH07-PAGE026-PANEL01 | S03 | One square opening |
+| CH07-PAGE026-PANEL02 | M02 | A glint below |
+| CH07-PAGE026-PANEL03 | M02 | Just out of reach |
+| CH07-PAGE027-PANEL01 | S03 | Half a warning |
+| CH07-PAGE027-PANEL02 | S03+M02 | Already moving |
+| CH07-PAGE027-PANEL03 | M02 | Under the lip |
+| CH07-PAGE027-PANEL04 | M01 | One tiger settles. No double flash yet. |
+| CH07-PAGE027-PANEL05 | S03+M02 | A brush against the lid |
+| CH07-PAGE028-PANEL01 | S04 | One picture, two lights |
+PANEL LOOKUP   /   02
+# Story panels   ·   028–055
+The manuscript sets camera position, framing, action, equipment state and reveal timing. Select files by exact panel ID. Reframe the first reference for the setting. Use the second only for the specified detail.
+| Manuscript address | Reference | Beat or state adjustment |
+| CH07-PAGE028-PANEL02 | S05 | The bolt catches |
+| CH07-PAGE028-PANEL03 | S02 | Lid already shut. Power still up. Crop both lamps out. |
+| CH07-PAGE028-PANEL04 | S06 | Power off |
+| CH07-PAGE029-PANEL01 | S06 | A face through the grille |
+| CH07-PAGE029-PANEL02 | S18 | He can hear her |
+| CH07-PAGE029-PANEL03 | S06 | Wheel side along handle edge. Full pull, lid flush. Match 060.01. |
+| CH07-PAGE029-PANEL04 | S05 | Below the lid, bolt fully seated. Match this angle in 060.02. |
+| CH07-PAGE030-PANEL01 | S07 | A suggestion |
+| CH07-PAGE030-PANEL02 | S07 | Vihaan’s answer |
+| CH07-PAGE030-PANEL03 | S06 | Tara agrees |
+| CH07-PAGE031-PANEL01 | S06 | The other way in |
+| CH07-PAGE031-PANEL02 | S06+S07 | Two jobs at once |
+| CH07-PAGE031-PANEL03 | S06 | What Ahana saw |
+| CH07-PAGE031-PANEL04 | M01+S06 | Show dark plates past corner. No repeat flash. |
+| CH07-PAGE042-PANEL01 | M01 | One tiger. All six lamps dark. |
+| CH07-PAGE042-PANEL02 | S06+S07 | Two different complaints |
+| CH07-PAGE042-PANEL03 | S06 | A different question |
+| CH07-PAGE042-PANEL04 | M01+S07 | Everything except gold |
+| CH07-PAGE043-PANEL01 | S07 | Two kinds of record |
+| CH07-PAGE043-PANEL02 | S07 | Read the headings first |
+| CH07-PAGE043-PANEL03 | S06 | Two numbers close together |
+| CH07-PAGE043-PANEL04 | S07 | The other column |
+| CH07-PAGE043-PANEL05 | S07 | Which goes with which? |
+| CH07-PAGE054-PANEL01 | S07 | The share for each game |
+| CH07-PAGE054-PANEL02 | S07+S06 | Look beyond the lamps |
+| CH07-PAGE054-PANEL03 | S07 | The repeated fault |
+| CH07-PAGE055-PANEL01 | S06 | The final screw |
+PANEL LOOKUP   /   03
+# Story panels   ·   055–073
+The manuscript sets camera position, framing, action, equipment state and reveal timing. Select files by exact panel ID. Reframe the first reference for the setting. Use the second only for the specified detail.
+| Manuscript address | Reference | Beat or state adjustment |
+| CH07-PAGE055-PANEL02 | S06 | Clear of the recess |
+| CH07-PAGE056-PANEL01 | S08 | Follow the cord |
+| CH07-PAGE056-PANEL02 | S08 | Still under tension |
+| CH07-PAGE056-PANEL03 | S08 | A second interference |
+| CH07-PAGE057-PANEL01 | S08 | Hold first |
+| CH07-PAGE057-PANEL02 | S09+S08 | Widen to drum. Loop free, bolt seated. Use S08 only for the weight as its strap loosens in the helper’s grip. |
+| CH07-PAGE057-PANEL03 | S09+S11 | Widen to drum. Lid shut, bolt seated. Borrow only S11’s tray with wrapped weight and torn corner showing. |
+| CH07-PAGE058-PANEL01 | S05 | A small sound |
+| CH07-PAGE058-PANEL02 | S18 | Where the sound came from |
+| CH07-PAGE058-PANEL03 | S05 | A truth he can say |
+| CH07-PAGE058-PANEL04 | S06 | Grille crop only. Board off, loop clear, bolt seated. |
+| CH07-PAGE058-PANEL05 | S06 | Rim crop only. Keep the open recess out of shot. |
+| CH07-PAGE059-PANEL01 | S02+S09 | Both strips and hinge clear for staging. Lid flat, power locked off, cover on shelf. S09 supplies slack cord and seated bolt. |
+| CH07-PAGE059-PANEL02 | S18 | Something to look at |
+| CH07-PAGE060-PANEL01 | S06+S09 | Repeat 029.03 from wheel side. Lid flat. Use S09 for loose cord. Hide bolt until 060.02. |
+| CH07-PAGE060-PANEL02 | S10 | Match 029.04 below. Bolt clears keeper. Lid still flat. |
+| CH07-PAGE060-PANEL03 | S11+S10 | Only a crack open. Bolt clear, handle still drawn. |
+| CH07-PAGE061-PANEL01 | M02+S11 | No silver corner below. Weight already on tray. |
+| CH07-PAGE061-PANEL02 | S11 | The landing |
+| CH07-PAGE061-PANEL03 | S11 | All four paws |
+| CH07-PAGE062-PANEL01 | S11 | The clue can wait |
+| CH07-PAGE062-PANEL02 | S11 | No lecture |
+| CH07-PAGE062-PANEL03 | S11 | A nod |
+| CH07-PAGE063-PANEL01 | S11 | Lid upright. Torn corner visible on wrapped weight. |
+| CH07-PAGE063-PANEL02 | S07+S11 | One more look |
+| CH07-PAGE073-PANEL01 | S12 | By hand first |
+| CH07-PAGE073-PANEL02 | S12+S07 | Bolt moves freely on upright lid. Book closed. |
+PANEL LOOKUP   /   04
+# Story panels   ·   073–082
+The manuscript sets camera position, framing, action, equipment state and reveal timing. Select files by exact panel ID. Reframe the first reference for the setting. Use the second only for the specified detail.
+| Manuscript address | Reference | Beat or state adjustment |
+| CH07-PAGE073-PANEL03 | S02+S12 | Wide from drum end. Include rope and exit to paving. Lower lid by hand. S12 supplies restored cord. |
+| CH07-PAGE073-PANEL04 | S02 | Drum end. Tara holds board flush. Helper tightens last screw. Power locked off, wrapped weight on tray. |
+| CH07-PAGE074-PANEL01 | S02+M01 | Power released. Tools away. All observers on paving. |
+| CH07-PAGE074-PANEL02 | S13 | The same picture |
+| CH07-PAGE074-PANEL03 | S02 | From drum end, lid flush and handle untouched. Helper at controls, Navya on paving beyond. |
+| CH07-PAGE074-PANEL04 | S03 | Power locked off. Helper lifts lid slightly by hand. Ladder empty. Weight off drum, still wrapped on tray if visible. |
+| CH07-PAGE075-PANEL01 | M01 | Close lid, release lock. Pointer still in red. |
+| CH07-PAGE075-PANEL02 | M01 | Pointer now inside teal. Keep it there to departure. |
+| CH07-PAGE075-PANEL03 | M01 | Both games off. Lanterns stay on. |
+| CH07-PAGE075-PANEL04 | M01 | Just enough |
+| CH07-PAGE075-PANEL05 | M01 | A fair complaint |
+| CH07-PAGE076-PANEL01 | M01 | His first joke |
+| CH07-PAGE076-PANEL02 | M01 | Tray comes to end ledge. No open hatch in background. |
+| CH07-PAGE076-PANEL03 | M01 | Navya peels back protruding corner. Hide drawing and lettering until 077.01. |
+| CH07-PAGE077-PANEL01 | M01 | An address of sorts |
+| CH07-PAGE077-PANEL02 | M01 | Recognition |
+| CH07-PAGE077-PANEL03 | M01 | What might be in the archive |
+| CH07-PAGE078-PANEL01 | M01 | Fold cloth. Keep weight on tray. |
+| CH07-PAGE078-PANEL02 | S02 | Retrieve lamp and staff. Book closed, power off. |
+| CH07-PAGE078-PANEL03 | M01 | Packed away |
+| CH07-PAGE079-PANEL01 | M01 | Two fingers |
+| CH07-PAGE079-PANEL02 | M01 | His choice |
+| CH07-PAGE080-PANEL01 | S16 | Across Moon Square |
+| CH07-PAGE080-PANEL02 | S17 | The landing |
+| CH07-PAGE081-PANEL01 | S14 | Inside the hall |
+| CH07-PAGE081-PANEL02 | S14 | Along the aisle |
+| CH07-PAGE082-PANEL01 | S15 | A sleeve in the opening |
+| CH07-PAGE082-PANEL02 | S14+S15 | On the threshold |
+PANEL LOOKUP   /   05
+# Teaching and companion panels
+Use the named prop or a narrow crop only. Fade the edge into the lesson. These five appearances do not move anyone or advance the story.
+| Manuscript address | Image source | Visible detail |
+| CH07-PAGE010-PANEL02 | Table edge | Tez with chin on paw and one resting coin. Leave the game board untouched. |
+| CH07-PAGE019-PANEL02 | Pale garden step | Ahana, leaf on pencil, sketchbook facing her. Omit marks and keep dot diagram separate. |
+| CH07-PAGE038-PANEL02 | S07 | Navya beside one book line. Hide figures. |
+| CH07-PAGE047-PANEL02 | S07 | Vihaan at edge of light. Figures and grille out of frame. |
+| CH07-PAGE065-PANEL02 | S11 | Ahana seated on clear platform edge. Crop to lit boards, with no hatch action. |
+## Lesson artwork
+These panels use the manuscript’s questions, drawings and tables. Keep their spinners, boards and sample outcomes distinct from the stall’s installed games. No scenic files are required.
+| Unit | Pages | Panels | Resume story at |
+| T7.1 | 004–023 | 27 | 024.01 · red pointer, test still running |
+| T7.2 | 032–041 | 15 | 042.01 · tiger fixed, all plates dark |
+| T7.3 | 044–053 | 10 | 054.01 · slip written, cover still on |
+| R07 | 064–072 | 14 | 073.01 · lid up, drawer cord restored |
+## Before releasing a page
+Check that the assigned file is available and matches the current state. If a crop would reveal a later clue, keep the visible region to the named detail. For a new batch compare the opening pose, direction, prop ownership and light with the last approved frame.
+Missing references   If a required input is missing, identify the filename, hold that image and continue with independent images. Do not substitute a similarly named older artwork.

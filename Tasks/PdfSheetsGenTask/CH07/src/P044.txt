@@ -1,0 +1,32 @@
+[PGHeading] The Game That Blamed the Players — PAGE 044
+[PGMeta] CH07-PAGE044 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-F012   Two possible outcomes of a coin toss
+Applies to: CH07-F012 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Teaching figure. Show two circular faces of one teaching coin side by side. Put a head in profile on the left and one five-pointed star on the right. Centre the labels Heads and Tails below the matching faces. No value or currency symbol.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[Teachingentry] TEACHING    /    T7.3     •     Comparing the records
+[Stagenote] Begin with the twenty-toss question. Keep the three separate rounds and their worked sample distinct. Continue through the prize-box reasoning in Practice 7C. Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNStop] PAGE-LEVEL SOURCE    /    CH07-PAGE044    /    CH07-PAGE044-PANEL01
+[PNHeading] PANEL CH07-PAGE044-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE044-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE044-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE044-PANEL01
+[PNMeta] SOURCE: CH07-F012    /    APPLIES TO: CH07-PAGE044-PANEL01 / CH07-F012 / T7.3
+[PNCopy] Teaching figure. Show two circular faces of one teaching coin side by side. Put a head in profile on the left and one five-pointed star on the right. Centre the labels Heads and Tails below the matching faces. No value or currency symbol.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# 7.3 • Experimental probability
+If you toss a fair coin, it has a 1/2 chance of landing on heads. Does that mean you must get ten heads if you toss it twenty times?
+You might get ten heads. You might also get eight or twelve. The chance tells you what to expect over many tosses. To find out what happens in your own set of tosses, keep a record.
+[Figurecap] Two possible outcomes of a coin toss.   CH07-F012
+Each toss is one trial. To estimate the chance of heads for a coin you want to test, count how many tosses gave heads. Divide that count by the total number of tosses. This fraction is the experimental probability of heads.
+[Formula] After at least one trial, experimental probability = number of trials in which the event happened ÷ total number of trials
+[PNEnd] END PANEL CH07-PAGE044-PANEL01

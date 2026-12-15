@@ -1,0 +1,36 @@
+[PGHeading] The Game That Blamed the Players — PAGE 015
+[PGMeta] CH07-PAGE015 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE015-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE015-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE015-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Example 1 • A tennis match
+[Question] Gaurav has a 3 in 10 chance of winning a tennis match against Hari. What is the probability that Gaurav wins? Write it as a fraction in its simplest form.
+[Answertag] ▸  Worked answer
+Read “3 in 10” as “3 out of 10”. Think of 10 equal chances. The bottom number of our fraction, the denominator, is 10 because we count all ten. The top number, the numerator, is 3 because three of those chances give Gaurav a win.
+[Formula] Probability that Gaurav wins = 3/10
+The only common positive factor of 3 and 10 is 1, so 3/10 is in its simplest form. Multiply the top and bottom by 10 to get 30/100, or 30%.
+[PNEnd] END PANEL CH07-PAGE015-PANEL01
+[PNHeading] PANEL CH07-PAGE015-PANEL02
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE015-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE015-PANEL02
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Try • A job interview
+[Question] Bhavna has been for a job interview. She has a 7 in 10 chance of getting the job. What is the probability that she gets it? Give the fraction in its simplest form.
+[Answertag] ▸  Check your answer
+The 7 chances of getting the job are out of 10 altogether. Write 7/10. Its top and bottom have no common factor greater than 1.
+[PNEnd] END PANEL CH07-PAGE015-PANEL02

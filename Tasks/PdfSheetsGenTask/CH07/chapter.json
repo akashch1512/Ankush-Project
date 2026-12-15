@@ -1,0 +1,352 @@
+{
+ "chapter": "CH07",
+ "prepared": "2026-12-15T12:00:01",
+ "reference_dir": "Reference/Chap7",
+ "sources": {
+  "manuscript": "Reference/Chap7/CH07-PANELIZED-MANUSCRIPT-V03.docx",
+  "register": "Reference/Chap7/CH07-LOCATION-IMAGE-REGISTER-V03.docx",
+  "sha": {
+   "manuscript": "3a8e1fe7bb82",
+   "register": "03a5758df83d"
+  },
+  "versions": {
+   "manuscript": 3,
+   "register": 3
+  },
+  "images": [
+   "Reference/Chap7/Covered Return Walk towards Entry Court.png",
+   "Reference/Chap7/Games Lane below the hatch.png",
+   "Reference/Chap7/Games Lane service platform.png",
+   "Reference/Chap7/Games Lane shared counter.png",
+   "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
+   "Reference/Chap7/Moon Square master view.png",
+   "Reference/Chap7/Report Court Arcade.png",
+   "Reference/Chap7/ch07-spatial-map.png"
+  ],
+  "other_docs": []
+ },
+ "files": {
+  "manuscript_txt": "PdfSheetsGenTask/CH07/manuscript.txt",
+  "register_txt": "PdfSheetsGenTask/CH07/register.txt",
+  "src": "PdfSheetsGenTask/CH07/src/",
+  "survey": "PdfSheetsGenTask/CH07/survey.txt",
+  "index": "PdfSheetsGenTask/CH07/index.json",
+  "mathscan": "PdfSheetsGenTask/CH07/mathscan.txt",
+  "pages": "PdfSheetsGenTask/CH07/pages.json",
+  "review": "PdfSheetsGenTask/CH07/review.json",
+  "artifacts": "PdfSheetsGenTask/CH07/artifacts.json"
+ },
+ "workspaces": {
+  "backgrounds": "BagroundGenTask/ch07/",
+  "plates": "BagroundGenTask/ch07/out/plates/",
+  "panels": "FInalChangesTask/CH07/",
+  "library": "FInalChangesTask/library/",
+  "output": "Output/CH07/"
+ },
+ "pages": {
+  "count": 82,
+  "first": "P001",
+  "last": "P082",
+  "kinds": {
+   "story": 44,
+   "teaching": 30,
+   "text-heavy": 8
+  },
+  "index_sha": {
+   "P001": "23e2742302",
+   "P002": "243fbddd70",
+   "P003": "b6e864527a",
+   "P004": "0e3c59bd3b",
+   "P005": "e56e11e301",
+   "P006": "c058edfe89",
+   "P007": "848f649f4b",
+   "P008": "7296e9caea",
+   "P009": "6a421b05dc",
+   "P010": "9a0d380724",
+   "P011": "6819e03ba8",
+   "P012": "8d0972f16a",
+   "P013": "bab12489a7",
+   "P014": "300fdb155c",
+   "P015": "ff003f91c5",
+   "P016": "cfa557d233",
+   "P017": "60b3b9f819",
+   "P018": "ea5d98ec24",
+   "P019": "18466d5447",
+   "P020": "c85c308a53",
+   "P021": "4206a4209b",
+   "P022": "954ea3994b",
+   "P023": "e93618f521",
+   "P024": "4234531e7a",
+   "P025": "6af2f23822",
+   "P026": "1f5a67f61d",
+   "P027": "b81d355014",
+   "P028": "b849d5ef38",
+   "P029": "84b8196cf4",
+   "P030": "dfdc0e9c18",
+   "P031": "14d6742030",
+   "P032": "64d1a7dc83",
+   "P033": "7c30d92bd1",
+   "P034": "604ddc102f",
+   "P035": "a2f259877a",
+   "P036": "f29e053a62",
+   "P037": "34a6cd0a05",
+   "P038": "1bbd4f80ae",
+   "P039": "d346b54592",
+   "P040": "faa57a2b98",
+   "P041": "4a4810f7a0",
+   "P042": "fa2a817429",
+   "P043": "d4b8682187",
+   "P044": "f3a39c5ae2",
+   "P045": "bdab04d3ef",
+   "P046": "aedb855dce",
+   "P047": "15f9767cbe",
+   "P048": "730f327b0a",
+   "P049": "ae22b0b5d8",
+   "P050": "4f2d9d7ade",
+   "P051": "b84150f4fb",
+   "P052": "98aeca4666",
+   "P053": "50b22f6d6c",
+   "P054": "2165edabe3",
+   "P055": "31419a7a22",
+   "P056": "8b1b4a18db",
+   "P057": "b9ef7340ab",
+   "P058": "35b1eb8880",
+   "P059": "8cb294ed87",
+   "P060": "5602e50163",
+   "P061": "f08b39a07b",
+   "P062": "fcd5373daf",
+   "P063": "2e508bdeee",
+   "P064": "72a396a3d4",
+   "P065": "4b7b535ba2",
+   "P066": "ebaf07cbbe",
+   "P067": "97f1d77551",
+   "P068": "96996ba72b",
+   "P069": "923720a050",
+   "P070": "f92c3872c6",
+   "P071": "c2bb405870",
+   "P072": "b267b37a5b",
+   "P073": "5435eb0724",
+   "P074": "d0ae5224c4",
+   "P075": "960e83f7e4",
+   "P076": "e3edf19721",
+   "P077": "8489bb5a22",
+   "P078": "74e448d793",
+   "P079": "77d32c805d",
+   "P080": "5cc956619c",
+   "P081": "bda03f89eb",
+   "P082": "36ad5beb69"
+  }
+ },
+ "register": {
+  "masters": [],
+  "records": [
+   {
+    "id": "MAP01",
+    "title": "Games Lane and its approaches",
+    "master": "",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "M01",
+    "title": "CH07_M01_Shared_Counter.png",
+    "master": "R1 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "M02",
+    "title": "CH07_M02_Prize_Space.png",
+    "master": "M01 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S01",
+    "title": "CH07_S01_Walk_Mouth.png",
+    "master": "R1 + R2 + R3 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S02",
+    "title": "CH07_S02_Platform.png",
+    "master": "M01 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S03",
+    "title": "CH07_S03_First_Opening.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S04",
+    "title": "CH07_S04_False_Signal.png",
+    "master": "M01 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S05",
+    "title": "CH07_S05_Bolt_Seated.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S06",
+    "title": "CH07_S06_Locked_Platform.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S07",
+    "title": "CH07_S07_Book_Ledge.png",
+    "master": "M01 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S08",
+    "title": "CH07_S08_Taut_Loop.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S09",
+    "title": "CH07_S09_Loop_Clear.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S10",
+    "title": "CH07_S10_Keeper_Clear.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S11",
+    "title": "CH07_S11_Rescue.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S12",
+    "title": "CH07_S12_Drawer_Restored.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S13",
+    "title": "CH07_S13_One_Light.png",
+    "master": "M01 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S14",
+    "title": "CH07_S14_Blocked_Aisle.png",
+    "master": "R4 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S15",
+    "title": "CH07_S15_Apparent_Opening.png",
+    "master": "R4 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S16",
+    "title": "CH07_S16_Pavilion_Approach.png",
+    "master": "R1 + R4 + M01 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S17",
+    "title": "CH07_S17_Landing_Reverse.png",
+    "master": "R1 + R4 + M01 + MAP01",
+    "filename": null,
+    "plate": null
+   },
+   {
+    "id": "S18",
+    "title": "CH07_S18_Grille_From_Below.png",
+    "master": "M01 + M02 + MAP01",
+    "filename": null,
+    "plate": null
+   }
+  ]
+ },
+ "locations": {},
+ "cast": {
+  "Ahana": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+   "pages": 35,
+   "speaks": 0
+  },
+  "Ira’S Refined Four-View": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Lanky": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Lanky Character Sheet with Split Checked Trousers.png",
+   "pages": 0,
+   "speaks": 0
+  },
+  "Navya": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+   "pages": 35,
+   "speaks": 0
+  },
+  "Tara": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+   "pages": 33,
+   "speaks": 0
+  },
+  "Tez": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+   "pages": 35,
+   "speaks": 0
+  },
+  "Vihaan": {
+   "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+   "pages": 34,
+   "speaks": 0
+  }
+ },
+ "status": {
+  "sources": "ok",
+  "register": "ok",
+  "plates": "0/21 approved → bg-artist",
+  "masters": "ok",
+  "locations": "ok",
+  "characters": "ok",
+  "maths": "ok",
+  "agent_review": "ok"
+ },
+ "resolved": {
+  "masters": "R1=Moon Square master view.png; R2=Covered Return Walk towards Entry Court.png; R3=Report Court Arcade.png; R4=Grand Pavilion hall with the store accessible.png (store-accessible state; S14/S15 need blocked state); M01=Games Lane shared counter.png; M02=Games Lane below the hatch.png; S02=Games Lane service platform.png (supplied plate); MAP01=ch07-spatial-map.png (read-only schematic). R1-R3 match CH06 masters visually (relabelled)",
+  "locations": "Manuscript has no location groups; plates mapped via register Panel-use lines (see SETUP-REPORT). jobs.json refs set; master maps panels to records.",
+  "maths": "0 deliberate, 2 artefact (P037 percentage lines are true: 26/191=13.6%, 30/200=15%), errors: none",
+  "agent_review": "setup done; 17 plates need bg-artist (S01 conditional + S03-S18); 4 supplied (MAP01, M01, M02, S02)"
+ },
+ "changes": null,
+ "notes": [
+  "masters: R1=Moon Square master view.png; R2=Covered Return Walk towards Entry Court.png; R3=Report Court Arcade.png; R4=Grand Pavilion hall with the store accessible.png (store-accessible state; S14/S15 need blocked state); M01=Games Lane shared counter.png; M02=Games Lane below the hatch.png; S02=Games Lane service platform.png (supplied plate); MAP01=ch07-spatial-map.png (read-only schematic). R1-R3 match CH06 masters visually (relabelled)",
+  "locations: Manuscript has no location groups; plates mapped via register Panel-use lines (see SETUP-REPORT). jobs.json refs set; master maps panels to records.",
+  "maths: 0 deliberate, 2 artefact (P037 percentage lines are true: 26/191=13.6%, 30/200=15%), errors: none"
+ ]
+}

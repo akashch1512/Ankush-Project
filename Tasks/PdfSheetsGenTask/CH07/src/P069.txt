@@ -1,0 +1,47 @@
+[PGHeading] The Game That Blamed the Players — PAGE 069
+[PGMeta] CH07-PAGE069 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    R07     •     Chapter review
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: CH07-F015   Points spinner • The arrow spins from the centre
+Applies to: CH07-F015 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question: regular hexagon, six equal angular sectors; clockwise from top label 11, 13, 20, 7, 18, 15. Pointer pivots at centre; no winning sectors highlighted.
+[PGMeta] Source: CH07-F020   The six scores in order under a fair rule
+Applies to: CH07-F020 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Worked answer to Revision 6(b), after the unsolved points spinner. Show the six equally likely scores in ascending order in equal-size boxes. Put 7, 11, 13 under “No win” and 15, 18, 20 under “Win”. A dashed divider goes between 13 and 15. Use group headings as well as colour. This is a sorted list of outcomes, not another spinner.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE069-PANEL01
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE069-PANEL01
+[PNMeta] SOURCE: TEACHING    /    R07    /    APPLIES TO: CH07-PAGE069-PANEL01
+[PNCopy] Keep the six-sector points spinner in the revision exercise.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE069-PANEL01
+[PNMeta] SOURCE: CH07-F015    /    APPLIES TO: CH07-PAGE069-PANEL01 / CH07-F015 / R07
+[PNCopy] Question: regular hexagon, six equal angular sectors; clockwise from top label 11, 13, 20, 7, 18, 15. Pointer pivots at centre; no winning sectors highlighted.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 6. Anaya spins the arrow and scores the number it lands on. Each of the six sections is equally likely. In this game, fair means winning and finishing without a win are equally likely.
+(a) She wins if she scores more than 15. Is the game fair? Explain.
+(b) Change the rule to “You win if you score more than □ points.” What number could go in the box to make the game fair?
+[Figurecap] Points spinner • The arrow spins from the centre.   CH07-F015
+[PNEnd] END PANEL CH07-PAGE069-PANEL01
+[PNHeading] PANEL CH07-PAGE069-PANEL02
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE069-PANEL02
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE069-PANEL02
+[PNMeta] SOURCE: CH07-F020    /    APPLIES TO: CH07-PAGE069-PANEL02 / CH07-F020 / R07
+[PNCopy] Worked answer to Revision 6(b), after the unsolved points spinner. Show the six equally likely scores in ascending order in equal-size boxes. Put 7, 11, 13 under “No win” and 15, 18, 20 under “Win”. A dashed divider goes between 13 and 15. Use group headings as well as colour. This is a sorted list of outcomes, not another spinner.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answertag] ▸  Worked answer • 6
+(a) Only 18 and 20 are greater than 15. Anaya wins on 2 of the 6 sections and loses on the other 4. Her chance of winning is 2/6 = 1/3, so this game is unfair to her.
+(b) For a fair game, 3 scores must win and the other 3 must lose. Put the 6 scores in order and split them into two groups of 3.
+[Figurecap] The six scores in order under a fair rule.   CH07-F020
+We want 13 to lose and 15 to win. Any number from 13 up to, but not including, 15 works in the box. The whole-number choices are 13 and 14. Try 13.5, too. The same three scores still win.
+[PNEnd] END PANEL CH07-PAGE069-PANEL02

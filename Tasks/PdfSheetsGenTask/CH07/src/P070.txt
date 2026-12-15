@@ -1,0 +1,33 @@
+[PGHeading] The Game That Blamed the Players — PAGE 070
+[PGMeta] CH07-PAGE070 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    R07     •     Chapter review
+Applies to: R07 / assigned teaching material only
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE070-PANEL01
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE070-PANEL01
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 7. The chance of rain on any given day in January is 0.3. What is the probability of no rain on 3 January?
+[Answertag] ▸  Worked answer • 7
+The chance of no rain on 3 January is 1 − 0.3 = 0.7.
+[Question] 8. When Kirti plays a computer game, she can win, lose or draw. Her chance of winning is 0.3 and her chance of losing is 0.4. Find her chance of a draw.
+[Answertag] ▸  Worked answer • 8
+A win or a loss has probability 0.3 + 0.4 = 0.7. That leaves 1 − 0.7 = 0.3 for a draw.
+[PNEnd] END PANEL CH07-PAGE070-PANEL01
+[PNHeading] PANEL CH07-PAGE070-PANEL02
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE070-PANEL02
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 9. On a day when Ravi goes to school, he is late with probability 13/25 and arrives exactly on time with probability 0.18. What is the probability that he arrives early?
+[Answertag] ▸  Worked answer • 9
+First write both chances as decimals. Since 25 × 4 = 100, multiply the top and bottom of 13/25 by 4. That gives 52/100 = 0.52.
+Late or on time accounts for 0.52 + 0.18 = 0.70. That leaves 1 − 0.70 = 0.30 for arriving early.
+Check all three chances together. 0.52 + 0.18 + 0.30 = 1.
+[PNEnd] END PANEL CH07-PAGE070-PANEL02

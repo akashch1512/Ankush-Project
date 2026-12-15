@@ -1,0 +1,59 @@
+[PGHeading] The Game That Blamed the Players — PAGE 032
+[PGMeta] CH07-PAGE032 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: CH07-T005   One finished chess game, three possible results
+Applies to: CH07-T005 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Teaching comparison. Pair Arjun and Jai by row: win/loss, loss/win, draw/draw. Rows describe possibilities, not likelihoods.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[Teachingentry] TEACHING    /    T7.2     •     One result or two?
+[Stagenote] Continue from Arjun and Jai’s chess game through the last answer in Practice 7B. Preserve the distinction between outcomes that cannot coincide and a complete set of outcomes. Leave the question grids empty until their worked responses. No story machinery belongs in the teaching art.
+[PNStop] PAGE-LEVEL SOURCE    /    CH07-PAGE032    /    CH07-PAGE032-PANEL01    /    CH07-PAGE032-PANEL02
+[PNHeading] PANEL CH07-PAGE032-PANEL01
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE032-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE032-PANEL01
+[PNCopy] No story machinery belongs in the teaching art.
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE032-PANEL01
+[PNCopy] Preserve the distinction between outcomes that cannot coincide and a complete set of outcomes.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE032-PANEL01
+[PNMeta] SOURCE: CH07-T005    /    APPLIES TO: CH07-PAGE032-PANEL01 / CH07-T005 / T7.2
+[PNCopy] Teaching comparison. Pair Arjun and Jai by row: win/loss, loss/win, draw/draw. Rows describe possibilities, not likelihoods.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# 7.2 • Mutually exclusive events
+Imagine Arjun and Jai playing one game of chess. If Jai wins, what result must Arjun have? Each row of the table shows one way their game can end.
+[Tablecap] One finished chess game, three possible results.   CH07-T005
+| If the game ends this way … | Arjun’s result | Jai’s result |
+| Arjun wins | Win | Loss |
+| Jai wins | Loss | Win |
+| The players draw | Draw | Draw |
+Arjun winning, Jai winning and a draw are mutually exclusive events. That means no two of them can happen together in one game. These three also cover every possible result. Their chances must add up to 1. Write P for “probability of”.
+[Formula] P(Arjun wins) + P(Jai wins) + P(draw) = 1.
+The total says nothing about whether the players are evenly matched. A more skilful player may have a greater chance of winning.
+[PNEnd] END PANEL CH07-PAGE032-PANEL01
+[PNHeading] PANEL CH07-PAGE032-PANEL02
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE032-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE032-PANEL02
+[PNCopy] No story machinery belongs in the teaching art.
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE032-PANEL02
+[PNCopy] Preserve the distinction between outcomes that cannot coincide and a complete set of outcomes.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Rolling a 1 or rolling something else
+On a fair six-sided die, one face shows 1, so P(rolling a 1) = 1/6. The other faces are 2, 3, 4, 5 and 6. All five count towards P(not rolling a 1), which is 5/6.
+Check the faces one by one. Each belongs to exactly one of the two groups. So adding the two probabilities counts every face once.
+[Formula] 1/6 + 5/6 = 6/6 = 1.
+### Try three groups
+[Question] Roll a fair six-sided die once. Find the probability of (a) rolling a 1, (b) rolling a 2 and (c) rolling a number greater than 2. What do you notice when you add your three probabilities?
+[Answertag] ▸  Check your method
+(a) One face shows 1, so its chance is 1/6. (b) One face shows 2, so its chance is also 1/6. (c) The remaining four faces show 3, 4, 5 and 6. Their combined chance is 4/6 = 2/3.
+[Formula] 1/6 + 1/6 + 4/6 = 6/6 = 1.
+Suppose you had stopped after “a 1” and “a 2”. They cannot both happen on one roll, but their chances add to only 2/6. The four faces you left out explain the missing 4/6. Once every face is counted exactly once, the total is 1. It cannot be more than 1.
+[PNEnd] END PANEL CH07-PAGE032-PANEL02

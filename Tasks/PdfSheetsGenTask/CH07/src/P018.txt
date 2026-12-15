@@ -1,0 +1,51 @@
+[PGHeading] The Game That Blamed the Players — PAGE 018
+[PGMeta] CH07-PAGE018 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F008   Find the three faces with an even number of dots
+Applies to: CH07-F008 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Solution figure for Example 4. Show six square die faces from left to right in ascending order with exactly 1, 2, 3, 4, 5 and 6 pips in standard arrangements. Directly below each face label odd, even, odd, even, odd, even. Give 2, 4 and 6 a pale teal fill and keep 1, 3 and 5 white. This completed classification follows the question.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE018-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE018-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE018-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Now you try • A bag of oranges
+[Question] A bag contains 20 oranges. Five are rotten. You pick one orange at random. Find the probability that it is (a) rotten and (b) not rotten.
+[Answertag] ▸  Check your method
+(a) All 20 oranges can be picked. Five are rotten, so the probability is 5/20 = 1/4.
+(b) The other 20 − 5 = 15 oranges are not rotten. The probability is 15/20 = 3/4.
+[PNEnd] END PANEL CH07-PAGE018-PANEL01
+[PNHeading] PANEL CH07-PAGE018-PANEL02
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE018-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE018-PANEL02
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE018-PANEL02
+[PNMeta] SOURCE: CH07-F008    /    APPLIES TO: CH07-PAGE018-PANEL02 / CH07-F008 / T7.1
+[PNCopy] Solution figure for Example 4. Show six square die faces from left to right in ascending order with exactly 1, 2, 3, 4, 5 and 6 pips in standard arrangements. Directly below each face label odd, even, odd, even, odd, even. Give 2, 4 and 6 a pale teal fill and keep 1, 3 and 5 white. This completed classification follows the question.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 4 • An even number on a die
+[Question] You roll a fair six-sided die once. What is the probability of rolling an even number?
+[Answertag] ▸  Worked answer
+Look along the six die faces. An even number of dots can be split into two equal groups without a dot left over. Which faces pass that test?
+[Figurecap] Find the three faces with an even number of dots.   CH07-F008
+The even faces are 2, 4 and 6. They account for three of the six equally likely outcomes.
+[Formula] Probability of an even number = 3/6 = 1/2.
+The odd faces are 1, 3 and 5. There are three of those too, so odd and even have the same chance.
+### Now you try • Greater than 4
+[Question] You roll a fair six-sided die. What is the probability of rolling a number greater than 4?
+[Answertag] ▸  Check your method
+The number 4 itself doesn’t count. Only 5 and 6 are greater than 4, so the probability is 2/6 = 1/3.
+[PNEnd] END PANEL CH07-PAGE018-PANEL02

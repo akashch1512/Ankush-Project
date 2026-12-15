@@ -1,0 +1,35 @@
+[PGHeading] The Game That Blamed the Players — PAGE 053
+[PGMeta] CH07-PAGE053 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T020   Prizes drawn by 20 players
+Applies to: CH07-T020 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question data. Show Blue, Yellow and Red columns in that order, with 11, 5 and 4 players underneath.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE053-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE053-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE053-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE053-PANEL01
+[PNMeta] SOURCE: CH07-T020    /    APPLIES TO: CH07-PAGE053-PANEL01 / CH07-T020 / T7.3
+[PNCopy] Question data. Show Blue, Yellow and Red columns in that order, with 11, 5 and 4 players underneath.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE053-PANEL01 / limits of trial evidence
+[PNCopy] Results from trials estimate chances; they do not establish fairness, bias, the difficulty of a test, or the original contents of a partly emptied prize box with certainty.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 4. Pouches in a prize box
+A box contains blue, yellow and red pouches. Each of 20 players draws one pouch at random and keeps it as a prize. The table records what they drew.
+[Tablecap] Prizes drawn by 20 players.   CH07-T020
+| Pouch colour | Blue | Yellow | Red |
+| Number of players | 11 | 5 | 4 |
+[Question] Choose one of the 20 players at random. What is the probability that the player’s pouch is (a) blue and (b) a colour other than yellow? Do you think the box started with equal numbers of the three colours? Explain.
+[Answertag] ▸  Worked answer
+(a) There are 11 players with a blue pouch. The probability is 11/20.
+(b) Blue and red both count. Together they give 11 + 4 = 15 players. The chance is 15/20 = 3/4.
+Blue appeared most often in these 20 draws. Could the box have started with equal numbers? Yes. Imagine 12 pouches of each colour. Players could still draw 11 blue, 5 yellow and 4 red. If the players took every pouch, though, those drawn counts would also be the starting counts. We need to know what was left in the box.
+[PNEnd] END PANEL CH07-PAGE053-PANEL01

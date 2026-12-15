@@ -1,0 +1,34 @@
+[PGHeading] The Game That Blamed the Players — PAGE 048
+[PGMeta] CH07-PAGE048 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T015   Nuts counted in 30 bars
+Applies to: CH07-T015 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Given data. Use two aligned rows. The top row shows 46, 48, 50, 52, 54 and 56 nuts per bar. Below them put the bar counts 4, 2, 10, 8, 2 and 4.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE048-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE048-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE048-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE048-PANEL01
+[PNMeta] SOURCE: CH07-T015    /    APPLIES TO: CH07-PAGE048-PANEL01 / CH07-T015 / T7.3
+[PNCopy] Given data. Use two aligned rows. The top row shows 46, 48, 50, 52, 54 and 56 nuts per bar. Below them put the bar counts 4, 2, 10, 8, 2 and 4.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 8 • Nuts in chocolate bars
+Each column in the table describes a group of chocolate bars. For example, the 46 in the top row and the 4 beneath it mean that 4 bars each had 46 nuts.
+[Tablecap] Nuts counted in 30 bars.   CH07-T015
+| Nuts in one bar | 46 | 48 | 50 | 52 | 54 | 56 |
+| Number of bars | 4 | 2 | 10 | 8 | 2 | 4 |
+[Question] Choose one of these 30 bars at random. What is the probability that it contains (a) exactly 52 nuts and (b) more than 50 nuts?
+[Answertag] ▸  Worked answer
+You’re choosing from the 30 bars already counted, so the table gives an exact chance for this group. For (a), look under 52. Eight bars had exactly 52 nuts, out of 30 bars altogether.
+[Formula] P(exactly 52 nuts) = 8/30 = 4/15
+(b) Read across the top row and stop at each number greater than 50. These are 52, 54 and 56. Now read the number of bars beneath each one. There are 8 + 2 + 4 = 14 bars that fit.
+[Formula] P(more than 50 nuts) = 14/30 = 7/15
+[PNEnd] END PANEL CH07-PAGE048-PANEL01

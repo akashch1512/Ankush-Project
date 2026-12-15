@@ -1,0 +1,172 @@
+{
+  "project": "chandrush-ch07-bg",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "high",
+  "size": "1024x768",
+  "max_calls": 3,
+  "items": {
+    "MAP01": {
+      "prompt": "prompts/MAP01.md",
+      "refs": [
+        "Reference/Chap7/ch07-spatial-map.png"
+      ],
+      "note": "master:  | SUPPLIED by author (already covered); do not regenerate"
+    },
+    "M01": {
+      "prompt": "prompts/M01.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png"
+      ],
+      "note": "master: R1 + MAP01 | SUPPLIED by author (already covered); do not regenerate"
+    },
+    "M02": {
+      "prompt": "prompts/M02.md",
+      "refs": [
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + MAP01 | SUPPLIED by author (already covered); do not regenerate"
+    },
+    "S01": {
+      "prompt": "prompts/S01.md",
+      "refs": [
+        "Reference/Chap7/Moon Square master view.png",
+        "Reference/Chap7/Report Court Arcade.png",
+        "BagroundGenTask/ch06/out/plates/S28.png",
+        "BagroundGenTask/ch06/out/plates/S09.png"
+      ],
+      "note": "master: R1 + R2 + R3 + MAP01"
+    },
+    "S02": {
+      "prompt": "prompts/S02.md",
+      "refs": [
+        "Reference/Chap7/Games Lane service platform.png"
+      ],
+      "note": "master: M01 + MAP01 | SUPPLIED by author (already covered); do not regenerate"
+    },
+    "S03": {
+      "prompt": "prompts/S03.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S04": {
+      "prompt": "prompts/S04.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png"
+      ],
+      "note": "master: M01 + MAP01"
+    },
+    "S05": {
+      "prompt": "prompts/S05.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S06": {
+      "prompt": "prompts/S06.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S07": {
+      "prompt": "prompts/S07.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png"
+      ],
+      "note": "master: M01 + MAP01"
+    },
+    "S08": {
+      "prompt": "prompts/S08.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S09": {
+      "prompt": "prompts/S09.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S10": {
+      "prompt": "prompts/S10.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S11": {
+      "prompt": "prompts/S11.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S12": {
+      "prompt": "prompts/S12.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    },
+    "S13": {
+      "prompt": "prompts/S13.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png"
+      ],
+      "note": "master: M01 + MAP01"
+    },
+    "S14": {
+      "prompt": "prompts/S14.md",
+      "refs": [
+        "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+      ],
+      "note": "master: R4 + MAP01"
+    },
+    "S15": {
+      "prompt": "prompts/S15.md",
+      "refs": [
+        "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+      ],
+      "note": "master: R4 + MAP01"
+    },
+    "S16": {
+      "prompt": "prompts/S16.md",
+      "refs": [
+        "Reference/Chap7/Moon Square master view.png",
+        "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
+        "Reference/Chap7/Games Lane shared counter.png"
+      ],
+      "note": "master: R1 + R4 + M01 + MAP01"
+    },
+    "S17": {
+      "prompt": "prompts/S17.md",
+      "refs": [
+        "Reference/Chap7/Moon Square master view.png",
+        "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
+        "Reference/Chap7/Games Lane shared counter.png"
+      ],
+      "note": "master: R1 + R4 + M01 + MAP01"
+    },
+    "S18": {
+      "prompt": "prompts/S18.md",
+      "refs": [
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane below the hatch.png"
+      ],
+      "note": "master: M01 + M02 + MAP01"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[PGHeading] The Game That Blamed the Players — PAGE 037
+[PGMeta] CH07-PAGE037 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.2     •     One result or two?
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: CH07-T009   Worked letter count and probabilities
+Applies to: CH07-T009 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Solution: letters E L N R S T have counts [26, 7, 12, 15, 14, 16]; total letters 191. Show all six tally rows and chances; each slash completes a group of five.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE037-PANEL01
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE037-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE037-PANEL01
+[PNCopy] No story machinery belongs in the teaching art.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE037-PANEL01
+[PNMeta] SOURCE: CH07-T009    /    APPLIES TO: CH07-PAGE037-PANEL01 / CH07-T009 / T7.2
+[PNCopy] Solution: letters E L N R S T have counts [26, 7, 12, 15, 14, 16]; total letters 191. Show all six tally rows and chances; each slash completes a group of five.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE037-PANEL01
+[PNCopy] Each denominator counts every letter in the sample.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answertag] ▸  Worked example • One writer’s results
+1. Try counting the letters in this 50-word passage.
+Our class planted seeds in small pots near the window. Each team chose a spot and wrote its name on a card. Every day we took turns to water the soil. On Friday a green leaf appeared. We drew it in our books and measured its height with a ruler.
+2. There are 191 letters in all. A tally counts in groups of five. Make four upright marks, then draw the fifth across them. Count the groups of five first and add any marks left over.
+[Tablecap] Worked letter count and probabilities.   CH07-T009
+| Letter | Tally | Count | Chance of picking it |
+| E |  | 26 | 26/191 |
+| L |  | 7 | 7/191 |
+| N |  | 12 | 12/191 |
+| R |  | 15 | 15/191 |
+| S |  | 14 | 14/191 |
+| T |  | 16 | 16/191 |
+Five groups of five Es and one extra give 26. That makes E the most frequent of the six. The chance of E is 26/191 because all 191 letters can be picked, including letters such as A and O.
+3. Suppose a partner’s 50 words have 200 letters. Their counts are E 30, L 8, N 12, R 16, S 14 and T 32. For E, compare 26 ÷ 191 × 100 ≈ 13.6% with 30 ÷ 200 × 100 = 15%. L, N, R and S each have similar chances in the two passages. T shows a bigger difference. It accounts for about 8.4% of the first passage and 16% of the second. E came first in one passage and T in the other because the writers chose different words.
+4. A family checks the chance of rain before packing raincoats. A bus driver looks at how often a route is delayed when choosing a departure time. A baker uses the chance of selling out to decide how many loaves to bake. A game designer checks how often players are likely to win before choosing a prize.
+[PNEnd] END PANEL CH07-PAGE037-PANEL01

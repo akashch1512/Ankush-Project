@@ -1,0 +1,34 @@
+[PGHeading] The Game That Blamed the Players — PAGE 006
+[PGMeta] CH07-PAGE006 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F001   Two possible outcomes for one coin toss. Six possible outcomes for one roll of a numbered die
+Applies to: CH07-F001 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Teaching diagram. At left show two faces of a single coin, H labelled Heads and T labelled Tails. At right show six separate possible results of one standard die, in order 1, 2, 3, 4, 5, 6. Match each numeral under a face to its exact number of pips. The faces represent alternative results of one roll.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE006-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE006-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE006-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE006-PANEL01
+[PNMeta] SOURCE: CH07-F001    /    APPLIES TO: CH07-PAGE006-PANEL01 / CH07-F001 / T7.1
+[PNCopy] Teaching diagram. At left show two faces of a single coin, H labelled Heads and T labelled Tails. At right show six separate possible results of one standard die, in order 1, 2, 3, 4, 5, 6. Match each numeral under a face to its exact number of pips. The faces represent alternative results of one roll.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# 7.1 • Introduction to probability
+How can you work out the chance of winning a game before you play it? Start by finding out which results are possible.
+## Outcomes
+Toss a coin and let it land flat. Which side is facing up? You might see heads, or you might see tails. A result you can get is called an outcome. There are two possible outcomes for this toss.
+[Question] Why do you think we call the two sides “heads” and “tails”?
+Look at a few coins. Some have a person’s head on one side. That’s where “heads” gets its name. “Tails” is the traditional name for the other side, whatever picture it shows.
+Now roll the kind of die you often see in board games. This one is a cube with six faces. When it stops, read the face on top. Count the dots in the picture to see the six numbers you could roll.
+[Figurecap] Two possible outcomes for one coin toss. Six possible outcomes for one roll of a numbered die.   CH07-F001
+A bag holds five cards, one each for A, B, C, D and E. Draw one card. Which letters could you see? We can use curly brackets to write the full set of possible results together, like this: {A, B, C, D, E}.
+[PNEnd] END PANEL CH07-PAGE006-PANEL01

@@ -1,0 +1,35 @@
+[PGHeading] The Game That Blamed the Players — PAGE 072
+[PGMeta] CH07-PAGE072 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    R07     •     Chapter review
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: CH07-T024   My Chapter 07 score
+Applies to: CH07-T024 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Self-assessment, to be filled in by learner. Four rows with maxima 3, 8, 4 and 4; total 19. Preserve the explicit subpart references and score blanks.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE072-PANEL01
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE072-PANEL01
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE072-PANEL01
+[PNMeta] SOURCE: CH07-T024    /    APPLIES TO: CH07-PAGE072-PANEL01 / CH07-T024 / R07
+[PNCopy] Self-assessment, to be filled in by learner. Four rows with maxima 3, 8, 4 and 4; total 19. Preserve the explicit subpart references and score blanks.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE072-PANEL01
+[PNCopy] The source gives 7(a), 7(b), 8 and 9 in the third row, but Question 7 has no subparts and Question 6 has two. This editorial mapping assigns 6(a) to counting winning outcomes and 6(b) to making win and no-win equally likely. It lists each actual revision part once and preserves all printed maxima: 3 + 8 + 4 + 4 = 19.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# Self-assessment • How did you do?
+Check your answers to the revision questions. Give yourself one mark for each correct question or part listed below. When a question asks for a reason, check your explanation too.
+[Tablecap] My Chapter 07 score.   CH07-T024
+| What I can do | Revision questions | My score |
+| Write a chance as a probability. | 1(a), 1(b), 1(c) | ____ / 3 |
+| Find a probability from equally likely outcomes. | 2(a), 2(b), 3, 4, 5(a), 5(b), 5(c), 6(a) | ____ / 8 |
+| Use events that cannot happen together to find a missing chance or make a game fair. | 6(b), 7, 8, 9 | ____ / 4 |
+| Use recorded results to find a probability. | 10(a), 10(b), 11(a), 11(b) | ____ / 4 |
+| Total |  | ____ / 19 |
+Pick a question you found tricky. If you counted outcomes, what did the top and bottom numbers of your fraction count? If you worked out a missing chance, check that the chances of all the possible results add up to 1.
+[PNEnd] END PANEL CH07-PAGE072-PANEL01

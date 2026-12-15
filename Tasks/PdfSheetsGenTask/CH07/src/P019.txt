@@ -1,0 +1,49 @@
+[PGHeading] The Game That Blamed the Players — PAGE 019
+[PGMeta] CH07-PAGE019 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F009   Each dot represents one leaf
+Applies to: CH07-F009 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question diagram for Example 5 and its Try. On a horizontal category axis labelled “Size of leaf”, put Large, Medium and Small in that order. Stack exactly ten, six and four equal-size dots over those labels respectively. Align their lowest dots and space each row equally. Both ends of the horizontal axis have arrows. Do not print the counts or probabilities on the diagram.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE019-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE019-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE019-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE019-PANEL01
+[PNMeta] SOURCE: CH07-F009    /    APPLIES TO: CH07-PAGE019-PANEL01 / CH07-F009 / T7.1
+[PNCopy] Question diagram for Example 5 and its Try. On a horizontal category axis labelled “Size of leaf”, put Large, Medium and Small in that order. Stack exactly ten, six and four equal-size dots over those labels respectively. Align their lowest dots and space each row equally. Both ends of the horizontal axis have arrows. Do not print the counts or probabilities on the diagram.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 5 • Read the leaves in a dot diagram
+[Question] Riya has a bag of 20 leaves. The dot diagram shows how many are large, medium and small. She picks one leaf at random. What is the probability that it is small?
+[Figurecap] Each dot represents one leaf.   CH07-F009
+[Answertag] ▸  Worked answer
+Start at “Small” and count up the stack. Each dot stands for one leaf. There are 4 small leaves. The other stacks show 10 large and 6 medium leaves. Together the stacks give 10 + 6 + 4 = 20 leaves.
+[Formula] Probability of a small leaf = 4/20 = 1/5.
+### Now you try • The middle stack
+[Question] Riya picks one leaf at random from the same bag of 20 leaves. What is the probability of picking a medium leaf?
+[Answertag] ▸  Check your method
+The middle stack has 6 dots. There are 20 leaves in all, so the chance of picking a medium leaf is 6/20 = 3/10.
+[PNEnd] END PANEL CH07-PAGE019-PANEL01
+[PNHeading] PANEL CH07-PAGE019-PANEL02
+[PNSource] SOURCE: T7.1 / COMPANION  02
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE019-PANEL02
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE019-PANEL02
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Insetname] COMPANION  02     /     After the leaf example, before Practice 7A
+[Insetstage] Ahana sits to the side of a pale garden step, amused by a leaf caught on her pencil. Her open sketchbook faces her. Keep its marks hidden and the actual dot diagram separate.
+[Voicelabel] PRINT COMPANION SPEECH    /    Ahana
+[Speech] Draw what you know. Leave room for what you haven’t found yet.
+[PNEnd] END PANEL CH07-PAGE019-PANEL02

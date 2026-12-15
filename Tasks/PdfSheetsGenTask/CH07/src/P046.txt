@@ -1,0 +1,53 @@
+[PGHeading] The Game That Blamed the Players — PAGE 046
+[PGMeta] CH07-PAGE046 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T011   Round 1 • Your results
+Applies to: CH07-T011 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Learner recording table for task 1. Two rows and three columns labelled Heads, Tails and Total. Keep the first two cells in the second row empty. Preprint 20 in the Total cell.
+[PGMeta] Source: CH07-T012   Round 2 • Your results
+Applies to: CH07-T012 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Learner recording table for task 2. Two rows and three columns labelled Heads, Tails and Total. Keep the first two cells in the second row empty. Preprint 40 in the Total cell.
+[PGMeta] Source: CH07-T013   Round 3 • Your results
+Applies to: CH07-T013 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Learner recording table for task 3. Two rows and three columns labelled Heads, Tails and Total. Keep the first two cells in the second row empty. Preprint 100 in the Total cell.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE046-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE046-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE046-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE046-PANEL01
+[PNCopy] Keep the three separate rounds and their worked sample distinct.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE046-PANEL01
+[PNMeta] SOURCE: CH07-T011    /    APPLIES TO: CH07-PAGE046-PANEL01 / CH07-T011 / T7.3
+[PNCopy] Learner recording table for task 1. Two rows and three columns labelled Heads, Tails and Total. Keep the first two cells in the second row empty. Preprint 20 in the Total cell.
+[PNMeta] SOURCE: CH07-T012    /    APPLIES TO: CH07-PAGE046-PANEL01 / CH07-T012 / T7.3
+[PNCopy] Learner recording table for task 2. Two rows and three columns labelled Heads, Tails and Total. Keep the first two cells in the second row empty. Preprint 40 in the Total cell.
+[PNMeta] SOURCE: CH07-T013    /    APPLIES TO: CH07-PAGE046-PANEL01 / CH07-T013 / T7.3
+[PNCopy] Learner recording table for task 3. Two rows and three columns labelled Heads, Tails and Total. Keep the first two cells in the second row empty. Preprint 100 in the Total cell.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Knowledge-building task • Toss a coin
+Use the same coin and toss it in the same way for three separate rounds. Tally heads and tails on scrap paper. Write the two counts in the table for that round and check their total.
+[Question] 1. Toss the coin 20 times and record how many heads and tails you get.
+[Tablecap] Round 1 • Your results.   CH07-T011
+| Heads | Tails | Total |
+|  |  | 20 |
+My estimate for P(heads) = __________
+[Question] 2. Toss the coin 40 times in a new round. Record your results.
+[Tablecap] Round 2 • Your results.   CH07-T012
+| Heads | Tails | Total |
+|  |  | 40 |
+My estimate for P(heads) = __________
+[Question] 3. Toss the coin 100 times in a new round. Record your results.
+[Tablecap] Round 3 • Your results.   CH07-T013
+| Heads | Tails | Total |
+|  |  | 100 |
+My estimate for P(heads) = __________
+[Question] 4. Compare your three estimates. As the number of tosses increases, what do you notice about the estimated probability of heads?
+[PNEnd] END PANEL CH07-PAGE046-PANEL01

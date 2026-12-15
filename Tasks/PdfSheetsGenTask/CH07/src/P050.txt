@@ -1,0 +1,36 @@
+[PGHeading] The Game That Blamed the Players — PAGE 050
+[PGMeta] CH07-PAGE050 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T017   Results of 500 tosses
+Applies to: CH07-T017 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question data. Show two outcome columns, Heads and Tails, with 229 and 271 directly underneath.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE050-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE050-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE050-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE050-PANEL01
+[PNMeta] SOURCE: CH07-T017    /    APPLIES TO: CH07-PAGE050-PANEL01 / CH07-T017 / T7.3
+[PNCopy] Question data. Show two outcome columns, Heads and Tails, with 229 and 271 directly underneath.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE050-PANEL01 / limits of trial evidence
+[PNCopy] Results from trials estimate chances; they do not establish fairness, bias, the difficulty of a test, or the original contents of a partly emptied prize box with certainty.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# Practice 7C • Learning from results
+### 1. A coin tossed 500 times
+Rohan tosses a coin 500 times. Here are his results.
+[Tablecap] Results of 500 tosses.   CH07-T017
+| Outcome | Heads | Tails |
+| Number of tosses | 229 | 271 |
+[Question] Use the results to estimate the probability of (a) heads and (b) tails. (c) Based on this record, do you think the coin is fair? Explain your answer.
+[Answertag] ▸  Worked answer
+(a) Heads occurred 229 times out of 500. The experimental probability is 229/500 = 0.458.
+(b) Tails occurred 271 times out of 500. The experimental probability is 271/500 = 0.542.
+(c) With a fair coin we would expect 500 × 1/2 = 250 heads on average. This time there were 229, which is 21 fewer. A fair coin can give an uneven result like this. I would repeat the experiment before deciding whether the coin favours tails.
+[PNEnd] END PANEL CH07-PAGE050-PANEL01

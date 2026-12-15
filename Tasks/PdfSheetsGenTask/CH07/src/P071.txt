@@ -1,0 +1,56 @@
+[PGHeading] The Game That Blamed the Players — PAGE 071
+[PGMeta] CH07-PAGE071 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    R07     •     Chapter review
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: CH07-F016   Three triangular faces are visible. The fourth is at the back
+Applies to: CH07-F016 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question illustration for Revision 10. Show the tetrahedron from a vertex so the outer outline is triangular, one projected vertex lies inside it and three visible triangular faces meet there. Use three distinct shades and dark edges. The fourth face is hidden behind. Do not print labels inside the image. The adjoining table gives the die outcomes.
+[PGMeta] Source: CH07-T022   Forty throws of a four-sided die
+Applies to: CH07-T022 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question data: faces 1, 2, 3, 4 have 12, 13, 7, 8 recorded throws respectively. Frequencies sum to 40.
+[PGMeta] Source: CH07-T023   Twenty answers to one question
+Applies to: CH07-T023 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question data: A 3, B 2, C 4, D 8, E 3; D is correct. Keep all five choices in order; do not highlight the solution.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE071-PANEL01
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE071-PANEL01
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE071-PANEL01
+[PNMeta] SOURCE: CH07-F016    /    APPLIES TO: CH07-PAGE071-PANEL01 / CH07-F016 / R07
+[PNCopy] Question illustration for Revision 10. Show the tetrahedron from a vertex so the outer outline is triangular, one projected vertex lies inside it and three visible triangular faces meet there. Use three distinct shades and dark edges. The fourth face is hidden behind. Do not print labels inside the image. The adjoining table gives the die outcomes.
+[PNMeta] SOURCE: CH07-T022    /    APPLIES TO: CH07-PAGE071-PANEL01 / CH07-T022 / R07
+[PNCopy] Question data: faces 1, 2, 3, 4 have 12, 13, 7, 8 recorded throws respectively. Frequencies sum to 40.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 10. A tetrahedral die has four triangular faces. It was thrown 40 times. Use the recorded throws to find the experimental probability of (a) a 4, (b) a number greater than 2.
+[Figurecap] Three triangular faces are visible. The fourth is at the back.   CH07-F016
+[Tablecap] Forty throws of a four-sided die.   CH07-T022
+| Outcome | 1 | 2 | 3 | 4 |
+| Frequency | 12 | 13 | 7 | 8 |
+[Answertag] ▸  Worked answer • 10
+(a) A 4 came up 8 times in 40 throws, so the experimental probability is 8/40 = 1/5.
+(b) Count the throws that gave 3 or 4. There were 7 + 8 = 15, so the experimental probability is 15/40 = 3/8.
+[PNEnd] END PANEL CH07-PAGE071-PANEL01
+[PNHeading] PANEL CH07-PAGE071-PANEL02
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE071-PANEL02
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE071-PANEL02
+[PNMeta] SOURCE: CH07-T023    /    APPLIES TO: CH07-PAGE071-PANEL02 / CH07-T023 / R07
+[PNCopy] Question data: A 3, B 2, C 4, D 8, E 3; D is correct. Keep all five choices in order; do not highlight the solution.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 11. Twenty students each chose one answer to a multiple-choice question. D is correct. Use the table to find the probability that a student picked at random from this group chose (a) the correct answer, (b) A or B.
+[Tablecap] Twenty answers to one question.   CH07-T023
+| Choice | A | B | C | D | E |
+| Number of students | 3 | 2 | 4 | 8 | 3 |
+[Answertag] ▸  Worked answer • 11
+(a) Eight of the 20 students chose D, the correct answer. The chance is 8/20 = 2/5.
+(b) Three students chose A and two chose B. Together they give 5 students out of 20, so the chance is 5/20 = 1/4.
+[PNEnd] END PANEL CH07-PAGE071-PANEL02

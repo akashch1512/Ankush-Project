@@ -1,0 +1,33 @@
+[PGHeading] The Game That Blamed the Players — PAGE 022
+[PGMeta] CH07-PAGE022 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F018   Nine letter positions in CONSONANT
+Applies to: CH07-F018 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Solution for Practice 7A, Q5(b). Nine equally sized letter cards in reading order C O N S O N A N T. Label positions 1 to 9 in order below and every card vowel or consonant. Consonant positions 1, 3, 4, 6, 8, 9 receive the same teal emphasis. Keep three distinct N cards and two distinct O cards. Place under the answer after the question.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE022-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE022-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE022-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE022-PANEL01
+[PNMeta] SOURCE: CH07-F018    /    APPLIES TO: CH07-PAGE022-PANEL01 / CH07-F018 / T7.1
+[PNCopy] Solution for Practice 7A, Q5(b). Nine equally sized letter cards in reading order C O N S O N A N T. Label positions 1 to 9 in order below and every card vowel or consonant. Consonant positions 1, 3, 4, 6, 8, 9 receive the same teal emphasis. Keep three distinct N cards and two distinct O cards. Place under the answer after the question.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Context-based questions
+[Question] 5. (a) You choose one letter at random from the English alphabet, A to Z. What is the probability of choosing a vowel?
+(b) Now choose one letter position at random in the word CONSONANT. What is the probability of choosing a consonant?
+[Answertag] ▸  Worked answer
+(a) The five vowels are A, E, I, O and U. The alphabet has 26 letters, so the probability is 5/26.
+(b) Imagine choosing one of the nine numbered letter cards below. Each card has the same chance. An N can be picked on card 3, 6 or 8. Each one counts.
+[Figurecap] Nine letter positions in CONSONANT.   CH07-F018
+Cards 1, 3, 4, 6, 8 and 9 show consonants. That gives 6 consonant cards out of 9, so the probability is 6/9 = 2/3.
+[PNEnd] END PANEL CH07-PAGE022-PANEL01

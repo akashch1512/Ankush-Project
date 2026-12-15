@@ -1,0 +1,39 @@
+[PGHeading] The Game That Blamed the Players — PAGE 014
+[PGMeta] CH07-PAGE014 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-F005   The chances printed on three game signs
+Applies to: CH07-F005 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Teaching diagram. Three distinct signs in reading order: Spin the Wheel, 10% chance of winning; Ring Toss, 1 in 20 chance of winning; Lucky Dip, 70% chance of winning. The signs supply the chances. Do not add an unlabelled wheel with a conflicting number of sectors.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE014-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE014-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE014-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE014-PANEL01
+[PNCopy] Mira’s spinner and the three game signs belong to their examples. The 10% sign never appears on the Games Lane wheel.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE014-PANEL01
+[PNMeta] SOURCE: CH07-F005    /    APPLIES TO: CH07-PAGE014-PANEL01 / CH07-F005 / T7.1
+[PNCopy] Teaching diagram. Three distinct signs in reading order: Spin the Wheel, 10% chance of winning; Ring Toss, 1 in 20 chance of winning; Lucky Dip, 70% chance of winning. The signs supply the chances. Do not add an unlabelled wheel with a conflicting number of sectors.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Three games at a fair
+Which of these three games would you play if you wanted the best chance of a prize? The signs give the chances in different forms. Let’s use percentages so we can compare all three games.
+[Figurecap] The chances printed on three game signs.   CH07-F005
+Spin the Wheel gives a 10% chance. That’s 10 out of 100. Divide 10 and 100 by 10 to write the same chance as one tenth.
+[Formula] 10% = 10/100 = 1/10 = 0.1
+A win is unlikely. In many games we would expect about 10 wins for every 100 plays. A player’s actual total can vary.
+Ring Toss gives a 1 in 20 chance. How many out of 100 would that be? Five groups of 20 make 100, so multiply both the top and the bottom of 1/20 by 5.
+[Formula] 1/20 = (1 × 5)/(20 × 5) = 5/100 = 5% = 0.05
+Ring Toss gives the lower chance of the two games, 5% compared with 10%.
+Lucky Dip gives a 70% chance. You might win about 70 games out of 100. Dividing 70 and 100 by 10 gives the fraction in tenths.
+[Formula] 70% = 70/100 = 7/10 = 0.7
+Of the three chances, 5%, 10% and 70%, the largest is 70%. Lucky Dip gives the best chance. Its probability of 0.7 is closer to 1 than to 0.
+[PNEnd] END PANEL CH07-PAGE014-PANEL01

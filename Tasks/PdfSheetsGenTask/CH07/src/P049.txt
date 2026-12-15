@@ -1,0 +1,32 @@
+[PGHeading] The Game That Blamed the Players — PAGE 049
+[PGMeta] CH07-PAGE049 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T016   Rotten apples in 20 crates
+Applies to: CH07-T016 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question data. The first row gives 0, 1, 2, 3 and 4 rotten apples per crate. The second row gives 8, 5, 2, 4 and 1 crates, respectively.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE049-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE049-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE049-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE049-PANEL01
+[PNMeta] SOURCE: CH07-T016    /    APPLIES TO: CH07-PAGE049-PANEL01 / CH07-T016 / T7.3
+[PNCopy] Question data. The first row gives 0, 1, 2, 3 and 4 rotten apples per crate. The second row gives 8, 5, 2, 4 and 1 crates, respectively.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Try it • Crates of apples
+The table shows how many rotten apples were found in each of 20 crates.
+[Tablecap] Rotten apples in 20 crates.   CH07-T016
+| Rotten apples in one crate | 0 | 1 | 2 | 3 | 4 |
+| Number of crates | 8 | 5 | 2 | 4 | 1 |
+[Question] Choose one of the 20 crates at random. What is the probability that it contains (a) exactly 1 rotten apple and (b) fewer than 2 rotten apples?
+[Answertag] ▸  Worked answer
+(a) There are 5 crates with exactly 1 rotten apple, so the probability is 5/20 = 1/4.
+(b) Fewer than 2 means 0 or 1. The table gives 8 + 5 = 13 such crates, so the probability is 13/20.
+[PNEnd] END PANEL CH07-PAGE049-PANEL01

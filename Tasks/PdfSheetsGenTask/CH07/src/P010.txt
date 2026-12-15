@@ -1,0 +1,49 @@
+[PGHeading] The Game That Blamed the Players — PAGE 010
+[PGMeta] CH07-PAGE010 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.1     •     The boy’s question
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.1 / assigned teaching material only
+[PGMeta] Source: CH07-T002   Sample results for 10 games
+Applies to: CH07-T002 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Worked sample, distinct from the learner’s record. Keep Win 1, Lose 9, total 10 in three aligned cells. These are illustrative counts, not observed results or fixed chances.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE010-PANEL01
+[PNSource] SOURCE: T7.1
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE010-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.1    /    APPLIES TO: CH07-PAGE010-PANEL01
+[PNCopy] Use the teaching art alone except at companion cues.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE010-PANEL01
+[PNMeta] SOURCE: CH07-T002    /    APPLIES TO: CH07-PAGE010-PANEL01 / CH07-T002 / T7.1
+[PNCopy] Worked sample, distinct from the learner’s record. Keep Win 1, Lose 9, total 10 in three aligned cells. These are illustrative counts, not observed results or fixed chances.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE010-PANEL01 / sample record
+[PNCopy] The 1 win in 10 is an illustrative record.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Answertag] ▸  Check your reasoning
+[Tablecap] Sample results for 10 games.   CH07-T002
+| Win | Lose | Number of games |
+| 1 | 9 | 10 |
+(a) This player finished 10 games, since 1 win + 9 losses = 10. Your counts may be different.
+(b) Winning is unlikely. A tail straight away loses the game. Even if you start with heads, a tail next also loses. So you need two heads in a row even to stay in the game. A win is possible, though. Four heads take you through 1, 2, 3 and 4 and up to 8. One more head takes you to 9 and up to WIN. Your ten games give a clue about the chance. The exact chance could differ from your result.
+[PNEnd] END PANEL CH07-PAGE010-PANEL01
+[PNHeading] PANEL CH07-PAGE010-PANEL02
+[PNSource] SOURCE: T7.1 / COMPANION  01
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE010-PANEL02
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE010-PANEL02
+[PNMeta] SOURCE: Character and location references    /    APPLIES TO: CH07-PAGE010-PANEL02
+[PNCopy] Keep Tez at his approved size in the same state as at the end of Chapter 06.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Insetname] COMPANION  01     /     After the sample game, before the likelihood task
+[Insetstage] Tez peers over the low end of a tabletop at a single resting coin. His paw is tucked under his chin, his expression deeply suspicious. Let the table edge fade away. Leave the finished game board untouched.
+[Voicelabel] PRINT COMPANION SPEECH    /    Tez
+[Speech] I asked for heads. The coin didn’t even look at me.
+[PNEnd] END PANEL CH07-PAGE010-PANEL02

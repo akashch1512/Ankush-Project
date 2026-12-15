@@ -1,0 +1,39 @@
+[PGHeading] The Game That Blamed the Players — PAGE 067
+[PGMeta] CH07-PAGE067 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    R07     •     Chapter review
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: CH07-F013   The 30 flowers in the garden
+Applies to: CH07-F013 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question diagram, adapted for reliable counting: three rows of ten flowers. Only row 1 column 5 and row 3 column 2 are purple/dark-centred; the remaining 28 have white centres. Do not print category totals or a worked fraction beside the question.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE067-PANEL01
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE067-PANEL01
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE067-PANEL01
+[PNMeta] SOURCE: CH07-F013    /    APPLIES TO: CH07-PAGE067-PANEL01 / CH07-F013 / R07
+[PNCopy] Question diagram, adapted for reliable counting: three rows of ten flowers. Only row 1 column 5 and row 3 column 2 are purple/dark-centred; the remaining 28 have white centres. Do not print category totals or a worked fraction beside the question.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE067-PANEL01 / flower count
+[PNCopy] The garden is redrawn as 30 distinct flowers: two purple and 28 others.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 3. Kavya picks one of the 30 flowers in the garden at random. What is the probability that she picks a purple flower?
+[Figurecap] The 30 flowers in the garden.   CH07-F013
+[Answertag] ▸  Worked answer • 3
+Two of the 30 flowers are purple, so the chance is 2/30 = 1/15.
+[PNEnd] END PANEL CH07-PAGE067-PANEL01
+[PNHeading] PANEL CH07-PAGE067-PANEL02
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE067-PANEL02
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 4. Thirty of the 40 students in a Secondary 1 class passed a maths test. Is it reasonable to say, “The probability of passing the test is 3/4”? How would you word the statement more carefully?
+[Answertag] ▸  Worked answer • 4
+The 30 passes tell us exactly what happened in this class. They cannot tell us the chance of a particular student passing. We can say, “If I pick one of these 40 students at random, the chance I pick someone who passed this test is 30/40 = 3/4.”
+[PNEnd] END PANEL CH07-PAGE067-PANEL02

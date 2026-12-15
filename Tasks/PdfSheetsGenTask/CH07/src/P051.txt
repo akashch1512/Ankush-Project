@@ -1,0 +1,35 @@
+[PGHeading] The Game That Blamed the Players — PAGE 051
+[PGMeta] CH07-PAGE051 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: T7.3 / assigned teaching material only
+[PGMeta] Source: CH07-T018   Results of 30 rolls
+Applies to: CH07-T018 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question data. Use faces 1 to 6 across the top. Pair them with the counts 3, 2, 1, 6, 10 and 8, in that order.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE051-PANEL01
+[PNSource] SOURCE: T7.3
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE051-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.3    /    APPLIES TO: CH07-PAGE051-PANEL01
+[PNCopy] Treat all trial results in this lesson as their own data. No entries are added to the story’s test book.
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE051-PANEL01
+[PNMeta] SOURCE: CH07-T018    /    APPLIES TO: CH07-PAGE051-PANEL01 / CH07-T018 / T7.3
+[PNCopy] Question data. Use faces 1 to 6 across the top. Pair them with the counts 3, 2, 1, 6, 10 and 8, in that order.
+[PNMeta] SOURCE: Printed    /    APPLIES TO: CH07-PAGE051-PANEL01 / limits of trial evidence
+[PNCopy] Results from trials estimate chances; they do not establish fairness, bias, the difficulty of a test, or the original contents of a partly emptied prize box with certainty.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### 2. A die rolled 30 times
+Meera rolls a die 30 times. Here is her record.
+[Tablecap] Results of 30 rolls.   CH07-T018
+| Face showing | 1 | 2 | 3 | 4 | 5 | 6 |
+| Number of rolls | 3 | 2 | 1 | 6 | 10 | 8 |
+[Question] Use the results to estimate the probability of (a) rolling a 1 and (b) rolling a number greater than 3. Do you think the die is fair? Explain.
+[Answertag] ▸  Worked answer
+(a) Three of the 30 rolls gave a 1, so the estimate is 3/30 = 1/10.
+(b) The faces greater than 3 are 4, 5 and 6. They appeared 6 + 10 + 8 = 24 times. The experimental probability is 24/30 = 4/5.
+For a fair die, 3 of the 6 faces are greater than 3. I would expect about 15 such results in 30 rolls. Meera got 24. That gives me reason to check whether the die favours higher numbers. I would repeat the rolls to see whether this keeps happening.
+[PNEnd] END PANEL CH07-PAGE051-PANEL01

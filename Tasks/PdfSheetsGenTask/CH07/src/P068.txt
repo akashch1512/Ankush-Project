@@ -1,0 +1,30 @@
+[PGHeading] The Game That Blamed the Players — PAGE 068
+[PGMeta] CH07-PAGE068 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    R07     •     Chapter review
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: Illustration and table specifications
+Applies to: R07 / assigned teaching material only
+[PGMeta] Source: CH07-F014   The students’ favourite juices
+Applies to: CH07-F014 / assigned figure or table at its original question, answer or recording stage
+[PGCopy] Question: five columns, left to right Carrot 4, Guava 2, Apple 6, Orange 1, Watermelon 3. Use one dot per pupil, no numeric totals on the stacks, and label all five categories.
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE068-PANEL01
+[PNSource] SOURCE: R07
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE068-PANEL01
+[PNMeta] SOURCE: Illustration and table specifications    /    APPLIES TO: CH07-PAGE068-PANEL01
+[PNMeta] SOURCE: CH07-F014    /    APPLIES TO: CH07-PAGE068-PANEL01 / CH07-F014 / R07
+[PNCopy] Question: five columns, left to right Carrot 4, Guava 2, Apple 6, Orange 1, Watermelon 3. Use one dot per pupil, no numeric totals on the stacks, and label all five categories.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+[Question] 5. In a survey, each student named one favourite juice. The dot diagram shows their choices. Pick one of the students at random. What is the probability that their favourite is (a) carrot, (b) apple, (c) orange or watermelon?
+[Figurecap] The students’ favourite juices.   CH07-F014
+[Answertag] ▸  Worked answer • 5
+There are 4 + 2 + 6 + 1 + 3 = 16 students.
+(a) Four chose carrot. The chance is 4/16 = 1/4.
+(b) Six chose apple. The chance is 6/16 = 3/8.
+(c) “Orange or watermelon” lets us count both groups. Each student named just one favourite, so nobody belongs to both groups. Add the 1 for orange and the 3 for watermelon. The chance is 4/16 = 1/4.
+[PNEnd] END PANEL CH07-PAGE068-PANEL01

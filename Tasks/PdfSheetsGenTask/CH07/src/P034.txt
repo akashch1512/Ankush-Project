@@ -1,0 +1,39 @@
+[PGHeading] The Game That Blamed the Players — PAGE 034
+[PGMeta] CH07-PAGE034 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.2     •     One result or two?
+Applies to: T7.2 / assigned teaching material only
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE034-PANEL01
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE034-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE034-PANEL01
+[PNCopy] No story machinery belongs in the teaching art.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+## Example 7 • First aid
+[Question] Five students in a class of 40 know basic first aid. One student is selected at random. What is the probability that the student (a) knows basic first aid and (b) does not know basic first aid?
+[Answertag] ▸  Worked answer
+(a) Let A stand for “the chosen student knows basic first aid”. Five students fit out of 40. Divide both 5 and 40 by 5.
+[Formula] P(A) = 5/40 = 1/8.
+(b) The other students make up the complement of A. This is the event “the chosen student does not know basic first aid”. We write it as A′ and say “A prime”. A and A′ together cover all 40 students, so P(A′) is the part of 1 left after P(A).
+[Formula] P(A′) = 1 − P(A) = 8/8 − 1/8 = 7/8.
+Check by counting students. There are 40 − 5 = 35 who do not know first aid, and 35/40 gives the same 7/8.
+[PNEnd] END PANEL CH07-PAGE034-PANEL01
+[PNHeading] PANEL CH07-PAGE034-PANEL02
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE034-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE034-PANEL02
+[PNCopy] No story machinery belongs in the teaching art.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Now you try • A visit to London
+[Question] In a class of 30 students, 12 have travelled to London. One student is chosen at random. Find the probability that the student (a) has travelled to London and (b) has not travelled to London.
+[Answertag] ▸  Check your method
+(a) Twelve of the 30 students have travelled to London. The probability is 12/30 = 2/5.
+(b) The chance of choosing someone who has not been to London is 1 − 2/5 = 3/5.
+[PNEnd] END PANEL CH07-PAGE034-PANEL02

@@ -1,0 +1,44 @@
+[PGHeading] The Game That Blamed the Players — PAGE 039
+[PGMeta] CH07-PAGE039 / NON-PRINTING PAGE ASSIGNMENT
+[PGLabel] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Source: How to read the manuscript
+Applies to: T7.2 / assigned teaching material only
+[PGMeta] Source: TEACHING    /    T7.2     •     One result or two?
+Applies to: T7.2 / assigned teaching material only
+[PGLabel] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH07-PAGE039-PANEL01
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE039-PANEL01
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE039-PANEL01
+[PNCopy] No story machinery belongs in the teaching art.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+# Practice 7B • What chance is left?
+### Concept-building questions
+[Question] 1. The chance of winning a trip to Paris is 0.2. What is the probability of not winning the trip?
+[Answertag] ▸  Worked answer • 1
+You either win the trip or miss out. The chance of missing out is 1 − 0.2 = 0.8.
+[Question] 2. The chance that Jaya eats cereal for breakfast is 0.85. What is the chance that she does not eat cereal for breakfast?
+[Answertag] ▸  Worked answer • 2
+Write 1 as 1.00. The chance of no cereal is 1.00 − 0.85 = 0.15.
+[Question] 3. The probability that Gopal practises the violin on a weekday night is 3/8. What is the probability that he does not practise on that night?
+[Answertag] ▸  Worked answer • 3
+Write the whole chance as 8/8. The chance of no practice is 8/8 − 3/8 = 5/8.
+[PNEnd] END PANEL CH07-PAGE039-PANEL01
+[PNHeading] PANEL CH07-PAGE039-PANEL02
+[PNSource] SOURCE: T7.2
+[PNLabel] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read the manuscript    /    APPLIES TO: CH07-PAGE039-PANEL02
+[PNMeta] SOURCE: TEACHING    /    T7.2    /    APPLIES TO: CH07-PAGE039-PANEL02
+[PNCopy] No story machinery belongs in the teaching art.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNLabel] ORIGINAL PANEL CONTENT
+### Context-based questions
+[Question] 4. Ms Prema selects one of the 35 pupils in her class at random. Ten pupils have long hair. What is the probability that the pupil she picks (a) has long hair, (b) does not have long hair?
+[Answertag] ▸  Worked answer • 4
+(a) Ten of the 35 pupils have long hair, so the chance is 10/35 = 2/7. (b) The other 35 − 10 = 25 pupils give a chance of 25/35 = 5/7. Together the fractions make 7/7.
+[Question] 5. In a game you can win, draw or lose. Your chance of winning is 0.4 and your chance of a draw is 0.4. What is the probability of losing?
+[Answertag] ▸  Worked answer • 5
+Winning, drawing and losing are the three possible results. A win or a draw accounts for 0.4 + 0.4 = 0.8, so the chance of losing is 1 − 0.8 = 0.2.
+[PNEnd] END PANEL CH07-PAGE039-PANEL02
