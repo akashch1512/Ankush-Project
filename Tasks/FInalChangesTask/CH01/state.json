@@ -4703,7 +4703,7 @@
    ]
   },
   "P014-2v12": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -4724,7 +4724,14 @@
      "usd": 0.0448
     }
    ],
-   "note": ""
+   "note": "master QC 2026-12-15",
+   "qc": [
+    {
+     "at": "2026-12-15T11:35:15",
+     "verdict": "pass",
+     "note": "master QC 2026-12-15"
+    }
+   ]
   },
   "P014-3v12": {
    "status": "approved",
@@ -4757,7 +4764,7 @@
    ]
   },
   "P015-1v12": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -4777,7 +4784,14 @@
      "usd": 0.0383
     }
    ],
-   "note": ""
+   "note": "master QC 2026-12-15",
+   "qc": [
+    {
+     "at": "2026-12-15T11:35:15",
+     "verdict": "pass",
+     "note": "master QC 2026-12-15"
+    }
+   ]
   }
  },
  "fix_queue": []
