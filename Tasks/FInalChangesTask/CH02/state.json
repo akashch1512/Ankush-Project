@@ -678,7 +678,7 @@
      "refs": [
       "BagroundGenTask/ch02/out/plates/L04_A.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira\u2019s Refined Four-View Character Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
      ],
@@ -709,7 +709,7 @@
      "refs": [
       "BagroundGenTask/ch02/out/plates/L04_A.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira\u2019s Refined Four-View Character Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
      ],
@@ -740,7 +740,7 @@
      "refs": [
       "BagroundGenTask/ch02/out/plates/L04_B.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira\u2019s Refined Four-View Character Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
      ],
      "instruction": null,
@@ -2572,7 +2572,7 @@
      "refs": [
       "BagroundGenTask/ch02/out/plates/L04_B.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira\u2019s Refined Four-View Character Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
      ],
      "instruction": null,
@@ -2607,7 +2607,7 @@
      "refs": [
       "BagroundGenTask/ch02/out/plates/L04_A.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira\u2019s Refined Four-View Character Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pip the brass bird reference sheet.png"
      ],
@@ -2643,7 +2643,7 @@
      "refs": [
       "BagroundGenTask/ch02/out/plates/L04_A.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira\u2019s Refined Four-View Character Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
      ],
      "instruction": null,
@@ -2678,7 +2678,7 @@
      "refs": [
       "BagroundGenTask/ch02/out/plates/L04_A.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference characters + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira’s Refined Four-View Character Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Ira\u2019s Refined Four-View Character Sheet.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
       "item:P060-3"
      ],
@@ -3431,13 +3431,50 @@
    "prev_status": "todo"
   },
   "P112-1": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "b61971cc96b6",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png"
+     ],
+     "instruction": null,
+     "usd": 0.0528
+    }
+   ],
    "note": ""
   },
   "P112-2": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "167bdaf3ff04",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0401
+    }
+   ],
    "note": ""
   },
   "P112-3": {
@@ -3446,13 +3483,51 @@
    "note": ""
   },
   "P113-1": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "accd788fcd07",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0529
+    }
+   ],
    "note": ""
   },
   "P113-2": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "01e428145982",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0402
+    }
+   ],
    "note": ""
   },
   "P113-3": {
@@ -3461,18 +3536,75 @@
    "note": ""
   },
   "P114-1": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "34a221f0af7d",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png"
+     ],
+     "instruction": null,
+     "usd": 0.05
+    }
+   ],
    "note": ""
   },
   "P114-2": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "daa957d9aea2",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0463
+    }
+   ],
    "note": ""
   },
   "P114-3": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "534c642940ac",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0466
+    }
+   ],
    "note": ""
   },
   "P114-4": {
@@ -3481,13 +3613,52 @@
    "note": ""
   },
   "P115-1": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "b5f10bda2a1e",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0527
+    }
+   ],
    "note": ""
   },
   "P115-2": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "fe355fca8a2b",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png"
+     ],
+     "instruction": null,
+     "usd": 0.0435
+    }
+   ],
    "note": ""
   },
   "P115-3": {
@@ -3496,64 +3667,445 @@
    "note": ""
   },
   "V-TEZ-P117": {
-   "status": "todo",
-   "attempts": [],
+   "status": "review",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-D-1",
+     "at": "2026-12-14T18:18:37",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "acb42880f9c7",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L03_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0342
+    }
+   ],
    "note": ""
   },
   "V-NAVYA-P073": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "f273c1561203",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0342
+    }
+   ],
+   "note": "CH02-A QC: identity, counts, blanks, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "pass",
+     "note": "CH02-A QC: identity, counts, blanks, reserves ok"
+    }
+   ]
   },
   "V-TEZ-P084": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "59195c8ccc9a",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0341
+    }
+   ],
+   "note": "CH02-A QC: identity, counts, blanks, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "pass",
+     "note": "CH02-A QC: identity, counts, blanks, reserves ok"
+    }
+   ]
   },
   "P078-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "18ce1cb7ebdd",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0528
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-A-2",
+     "at": "2026-12-14T17:54:18",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "a3da05d10eda",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.053
+    }
+   ],
+   "note": "CH02-A QC: identity, 3/2/4 figures, 16 cups 4x4, gauge below top tick, blanks ok; heads clear of upper-left reserve (P078-1: assistant head at ~20% - caption must sit left/right of it)",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "fail",
+     "note": "headroom for caption: heads too high"
+    },
+    {
+     "at": "2026-12-14T17:54:30",
+     "verdict": "pass",
+     "note": "CH02-A QC: identity, 3/2/4 figures, 16 cups 4x4, gauge below top tick, blanks ok; heads clear of upper-left reserve (P078-1: assistant head at ~20% - caption must sit left/right of it)"
+    }
+   ]
   },
   "P078-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-4",
+     "at": "2026-12-14T18:01:44",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "a2c5dca972b4",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "item:P078-1"
+     ],
+     "instruction": null,
+     "usd": 0.0465
+    }
+   ],
+   "note": "wooden assistant pours both hands, jugs equal, Navya hand clear; head ~17% (caption must be narrow)",
+   "qc": [
+    {
+     "at": "2026-12-14T18:01:50",
+     "verdict": "pass",
+     "note": "wooden assistant pours both hands, jugs equal, Navya hand clear; head ~17% (caption must be narrow)"
+    }
+   ]
   },
   "P078-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "0cbab9c8ed3d",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.031
+    }
+   ],
+   "note": "CH02-A QC: identity, counts, blanks, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "pass",
+     "note": "CH02-A QC: identity, counts, blanks, reserves ok"
+    }
+   ]
   },
   "P078-4": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "6a3f7012e6ce",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0468
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-A-2",
+     "at": "2026-12-14T17:54:18",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "76ce258847d7",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.047
+    },
+    {
+     "n": 3,
+     "kind": "gen",
+     "via": "batch:CH02-A-3",
+     "at": "2026-12-14T18:00:34",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "4f0193feb28e",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png"
+     ],
+     "instruction": null,
+     "usd": 0.0472
+    }
+   ],
+   "note": "3rd call; Ahana head ~20%, bottle on low shelf, 2 jugs+2 blank cards; Tez looks up-left not at labels (minor)",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "fail",
+     "note": "headroom for caption: heads too high"
+    },
+    {
+     "at": "2026-12-14T17:54:30",
+     "verdict": "fail",
+     "note": "Ahana head too high"
+    },
+    {
+     "at": "2026-12-14T18:00:40",
+     "verdict": "pass",
+     "note": "3rd call; Ahana head ~20%, bottle on low shelf, 2 jugs+2 blank cards; Tez looks up-left not at labels (minor)"
+    }
+   ]
   },
   "P078-5": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P078-6": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-4",
+     "at": "2026-12-14T18:01:44",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "d26a055c6248",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+      "item:P078-4"
+     ],
+     "instruction": null,
+     "usd": 0.0468
+    }
+   ],
+   "note": "Ahana+Tez ok, bottle on low shelf, upper-right empty",
+   "qc": [
+    {
+     "at": "2026-12-14T18:01:51",
+     "verdict": "pass",
+     "note": "Ahana+Tez ok, bottle on low shelf, upper-right empty"
+    }
+   ]
   },
   "P079-1": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "de14b3fe94ad",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "BagroundGenTask/ch02/out/plates/L03_A.png"
+     ],
+     "instruction": null,
+     "usd": 0.0432
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-A-2",
+     "at": "2026-12-14T17:54:18",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "072b6a05c27d",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "BagroundGenTask/ch02/out/plates/L03_A.png"
+     ],
+     "instruction": null,
+     "usd": 0.0434
+    }
+   ],
+   "note": "CH02-A QC: identity, 3/2/4 figures, 16 cups 4x4, gauge below top tick, blanks ok; heads clear of upper-left reserve (P078-1: assistant head at ~20% - caption must sit left/right of it)",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "fail",
+     "note": "headroom for caption: heads too high"
+    },
+    {
+     "at": "2026-12-14T17:54:30",
+     "verdict": "pass",
+     "note": "CH02-A QC: identity, 3/2/4 figures, 16 cups 4x4, gauge below top tick, blanks ok; heads clear of upper-left reserve (P078-1: assistant head at ~20% - caption must sit left/right of it)"
+    }
+   ]
   },
   "P079-2": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "a870942a3966",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "BagroundGenTask/ch02/out/plates/L05_A.png"
+     ],
+     "instruction": null,
+     "usd": 0.0338
+    }
+   ],
+   "note": "CH02-A QC: identity, counts, blanks, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "pass",
+     "note": "CH02-A QC: identity, counts, blanks, reserves ok"
+    }
+   ]
   },
   "P079-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-A-1",
+     "at": "2026-12-14T17:50:43",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "97ae5d5d7738",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "BagroundGenTask/ch02/out/plates/L03_A.png"
+     ],
+     "instruction": null,
+     "usd": 0.0368
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-A-2",
+     "at": "2026-12-14T17:54:18",
+     "quality": "high",
+     "size": "1536x768",
+     "prompt_sha": "9baff5b20ae6",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_B.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "BagroundGenTask/ch02/out/plates/L03_A.png"
+     ],
+     "instruction": null,
+     "usd": 0.037
+    }
+   ],
+   "note": "CH02-A QC: identity, 3/2/4 figures, 16 cups 4x4, gauge below top tick, blanks ok; heads clear of upper-left reserve (P078-1: assistant head at ~20% - caption must sit left/right of it)",
+   "qc": [
+    {
+     "at": "2026-12-14T17:51:11",
+     "verdict": "fail",
+     "note": "headroom for caption: heads too high"
+    },
+    {
+     "at": "2026-12-14T17:54:30",
+     "verdict": "pass",
+     "note": "CH02-A QC: identity, 3/2/4 figures, 16 cups 4x4, gauge below top tick, blanks ok; heads clear of upper-left reserve (P078-1: assistant head at ~20% - caption must sit left/right of it)"
+    }
+   ]
   }
  },
  "fix_queue": {}
