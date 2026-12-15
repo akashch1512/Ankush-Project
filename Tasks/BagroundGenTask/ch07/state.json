@@ -16,35 +16,10 @@
    "note": ""
   },
   "S01": {
-   "status": "approved",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch07-w1-bgB",
-     "at": "2026-12-15T12:09:13",
-     "quality": "high",
-     "size": "1024x768",
-     "prompt_sha": "a0ffd963db59",
-     "refs": [
-      "Reference/Chap7/Moon Square master view.png",
-      "Reference/Chap7/Covered Return Walk towards Entry Court.png",
-      "Reference/Chap7/Report Court Arcade.png",
-      "BagroundGenTask/ch06/out/plates/S28.png",
-      "BagroundGenTask/ch06/out/plates/S09.png"
-     ],
-     "instruction": null,
-     "usd": 0.0466
-    }
-   ],
-   "note": "wall left, colonnade right, lanterns lit, clear approach, no lettering/people",
-   "qc": [
-    {
-     "at": "2026-12-15T12:09:24",
-     "verdict": "pass",
-     "note": "wall left, colonnade right, lanterns lit, clear approach, no lettering/people"
-    }
-   ]
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   },
   "S02": {
    "status": "todo",
@@ -52,176 +27,368 @@
    "note": ""
   },
   "S03": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S04": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S05": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S06": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S07": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S08": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S09": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S10": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S11": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S12": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "S14": {
    "status": "approved",
    "attempts": [
     {
      "n": 1,
      "kind": "gen",
-     "via": "batch:ch07-w1-bgB",
-     "at": "2026-12-15T12:09:13",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
      "quality": "high",
      "size": "1024x768",
-     "prompt_sha": "934f4e6f9002",
+     "prompt_sha": "d2bdae46049a",
      "refs": [
-      "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png",
+      "Reference/Chap7/Games Lane service platform.png"
      ],
      "instruction": null,
-     "usd": 0.0278
+     "usd": 0.0397
     }
    ],
-   "note": "two blue flats, store door hidden, mirror left, brass line, no lettering/people",
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
    "qc": [
     {
-     "at": "2026-12-15T12:09:24",
+     "at": "2026-12-15T12:24:49",
      "verdict": "pass",
-     "note": "two blue flats, store door hidden, mirror left, brass line, no lettering/people"
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
     }
    ]
   },
-  "S15": {
+  "S04": {
    "status": "approved",
    "attempts": [
     {
      "n": 1,
      "kind": "gen",
-     "via": "batch:ch07-w1-bgB",
-     "at": "2026-12-15T12:09:13",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
      "quality": "high",
      "size": "1024x768",
-     "prompt_sha": "06c97c547f21",
+     "prompt_sha": "946071d6f65f",
      "refs": [
-      "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+      "Reference/Chap7/Games Lane shared counter.png"
      ],
      "instruction": null,
      "usd": 0.0274
     }
    ],
-   "note": "flat leaning on door wall, fixed mirror, post, no sleeve/people",
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
    "qc": [
     {
-     "at": "2026-12-15T12:09:24",
+     "at": "2026-12-15T12:24:50",
      "verdict": "pass",
-     "note": "flat leaning on door wall, fixed mirror, post, no sleeve/people"
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
     }
    ]
+  },
+  "S05": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "7c7fb2639d32",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png"
+     ],
+     "instruction": null,
+     "usd": 0.0331
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S06": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "177b78c6314b",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png",
+      "Reference/Chap7/Games Lane service platform.png"
+     ],
+     "instruction": null,
+     "usd": 0.0393
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S07": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "25ea442f7380",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane service platform.png"
+     ],
+     "instruction": null,
+     "usd": 0.0332
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S08": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "e23bf62814ce",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png",
+      "Reference/Chap7/Games Lane service platform.png"
+     ],
+     "instruction": null,
+     "usd": 0.0394
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S09": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "48392e4f56f8",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png",
+      "Reference/Chap7/Games Lane service platform.png"
+     ],
+     "instruction": null,
+     "usd": 0.0392
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S10": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "0e781d37fdf5",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png"
+     ],
+     "instruction": null,
+     "usd": 0.0329
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S11": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "2e47f3d9b46d",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png",
+      "Reference/Chap7/Games Lane service platform.png"
+     ],
+     "instruction": null,
+     "usd": 0.0392
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S12": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "ca83e0fe2f83",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png",
+      "Reference/Chap7/Games Lane service platform.png"
+     ],
+     "instruction": null,
+     "usd": 0.039
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
+     "quality": "high",
+     "size": "1024x768",
+     "prompt_sha": "859dd36db7f7",
+     "refs": [
+      "Reference/Chap7/Games Lane shared counter.png"
+     ],
+     "instruction": null,
+     "usd": 0.027
+    }
+   ],
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
+   "qc": [
+    {
+     "at": "2026-12-15T12:24:50",
+     "verdict": "pass",
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
+    }
+   ]
+  },
+  "S14": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "S15": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   },
   "S16": {
-   "status": "approved",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch07-w1-bgB",
-     "at": "2026-12-15T12:09:13",
-     "quality": "high",
-     "size": "1024x768",
-     "prompt_sha": "742e43d431ad",
-     "refs": [
-      "Reference/Chap7/Moon Square master view.png",
-      "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
-      "Reference/Chap7/Games Lane shared counter.png"
-     ],
-     "instruction": null,
-     "usd": 0.0391
-    }
-   ],
-   "note": "steps left, smooth incline right to one landing, magenta canopy right margin",
-   "qc": [
-    {
-     "at": "2026-12-15T12:09:24",
-     "verdict": "pass",
-     "note": "steps left, smooth incline right to one landing, magenta canopy right margin"
-    }
-   ]
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   },
   "S17": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "S18": {
    "status": "approved",
    "attempts": [
     {
      "n": 1,
      "kind": "gen",
-     "via": "batch:ch07-w1-bgB",
-     "at": "2026-12-15T12:09:13",
+     "via": "batch:ch07-games-w1",
+     "at": "2026-12-15T12:24:28",
      "quality": "high",
      "size": "1024x768",
-     "prompt_sha": "2e988ffb5963",
+     "prompt_sha": "5c701e3f0982",
      "refs": [
-      "Reference/Chap7/Moon Square master view.png",
-      "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
-      "Reference/Chap7/Games Lane shared counter.png"
+      "Reference/Chap7/Games Lane shared counter.png",
+      "Reference/Chap7/Games Lane below the hatch.png"
      ],
      "instruction": null,
-     "usd": 0.0388
+     "usd": 0.033
     }
    ],
-   "note": "reverse view, incline left of steps, Games Lane canopy screen-left, entrance clear",
+   "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera",
    "qc": [
     {
-     "at": "2026-12-15T12:09:24",
+     "at": "2026-12-15T12:24:50",
      "verdict": "pass",
-     "note": "reverse view, incline left of steps, Games Lane canopy screen-left, entrance clear"
+     "note": "contact-sheet QC; empty, letter-free, state per register; S04/S13 plate names+lit state and S10 gap zoom-verified; S06 lever pedestal hidden behind drum in this camera"
     }
    ]
-  },
-  "S18": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
   }
  },
  "fix_queue": {}
