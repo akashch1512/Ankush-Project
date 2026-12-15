@@ -4673,26 +4673,76 @@
    ]
   },
   "P014-1v12": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-p14-15-v12",
+     "at": "2026-12-15T11:24:03",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "5d5ade9bac32",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0466
+    }
+   ],
+   "note": "faces ok, 2 blank cards, slots empty, no digits, red off; top band is controller top not calm wall (flag), Ahana head top y~0.27",
+   "qc": [
+    {
+     "at": "2026-12-15T11:24:13",
+     "verdict": "pass",
+     "note": "faces ok, 2 blank cards, slots empty, no digits, red off; top band is controller top not calm wall (flag), Ahana head top y~0.27"
+    }
+   ]
   },
   "P014-2v12": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P014-3v12": {
    "status": "queued",
    "attempts": [],
    "note": "",
    "prev_status": "todo"
   },
+  "P014-3v12": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-p14-15-v12",
+     "at": "2026-12-15T11:24:03",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "e2c297bd6cdb",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0464
+    }
+   ],
+   "note": "Ahana+Tez ok, empty car, blank strip, heads y>=0.3",
+   "qc": [
+    {
+     "at": "2026-12-15T11:24:13",
+     "verdict": "pass",
+     "note": "Ahana+Tez ok, empty car, blank strip, heads y>=0.3"
+    }
+   ]
+  },
   "P015-1v12": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": []

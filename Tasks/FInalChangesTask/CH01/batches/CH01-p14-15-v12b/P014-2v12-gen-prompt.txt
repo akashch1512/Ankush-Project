@@ -1,0 +1,18 @@
+Use case: ChandRush CH01 comic panel P014-2v12: Ahana, lamp raised, works out the answer; her left finger stops just below the right card.
+Asset: one 3:2 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate S01-D02 (lift controller). Keep its architecture and objects exactly. Camera: same controller, pulled back from the previous panel: the number strip (its lower end) at the left, the three empty slots, the card shelf with the two cards centre-left; Ahana right of the cards; top 25 percent calm wall.
+- Image 2: size chart children + Tara (heights only).
+- Image 3: character sheet of Ahana: copy her exactly.
+- Image 4: character sheet of Navya: copy her exactly.
+- Image 5: the previous panel, ONLY for continuity of the cards, shelf and lighting; never a face source.
+Character rules (binding): every character exactly as on its sheet: same face, hair, outfit, colours, warm-brown skin tone. Heights per the size chart: Ahana and Navya each about 0.75 of Tara's height; Tez the tiger cub about 0.22 of Tara's height. Hands have exactly five fingers. Image 2 is only for relative heights; each sheet is used ONLY for identity (ignore its layout, turnaround poses, background, labels and text).
+Characters and action:
+1. Ahana (Image 3): right of the cards, three-quarter front, head top no higher than y 0.30; her LEFT index finger stops just below the RIGHT card; her lit brass work lamp raised in her RIGHT hand; gaze on the cards; lit-up realisation, confident.
+2. Navya (Image 4): left of the cards, three-quarter back, face in profile; fingertip still by the LEFT card; gaze on Ahana; attentive.
+Props and states (exact): exactly 2 blank cream cards side by side on the shelf in the same places as Image 5, outside the slots; slots empty; last-change window blank; pointer at the zero mark.
+Reserved empty area for lettering: top 25 percent, calm wall, right half above Ahana especially; every head below it.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets and as the earlier lift-story panels (royal-blue lacquer, brass fittings, warm amber lamp glow), with crisp contact shadows.
+Lighting: night, moonlit; the lift's single wall lamp is lit (warm amber) and Ahana's brass work lamp (where she holds it) is lit; every other fixed lamp is off. The two red warning lamps on the controller are OFF: dark unlit red glass, no glow.
+Blank-surface rule (binding): paint NO numerals, letters or words anywhere. The number strip's tick plates are blank cream plates with only plain thin tick marks; the three brass buttons have blank brass plates; the last-change window is empty dark glass; the movement cards are plain blank cream cards with a thin brass rim and no marks. Where Image 1 shows numerals or words (strip numbers, START / HOLD / CANCEL LAST CHANGE, the '-2' cards), paint those surfaces blank instead; the '-2' card in the slot is removed and the slot is empty.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or lettering of any kind; any digit; extra characters; invented or moved background objects; glowing red lights; Tara.

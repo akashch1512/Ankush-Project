@@ -217,6 +217,9 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   min-width: 16pt; height: 16pt; padding: 0 3pt; border-radius: 8pt; border: 1.1pt solid var(--pm-ring, #c9973f);
   background: var(--pm-coin, rgba(0,0,0,.18)); font: 700 8pt/1 "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: 0; }
 
+/* Artifact viewer adds img{max-width:100%;height:auto}; keep zoomed panel art at its set size (2026-11-30) */
+.page img { max-width: none !important; max-height: none !important; }
+
 /* ChandRush creative kit A4 "Step Inside" (2026-11-22). Governs the look; ART-DIRECTION.md explains when to use what.
    The page IS the location: a crisp location plate fills the sheet, and the reading sits on panes of glass cut from
    that same picture. Characters stand in the scene. Maths is drawn as light and brass on top of the world.
@@ -306,35 +309,189 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 .folio svg { width: 20pt; height: 20pt; filter: drop-shadow(0 0 4pt rgba(207,224,250,.45)); }
 
 
-  .page { overflow:hidden; }
-  .blk { position:absolute; left:0; top:0; width:864pt; height:648pt; }
-  .ground { position:absolute; inset:0; }
-  .panel { position:absolute; overflow:hidden; background:#0c1a3b; border-radius:1.5pt; outline:1.1pt solid #d3a04c; outline-offset:0;
-     box-shadow:0 0 0 2.4pt rgba(5,10,12,.85), 0 3pt 9pt 2pt rgba(0,0,0,.55); }
-  .panel img.art { position:absolute; display:block; max-width:none; }
-  .panel::after { content:""; position:absolute; inset:0; box-shadow: inset 0 0 14pt rgba(4,6,14,.40); pointer-events:none; z-index:2; }
-  .panel .tbox, .page > .tbox { z-index:5; }
-  .bub { position:absolute; z-index:6; box-sizing:border-box; background:#fff; color:#18202e;
-     border:.8pt solid #2a2f3a; border-radius:14pt; padding:0 8pt; display:flex; align-items:center; justify-content:center; text-align:center;
-     font:600 14pt/18pt "Source Sans 3",sans-serif; box-shadow:0 2pt 6pt rgba(5,3,16,.45); }
-  svg.tl { position:absolute; z-index:7; overflow:visible; left:0; top:0; width:1pt; height:1pt; }
-  .glow { position:absolute; border-radius:50%; mix-blend-mode:screen; pointer-events:none; z-index:3; }
-  .cv { position:absolute; z-index:4; font:700 7pt/1 "Source Serif 4",Georgia,serif; color:#2a1a10; text-align:center; transform-origin:center; white-space:nowrap; }
-.ground { background: radial-gradient(ellipse 55% 50% at 66% 40%, rgba(214,130,40,.30), rgba(214,130,40,0) 70%), radial-gradient(ellipse 40% 40% at 14% 92%, rgba(160,80,20,.22), rgba(0,0,0,0) 70%), linear-gradient(165deg,#2a1608 0%,#1a0e05 55%,#0d0704 100%); }
-.panel { background:#1a0e05; box-shadow:0 0 0 2.4pt rgba(12,6,2,.9), 0 3pt 9pt 2pt rgba(0,0,0,.6); }
+
+  /* B1 "Ledger Plate": calm cream field, lacquer-and-brass border from S04-B01 */
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif;
+                 font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 6pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45;
+                font-size: 17pt; line-height: 21pt; margin: 0 0 6pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 19pt; line-height: 23pt; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger .eq { font-size: 21pt; line-height: 27pt; font-weight: 600; color: #1d2433; white-space: nowrap; margin: 0; }
+  .ledger .eq .op { font-weight: 400; }
+
+  .qcard { background: #FBF7EE; border: .8pt solid #b3722f; padding: 9pt 14pt 7pt; }
+  .qcard p { margin: 0; }
+  .ablock { background: #EFE6D2; border-top: .8pt solid #b3722f; padding: 9pt 13pt 6pt; }
+
+  /* factor lines: lhs | = a | = b | = c, the = signs aligned in columns */
+  .fgrid { display: grid; grid-template-columns: auto auto auto auto; justify-content: start; column-gap: 7pt; margin: 2pt 0 4pt; }
+  .fgrid > div { display: contents; }
+  .fgrid span.c { font-size: 21pt; line-height: 28pt; font-weight: 600; white-space: nowrap; }
+  .fgrid span.c.l { text-align: right; }
+  /* sharing lines: label | expression */
+  .sgrid { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 12pt; row-gap: 2pt; align-items: baseline; margin: 0 0 8pt; }
+  .sgrid > div { display: contents; }
+  .sgrid .lbl { font-size: 14pt; color: #1d2433; }
+  /* bag lines: expression | words */
+  .bgrid { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10pt; align-items: baseline; }
+  .bgrid > div { display: contents; }
+  .bgrid .eq { font-size: 20pt; line-height: 25pt; }
+  .bgrid .lbl { font-size: 14pt; }
+
+  .divider { position: absolute; width: 0; border-left: .5pt solid #b3722f; opacity: .7; }
+
+  .aside-b { position: absolute; background: #FFFDF6; border: .8pt solid #1d2433; border-radius: 50% / 46%;
+             padding: 9pt 16pt 10pt; font-family: "Source Serif 4", serif; font-weight: 400; font-size: 14pt; line-height: 18pt;
+             color: #1d2433; text-align: center; }
+  .aside-b svg.tl { position: absolute; overflow: visible; }
+
+  .tez { position: absolute; }
+  .tez img { display: block; width: 100%; }
+
+
+  .ledger .topic { position:absolute; left:58pt; top:24pt; font:600 15pt/19pt "Source Sans 3",sans-serif; letter-spacing:.09em; color:#1F6F6B; white-space:nowrap; }
+  .ledger .ttl { position:absolute; left:58pt; top:44pt; font:600 19pt/24pt "Source Sans 3",sans-serif; color:#122A45; white-space:nowrap; }
+  .card { color:#1d2433; position:absolute; background:#FBF7EE; border:.8pt solid #b3722f; padding:7pt 12pt 6pt; box-sizing:border-box; }
+  .card.ans { background:#EFE6D2; border:none; border-top:2.2pt solid #b3722f; box-shadow:0 1pt 2pt rgba(60,40,10,.18); }
+  .card p { margin:0 0 5pt; }
+  .card .sh { margin:0 0 4pt; }
+  .card .sh::after { display:none; }
+  .tab { position:absolute; top:-9pt; left:14pt; width:34pt; height:9pt; background:#234d95; border:.8pt solid #b3722f; border-bottom:none; border-radius:3pt 3pt 0 0; }
+  .leg { font:600 14pt/18pt "Source Sans 3",sans-serif; color:#1d2433; margin:0 0 6pt; }
+  .leg .fg { color:#B5603A; font-weight:700; letter-spacing:.03em; margin-left:5pt; }
+  .nl { display:block; }
+  .eqr { font:600 20pt/26pt "Source Sans 3",sans-serif; color:#1d2433; white-space:nowrap; margin:0; }
+  .eqr .op { font-weight:400; }
+  .qr { display:flex; gap:20pt; font:600 18pt/24pt "Source Sans 3",sans-serif; white-space:nowrap; }
+  .qr .op { font-weight:400; }
+  .qr .lb { font-weight:700; color:#1F6F6B; margin-right:4pt; }
+  .win { position:absolute; overflow:hidden; border:1.4pt solid #b3722f; box-shadow:0 0 0 2.2pt #FBF7EE, 0 0 0 2.9pt #c9a24a, 0 2pt 5pt rgba(40,30,10,.3); }
+  .win img { position:absolute; display:block; }
+
+  .win img { width:100%; height:100%; object-fit:cover; left:0; top:0; }
 
 .page img{max-width:none!important;max-height:none!important}
 </style>
-<div class="page a4 ledger" id="page" data-chapter="CH01" data-page="P012">
-<div class="pagemark" style="--pm-bg:#0d0704;--pm-ink:#f3d58f"><span class="pm-label">CH 01 · NUMBERS · PG 12</span></div>
-<div class="ground"></div>
-<svg class="blk" viewBox="0 0 864 648" aria-hidden="true"><path fill="none" stroke="#2c1a0b" stroke-width="7" d="M12.5 12.5 H851.5 V635.5 M12.5 12.5 V635.5 H552"/><path fill="none" stroke="#6b4423" stroke-opacity=".55" stroke-width=".5" d="M12.5 10 H851.5 M12.5 15 H848.5 M10 12.5 V635.5 M15 18 V632 M10 638 H552 M15 633 H552"/><path fill="none" stroke="#c9a24a" stroke-width=".8" d="M9 9 H855 V639 M9 9 V639 H552"/><path fill="none" stroke="#c9a24a" stroke-width=".8" stroke-opacity=".7" d="M16 16 H848 V632 M16 16 V632 H552"/><path d="M190 9 V16" stroke="#0d0704" stroke-width=".8"/><path d="M330 9 V16" stroke="#0d0704" stroke-width=".8"/><path d="M470 9 V16" stroke="#0d0704" stroke-width=".8"/><path d="M610 9 V16" stroke="#0d0704" stroke-width=".8"/><path d="M750 9 V16" stroke="#0d0704" stroke-width=".8"/><path d="M190 632 V639" stroke="#0d0704" stroke-width=".8"/><path d="M330 632 V639" stroke="#0d0704" stroke-width=".8"/><path d="M470 632 V639" stroke="#0d0704" stroke-width=".8"/><path d="M9 150 H16 M848 150 H855" stroke="#0d0704" stroke-width=".8"/><path d="M9 300 H16 M848 300 H855" stroke="#0d0704" stroke-width=".8"/><path d="M9 450 H16 M848 450 H855" stroke="#0d0704" stroke-width=".8"/><g transform="translate(9 9)"><rect x="0" y="0" width="44" height="7" fill="#4a4f58" stroke="#1d2026" stroke-width=".5"/><rect x="0" y="0" width="7" height="44" fill="#4a4f58" stroke="#1d2026" stroke-width=".5"/><rect x="0" y="13" width="44" height="5" fill="#3d424a" stroke="#1d2026" stroke-width=".5"/><rect x="13" y="0" width="5" height="44" fill="#3d424a" stroke="#1d2026" stroke-width=".5"/><path d="M0 .6 H44 M0 .6 V44" stroke="#9aa3b0" stroke-opacity=".6" stroke-width=".5"/><circle cx="10" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/><circle cx="24" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/><circle cx="38" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/></g><g transform="translate(855 9) scale(-1 1)"><rect x="0" y="0" width="44" height="7" fill="#4a4f58" stroke="#1d2026" stroke-width=".5"/><rect x="0" y="0" width="7" height="44" fill="#4a4f58" stroke="#1d2026" stroke-width=".5"/><rect x="0" y="13" width="44" height="5" fill="#3d424a" stroke="#1d2026" stroke-width=".5"/><rect x="13" y="0" width="5" height="44" fill="#3d424a" stroke="#1d2026" stroke-width=".5"/><path d="M0 .6 H44 M0 .6 V44" stroke="#9aa3b0" stroke-opacity=".6" stroke-width=".5"/><circle cx="10" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/><circle cx="24" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/><circle cx="38" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/></g><g transform="translate(9 639) scale(1 -1)"><rect x="0" y="0" width="44" height="7" fill="#4a4f58" stroke="#1d2026" stroke-width=".5"/><rect x="0" y="0" width="7" height="44" fill="#4a4f58" stroke="#1d2026" stroke-width=".5"/><rect x="0" y="13" width="44" height="5" fill="#3d424a" stroke="#1d2026" stroke-width=".5"/><rect x="13" y="0" width="5" height="44" fill="#3d424a" stroke="#1d2026" stroke-width=".5"/><path d="M0 .6 H44 M0 .6 V44" stroke="#9aa3b0" stroke-opacity=".6" stroke-width=".5"/><circle cx="10" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/><circle cx="24" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/><circle cx="38" cy="3.5" r="1.5" fill="#d9a55a" stroke="#3a2210" stroke-width=".3"/></g><g transform="translate(855 639) scale(-1 -1)"><rect x="0" y="0" width="7" height="44" fill="#4a4f58" stroke="#1d2026" stroke-width=".5"/><rect x="13" y="0" width="5" height="44" fill="#3d424a" stroke="#1d2026" stroke-width=".5"/><circle cx="3.5" cy="10" r="1.5" fill="#d9a55a"/><circle cx="3.5" cy="24" r="1.5" fill="#d9a55a"/><circle cx="3.5" cy="38" r="1.5" fill="#d9a55a"/></g><path d="M60 9 C 52 30, 70 44, 88 36 C 104 28, 96 12, 84 9" fill="none" stroke="#7a5a2a" stroke-width="3.2" stroke-linecap="round"/><path d="M60 9 C 52 30, 70 44, 88 36 C 104 28, 96 12, 84 9" fill="none" stroke="#d8b878" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1.6 2.4"/><path d="M60 10 C 62 4, 82 4, 84 10" fill="none" stroke="#7a5a2a" stroke-width="2.4" stroke-linecap="round"/></svg>
-<div class="panel" style="left:24pt;top:24pt;width:300pt;height:596pt"><img class="art" src="assets/img/P012-1.jpg" alt="" style="left:-48.65pt;top:0pt;width:397.3pt;height:596pt"><div class="tbox" style="left:10pt;top:8pt;width:250pt">The next card <b data-math="−5 − 3 = −8" style="font-weight:inherit">brings it to −8</b>.</div></div>
-<div class="panel" style="left:332pt;top:24pt;width:508pt;height:294pt"><img class="art" src="assets/img/P012-2.jpg" alt="" style="left:0pt;top:-22pt;width:508pt;height:338.7pt"><svg class="tl" style="z-index:4" viewBox="0 0 1 1" aria-hidden="true"><circle cx="352" cy="70" r="1.1" fill="#ffe2a0" opacity=".6"/><circle cx="371" cy="96" r="0.8" fill="#ffe2a0" opacity=".6"/><circle cx="389" cy="60" r="0.9" fill="#ffe2a0" opacity=".6"/><circle cx="398" cy="112" r="1.2" fill="#ffe2a0" opacity=".6"/><circle cx="362" cy="140" r="0.8" fill="#ffe2a0" opacity=".6"/><circle cx="341" cy="118" r="0.7" fill="#ffe2a0" opacity=".6"/><circle cx="380" cy="160" r="0.9" fill="#ffe2a0" opacity=".6"/><circle cx="405" cy="84" r="0.8" fill="#ffe2a0" opacity=".6"/><circle cx="330" cy="178" r="0.7" fill="#ffe2a0" opacity=".6"/><circle cx="392" cy="140" r="0.7" fill="#ffe2a0" opacity=".6"/><circle cx="415" cy="128" r="0.8" fill="#ffe2a0" opacity=".6"/><circle cx="348" cy="52" r="0.6" fill="#ffe2a0" opacity=".6"/></svg><i class="glow" style="left:340pt;top:-30pt;width:140pt;height:140pt;background:radial-gradient(closest-side,rgba(255,190,90,.30),rgba(0,0,0,0))"></i><div class="tbox" style="left:14pt;top:8pt;width:372pt">The helper slides open the lower gate and wheels its supply cart aboard.</div></div>
-<div class="panel" style="left:332pt;top:326pt;width:508pt;height:294pt"><img class="art" src="assets/img/P012-3.jpg" alt="" style="left:0pt;top:0pt;width:508pt;height:338.7pt"><svg class="tl" style="z-index:4" viewBox="0 0 1 1" aria-hidden="true"><path d="M338 88 L339.4 95 L346 96.5 L339.4 98 L338 105 L336.6 98 L330 96.5 L336.6 95 Z" fill="#fff4cf" opacity=".9"/></svg><div class="tbox" style="left:10pt;top:8pt;width:272pt">It steps in beside the cart, fastens the wheels and closes the gate. Then it raises a wooden thumb.</div></div>
-<div class="bub" style="left:636pt;top:334pt;width:190pt;height:36pt">Now we bring you back.</div><svg class="tl" viewBox="0 0 1 1" aria-hidden="true"><path d="M712 334.4 Q714 326.3 722 320.5 Q726 328.475 730 334.4 Z" fill="#fff"/><path d="M712 334.4 Q714 326.3 722 320.5 Q726 328.475 730 334.4" fill="none" stroke="#2a2f3a" stroke-width=".8" stroke-linejoin="round"/></svg>
+<div class="page ledger" id="page" data-chapter="CH01" data-page="P012">
+
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+  <defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <linearGradient id="tab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122A45"/><stop offset=".5" stop-color="#1e4589"/><stop offset="1" stop-color="#234d95"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".55"/><stop offset=".5" stop-color="#f7c684" stop-opacity=".18"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  </defs>
+
+  <!-- soft shadow the frame casts onto the paper -->
+  <rect x="16" y="16" width="832" height="616" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+
+  <!-- lacquer band: navy at the trim, royal at the inner edge -->
+  <polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/>
+  <polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/>
+  <polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/>
+  <polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/>
+  <!-- timber grain -->
+  <g fill="none" stroke="#0c1933" stroke-opacity=".35" stroke-width=".4">
+    <path d="M0 4.2 H864 M0 7.6 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/>
+    <path d="M0 643.8 H556 M0 640.4 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/>
+    <path d="M4.2 0 V648 M7.6 0 V648" stroke-dasharray="64 11 140 6 50 9"/>
+    <path d="M859.8 0 V648 M856.4 0 V648" stroke-dasharray="110 8 46 13 90 6"/>
+  </g>
+  <!-- plank seams (every 60 pt) -->
+  <g stroke="#0a1730" stroke-width=".5" stroke-opacity=".8">
+    <path d="M60 0V16 M120 0V16 M180 0V16 M240 0V16 M300 0V16 M360 0V16 M504 0V16 M564 0V16 M624 0V16 M684 0V16 M744 0V16 M804 0V16"/>
+    <path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M504 632V648"/>
+    <path d="M0 84H16 M0 144H16 M0 204H16 M0 264H16 M0 324H16 M0 384H16 M0 444H16 M0 504H16 M0 564H16"/>
+    <path d="M848 84H864 M848 144H864 M848 204H864 M848 264H864 M848 324H864 M848 384H864 M848 444H864 M848 504H864 M848 564H864"/>
+  </g>
+  <!-- lacquer sheen at the inner edge, then a fine dark lip onto the paper -->
+  <rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#5f8bd6" stroke-opacity=".55" stroke-width=".6"/>
+  <rect x="16" y="16" width="832" height="616" fill="none" stroke="#0c1933" stroke-width=".6"/>
+
+  <!-- page-mark plaque: band cut x556-816, cream plaque with brass outline and end caps -->
+  <path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/>
+  <rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+  <!-- gold pinstripe 4 pt inside the band, broken at medallion, folio and under Tez -->
+  <path fill="none" stroke="#c9a24a" stroke-width=".8"
+        d="M408 12 H12 V636 H546 M852 636 V12 H456"/>
+
+  <!-- ===== top-centre medallion: banner tab with gold moon + star ===== -->
+  <path d="M411 0 H453 V44 L432 56 L411 44 Z" fill="url(#tab)" stroke="#0c1933" stroke-width=".6"/>
+  <path d="M414.5 0 V42 L432 52 L449.5 42 V0" fill="none" stroke="#c9a24a" stroke-width=".6"/>
+  <path d="M422.4 30.6 A12.2 12.2 0 1 1 441.6 30.6" fill="none" stroke="#d9b25f" stroke-width=".7"/>
+  <circle cx="432" cy="21" r="7.4" fill="url(#moonG)"/>
+  <circle cx="429.4" cy="18.4" r="2.2" fill="#fff3cf" fill-opacity=".55"/>
+  <path d="M432 34.6 L433.1 38.9 L437.4 40 L433.1 41.1 L432 45.4 L430.9 41.1 L426.6 40 L430.9 38.9 Z" fill="#e8c06a"/>
+
+  <!-- ===== top-left (entry): big brass kit-box cap + lantern-bracket arm ===== -->
+  <g>
+    <path d="M1.6 1.6 H49 V16 L42 23 H23 V42 L16 49 H1.6 Z" fill="#3d240b" fill-opacity=".28" transform="translate(1.4 1.6)" filter="url(#soft)"/>
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#5a3510" stroke-width=".9" stroke-opacity=".7"/>
+    <path d="M2 2 H46 M2 2 V46" fill="none" stroke="#fff0c4" stroke-width=".8" stroke-opacity=".8"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="9.2" cy="9.1" r=".9" fill="#fff0c4"/>
+  </g>
+  <!-- ===== top-right: plain small cap ===== -->
+  <g transform="translate(864 0) scale(-1 1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+  <!-- ===== bottom-left: plain small cap ===== -->
+  <g transform="translate(0 648) scale(1 -1)">
+    <path d="M0 0 H34 V13 L28 19 H19 V28 L13 34 H0 Z" fill="url(#brass)" stroke="#5a3510" stroke-width=".6"/>
+    <circle cx="8.4" cy="8.4" r="2.4" fill="#7a4a18"/><circle cx="8.4" cy="8.4" r="1.6" fill="#d7a256"/>
+  </g>
+
+  <!-- ===== bottom-right (finish): big cap + short return ===== -->
+  <g transform="translate(864 648) scale(-1 -1)">
+    <path d="M0 0 H48 V15 L41 22 H22 V41 L15 48 H0 Z" fill="url(#brassR)" stroke="#5a3510" stroke-width=".6"/>
+    <path d="M47.4 1 V14.6 L40.6 21.4 H21.4 V40.6 L14.6 47.4" fill="none" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".6"/>
+    <circle cx="10" cy="10" r="3.1" fill="#7a4a18"/><circle cx="10" cy="10" r="2.2" fill="#d7a256"/><circle cx="10.8" cy="10.9" r=".9" fill="#fff0c4"/>
+  </g>
+  <circle cx="30" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="90" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="150" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="210" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="270" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="330" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="390" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="474" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="534" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="594" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="654" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="714" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="774" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="834" cy="8" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="30" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="90" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="150" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="210" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="270" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="330" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="390" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="450" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="510" cy="640" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="90" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="60" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="150" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="120" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="210" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="180" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="270" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="240" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="330" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="300" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="390" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="360" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="450" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="420" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="510" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="480" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="570" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="540" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="8" cy="630" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><circle cx="856" cy="600" r="2" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/><path d="M864 0 H816 V15 L823 22 H842 V41 L849 48 H864 Z" fill="#c98f45" stroke="#5a3510" stroke-width=".6"/><circle cx="854" cy="10" r="3" fill="#7a4a18"/><circle cx="854" cy="10" r="2.1" fill="#d7a256"/><path d="M0 648 H48 V633 L41 626 H22 V607 L15 600 H0 Z" fill="#c98f45" stroke="#5a3510" stroke-width=".6"/><circle cx="10" cy="638" r="3" fill="#7a4a18"/><circle cx="10" cy="638" r="2.1" fill="#d7a256"/></svg>
+
+<div class="topic">1.1   ADDING A NEGATIVE NUMBER</div>
+<div class="ttl">Example 3   What does + (−3) mean?</div>
+<div class="win" style="left:470pt; top:26pt; width:310pt; height:36pt"><img src="assets/img/WIN.jpg" alt=""></div>
+
+<div class="tbox" style="left:36pt; top:76pt; width:792pt">
+  <p style="margin:0 0 4pt">Evaluate (a) 0 + (−3), (b) 5 + (−3), (c) 7 + (−4) and (d) −3 + (−2).</p>
+  <p style="margin:0">The + tells us to add. The number in brackets tells us which way to move. Adding a negative number moves us left.</p>
+</div>
+<svg class="blk" style="left:792pt; top:22pt; width:40pt; height:40pt" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="35" rx="15" ry="3" fill="#3d240b" fill-opacity=".25"/><path d="M5 30 C5 14 12 6 20 6 C28 6 35 14 35 30 Z" fill="#c98f45" stroke="#5a3510" stroke-width=".8"/><path d="M9 29 C9 17 14 10 19 9" fill="none" stroke="#fff0c4" stroke-width="1.4" stroke-opacity=".8"/><circle cx="20" cy="20" r="5.2" fill="#fbe7b4" stroke="#8a5a22" stroke-width=".5"/><circle cx="22" cy="19" r="4.2" fill="#c98f45"/><rect x="4" y="29" width="32" height="3.4" rx="1.4" fill="#8a5a22"/></svg>
+<div class="card ans" style="display:flex;flex-direction:column;left:36pt; top:160pt; width:392pt; height:212pt"><div class="tab" style="background:#234d95"></div>
+  <div class="sh">(a)   Start at 0. Add −3.</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center"><svg class="nl" viewBox="0 0 368 80" width="368pt" height="80pt" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, sans-serif" aria-hidden="true"><rect x="7" y="46" width="354" height="6" rx="3" fill="#1b3d7c"/><rect x="9" y="46.8" width="350" height="1.1" rx=".5" fill="#8fb4ee" fill-opacity=".55"/><rect x="224.3" y="46.5" width="26" height="1.6" rx=".8" fill="#ffffff" fill-opacity=".85"/><line x1="16.0" y1="41" x2="16.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="16.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−6</text><line x1="40.0" y1="41" x2="40.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="40.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−5</text><line x1="64.0" y1="41" x2="64.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="64.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−4</text><line x1="88.0" y1="41" x2="88.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="88.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−3</text><line x1="112.0" y1="41" x2="112.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="112.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−2</text><line x1="136.0" y1="41" x2="136.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="136.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−1</text><line x1="160.0" y1="38" x2="160.0" y2="60" stroke="#c98f45" stroke-width="2.2"/><text x="160.0" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1d2433">0</text><line x1="184.0" y1="41" x2="184.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="184.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">1</text><line x1="208.0" y1="41" x2="208.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="208.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">2</text><line x1="232.0" y1="41" x2="232.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="232.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">3</text><line x1="256.0" y1="41" x2="256.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="256.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">4</text><line x1="280.0" y1="41" x2="280.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="280.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">5</text><line x1="304.0" y1="41" x2="304.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="304.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">6</text><line x1="328.0" y1="41" x2="328.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="328.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">7</text><line x1="352.0" y1="41" x2="352.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="352.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">8</text><path d="M160.0 40 Q124.0 -6.8 93.4 33.8" fill="none" stroke="#234d95" stroke-width="2.3" stroke-linecap="round"/><polygon points="88.0,41.0 89.6,30.9 97.2,36.7" fill="#234d95"/><circle cx="160.0" cy="49" r="6.4" fill="#B5603A" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="88.0" cy="49" r="6.4" fill="#1F6F6B" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="158.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/><circle cx="86.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/></svg>
+  <div class="leg" style="margin-top:6pt">Take three steps left from zero. <span class="fg">Fig. 12</span></div></div>
+  <div class="eqrow" style="font-size:24pt;line-height:30pt" data-math="0 + (−3) = 0 − 3 = −3">0 <span class="op">+</span> (−3) <span class="op">=</span> 0 <span class="op">−</span> 3 <span class="op">=</span> <span class="mt">−3</span></div></div><div class="card ans" style="display:flex;flex-direction:column;left:436pt; top:160pt; width:392pt; height:212pt"><div class="tab" style="background:#1F6F6B"></div>
+  <div class="sh">(b)   Start at 5. Add the same −3.</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center"><svg class="nl" viewBox="0 0 368 80" width="368pt" height="80pt" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, sans-serif" aria-hidden="true"><rect x="7" y="46" width="354" height="6" rx="3" fill="#1b3d7c"/><rect x="9" y="46.8" width="350" height="1.1" rx=".5" fill="#8fb4ee" fill-opacity=".55"/><rect x="224.3" y="46.5" width="26" height="1.6" rx=".8" fill="#ffffff" fill-opacity=".85"/><line x1="16.0" y1="41" x2="16.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="16.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−6</text><line x1="40.0" y1="41" x2="40.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="40.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−5</text><line x1="64.0" y1="41" x2="64.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="64.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−4</text><line x1="88.0" y1="41" x2="88.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="88.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−3</text><line x1="112.0" y1="41" x2="112.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="112.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−2</text><line x1="136.0" y1="41" x2="136.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="136.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−1</text><line x1="160.0" y1="38" x2="160.0" y2="60" stroke="#c98f45" stroke-width="2.2"/><text x="160.0" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1d2433">0</text><line x1="184.0" y1="41" x2="184.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="184.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">1</text><line x1="208.0" y1="41" x2="208.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="208.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">2</text><line x1="232.0" y1="41" x2="232.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="232.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">3</text><line x1="256.0" y1="41" x2="256.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="256.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">4</text><line x1="280.0" y1="41" x2="280.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="280.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">5</text><line x1="304.0" y1="41" x2="304.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="304.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">6</text><line x1="328.0" y1="41" x2="328.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="328.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">7</text><line x1="352.0" y1="41" x2="352.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="352.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">8</text><path d="M280.0 40 Q244.0 -6.8 213.4 33.8" fill="none" stroke="#234d95" stroke-width="2.3" stroke-linecap="round"/><polygon points="208.0,41.0 209.6,30.9 217.2,36.7" fill="#234d95"/><circle cx="280.0" cy="49" r="6.4" fill="#B5603A" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="208.0" cy="49" r="6.4" fill="#1F6F6B" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="278.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/><circle cx="206.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/></svg>
+  <div class="leg" style="margin-top:6pt">Take three steps left from 5. <span class="fg">Fig. 13</span></div></div>
+  <div class="eqrow" style="font-size:24pt;line-height:30pt" data-math="5 + (−3) = 5 − 3 = 2">5 <span class="op">+</span> (−3) <span class="op">=</span> 5 <span class="op">−</span> 3 <span class="op">=</span> <span class="mt">2</span></div></div><div class="card ans" style="display:flex;flex-direction:column;left:36pt; top:384pt; width:392pt; height:224pt"><div class="tab" style="background:#1F6F6B"></div>
+  <div class="sh">(c)   Start at 7. Add −4.</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center"><svg class="nl" viewBox="0 0 368 80" width="368pt" height="80pt" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, sans-serif" aria-hidden="true"><rect x="7" y="46" width="354" height="6" rx="3" fill="#1b3d7c"/><rect x="9" y="46.8" width="350" height="1.1" rx=".5" fill="#8fb4ee" fill-opacity=".55"/><rect x="224.3" y="46.5" width="26" height="1.6" rx=".8" fill="#ffffff" fill-opacity=".85"/><line x1="16.0" y1="41" x2="16.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="16.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−6</text><line x1="40.0" y1="41" x2="40.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="40.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−5</text><line x1="64.0" y1="41" x2="64.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="64.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−4</text><line x1="88.0" y1="41" x2="88.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="88.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−3</text><line x1="112.0" y1="41" x2="112.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="112.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−2</text><line x1="136.0" y1="41" x2="136.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="136.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−1</text><line x1="160.0" y1="38" x2="160.0" y2="60" stroke="#c98f45" stroke-width="2.2"/><text x="160.0" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1d2433">0</text><line x1="184.0" y1="41" x2="184.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="184.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">1</text><line x1="208.0" y1="41" x2="208.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="208.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">2</text><line x1="232.0" y1="41" x2="232.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="232.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">3</text><line x1="256.0" y1="41" x2="256.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="256.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">4</text><line x1="280.0" y1="41" x2="280.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="280.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">5</text><line x1="304.0" y1="41" x2="304.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="304.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">6</text><line x1="328.0" y1="41" x2="328.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="328.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">7</text><line x1="352.0" y1="41" x2="352.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="352.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">8</text><path d="M328.0 40 Q280.0 -14.0 237.9 34.2" fill="none" stroke="#234d95" stroke-width="2.3" stroke-linecap="round"/><polygon points="232.0,41.0 234.3,31.1 241.5,37.4" fill="#234d95"/><circle cx="328.0" cy="49" r="6.4" fill="#B5603A" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="232.0" cy="49" r="6.4" fill="#1F6F6B" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="326.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/><circle cx="230.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/></svg>
+  <div class="leg" style="margin-top:6pt">This time take four steps left. <span class="fg">Fig. 14</span></div></div>
+  <div class="eqrow" style="font-size:24pt;line-height:30pt" data-math="7 + (−4) = 7 − 4 = 3">7 <span class="op">+</span> (−4) <span class="op">=</span> 7 <span class="op">−</span> 4 <span class="op">=</span> <span class="mt">3</span></div></div><div class="card ans" style="display:flex;flex-direction:column;left:436pt; top:384pt; width:392pt; height:224pt"><div class="tab" style="background:#234d95"></div>
+  <div class="sh">(d)   Start at −3. Add −2.</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center"><svg class="nl" viewBox="0 0 368 80" width="368pt" height="80pt" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, sans-serif" aria-hidden="true"><rect x="7" y="46" width="354" height="6" rx="3" fill="#1b3d7c"/><rect x="9" y="46.8" width="350" height="1.1" rx=".5" fill="#8fb4ee" fill-opacity=".55"/><rect x="224.3" y="46.5" width="26" height="1.6" rx=".8" fill="#ffffff" fill-opacity=".85"/><line x1="16.0" y1="41" x2="16.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="16.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−6</text><line x1="40.0" y1="41" x2="40.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="40.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−5</text><line x1="64.0" y1="41" x2="64.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="64.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−4</text><line x1="88.0" y1="41" x2="88.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="88.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−3</text><line x1="112.0" y1="41" x2="112.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="112.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−2</text><line x1="136.0" y1="41" x2="136.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="136.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">−1</text><line x1="160.0" y1="38" x2="160.0" y2="60" stroke="#c98f45" stroke-width="2.2"/><text x="160.0" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1d2433">0</text><line x1="184.0" y1="41" x2="184.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="184.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">1</text><line x1="208.0" y1="41" x2="208.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="208.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">2</text><line x1="232.0" y1="41" x2="232.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="232.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">3</text><line x1="256.0" y1="41" x2="256.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="256.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">4</text><line x1="280.0" y1="41" x2="280.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="280.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">5</text><line x1="304.0" y1="41" x2="304.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="304.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">6</text><line x1="328.0" y1="41" x2="328.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="328.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">7</text><line x1="352.0" y1="41" x2="352.0" y2="57" stroke="#9a5f22" stroke-width="1.5"/><text x="352.0" y="73" text-anchor="middle" font-size="14.5" font-weight="500" fill="#1d2433">8</text><path d="M88.0 40 Q64.0 2.8 44.8 33.4" fill="none" stroke="#234d95" stroke-width="2.3" stroke-linecap="round"/><polygon points="40.0,41.0 40.7,30.8 48.9,35.9" fill="#234d95"/><circle cx="88.0" cy="49" r="6.4" fill="#B5603A" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="40.0" cy="49" r="6.4" fill="#1F6F6B" stroke="#F7F1E3" stroke-width="1.4"/><circle cx="86.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/><circle cx="38.4" cy="47.2" r="1.4" fill="#fff" fill-opacity=".55"/></svg>
+  <div class="leg" style="margin-top:6pt">We’re already below zero. Two steps left take us farther below it. <span class="fg">Fig. 15</span></div></div>
+  <div class="eqrow" style="font-size:24pt;line-height:30pt" data-math="−3 + (−2) = −3 − 2 = −5">−3 <span class="op">+</span> (−2) <span class="op">=</span> −3 <span class="op">−</span> 2 <span class="op">=</span> <span class="mt">−5</span></div></div>
+
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 12</span></div>
 </div>
 <script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {
