@@ -7,20 +7,171 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+
+  .page.ledger { background: #F7F1E3; color: #1d2433; font-family: "Source Sans 3", sans-serif; font-size: 14pt; line-height: 18pt; }
+  .ledger .blk { position: absolute; }
+  .ledger p { margin: 0 0 5pt; font-size: 14pt; line-height: 18pt; color: #1d2433; }
+  .ledger .sh { font-family: "Source Sans 3", sans-serif; font-weight: 600; color: #122A45; font-size: 17pt; line-height: 21pt; margin: 0 0 5pt; display: flex; align-items: center; white-space: nowrap; }
+  .ledger .sh::after { content: ""; display: block; width: 30pt; height: 0; border-top: .9pt solid #b3722f; margin-left: 9pt; }
+  .ledger .sh.big { font-size: 20pt; line-height: 24pt; }
+  .ledger .sh.nr::after { display: none; }
+  .ledger .mt { color: #1F6F6B; font-weight: 700; }
+  .ledger .mr { color: #B5603A; font-weight: 700; }
+  .ledger b.m { font-weight: 600; white-space: nowrap; }
+  .ledger p.dl { font-size: 17pt; line-height: 23pt; font-weight: 600; margin: 0 0 3pt; white-space: nowrap; }
+  .qcard { background: #FBF7EE; border: .8pt solid #b3722f; padding: 6pt 12pt 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); }
+  .qcard p { margin: 0; font-family: "Source Serif 4", Georgia, serif; }
+  .qrow { display: flex; align-items: center; gap: 14pt; margin: 0 0 8pt; }
+  .qrow .sh { margin: 0; }
+  .qrow .qcard { flex: 0 0 auto; }
+  .tag { background: #EFE6D2; border: .8pt solid #b3722f; border-left: 5pt solid #1F6F6B; padding: 5pt 10pt 3pt; margin: 4pt 0 6pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .tag p { margin: 0 0 2pt; }
+  .note { background: #FBF7EE; border: .8pt solid #b3722f; border-left: 5pt solid #b3722f; padding: 5pt 10pt 3pt; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.2); }
+  .note p { margin: 0 0 2pt; }
+  /* the separable check flap: hinge on top, dashed cut edges */
+  .flap { position: absolute; background: #EFE6D2; border: .9pt dashed #b3722f; border-top: 0; padding: 12pt 14pt 6pt; box-shadow: 0 4pt 7pt rgba(60,40,10,.28); }
+  .flap::before { content: ""; position: absolute; left: -1pt; right: -1pt; top: 0; height: 14pt; background: linear-gradient(#cdb98f, #EFE6D2); }
+  .flap .hinge { position: absolute; left: -3pt; right: -3pt; top: -5pt; height: 8pt; background: #b3722f; border-radius: 2pt; border-bottom: 1pt solid #6e4318; }
+  .flap .hinge i { position: absolute; top: -1.5pt; width: 26pt; height: 11pt; background: #d7a256; border: .6pt solid #6e4318; border-radius: 2pt; }
+  .flap > * { position: relative; }
+  .flap p { margin: 0 0 8pt; }
+  .ledger .lc p { margin: 0 0 8pt; }
+  .ledger .lc p.dl { margin: 0 0 4pt; }
+  .flap .sh { margin-top: 2pt; }
+  .eqgrid { display: grid; grid-template-columns: auto; margin: 0 0 4pt; }
+  .pair { position: absolute; background: #FBF7EE; border: .8pt solid #b3722f; box-shadow: 0 1.5pt 4pt rgba(60,40,10,.25); display: flex; align-items: center; padding-left: 12pt; gap: 10pt; }
+  .pair .lt { font-weight: 700; font-size: 14pt; color: #122A45; width: 22pt; }
+  .pair .ov { font-size: 0; position: relative; display: inline-flex; align-items: center; justify-content: center; border: 1pt solid #b3722f; border-radius: 50%; padding: 4pt 15pt; min-width: 72pt; height: 50pt; background: #FFFDF6; box-shadow: inset 0 0 0 2pt #FFFDF6, inset 0 0 0 2.5pt rgba(179,114,47,.35); }
+  .pair .frac { font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 18pt; line-height: 1.1; }
+  .pair .c1::after { content: ","; position: absolute; right: -8pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .cmx { position: absolute; right: -7pt; bottom: 4pt; font-size: 18pt; font-weight: 600; color: #6e4318; }
+  .pair .stud { position: absolute; width: 5pt; height: 5pt; border-radius: 50%; background: #c98f45; border: .5pt solid #6e4318; }
+
+  .ledger b.m{white-space:normal}.nw{font-style:normal;white-space:nowrap}.frac,.mixed{white-space:nowrap}
+  .tk{display:flex;gap:14pt;margin:2pt 0 0}
+  .tk .t{flex:1 1 0;display:flex;align-items:center;gap:12pt;background:#FBF7EE;border:.8pt solid #b3722f;border-left:6pt solid #1F6F6B;padding:14pt 14pt;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25);position:relative}
+  .tk .t::after{content:"";position:absolute;right:-1pt;top:6pt;bottom:6pt;border-right:1.4pt dotted #b3722f}
+  .tk .t .l{font-weight:700;font-size:15pt;color:#122A45}.tk .t .v{font-family:"Source Sans 3",sans-serif;font-weight:600;font-size:23pt;color:#122A45}
+  .cols2{display:grid;grid-template-columns:1fr 1fr;column-gap:16pt}
+  .cols2>div+div{border-left:.8pt dashed #b3722f;padding-left:14pt}
+  .flap .cols2 p{font-size:16pt;line-height:23pt;margin:0 0 10pt}
+  .flap .cols2 .frac{font-size:1em}
+  .figcap{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:14pt;line-height:18pt;color:#1d2433;margin:0}
+  .tog{position:absolute;display:flex;align-items:center;justify-content:center;gap:5pt;background:#FBF7EE;border:1.1pt solid #B5603A;border-radius:7pt;box-shadow:0 2pt 5pt rgba(60,40,10,.3);font:700 21pt/1 "Source Sans 3",sans-serif;color:#122A45}
+  .tog .frac{font-size:.82em}.tog .ar{color:#B5603A;font-size:24pt}
+  .pn{position:absolute;overflow:hidden;border:1.2pt solid #c9a24a;box-sizing:border-box;background:#0a1226;box-shadow:0 2pt 7pt rgba(20,30,60,.45)}
+  .pn img{position:absolute;display:block}
+  .taraB{position:absolute;background:#fff;border:1pt solid #b3722f;border-radius:16pt;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 9pt;font:600 14pt/18pt "Source Sans 3",sans-serif;color:#18202e;box-shadow:0 2pt 6pt rgba(60,40,10,.3)}
+  .taraB svg{position:absolute;left:0;top:0;width:1pt;height:1pt;overflow:visible}.taraB svg path{fill:#fff;stroke:#b3722f;stroke-width:1pt}
+
+ .ledger .m2{white-space:nowrap}
+ .ledger .qcard{background:#FBF7EE}
+ .ledger .frac.tile{background:#FFFDF6;border:1pt solid #1F6F6B;border-radius:5pt;padding:3pt 9pt;margin:0 3pt;box-shadow:0 1.5pt 3pt rgba(60,40,10,.25),inset 0 0 0 2pt #FFFDF6,inset 0 0 0 2.6pt rgba(31,111,107,.35);vertical-align:middle}
+ .ledger .frac.tile{font-size:1.15em;font-weight:600;color:#122A45;padding:3pt 9pt;margin:0 4pt}.ledger .frac.tile>span:first-child{border-bottom-color:#B5603A}
+ .ledger b.nwb{white-space:nowrap}
+ .ledger .tkt{background:#FBF7EE;border:.8pt solid #b3722f;border-left:6pt solid #1F6F6B;padding:5pt 10pt;box-shadow:0 1.5pt 4pt rgba(60,40,10,.25);position:relative}
+ .ledger .tkt p{margin:0}
+ .ledger .tkt .l{font-weight:700;color:#122A45}
+ .ledger .tkt::after{content:"";position:absolute;right:-1pt;top:5pt;bottom:5pt;border-right:1.4pt dotted #b3722f}
+ .ledger i.rb{font-style:normal;display:inline-block;line-height:.95em;border-top:1.3pt solid #122A45;padding:0 .6pt 0 1.2pt;margin-left:-1.2pt}
+ .ledger .tl2{font-weight:600}
+
+.ledger .tx p{margin:0 0 7pt;font-size:15.5pt;line-height:21pt}.ledger .tx .eqb{display:block;margin:2pt 0 6pt}
+.ledger .tk4{display:grid;grid-template-columns:1fr 1fr;gap:8pt}
+.ledger .tk4 .tkt{font-size:19pt;line-height:24pt;padding:8pt 10pt 8pt 10pt}.ledger .tk4 .tkt .l{margin-right:5pt}
+.ledger .lane{background:#FBF7EE;border:.8pt solid #b3722f;border-left:7pt solid #b3722f;box-shadow:0 1.5pt 4pt rgba(60,40,10,.22);padding:7pt 10pt 2pt 10pt;margin:0 0 9pt;position:relative}
+.ledger .lane p{margin:0 0 6pt;font-size:16pt;line-height:22pt}.ledger .lane.a{border-left-color:#1F6F6B}.ledger .lane.d{border-left-color:#122A45}
+.ledger .lane .rt{margin:0 0 5pt;display:block}
+
+.ledger .tk1{display:flex;flex-direction:column;gap:9pt}
+.ledger .tk1 .tkt{font-size:23pt;line-height:28pt;padding:14pt 14pt;font-family:"Source Sans 3",sans-serif;font-weight:600;color:#122A45}
+.ledger .tk1 .tkt .l{margin-right:8pt}
+.ledger .flap.f1{position:relative;margin-top:10pt;padding:14pt 14pt 10pt}
+.ledger .flap.f1 p{font-size:15pt;line-height:20pt;margin:0 0 7pt}
+.ledger .flap.f2{position:relative;margin-top:12pt;flex:1 1 auto;padding:14pt 10pt 8pt}
+.ledger .flap.f2 p{font-size:14pt;line-height:18pt;margin:0 0 6pt}
+.ledger .bridge{display:flex;align-items:center;gap:10pt;border-top:1.2pt solid #b3722f;border-bottom:1.2pt solid #b3722f;padding:7pt 4pt}
+.ledger .rcpt{background:#FFFDF6;box-shadow:0 2pt 5pt rgba(60,40,10,.28);margin:0 0 9pt}
+.ledger .rcpt .rb{border-left:1pt solid #b3722f;border-right:1pt solid #b3722f;padding:5pt 12pt 3pt}
+.ledger b.m.m2{white-space:nowrap}
+.ledger .rcpt p{margin:0 0 4pt;padding:0 0 4pt;border-bottom:1.2pt dotted #b3722f;font-size:14pt;line-height:18pt}
+.ledger .plq{position:relative;background:linear-gradient(135deg,#fbf5e6,#e8dcc0 60%,#d6c7a0);border:1.6pt solid #b3722f;border-radius:6pt;padding:7pt 14pt 3pt;box-shadow:0 2pt 5pt rgba(60,40,10,.3),inset 0 0 0 2pt rgba(255,255,255,.55)}
+.ledger .plq p{margin:0 0 4pt;font-size:14pt;line-height:18pt;font-weight:600}
+.ledger .plq .rv{position:absolute;top:50%;width:6pt;height:6pt;margin-top:-3pt;border-radius:50%;background:#c98f45;border:.6pt solid #6e4318}
+.ledger .plq .rv.a{left:3pt}.ledger .plq .rv.b{right:3pt}
+.ledger .pn.tez{border:1.6pt solid #c9a24a;border-radius:8pt}
+.ledger .taraB svg path{stroke:#b3722f}
+
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH02" data-page="P117">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
+<defs>
+    <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e1b0e"/><stop offset=".55" stop-color="#5a3a1e"/><stop offset="1" stop-color="#7d5530"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2e1b0e"/><stop offset=".55" stop-color="#5a3a1e"/><stop offset="1" stop-color="#7d5530"/></linearGradient>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e1b0e"/><stop offset=".55" stop-color="#5a3a1e"/><stop offset="1" stop-color="#7d5530"/></linearGradient>
+    <linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#2e1b0e"/><stop offset=".55" stop-color="#5a3a1e"/><stop offset="1" stop-color="#7d5530"/></linearGradient>
+    <linearGradient id="gI" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".6" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient>
+    <linearGradient id="gIR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1a1a4a"/><stop offset=".6" stop-color="#2b2f7a"/><stop offset="1" stop-color="#3a4290"/></linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1e8d1"/><stop offset=".5" stop-color="#e4d8bb"/><stop offset="1" stop-color="#c9b890"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".45" stop-color="#c98f45"/><stop offset=".75" stop-color="#b3722f"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <linearGradient id="brassR" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#b3722f"/><stop offset=".6" stop-color="#d9a55a"/><stop offset="1" stop-color="#f3d58f"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".4" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
+    <radialGradient id="moonG" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fbe7b4"/><stop offset=".6" stop-color="#e0b25e"/><stop offset="1" stop-color="#a8702c"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f7c684" stop-opacity=".6"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  </defs>
+<rect x="16" y="16" width="832" height="616" fill="none" stroke="#5b4a2e" stroke-opacity=".16" stroke-width="3" filter="url(#soft)"/>
+<polygon points="0,0 864,0 848,16 16,16" fill="url(#gT)"/><polygon points="0,648 556,648 556,632 16,632" fill="url(#gB)"/>
+<polygon points="0,0 16,16 16,632 0,648" fill="url(#gL)"/><polygon points="864,0 848,16 848,632 864,648" fill="url(#gR)"/>
+<g fill="none" stroke="#1c0f06" stroke-opacity=".35" stroke-width=".4"><path d="M0 4.2 H864 M0 7.6 H864" stroke-dasharray="70 9 120 6 44 12 160 5"/><path d="M0 643.8 H556 M0 640.4 H556" stroke-dasharray="90 7 54 14 130 6 66 10"/></g>
+<g fill="none" stroke="#1c0f06" stroke-opacity=".35" stroke-width=".4"><path d="M4.2 0 V648 M7.6 0 V648" stroke-dasharray="64 11 140 6 50 9"/><path d="M859.8 0 V648 M856.4 0 V648" stroke-dasharray="110 8 46 13 90 6"/></g>
+<g stroke="#1c0f06" stroke-width=".5" stroke-opacity=".8"><path d="M60 0V16 M120 0V16 M180 0V16 M240 0V16 M300 0V16 M360 0V16 M420 0V16 M480 0V16 M540 0V16 M600 0V16 M660 0V16 M720 0V16 M780 0V16 M804 0V16"/><path d="M60 632V648 M120 632V648 M180 632V648 M240 632V648 M300 632V648 M360 632V648 M420 632V648 M480 632V648"/><path d="M0 84H16 M0 144H16 M0 204H16 M0 264H16 M0 324H16 M0 384H16 M0 444H16 M0 504H16 M0 564H16 M848 84H864 M848 144H864 M848 204H864 M848 264H864 M848 324H864 M848 384H864 M848 444H864 M848 504H864 M848 564H864"/></g>
+<rect x="14.6" y="14.6" width="834.8" height="618.8" fill="none" stroke="#d9a55a" stroke-opacity=".55" stroke-width=".6"/><rect x="16" y="16" width="832" height="616" fill="none" stroke="#1c0f06" stroke-width=".6"/>
+<path d="M556 648 V626.5 H816 V648" fill="#F7F1E3" stroke="#b3722f" stroke-width=".8"/><rect x="551.5" y="630" width="4.5" height="18" rx="1.2" fill="#b3722f" stroke="#6e4318" stroke-width=".4"/>
+<circle cx="578" cy="637" r="6.4" fill="url(#moonG)" stroke="#a8702c" stroke-width=".4"/><clipPath id="mc"><circle cx="578" cy="637" r="6.4"/></clipPath><circle cx="582" cy="637" r="6.4" fill="#F7F1E3" clip-path="url(#mc)"/><circle cx="578" cy="637" r="8.6" fill="none" stroke="#c9a24a" stroke-width=".5"/>
+<path fill="none" stroke="#c9a24a" stroke-width=".8" d="M852 636 V12 H12 V636 H546"/>
+<g><circle cx="24" cy="24" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="24" cy="24" r="13" fill="#2e1b0e" stroke="#f3d58f" stroke-width=".6"/><circle cx="24" cy="24" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="24.00,12.50 27.42,20.58 32.97,24.00 27.42,27.42 24.00,32.97 20.58,27.42 15.03,24.00 20.58,20.58" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="24" cy="24" r="1.6" fill="#122A45"/></g><g><circle cx="840" cy="24" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="840" cy="24" r="13" fill="#2e1b0e" stroke="#f3d58f" stroke-width=".6"/><circle cx="840" cy="24" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="851.50,24.00 843.42,27.42 840.00,32.97 836.58,27.42 831.03,24.00 836.58,20.58 840.00,15.03 843.42,20.58" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="840" cy="24" r="1.6" fill="#122A45"/></g><g><circle cx="24" cy="624" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="24" cy="624" r="13" fill="#2e1b0e" stroke="#f3d58f" stroke-width=".6"/><circle cx="24" cy="624" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="12.50,624.00 20.58,620.58 24.00,615.03 27.42,620.58 32.97,624.00 27.42,627.42 24.00,632.97 20.58,627.42" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="24" cy="624" r="1.6" fill="#122A45"/></g><g><circle cx="840" cy="624" r="15.5" fill="#b3722f" stroke="#5a3510" stroke-width=".6"/><circle cx="840" cy="624" r="13" fill="#2e1b0e" stroke="#f3d58f" stroke-width=".6"/><circle cx="840" cy="624" r="10" fill="none" stroke="#c9a24a" stroke-width=".4"/><polygon points="840.00,635.50 836.58,627.42 831.03,624.00 836.58,620.58 840.00,615.03 843.42,620.58 848.97,624.00 843.42,627.42" fill="#f1cf7e" stroke="#7a4a18" stroke-width=".3"/><circle cx="840" cy="624" r="1.6" fill="#122A45"/></g>
+<circle cx="8" cy="84" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="83.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="144" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="143.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="204" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="203.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="264" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="263.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="324" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="323.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="384" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="383.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="444" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="443.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="504" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="503.5" r=".55" fill="#fff0c4"/><circle cx="8" cy="564" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="7.5" cy="563.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="84" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="83.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="144" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="143.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="204" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="203.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="264" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="263.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="324" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="323.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="384" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="383.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="444" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="443.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="504" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="503.5" r=".55" fill="#fff0c4"/><circle cx="856" cy="564" r="1.2" fill="#c98f45" stroke="#5a3510" stroke-width=".4"/><circle cx="855.5" cy="563.5" r=".55" fill="#fff0c4"/>
+<path d="M60 12 H404 M460 12 H804" stroke="#c9a24a" stroke-width=".5" opacity="0"/>
+<defs><linearGradient id="bsx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58f"/><stop offset=".5" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient><linearGradient id="stoneH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf5e6"/><stop offset=".6" stop-color="#e8dcc0"/><stop offset="1" stop-color="#bfae85"/></linearGradient><linearGradient id="lac" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a640"/><stop offset="1" stop-color="#d9762a"/></linearGradient></defs>
+<rect x="16" y="0" width="832" height="13" fill="url(#lac)"/><path d="M16 13 H848" stroke="url(#bsx)" stroke-width="2"/><path d="M16 4 H848" stroke="#ffe2a0" stroke-width=".6" opacity=".6"/>
+<polygon points="0,648 864,648 848,630 16,630" fill="url(#stoneH)"/><path d="M16 630 H848" stroke="#8a7650" stroke-width=".8"/>
+<circle cx="6" cy="120" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M6 106 V134" stroke="url(#bsx)" stroke-width="1.6"/><circle cx="858" cy="120" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M858 106 V134" stroke="url(#bsx)" stroke-width="1.6"/><circle cx="6" cy="260" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M6 246 V274" stroke="url(#bsx)" stroke-width="1.6"/><circle cx="858" cy="260" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M858 246 V274" stroke="url(#bsx)" stroke-width="1.6"/><circle cx="6" cy="400" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M6 386 V414" stroke="url(#bsx)" stroke-width="1.6"/><circle cx="858" cy="400" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M858 386 V414" stroke="url(#bsx)" stroke-width="1.6"/><circle cx="6" cy="540" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M6 526 V554" stroke="url(#bsx)" stroke-width="1.6"/><circle cx="858" cy="540" r="3.4" fill="#e0b25e" stroke="#6e4318" stroke-width=".6"/><path d="M858 526 V554" stroke="url(#bsx)" stroke-width="1.6"/><path d="M3 38 q3 -10 6 0 q-2 6 -3 12 q-1 -6 -3 -12z" fill="#f3d58f" stroke="#6e4318" stroke-width=".5"/><path d="M3 598 q3 10 6 0 q-2 -6 -3 -12 q-1 6 -3 12z" fill="#f3d58f" stroke="#6e4318" stroke-width=".5"/><path d="M855 38 q3 -10 6 0 q-2 6 -3 12 q-1 -6 -3 -12z" fill="#f3d58f" stroke="#6e4318" stroke-width=".5"/><path d="M855 598 q3 10 6 0 q-2 -6 -3 -12 q-1 6 -3 12z" fill="#f3d58f" stroke="#6e4318" stroke-width=".5"/><path d="M52 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M76 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M100 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M124 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M148 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M172 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M196 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M220 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M244 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M268 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M292 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M316 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M340 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M364 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M388 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M412 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M436 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M460 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M484 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M508 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M532 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M556 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M580 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M604 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M628 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M652 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M676 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M700 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M724 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M748 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M772 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/><path d="M796 13 q6 9 12 0" fill="#f0a640" stroke="#b3722f" stroke-width=".5"/></svg>
+<div class="blk lcol" style="left:32pt;top:32pt;width:366pt;height:586pt;display:flex;flex-direction:column;justify-content:space-between">
+<div><div class="sh nr" style="font-size:19pt;margin:0 0 6pt">Your turn after Example 27</div>
+<p style="font-size:15pt;line-height:20pt;margin:0 0 8pt">Evaluate, giving answers to 2 decimal places where necessary.</p>
+<div class="tk1"><div class="tkt"><p><span class="l">(a) </span>3.5 ÷ (3.4 − 1.4)</p></div><div class="tkt"><p><span class="l">(b) </span>(3.5 + 0.2) × 2</p></div><div class="tkt"><p><span class="l">(c) </span>12.7 ÷ 2 + (4.8 − 1.6)</p></div><div class="tkt"><p><span class="l">(d) </span>(72.5 + 6.5) ÷ 4</p></div></div></div>
+<div class="flap f1"><div class="hinge"><i style="left:10%"></i><i style="left:62%"></i></div><div class="sh nr" style="font-size:17pt;margin:0 0 6pt">Check your method</div>
+<p>(a) <b class="m m2" data-math="3.4 − 1.4 = 2.0">3.4 − 1.4 = 2.0</b>; then <b class="m m2" data-math="3.5 ÷ 2.0 = 1.75">3.5 ÷ 2.0 = 1.75</b>.</p>
+<p>(b) <b class="m m2" data-math="3.5 + 0.2 = 3.7">3.5 + 0.2 = 3.7</b>; then <b class="m m2" data-math="3.7 × 2 = 7.4">3.7 × 2 = 7.4</b>.</p>
+<p>(c) Brackets: <b class="m m2" data-math="4.8 − 1.6 = 3.2">4.8 − 1.6 = 3.2</b>. Division: <b class="m m2" data-math="12.7 ÷ 2 = 6.35">12.7 ÷ 2 = 6.35</b>. Add: <b class="m m2" data-math="6.35 + 3.2 = 9.55">6.35 + 3.2 = 9.55</b>.</p>
+<p style="margin:0">(d) <b class="m m2" data-math="72.5 + 6.5 = 79.0">72.5 + 6.5 = 79.0</b>; then <b class="m m2" data-math="79 ÷ 4 = 19.75">79 ÷ 4 = 19.75</b>.</p></div>
+<div class="bridge"><svg width="34pt" height="30pt" viewBox="0 0 34 30"><ellipse cx="17" cy="15" rx="5.5" ry="12" fill="#c98f45" stroke="#6e4318" stroke-width="1.1"/><ellipse cx="14.5" cy="15" rx="2.2" ry="9" fill="#f3d58f" opacity=".85"/><path d="M4 27 q13 3 26 0" fill="none" stroke="#b3722f" stroke-width=".8" stroke-dasharray="2 2"/><path d="M2 6 l3 3 M32 6 l-3 3 M17 0 v3" stroke="#d9a55a" stroke-width="1" stroke-linecap="round"/></svg><p class="figcap" style="margin:0;font-size:15pt;line-height:20pt">Let’s use these operations to work out a shopping bill.</p></div>
+</div>
+<div class="blk" style="left:416pt;top:28pt;width:416pt;height:372pt;display:flex;flex-direction:column">
+<div style="display:flex;align-items:center;justify-content:space-between;margin:0 0 4pt"><div class="sh nr" style="font-size:20pt;margin:0">Example 28</div><svg width="34pt" height="30pt" viewBox="0 0 34 30"><ellipse cx="17" cy="15" rx="5.5" ry="12" fill="#c98f45" stroke="#6e4318" stroke-width="1.1"/><ellipse cx="14.5" cy="15" rx="2.2" ry="9" fill="#f3d58f" opacity=".85"/><path d="M4 27 q13 3 26 0" fill="none" stroke="#b3722f" stroke-width=".8" stroke-dasharray="2 2"/><path d="M2 6 l3 3 M32 6 l-3 3 M17 0 v3" stroke="#d9a55a" stroke-width="1" stroke-linecap="round"/></svg></div>
+<div class="qcard" style="margin:0 0 8pt"><p style="font-size:14.5pt;line-height:19pt">One notebook costs $1.50 and one ruler costs $1.20. Raj buys 5 notebooks and 4 rulers. Find his total cost.</p></div>
+<div class="sh nr" style="font-size:17pt;margin:0 0 4pt">Let’s work it through</div>
+<div class="rcpt"><svg viewBox="0 0 400 7" preserveAspectRatio="none" style="display:block;width:100%;height:6pt"><path d="M0 7 L4 0 L8 7 L12 0 L16 7 L20 0 L24 7 L28 0 L32 7 L36 0 L40 7 L44 0 L48 7 L52 0 L56 7 L60 0 L64 7 L68 0 L72 7 L76 0 L80 7 L84 0 L88 7 L92 0 L96 7 L100 0 L104 7 L108 0 L112 7 L116 0 L120 7 L124 0 L128 7 L132 0 L136 7 L140 0 L144 7 L148 0 L152 7 L156 0 L160 7 L164 0 L168 7 L172 0 L176 7 L180 0 L184 7 L188 0 L192 7 L196 0 L200 7 L204 0 L208 7 L212 0 L216 7 L220 0 L224 7 L228 0 L232 7 L236 0 L240 7 L244 0 L248 7 L252 0 L256 7 L260 0 L264 7 L268 0 L272 7 L276 0 L280 7 L284 0 L288 7 L292 0 L296 7 L300 0 L304 7 L308 0 L312 7 L316 0 L320 7 L324 0 L328 7 L332 0 L336 7 L340 0 L344 7 L348 0 L352 7 L356 0 L360 7 L364 0 L368 7 L372 0 L376 7 L380 0 L384 7 L388 0 L392 7 L396 0 L400 7 Z" fill="#FFFDF6" stroke="#b3722f" stroke-width=".6"/></svg><div class="rb">
+<p>One notebook costs $1.50. Five notebooks cost 5 lots of $1.50: <b class="m m2" data-math="5 × 1.50 = 7.50">5 × $1.50 = $7.50</b>.</p>
+<p>One ruler costs $1.20. Four rulers cost 4 lots of $1.20: <b class="m m2" data-math="4 × 1.20 = 4.80">4 × $1.20 = $4.80</b>.</p>
+<p style="border:0;margin:0">Add the notebook cost and the ruler cost: <b class="m m2" data-math="7.50 + 4.80 = 12.30">$7.50 + $4.80 = $12.30</b>. Raj pays $12.30 altogether.</p></div><svg viewBox="0 0 400 7" preserveAspectRatio="none" style="display:block;width:100%;height:6pt"><path d="M0 0 L4 7 L8 0 L12 7 L16 0 L20 7 L24 0 L28 7 L32 0 L36 7 L40 0 L44 7 L48 0 L52 7 L56 0 L60 7 L64 0 L68 7 L72 0 L76 7 L80 0 L84 7 L88 0 L92 7 L96 0 L100 7 L104 0 L108 7 L112 0 L116 7 L120 0 L124 7 L128 0 L132 7 L136 0 L140 7 L144 0 L148 7 L152 0 L156 7 L160 0 L164 7 L168 0 L172 7 L176 0 L180 7 L184 0 L188 7 L192 0 L196 7 L200 0 L204 7 L208 0 L212 7 L216 0 L220 7 L224 0 L228 7 L232 0 L236 7 L240 0 L244 7 L248 0 L252 7 L256 0 L260 7 L264 0 L268 7 L272 0 L276 7 L280 0 L284 7 L288 0 L292 7 L296 0 L300 7 L304 0 L308 7 L312 0 L316 7 L320 0 L324 7 L328 0 L332 7 L336 0 L340 7 L344 0 L348 7 L352 0 L356 7 L360 0 L364 7 L368 0 L372 7 L376 0 L380 7 L384 0 L388 7 L392 0 L396 7 L400 0 Z" fill="#FFFDF6" stroke="#b3722f" stroke-width=".6"/></svg></div>
+<div class="plq"><span class="rv a"></span><span class="rv b"></span><p>We can combine the steps in one expression: <b class="m" data-math="5 × 1.50 + 4 × 1.20 = 7.50 + 4.80 = 12.30"><i class="nw">5 × $1.50 + 4 × $1.20</i> <i class="nw">=</i> <i class="nw">$7.50 + $4.80</i> <i class="nw">=</i> <i class="nw">$12.30</i></b>. The multiplications find the two costs; the addition finds the total.</p></div>
+</div>
+<div class="blk" style="left:416pt;top:394pt;width:226pt;height:224pt;display:flex;flex-direction:column">
+<div class="sh nr" style="font-size:17pt;line-height:20pt;white-space:normal;margin:0 0 4pt">Your turn after Example 28</div>
+<div class="qcard" style="padding:5pt 9pt"><p style="font-size:14pt;line-height:18pt">One notebook costs $1.50 and one ruler costs $1.20. Find the cost of 8 notebooks and 7 rulers.</p></div>
+<div class="flap f2"><div class="hinge"><i style="left:12%"></i><i style="left:62%"></i></div>
+<p>Notebooks: <b class="m m2" data-math="8 × 1.50 = 12.00">8 × $1.50 = $12.00</b>. Rulers: <b class="m m2" data-math="7 × 1.20 = 8.40">7 × $1.20 = $8.40</b>.</p>
+<p style="margin:0">Total: <b class="m m2" data-math="12.00 + 8.40 = 20.40">$12.00 + $8.40 = $20.40</b>.</p></div>
+</div>
+<div class="pn tez" style="left:650pt;top:394pt;width:182pt;height:224pt"><img src="assets/img/TEZ.jpg" alt="" style="left:-4pt;top:-60pt;width:190pt;height:285pt">
+<div class="taraB" style="left:8pt;top:4pt;width:166pt;height:50pt;padding:0 8pt">Brackets first. Dinner next, I hope.<svg viewBox="0 0 1 1"><path d="M70 49 Q75 55 82 60 Q92 54 98 49 Z"/></svg></div></div>
+<div class="pagemark" style="--pm-bg:#F7F1E3; --pm-ink:#1d2433; --pm-shadow:none"><span class="pm-label">CH 02 · FRACTIONS, DECIMALS AND PERCENTAGE · PG 117</span></div>
 </div>
 <script>
-  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {
