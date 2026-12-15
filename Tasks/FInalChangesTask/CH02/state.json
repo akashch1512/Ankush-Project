@@ -3375,10 +3375,36 @@
    ]
   },
   "P094-2": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-C-3",
+     "at": "2026-12-15T03:34:50",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "edcf9fd83d0e",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_A.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "item:P094-1"
+     ],
+     "instruction": null,
+     "usd": 0.0531
+    }
+   ],
+   "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)",
+   "qc": [
+    {
+     "at": "2026-12-15T03:34:57",
+     "verdict": "pass",
+     "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)"
+    }
+   ]
   },
   "P094-3": {
    "status": "approved",
@@ -3413,7 +3439,7 @@
    ]
   },
   "V-NAVYA-P099": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3430,17 +3456,37 @@
      ],
      "instruction": null,
      "usd": 0.0405
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-C-3",
+     "at": "2026-12-15T03:34:50",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "1e1ae7095bc1",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0406
     }
    ],
-   "note": "heads still in reserve",
+   "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)",
    "qc": [
     {
      "at": "2026-12-15T03:30:41",
      "verdict": "fail",
      "note": "heads still in reserve"
+    },
+    {
+     "at": "2026-12-15T03:34:57",
+     "verdict": "pass",
+     "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P104-1": {
    "status": "approved",
@@ -3482,7 +3528,7 @@
    ]
   },
   "P105-1": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3502,17 +3548,40 @@
      ],
      "instruction": null,
      "usd": 0.0558
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-C-3",
+     "at": "2026-12-15T03:34:50",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "c67487cc5795",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.056
     }
    ],
-   "note": "heads still in reserve",
+   "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)",
    "qc": [
     {
      "at": "2026-12-15T03:30:41",
      "verdict": "fail",
      "note": "heads still in reserve"
+    },
+    {
+     "at": "2026-12-15T03:34:57",
+     "verdict": "pass",
+     "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P105-2": {
    "status": "approved",
@@ -3528,7 +3597,7 @@
    ]
   },
   "P105-3": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3548,17 +3617,40 @@
      ],
      "instruction": null,
      "usd": 0.0501
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-C-3",
+     "at": "2026-12-15T03:34:50",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "0fb5b8a49086",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0502
     }
    ],
-   "note": "heads still in reserve",
+   "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)",
    "qc": [
     {
      "at": "2026-12-15T03:30:41",
      "verdict": "fail",
      "note": "heads still in reserve"
+    },
+    {
+     "at": "2026-12-15T03:34:58",
+     "verdict": "pass",
+     "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P105-4": {
    "status": "approved",
@@ -3604,7 +3696,7 @@
    ]
   },
   "P106-2": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3624,25 +3716,75 @@
      ],
      "instruction": null,
      "usd": 0.0533
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-C-3",
+     "at": "2026-12-15T03:34:50",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "3d943c5e6fdf",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Pear-shaped wooden kitchen helper face.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0535
     }
    ],
-   "note": "heads still in reserve",
+   "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)",
    "qc": [
     {
      "at": "2026-12-15T03:30:41",
      "verdict": "fail",
      "note": "heads still in reserve"
+    },
+    {
+     "at": "2026-12-15T03:34:58",
+     "verdict": "pass",
+     "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P106-3": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH02-C-4",
+     "at": "2026-12-15T03:36:06",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "176ee432d46e",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "item:P106-2"
+     ],
+     "instruction": null,
+     "usd": 0.0533
+    }
+   ],
+   "note": "Navya, Tara, drink assistant right, helper left; bottle beside records; combined box blank",
+   "qc": [
+    {
+     "at": "2026-12-15T03:36:11",
+     "verdict": "pass",
+     "note": "Navya, Tara, drink assistant right, helper left; bottle beside records; combined box blank"
+    }
+   ]
   },
   "V-VIHAAN-P108": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3659,17 +3801,37 @@
      ],
      "instruction": null,
      "usd": 0.0405
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH02-C-3",
+     "at": "2026-12-15T03:34:50",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "ecb13dc7dadc",
+     "refs": [
+      "BagroundGenTask/ch02/out/plates/L05_C.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0406
     }
    ],
-   "note": "heads still in reserve",
+   "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)",
    "qc": [
     {
      "at": "2026-12-15T03:30:41",
      "verdict": "fail",
      "note": "heads still in reserve"
+    },
+    {
+     "at": "2026-12-15T03:34:58",
+     "verdict": "pass",
+     "note": "CH02-C-3 QC: identity vs sheets, blank displays/cards, heads clear of reserve (P106-2 bottle beside records)"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P112-1": {
    "status": "approved",

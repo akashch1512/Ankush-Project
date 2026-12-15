@@ -1,0 +1,25 @@
+{
+ "name": "CH02-C-4",
+ "created": "2026-12-15T03:34:58",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P106-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "176ee432d46e",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_C.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "item:P106-2"
+   ],
+   "instruction": null,
+   "custom_id": "P106-3~gen~1"
+  }
+ ],
+ "bytes": 2686130
+}

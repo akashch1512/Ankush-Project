@@ -451,3 +451,10 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-15T03:30:14	chandrush-ch02-panels	P105-4	gen	batch:CH02-C-2	960	4440	1756	0.0465
 2026-12-15T03:30:14	chandrush-ch02-panels	P106-2	gen	batch:CH02-C-2	1323	7344	1372	0.0533
 2026-12-15T03:30:14	chandrush-ch02-panels	V-VIHAAN-P108	gen	batch:CH02-C-2	875	2988	1756	0.0405
+2026-12-15T03:34:50	chandrush-ch02-panels	P094-2	gen	batch:CH02-C-3	994	7512	1372	0.0531
+2026-12-15T03:34:50	chandrush-ch02-panels	V-NAVYA-P099	gen	batch:CH02-C-3	929	2988	1756	0.0406
+2026-12-15T03:34:50	chandrush-ch02-panels	P105-1	gen	batch:CH02-C-3	1201	6660	1756	0.0560
+2026-12-15T03:34:50	chandrush-ch02-panels	V-VIHAAN-P108	gen	batch:CH02-C-3	931	2988	1756	0.0406
+2026-12-15T03:34:50	chandrush-ch02-panels	P105-3	gen	batch:CH02-C-3	1208	6660	1372	0.0502
+2026-12-15T03:34:50	chandrush-ch02-panels	P106-2	gen	batch:CH02-C-3	1415	7344	1372	0.0535
+2026-12-15T03:36:06	chandrush-ch02-panels	P106-3	gen	batch:CH02-C-4	1207	7428	1372	0.0533
