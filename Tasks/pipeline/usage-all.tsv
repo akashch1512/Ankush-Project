@@ -464,3 +464,5 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-15T03:36:31	chandrush-ch02-panels	P115-3	gen	batch:CH02-D-2	802	6744	1372	0.0496
 2026-12-15T11:24:03	chandrush-ch01-panels	P014-1v12	gen	batch:CH01-p14-15-v12	862	4524	1756	0.0466
 2026-12-15T11:24:03	chandrush-ch01-panels	P014-3v12	gen	batch:CH01-p14-15-v12	783	4524	1756	0.0464
+2026-12-15T11:34:54	chandrush-ch01-panels	P014-2v12	gen	batch:CH01-p14-15-v12b	826	5548	1372	0.0448
+2026-12-15T11:34:54	chandrush-ch01-panels	P015-1v12	gen	batch:CH01-p14-15-v12b	656	4012	1372	0.0383
