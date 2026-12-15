@@ -173,3 +173,11 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-14T18:18:37	chandrush-ch02-panels	P115-1	gen	batch:CH02-D-1	973	7428	1372	0.0527
 2026-12-14T18:18:37	chandrush-ch02-panels	P115-2	gen	batch:CH02-D-1	828	5208	1372	0.0435
 2026-12-14T18:18:37	chandrush-ch02-panels	V-TEZ-P117	gen	batch:CH02-D-1	675	2988	1372	0.0342
+2026-12-15T03:30:14	chandrush-ch02-panels	P094-1	gen	batch:CH02-C-2	1252	6744	1372	0.0507
+2026-12-15T03:30:14	chandrush-ch02-panels	P094-3	gen	batch:CH02-C-2	1261	6660	916	0.0435
+2026-12-15T03:30:14	chandrush-ch02-panels	V-NAVYA-P099	gen	batch:CH02-C-2	870	2988	1756	0.0405
+2026-12-15T03:30:14	chandrush-ch02-panels	P105-1	gen	batch:CH02-C-2	1138	6660	1756	0.0558
+2026-12-15T03:30:14	chandrush-ch02-panels	P105-3	gen	batch:CH02-C-2	1134	6660	1372	0.0501
+2026-12-15T03:30:14	chandrush-ch02-panels	P105-4	gen	batch:CH02-C-2	960	4440	1756	0.0465
+2026-12-15T03:30:14	chandrush-ch02-panels	P106-2	gen	batch:CH02-C-2	1323	7344	1372	0.0533
+2026-12-15T03:30:14	chandrush-ch02-panels	V-VIHAAN-P108	gen	batch:CH02-C-2	875	2988	1756	0.0405
