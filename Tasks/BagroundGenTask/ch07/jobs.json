@@ -30,6 +30,7 @@
       "prompt": "prompts/S01.md",
       "refs": [
         "Reference/Chap7/Moon Square master view.png",
+        "Reference/Chap7/Covered Return Walk towards Entry Court.png",
         "Reference/Chap7/Report Court Arcade.png",
         "BagroundGenTask/ch06/out/plates/S28.png",
         "BagroundGenTask/ch06/out/plates/S09.png"
@@ -47,7 +48,8 @@
       "prompt": "prompts/S03.md",
       "refs": [
         "Reference/Chap7/Games Lane shared counter.png",
-        "Reference/Chap7/Games Lane below the hatch.png"
+        "Reference/Chap7/Games Lane below the hatch.png",
+        "Reference/Chap7/Games Lane service platform.png"
       ],
       "note": "master: M01 + M02 + MAP01"
     },
@@ -70,14 +72,16 @@
       "prompt": "prompts/S06.md",
       "refs": [
         "Reference/Chap7/Games Lane shared counter.png",
-        "Reference/Chap7/Games Lane below the hatch.png"
+        "Reference/Chap7/Games Lane below the hatch.png",
+        "Reference/Chap7/Games Lane service platform.png"
       ],
       "note": "master: M01 + M02 + MAP01"
     },
     "S07": {
       "prompt": "prompts/S07.md",
       "refs": [
-        "Reference/Chap7/Games Lane shared counter.png"
+        "Reference/Chap7/Games Lane shared counter.png",
+        "Reference/Chap7/Games Lane service platform.png"
       ],
       "note": "master: M01 + MAP01"
     },
@@ -85,7 +89,8 @@
       "prompt": "prompts/S08.md",
       "refs": [
         "Reference/Chap7/Games Lane shared counter.png",
-        "Reference/Chap7/Games Lane below the hatch.png"
+        "Reference/Chap7/Games Lane below the hatch.png",
+        "Reference/Chap7/Games Lane service platform.png"
       ],
       "note": "master: M01 + M02 + MAP01"
     },
@@ -93,7 +98,8 @@
       "prompt": "prompts/S09.md",
       "refs": [
         "Reference/Chap7/Games Lane shared counter.png",
-        "Reference/Chap7/Games Lane below the hatch.png"
+        "Reference/Chap7/Games Lane below the hatch.png",
+        "Reference/Chap7/Games Lane service platform.png"
       ],
       "note": "master: M01 + M02 + MAP01"
     },
@@ -109,7 +115,8 @@
       "prompt": "prompts/S11.md",
       "refs": [
         "Reference/Chap7/Games Lane shared counter.png",
-        "Reference/Chap7/Games Lane below the hatch.png"
+        "Reference/Chap7/Games Lane below the hatch.png",
+        "Reference/Chap7/Games Lane service platform.png"
       ],
       "note": "master: M01 + M02 + MAP01"
     },
@@ -117,7 +124,8 @@
       "prompt": "prompts/S12.md",
       "refs": [
         "Reference/Chap7/Games Lane shared counter.png",
-        "Reference/Chap7/Games Lane below the hatch.png"
+        "Reference/Chap7/Games Lane below the hatch.png",
+        "Reference/Chap7/Games Lane service platform.png"
       ],
       "note": "master: M01 + M02 + MAP01"
     },

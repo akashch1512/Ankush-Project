@@ -1,0 +1,168 @@
+{
+ "name": "ch07-games-w1",
+ "created": "2026-12-15T12:03:15",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S03",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "d2bdae46049a",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png",
+    "Reference/Chap7/Games Lane service platform.png"
+   ],
+   "instruction": null,
+   "custom_id": "S03~gen~1"
+  },
+  {
+   "rid": "S04",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "946071d6f65f",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png"
+   ],
+   "instruction": null,
+   "custom_id": "S04~gen~1"
+  },
+  {
+   "rid": "S05",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "7c7fb2639d32",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png"
+   ],
+   "instruction": null,
+   "custom_id": "S05~gen~1"
+  },
+  {
+   "rid": "S06",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "177b78c6314b",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png",
+    "Reference/Chap7/Games Lane service platform.png"
+   ],
+   "instruction": null,
+   "custom_id": "S06~gen~1"
+  },
+  {
+   "rid": "S07",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "25ea442f7380",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane service platform.png"
+   ],
+   "instruction": null,
+   "custom_id": "S07~gen~1"
+  },
+  {
+   "rid": "S08",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "e23bf62814ce",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png",
+    "Reference/Chap7/Games Lane service platform.png"
+   ],
+   "instruction": null,
+   "custom_id": "S08~gen~1"
+  },
+  {
+   "rid": "S09",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "48392e4f56f8",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png",
+    "Reference/Chap7/Games Lane service platform.png"
+   ],
+   "instruction": null,
+   "custom_id": "S09~gen~1"
+  },
+  {
+   "rid": "S10",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "0e781d37fdf5",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png"
+   ],
+   "instruction": null,
+   "custom_id": "S10~gen~1"
+  },
+  {
+   "rid": "S11",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "2e47f3d9b46d",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png",
+    "Reference/Chap7/Games Lane service platform.png"
+   ],
+   "instruction": null,
+   "custom_id": "S11~gen~1"
+  },
+  {
+   "rid": "S12",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "ca83e0fe2f83",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png",
+    "Reference/Chap7/Games Lane service platform.png"
+   ],
+   "instruction": null,
+   "custom_id": "S12~gen~1"
+  },
+  {
+   "rid": "S13",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "859dd36db7f7",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png"
+   ],
+   "instruction": null,
+   "custom_id": "S13~gen~1"
+  },
+  {
+   "rid": "S18",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "5c701e3f0982",
+   "refs": [
+    "Reference/Chap7/Games Lane shared counter.png",
+    "Reference/Chap7/Games Lane below the hatch.png"
+   ],
+   "instruction": null,
+   "custom_id": "S18~gen~1"
+  }
+ ],
+ "bytes": 15108237
+}

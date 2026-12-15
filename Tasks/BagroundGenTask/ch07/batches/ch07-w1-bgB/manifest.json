@@ -1,0 +1,76 @@
+{
+ "name": "ch07-w1-bgB",
+ "created": "2026-12-15T12:03:00",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "S01",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "a0ffd963db59",
+   "refs": [
+    "Reference/Chap7/Moon Square master view.png",
+    "Reference/Chap7/Covered Return Walk towards Entry Court.png",
+    "Reference/Chap7/Report Court Arcade.png",
+    "BagroundGenTask/ch06/out/plates/S28.png",
+    "BagroundGenTask/ch06/out/plates/S09.png"
+   ],
+   "instruction": null,
+   "custom_id": "S01~gen~1"
+  },
+  {
+   "rid": "S14",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "934f4e6f9002",
+   "refs": [
+    "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+   ],
+   "instruction": null,
+   "custom_id": "S14~gen~1"
+  },
+  {
+   "rid": "S15",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "06c97c547f21",
+   "refs": [
+    "Reference/Chap7/Grand Pavilion hall with the store accessible.png"
+   ],
+   "instruction": null,
+   "custom_id": "S15~gen~1"
+  },
+  {
+   "rid": "S16",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "742e43d431ad",
+   "refs": [
+    "Reference/Chap7/Moon Square master view.png",
+    "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
+    "Reference/Chap7/Games Lane shared counter.png"
+   ],
+   "instruction": null,
+   "custom_id": "S16~gen~1"
+  },
+  {
+   "rid": "S17",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x768",
+   "prompt_sha": "2e988ffb5963",
+   "refs": [
+    "Reference/Chap7/Moon Square master view.png",
+    "Reference/Chap7/Grand Pavilion hall with the store accessible.png",
+    "Reference/Chap7/Games Lane shared counter.png"
+   ],
+   "instruction": null,
+   "custom_id": "S17~gen~1"
+  }
+ ],
+ "bytes": 8530295
+}
