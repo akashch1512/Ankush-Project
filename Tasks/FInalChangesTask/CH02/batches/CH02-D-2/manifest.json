@@ -1,0 +1,75 @@
+{
+ "name": "CH02-D-2",
+ "created": "2026-12-15T03:30:24",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P112-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "1e0ec0bf4847",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L05_C.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+    "item:P112-1"
+   ],
+   "instruction": null,
+   "custom_id": "P112-3~gen~1"
+  },
+  {
+   "rid": "P113-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "b4112eb1cb55",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L03_A.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+    "item:P113-2"
+   ],
+   "instruction": null,
+   "custom_id": "P113-3~gen~1"
+  },
+  {
+   "rid": "P114-4",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "c072c4a9c368",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L03_B.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+    "item:P114-3"
+   ],
+   "instruction": null,
+   "custom_id": "P114-4~gen~1"
+  },
+  {
+   "rid": "P115-3",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1536x1024",
+   "prompt_sha": "710f40ccfc96",
+   "refs": [
+    "BagroundGenTask/ch02/out/plates/L03_A.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+    "item:P115-2"
+   ],
+   "instruction": null,
+   "custom_id": "P115-3~gen~1"
+  }
+ ],
+ "bytes": 10128779
+}

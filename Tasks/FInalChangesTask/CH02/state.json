@@ -3420,22 +3420,43 @@
    "note": ""
   },
   "P104-1": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": "approved in CH02-C-1 QC; re-registered after parallel reset",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:20",
+     "verdict": "pass",
+     "note": "approved in CH02-C-1 QC; re-registered after parallel reset"
+    }
+   ]
   },
   "P104-2": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": "approved in CH02-C-1 QC; re-registered after parallel reset",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:20",
+     "verdict": "pass",
+     "note": "approved in CH02-C-1 QC; re-registered after parallel reset"
+    }
+   ]
   },
   "P104-3": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": "approved in CH02-C-1 QC; re-registered after parallel reset",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:20",
+     "verdict": "pass",
+     "note": "approved in CH02-C-1 QC; re-registered after parallel reset"
+    }
+   ]
   },
   "P105-1": {
    "status": "review",
@@ -3463,10 +3484,17 @@
    "note": ""
   },
   "P105-2": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": "approved in CH02-C-1 QC; re-registered after parallel reset",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:20",
+     "verdict": "pass",
+     "note": "approved in CH02-C-1 QC; re-registered after parallel reset"
+    }
+   ]
   },
   "P105-3": {
    "status": "review",
@@ -3517,10 +3545,17 @@
    "note": ""
   },
   "P106-1": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": "approved in CH02-C-1 QC; re-registered after parallel reset",
+   "prev_status": "todo",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:20",
+     "verdict": "pass",
+     "note": "approved in CH02-C-1 QC; re-registered after parallel reset"
+    }
+   ]
   },
   "P106-2": {
    "status": "review",
@@ -3575,7 +3610,7 @@
    "note": ""
   },
   "P112-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3597,10 +3632,17 @@
      "usd": 0.0528
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:22",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P112-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3619,15 +3661,23 @@
      "usd": 0.0401
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:22",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P112-3": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P113-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3649,10 +3699,17 @@
      "usd": 0.0529
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:22",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P113-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3672,15 +3729,23 @@
      "usd": 0.0402
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:22",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P113-3": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P114-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3702,10 +3767,17 @@
      "usd": 0.05
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:22",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P114-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3725,10 +3797,17 @@
      "usd": 0.0463
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:22",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P114-3": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3749,15 +3828,23 @@
      "usd": 0.0466
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:22",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P114-4": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P115-1": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3779,10 +3866,17 @@
      "usd": 0.0527
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:23",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P115-2": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3803,15 +3897,23 @@
      "usd": 0.0435
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:23",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "P115-3": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "V-TEZ-P117": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -3830,7 +3932,14 @@
      "usd": 0.0342
     }
    ],
-   "note": ""
+   "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok",
+   "qc": [
+    {
+     "at": "2026-12-15T03:30:23",
+     "verdict": "pass",
+     "note": "contact-sheet QC: cast, counts (16 cups, 4 packs, 2 records, capped bottle), blank labels, reserves ok"
+    }
+   ]
   },
   "V-NAVYA-P073": {
    "status": "approved",
