@@ -77,3 +77,6 @@ First open a pr to master branch and then write strong instructions to use this 
 - "i have provided single pictures of kabir and veer in combined sheet." → Kabir from `size reference children + tara.png`; Veer, Veer in Clown Disguise, Young Veer from `size reference characters + tara.png`. Crops in `FInalChangesTask/CH06/refs/cast/`.
 - "yes chapter 02 is fractions, decimals and percentage" → CH02 page mark `CH 02 · FRACTIONS, DECIMALS AND PERCENTAGE · PG n`.
 - 2026-12-14 · "restart !" → continue CH02 next pages (P071–P120). "also create the baground images !" → fix the CH06 flagged plates (S09 Report Court table, S10 Navya's chair, S24 padlock, S12–S20 table scale).
+
+## 2026-12-15
+- User: "you had created chapter 01 of the graphic novel. i want to re create the first 15 pages of the graphic novel. i have changed the manuscript slightly. please read the new manuscript and create only the first 15 pages. use the old background images and character sheets." (CH01-PANELIZED-MANUSCRIPT-V12.docx saved to Reference/Chap1 Corrected/)
