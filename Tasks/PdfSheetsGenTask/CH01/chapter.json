@@ -1,6 +1,6 @@
 {
  "chapter": "CH01",
- "prepared": "2026-12-15T10:58:22",
+ "prepared": "2026-12-15T10:58:53",
  "reference_dir": "Reference/Chap1 Corrected",
  "sources": {
   "manuscript": "Reference/Chap1 Corrected/CH01-PANELIZED-MANUSCRIPT-V12.docx",
@@ -40,28 +40,177 @@
   "output": "Output/CH01/"
  },
  "pages": {
-  "count": 0,
-  "first": null,
-  "last": null,
-  "kinds": {},
-  "index_sha": {}
+  "count": 144,
+  "first": "P001",
+  "last": "P144",
+  "kinds": {
+   "story": 123,
+   "teaching": 15,
+   "text-heavy": 6
+  },
+  "index_sha": {
+   "P001": "3bd0492bd4",
+   "P002": "f3cb44aa1c",
+   "P003": "ead93d62c6",
+   "P004": "41f413a60a",
+   "P005": "975633d2a2",
+   "P006": "1c362001b5",
+   "P007": "256bbf71b9",
+   "P008": "1615b12d71",
+   "P009": "bf015b5cb7",
+   "P010": "43c2681480",
+   "P011": "c5b7faa92c",
+   "P012": "8ad8906962",
+   "P013": "ea104a0f54",
+   "P014": "63ca644a01",
+   "P015": "bd32c82cad",
+   "P016": "bed01ca796",
+   "P017": "d3e2e72e7a",
+   "P018": "e3c3209694",
+   "P019": "2fdab25ced",
+   "P020": "eac38912c0",
+   "P021": "465e3b0770",
+   "P022": "2db678e5a8",
+   "P023": "d523ba6743",
+   "P024": "164d3a5bbb",
+   "P025": "cb02a91e71",
+   "P026": "010c4fafa5",
+   "P027": "77792c6a17",
+   "P028": "cbf5a268fb",
+   "P029": "108794416c",
+   "P030": "4eac53eb45",
+   "P031": "c83b819b8f",
+   "P032": "a0e863c5d6",
+   "P033": "102aec75f9",
+   "P034": "49d54a212c",
+   "P035": "8abf5893bd",
+   "P036": "4fba140cb6",
+   "P037": "68cf8ee8a5",
+   "P038": "690970e127",
+   "P039": "039e6bfded",
+   "P040": "3815b3b6e9",
+   "P041": "387093033b",
+   "P042": "c29d521125",
+   "P043": "a3c5111022",
+   "P044": "565f2c2a89",
+   "P045": "86eee60cee",
+   "P046": "fbd141671d",
+   "P047": "88a03def57",
+   "P048": "6885195e59",
+   "P049": "234176261c",
+   "P050": "14e9d28516",
+   "P051": "30c009ba08",
+   "P052": "5da3a795c8",
+   "P053": "d4dc9c5468",
+   "P054": "e81639853f",
+   "P055": "d751d1c346",
+   "P056": "f4bd055819",
+   "P057": "dd361f5a53",
+   "P058": "25335f2183",
+   "P059": "ee41d47bdd",
+   "P060": "b52b0f3d18",
+   "P061": "313ad4aed5",
+   "P062": "d7f9f37fc6",
+   "P063": "889186d3ce",
+   "P064": "f5f9763887",
+   "P065": "5e65986313",
+   "P066": "8e4412a62d",
+   "P067": "2a50a73642",
+   "P068": "29664dc93e",
+   "P069": "9dd64b6541",
+   "P070": "ea3f5c31bd",
+   "P071": "5fefb3a9d6",
+   "P072": "3d98090def",
+   "P073": "8b4951a88b",
+   "P074": "fa4fc23efa",
+   "P075": "ffb7a174a2",
+   "P076": "2fba32f803",
+   "P077": "1a014dd101",
+   "P078": "08bc140db2",
+   "P079": "108a63fcef",
+   "P080": "92b031c5e4",
+   "P081": "51ee837218",
+   "P082": "115e5fd462",
+   "P083": "7a1286adb7",
+   "P084": "ef81f7bc32",
+   "P085": "c8d2c68249",
+   "P086": "7ee2be47f2",
+   "P087": "ea65d0abfb",
+   "P088": "ace78accd3",
+   "P089": "825d21efdc",
+   "P090": "49c72b8e38",
+   "P091": "cf1c823cb8",
+   "P092": "b8d3494310",
+   "P093": "c448202200",
+   "P094": "7fa079f0b0",
+   "P095": "b658c64795",
+   "P096": "2d17898fe9",
+   "P097": "7511c8daa3",
+   "P098": "973da20da8",
+   "P099": "e747682938",
+   "P100": "bddaa2fa49",
+   "P101": "9b6ae0cba5",
+   "P102": "f8cf76ceb8",
+   "P103": "5db6240445",
+   "P104": "e3d8c8e951",
+   "P105": "bac5bedd69",
+   "P106": "ff62c6d0c3",
+   "P107": "7269fab714",
+   "P108": "7d8c5ddce7",
+   "P109": "8756adf8a2",
+   "P110": "5741b6fc93",
+   "P111": "79903c2513",
+   "P112": "4e72622ff2",
+   "P113": "f3dfc14068",
+   "P114": "745b749973",
+   "P115": "b770494f26",
+   "P116": "9cf4a0a0a8",
+   "P117": "5b60c1c682",
+   "P118": "cfa798e7bf",
+   "P119": "10ce16e9d7",
+   "P120": "902794e1f6",
+   "P121": "96ea5e0768",
+   "P122": "fd8ce9b1f3",
+   "P123": "8dbc24fcb4",
+   "P124": "d603ed4e26",
+   "P125": "1b1a875ccf",
+   "P126": "ecfe4eddf4",
+   "P127": "8dd5949b7b",
+   "P128": "194ec49f15",
+   "P129": "4b784d4463",
+   "P130": "7f733b0761",
+   "P131": "6840fb7277",
+   "P132": "8672a0a1f5",
+   "P133": "de4b4a9bf5",
+   "P134": "7873df5d69",
+   "P135": "5df38a749d",
+   "P136": "c6949cce9f",
+   "P137": "1132829f4b",
+   "P138": "7668654563",
+   "P139": "596d2d0880",
+   "P140": "afd5e49bd5",
+   "P141": "4e463ede0d",
+   "P142": "5bbd7b54ab",
+   "P143": "79b9b2e8c2",
+   "P144": "cd1dc9e6c4"
+  }
  },
  "register": {
   "masters": [
    {
     "name": "Lantern Street master from Entry Court",
     "identity": "The approved view from Entry Court, with the near-left goods lift, continuous right-wall bench, left mirror opposite the cube station and distant Food Street shutters.",
-    "image": null
+    "image": "Reference/Chap1 Corrected/WhatsApp Image 2026-11-03 at 08.55.20(1).jpeg"
    },
    {
     "name": "Old Blue Gate exterior master",
     "identity": "The approved exterior pavilion with the full-moon ornament, left-leaf service door, separate equipment exit, left planter and right bench.",
-    "image": null
+    "image": "Reference/Chap1 Corrected/WhatsApp Image 2026-11-03 at 08.55.20(3).jpeg"
    },
    {
     "name": "Food Street master from Lantern Street",
     "identity": "The approved Food Street entrance view with the crooked cart and intact brass bowl beside its nearest wheel.",
-    "image": null
+    "image": "Reference/Chap1 Corrected/WhatsApp Image 2026-11-03 at 08.55.20(2).jpeg"
    }
   ],
   "records": [
@@ -291,11 +440,79 @@
    }
   ]
  },
- "locations": {},
+ "locations": {
+  "Scene 01A Just enough light": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01-D01"
+   ]
+  },
+  "Scene 01B The first obstacle": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "M01-D01"
+   ]
+  },
+  "Scene 01C Something below": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S01-B01"
+   ]
+  },
+  "Scene 01D Who is knocking?": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S02-B01",
+    "S01-B01"
+   ]
+  },
+  "Scene 01E The job": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S01-B01"
+   ]
+  },
+  "Scene 02A Where is zero?": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S01-D02",
+    "S01-B01"
+   ]
+  },
+  "Scene 02B Two cards": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S01-D02",
+    "S01-B01"
+   ]
+  },
+  "Scene 02C First stop": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S01-D02",
+    "S01-D01"
+   ]
+  },
+  "Teaching companion Q01 (P005-P013 insets)": {
+   "name": "",
+   "pages": [],
+   "records": [
+    "S01-B01"
+   ]
+  }
+ },
  "cast": {
   "Ahana": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-   "pages": 0,
+   "pages": 55,
    "speaks": 0
   },
   "Ira’S Refined Four-View": {
@@ -310,22 +527,22 @@
   },
   "Navya": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
-   "pages": 0,
+   "pages": 52,
    "speaks": 0
   },
   "Tara": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-   "pages": 0,
+   "pages": 48,
    "speaks": 0
   },
   "Tez": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
-   "pages": 0,
+   "pages": 37,
    "speaks": 0
   },
   "Vihaan": {
    "sheet": "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-   "pages": 0,
+   "pages": 49,
    "speaks": 0
   }
  },
@@ -333,13 +550,17 @@
   "sources": "ok",
   "register": "ok",
   "plates": "ok",
-  "masters": "agent: match each master to an image",
-  "locations": "agent: map manuscript locations to register records",
+  "masters": "ok",
+  "locations": "ok",
   "characters": "ok",
   "maths": "ok",
-  "agent_review": "todo"
+  "agent_review": "ok"
  },
- "resolved": {},
+ "resolved": {
+  "characters": "Ahana, Navya, Tara, Tez, Vihaan have sheets. Wooden Carrying Helper (P003, P015) = Wooden Fair Helpers Reference Sheet (pack). Sam and Sarah (P005 Fig. 01, also P144) have no sheet: incidental illustrated figures, painted from the manuscript wording; no sheet unless the author asks.",
+  "maths": "P001-P015: 4 artefact (P009 x2, P011, P013: leading sign cut), 0 deliberate, errors: none. Other pages (P016+) not triaged: 33 FAIL lines remain for the master",
+  "agent_review": "V12 prepped (144 pages; textcheck.py learned [PGHeading] page ids); P001-P015 triaged and mapped; pages.json/artifacts.json untouched; P016+ not reviewed"
+ },
  "changes": {
   "from": "Reference/Chap1 Corrected/CH01-PANELIZED-MANUSCRIPT-V02.docx",
   "to": "Reference/Chap1 Corrected/CH01-PANELIZED-MANUSCRIPT-V12.docx",
@@ -457,5 +678,8 @@
   "built_and_changed": [],
   "at": "2026-12-15T10:58:22"
  },
- "notes": []
+ "notes": [
+  "characters: Ahana, Navya, Tara, Tez, Vihaan have sheets. Wooden Carrying Helper (P003, P015) = Wooden Fair Helpers Reference Sheet (pack). Sam and Sarah (P005 Fig. 01, also P144) have no sheet: incidental illustrated figures, painted from the manuscript wording; no sheet unless the author asks.",
+  "maths: P001-P015: 4 artefact (P009 x2, P011, P013: leading sign cut), 0 deliberate, errors: none. Other pages (P016+) not triaged: 33 FAIL lines remain for the master"
+ ]
 }

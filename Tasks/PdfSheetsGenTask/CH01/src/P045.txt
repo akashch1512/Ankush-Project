@@ -1,0 +1,47 @@
+[PGHeading] The Street That Would Not Light — PAGE 045
+[PGID] CH01-PAGE045     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.2A
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE045
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE045
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.2A
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.2A
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: 05C / T1.2A     /     Applies to: T1.2A
+[PGCopy] Practise on the supplied lists.
+[PGMeta] Carried forward from: 05C / T1.2A     /     Applies to: T1.2A
+[PGCopy] Stop before Factors.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.2A
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.2A
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE045-PANEL01
+[PNID] SOURCE: T1.2A / Draft 12, p. 23
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE045-PANEL01 / T1.2A
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE045-PANEL01 / T1.2A
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE045-PANEL01 / T1.2A
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: 05C / T1.2A     /     APPLIES TO: CH01-PAGE045-PANEL01 / T1.2A
+[PNCopy] Practise on the supplied lists.
+[PNMeta] SOURCE: 05C / T1.2A     /     APPLIES TO: CH01-PAGE045-PANEL01 / T1.2A
+[PNCopy] Stop before Factors.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE045-PANEL01 / T1.2A
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE045-PANEL01 / T1.2A
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] 1.2   MULTIPLES AND FACTORS
+# Example 8   Match all three lists
+Find the LCM of 2, 3 and 5.
+[Check] Let’s work it through
+Count in twos, threes and fives. Stop as soon as you find a positive number that appears in all three lists.
+In steps of 2      2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30
+In steps of 3      3, 6, 9, 12, 15, 18, 21, 24, 27, 30
+In steps of 5      5, 10, 15, 20, 25, 30
+6 works for 2 and 3. Can you find 6 in the fives? No. The first number in all three lists is 30. We write LCM(2, 3, 5) = 30.
+Check by dividing. 30 ÷ 2 = 15, 30 ÷ 3 = 10 and 30 ÷ 5 = 6. Each division works exactly.
+[PNEnd] END PANEL CH01-PAGE045-PANEL01

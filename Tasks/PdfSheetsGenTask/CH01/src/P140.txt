@@ -1,0 +1,108 @@
+[PGHeading] The Street That Would Not Light — PAGE 140
+[PGID] CH01-PAGE140     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE140
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 11C-A · 11C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 11C-A · 11C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE140
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE140
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 11C-A · 11C-B
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE140
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 11C-A · 11C-B
+[PGCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 11C-A · 11C-B
+[PGCopy] Keep exact lettering, grids, indicators and counts editable.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 11C-A · 11C-B
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 11C-A · 11C-B
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 11C-A · 11C-B
+[PGCopy] Night    Moonlight stays cool, with local working pools.
+[PGMeta] Carried forward from: Cast and sets     /     Applies to: 11C-A · 11C-B
+[PGCopy] Ira    Ira’s Refined Four-View Character Sheet.png
+[PGMeta] Carried forward from: Cast and sets     /     Applies to: 11C-A · 11C-B
+[PGCopy] Kabir    Profile figure with a black wristwatch.png
+[PGMeta] Carried forward from: Cast and sets     /     Applies to: 11C-A / Gate Helper · 11C-B / Gate Helper
+[PGMeta] Carried forward from: What stays in the same place / M02 · M03     /     Applies to: 11C-A · 11C-B
+[PGCopy] M02 · M03    Old Blue Gate exterior waiting lane for 11C only.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 11C-A · 11C-B · CH01-PAGE140
+[PGMeta] Carried forward from: Reference files and handover / M02     /     Applies to: 11C-A · 11C-B
+[PGCopy] M02    Old blue gate, frontal night view.png
+[PGMeta] Carried forward from: Reference files and handover / M02 / M03     /     Applies to: 11C-A / outside waiting lane · 11C-B / outside waiting lane
+[PGCopy] M02 / M03    D01 of M02 is the outside waiting lane. D01 of M03 is the obstruction close view.
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 11C    /    Outside the fair
+[CRBase] M02    •    M02. Cut to Mumbai facing in. Equipment exit beyond the left planter. Service door inset in the left leaf. Bench on right, full-moon ornament above. Doors closed throughout. Gate Helper waits beside the inset door. Other guests stay softly behind the two friends. In both views use Ira’s small silver crescent invitation from the prologue. Keep its rounded tips, three star-shaped holes at the broad end and pale inner strip. The glow returns and stays visible. No volunteer seal. Exclude Veer’s rectangular service ticket.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE140     /     CH01-PAGE140-PANEL01 · CH01-PAGE140-PANEL02
+[PNHeading] PANEL CH01-PAGE140-PANEL01
+[PNID] SOURCE: 11C / 11C-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] Night    Moonlight stays cool, with local working pools.
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] Ira    Ira’s Refined Four-View Character Sheet.png
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] Kabir    Profile figure with a black wristwatch.png
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A / Gate Helper
+[PNMeta] SOURCE: What stays in the same place / M02 · M03     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] M02 · M03    Old Blue Gate exterior waiting lane for 11C only.
+[PNMeta] SOURCE: 11C     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] M02    •    M02. Cut to Mumbai facing in. Equipment exit beyond the left planter. Service door inset in the left leaf. Bench on right, full-moon ornament above. Doors closed throughout. Gate Helper waits beside the inset door. Other guests stay softly behind the two friends. In both views use Ira’s small silver crescent invitation from the prologue. Keep its rounded tips, three star-shaped holes at the broad end and pale inner strip. The glow returns and stays visible. No volunteer seal. Exclude Veer’s rectangular service ticket.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNMeta] SOURCE: Reference files and handover / M02     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A
+[PNCopy] M02    Old blue gate, frontal night view.png
+[PNMeta] SOURCE: Reference files and handover / M02 / M03     /     APPLIES TO: CH01-PAGE140-PANEL01 / 11C-A / outside waiting lane
+[PNCopy] M02 / M03    D01 of M02 is the outside waiting lane. D01 of M03 is the obstruction close view.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   11C-A     /     M02-D01     /     Old Blue Gate exterior waiting lane
+[CRStage] Begin close to the bench. Ira stands left of Kabir, showing him the silver crescent invitation in her left hand at chest height. Kabir bends to see it. Both watch its renewed glow. Keep the full-moon ornament out of the first crop.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Outside the Old Blue Gate, Ira’s invitation begins to glow again. She shows Kabir.
+[PNEnd] END PANEL CH01-PAGE140-PANEL01
+[PNHeading] PANEL CH01-PAGE140-PANEL02
+[PNID] SOURCE: 11C / 11C-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] Night    Moonlight stays cool, with local working pools.
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] Ira    Ira’s Refined Four-View Character Sheet.png
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] Kabir    Profile figure with a black wristwatch.png
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B / Gate Helper
+[PNMeta] SOURCE: What stays in the same place / M02 · M03     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] M02 · M03    Old Blue Gate exterior waiting lane for 11C only.
+[PNMeta] SOURCE: 11C     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] M02    •    M02. Cut to Mumbai facing in. Equipment exit beyond the left planter. Service door inset in the left leaf. Bench on right, full-moon ornament above. Doors closed throughout. Gate Helper waits beside the inset door. Other guests stay softly behind the two friends. In both views use Ira’s small silver crescent invitation from the prologue. Keep its rounded tips, three star-shaped holes at the broad end and pale inner strip. The glow returns and stays visible. No volunteer seal. Exclude Veer’s rectangular service ticket.
+[PNMeta] SOURCE: 11C-A     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B / axis and relative positions
+[PNCopy] Begin close to the bench. Ira stands left of Kabir, showing him the silver crescent invitation in her left hand at chest height.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNMeta] SOURCE: Reference files and handover / M02     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B
+[PNCopy] M02    Old blue gate, frontal night view.png
+[PNMeta] SOURCE: Reference files and handover / M02 / M03     /     APPLIES TO: CH01-PAGE140-PANEL02 / 11C-B / outside waiting lane
+[PNCopy] M02 / M03    D01 of M02 is the outside waiting lane. D01 of M03 is the obstruction close view.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   11C-B     /     M02-D01     /     Old Blue Gate exterior waiting lane
+[CRStage] Widen upwards on the same axis. Ira lowers the same glowing silver crescent invitation a little in her left hand. Both faces turn up towards the brightening full-moon ornament. Hold the Gate Helper at the closed door. Keep the view outside.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] High above them, the full-moon ornament on the Gate grows brighter. Something inside the fair has changed.
+[PNEnd] END PANEL CH01-PAGE140-PANEL02

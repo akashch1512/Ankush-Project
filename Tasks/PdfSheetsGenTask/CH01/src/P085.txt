@@ -1,0 +1,125 @@
+[PGHeading] The Street That Would Not Light — PAGE 085
+[PGID] CH01-PAGE085     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE085
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE085
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: 07C-B · CH01-PAGE085
+[PGCopy] Leave room above mouths for tails that do not cross.
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE085
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE085
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE085
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: The street at a glance / Bench     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 07C-A · 07C-B
+[PGCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 07C-A · 07C-B
+[PGMeta] Carried forward from: What stays in the same place / S05     /     Applies to: 07C-A · 07C-B
+[PGCopy] S05    Sealed-hook rack, right end.
+[PGMeta] Carried forward from: 06D-A     /     Applies to: 07C-A · 07C-B
+[PGCopy] Only LIFT and RHYTHM white.
+[PGMeta] Carried forward from: 07A     /     Applies to: 07C-A · 07C-B
+[PGCopy] M01    •    Face the right end from the aisle. Preserve the right upright, brass clips, seals and bench edge.
+[PGMeta] Carried forward from: 07A-A     /     Applies to: 07C-A / carton labels · 07C-B / carton labels
+[PGCopy] Lower row 348, 355, 414, 525 HOOKS. Typeset each number with its own unit.
+[PGMeta] Carried forward from: 07B-D     /     Applies to: 07C-A · 07C-B
+[PGCopy] Leave the work record open on the bench.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 07C-A · 07C-B · CH01-PAGE085
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 07C-A · 07C-B
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / S05     /     Applies to: 07C-A · 07C-B
+[PGCopy] S05    B01 wrong cards  •  D01 third clip and loose card
+[PGMeta] SURFACE OWNER: CH01-PAGE084 / 07B-D / 02 PRINT ON OBJECT     /     APPLIES TO: 07C-A · 07C-B
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 07C    /    Under the clip
+[CRBase] M01    •    Same right end. Keep 5 over 348, 4 over 355 and 9 over 525. Ahana holds the lamp in her right hand at the third clip. Tara approaches from the aisle. Navya and Vihaan stay with the list.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE085     /     CH01-PAGE085-PANEL01 · CH01-PAGE085-PANEL02
+[PNHeading] PANEL CH01-PAGE085-PANEL01
+[PNID] SOURCE: 07C / 07C-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: The street at a glance / Bench     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: What stays in the same place / S05     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] S05    Sealed-hook rack, right end.
+[PNMeta] SOURCE: 06D-A     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] Only LIFT and RHYTHM white.
+[PNMeta] SOURCE: 07A     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] M01    •    Face the right end from the aisle. Preserve the right upright, brass clips, seals and bench edge.
+[PNMeta] SOURCE: 07A-A     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A / carton labels
+[PNCopy] Lower row 348, 355, 414, 525 HOOKS. Typeset each number with its own unit.
+[PNMeta] SOURCE: 07B-D     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] Leave the work record open on the bench.
+[PNMeta] SOURCE: 07C     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] M01    •    Same right end. Keep 5 over 348, 4 over 355 and 9 over 525. Ahana holds the lamp in her right hand at the third clip. Tara approaches from the aisle. Navya and Vihaan stay with the list.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S05     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNCopy] S05    B01 wrong cards  •  D01 third clip and loose card
+[PNMeta] SURFACE OWNER: CH01-PAGE084-PANEL03 / 07B-D / 02 PRINT ON OBJECT     /     APPLIES TO: CH01-PAGE085-PANEL01 / 07C-A
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   07C-A     /     S05-D01     /     Sealed-hook rack · right end
+[CRStage] Catch the instant of removal. Move the one 25 WORKERS card off the reference tabletop into Ahana’s left fingertips just below the empty clip above 414. Fine black dust stays on its edge and the clip. No hand over either mark.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Ahana lifts the 25 WORKERS card from above 414. There’s black dust under the clip. Some of it sticks to the card.
+[PNEnd] END PANEL CH01-PAGE085-PANEL01
+[PNHeading] PANEL CH01-PAGE085-PANEL02
+[PNID] SOURCE: 07C / 07C-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: The street at a glance / Bench     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: What stays in the same place / S05     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] S05    Sealed-hook rack, right end.
+[PNMeta] SOURCE: 06D-A     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] Only LIFT and RHYTHM white.
+[PNMeta] SOURCE: 07A     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] M01    •    Face the right end from the aisle. Preserve the right upright, brass clips, seals and bench edge.
+[PNMeta] SOURCE: 07A-A     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B / carton labels
+[PNCopy] Lower row 348, 355, 414, 525 HOOKS. Typeset each number with its own unit.
+[PNMeta] SOURCE: 07B-D     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] Leave the work record open on the bench.
+[PNMeta] SOURCE: 07C     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] M01    •    Same right end. Keep 5 over 348, 4 over 355 and 9 over 525. Ahana holds the lamp in her right hand at the third clip. Tara approaches from the aisle. Navya and Vihaan stay with the list.
+[PNMeta] SOURCE: 07C-A     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] Fine black dust stays on its edge and the clip. No hand over either mark.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S05     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNCopy] S05    B01 wrong cards  •  D01 third clip and loose card
+[PNMeta] SURFACE OWNER: CH01-PAGE084-PANEL03 / 07B-D / 02 PRINT ON OBJECT     /     APPLIES TO: CH01-PAGE085-PANEL02 / 07C-B
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   07C-B     /     S05-D01     /     Sealed-hook rack · right end
+[CRStage] Widen to Ahana’s startled face. She holds the clean corner still above the bench and turns to Tara. Keep the card out of the clip and off the bench. Leave the other three untouched.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] She’s seen that dust before. Inside the cloth that covered the Moon Bell.
+[CRLabel] 02     PRINT SPEECH     /     Ahana    •    Tail to Ahana’s mouth
+[CRTalk] Tara, look.
+[PNEnd] END PANEL CH01-PAGE085-PANEL02

@@ -1,0 +1,141 @@
+[PGHeading] The Street That Would Not Light — PAGE 018
+[PGID] CH01-PAGE018     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE018
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE018
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: 03C-A · 03C-B · CH01-PAGE018
+[PGCopy] Leave room above mouths for tails that do not cross.
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE018
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE018
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE018
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: The street at a glance / Map     /     Applies to: 03C-A · 03C-B
+[PGCopy] Map    From Entry Court, the parked cart precedes the lift on the left.
+[PGMeta] Carried forward from: The street at a glance / Map     /     Applies to: 03C-A · 03C-B
+[PGCopy] The lower store is eight levels directly below the lift.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 03C-A · 03C-B
+[PGCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: What stays in the same place / S01 · S02     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: 01C     /     Applies to: 03C-A · 03C-B
+[PGCopy] Closed street safety gate on the left of this view, lift controller fixed to its right jamb.
+[PGMeta] Carried forward from: 02B     /     Applies to: 03C-A · 03C-B
+[PGCopy] The fixed lamp and Ahana’s work lamp each cast a small pool.
+[PGMeta] Carried forward from: 02B-A     /     Applies to: 03C-A
+[PGCopy] Size both cards to fit the slots in S01-D02. Move closer for legibility without enlarging the cards.
+[PGMeta] Carried forward from: 03A     /     Applies to: 03C-A · 03C-B
+[PGCopy] The Carrying Helper rides with the secured supplies.
+[PGMeta] Carried forward from: 03B-B     /     Applies to: 03C-A / HOLD · 03C-B / HOLD
+[PGCopy] Tara presses HOLD with her left index finger, staff in her right hand.
+[PGMeta] Carried forward from: 03B-B     /     Applies to: 03C-A / slot identity · 03C-B / slot identity
+[PGCopy] Show the +5 card in the return slot.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 03C-A · 03C-B · CH01-PAGE018
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 03C-A · 03C-B
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 03C-A · 03C-B
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / S01     /     Applies to: 03C-A · 03C-B
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 03C    /    The extra instruction
+[CRBase] M01    •    Close to the right jamb. The loaded lift car stays at −5. HOLD remains engaged under Tara’s left fingertip. Navya puts +3 on the card shelf to inspect the feed. Keep one brass bar beside the lift controller. Keep the red warning lights off.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE018     /     CH01-PAGE018-PANEL01 · CH01-PAGE018-PANEL02
+[PNHeading] PANEL CH01-PAGE018-PANEL01
+[PNID] SOURCE: 03C / 03C-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] Map    From Entry Court, the parked cart precedes the lift on the left.
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] The lower store is eight levels directly below the lift.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: What stays in the same place / S01 · S02     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: 01C     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] Closed street safety gate on the left of this view, lift controller fixed to its right jamb.
+[PNMeta] SOURCE: 02B     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] The fixed lamp and Ahana’s work lamp each cast a small pool.
+[PNMeta] SOURCE: 02B-A     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] Size both cards to fit the slots in S01-D02. Move closer for legibility without enlarging the cards.
+[PNMeta] SOURCE: 03A     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] The Carrying Helper rides with the secured supplies.
+[PNMeta] SOURCE: 03B-B     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A / HOLD
+[PNCopy] Tara presses HOLD with her left index finger, staff in her right hand.
+[PNMeta] SOURCE: 03B-B     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A / slot identity
+[PNCopy] Show the +5 card in the return slot.
+[PNMeta] SOURCE: 03C     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] M01    •    Close to the right jamb. The loaded lift car stays at −5. HOLD remains engaged under Tara’s left fingertip. Navya puts +3 on the card shelf to inspect the feed. Keep one brass bar beside the lift controller. Keep the red warning lights off.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S01     /     APPLIES TO: CH01-PAGE018-PANEL01 / 03C-A
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   03C-A     /     S01-D02     /     Goods-lift bay and controller
+[CRStage] Keep the pointer at −5. Retain −2 separately in the last-change window. Navya tilts the +5 card towards her. A thin −2 card peeks out from behind it in that same slot. Keep both signed numbers readable. Use the existing slot without adding a flap. Ahana directs her lamp at its edge. Warnings dark.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Navya looks inside the slot. There’s a second card tucked behind the +5 card.
+[CRLabel] 02     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
+[CRTalk] Minus two! That’s why the lift went down again.
+[PNEnd] END PANEL CH01-PAGE018-PANEL01
+[PNHeading] PANEL CH01-PAGE018-PANEL02
+[PNID] SOURCE: 03C / 03C-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] Map    From Entry Court, the parked cart precedes the lift on the left.
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] The lower store is eight levels directly below the lift.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: What stays in the same place / S01 · S02     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: 01C     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] Closed street safety gate on the left of this view, lift controller fixed to its right jamb.
+[PNMeta] SOURCE: 02B     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] The fixed lamp and Ahana’s work lamp each cast a small pool.
+[PNMeta] SOURCE: 03A     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] The Carrying Helper rides with the secured supplies.
+[PNMeta] SOURCE: 03B-B     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B / HOLD
+[PNCopy] Tara presses HOLD with her left index finger, staff in her right hand.
+[PNMeta] SOURCE: 03B-B     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B / slot identity
+[PNCopy] Show the +5 card in the return slot.
+[PNMeta] SOURCE: 03C     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] M01    •    Close to the right jamb. The loaded lift car stays at −5. HOLD remains engaged under Tara’s left fingertip. Navya puts +3 on the card shelf to inspect the feed. Keep one brass bar beside the lift controller. Keep the red warning lights off.
+[PNMeta] SOURCE: 03C-A     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B / card order and light
+[PNCopy] Navya tilts the +5 card towards her. A thin −2 card peeks out from behind it in that same slot. Keep both signed numbers readable. Use the existing slot without adding a flap. Ahana directs her lamp at its edge.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S01     /     APPLIES TO: CH01-PAGE018-PANEL02 / 03C-B
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   03C-B     /     S01-D02     /     Goods-lift bay and controller
+[CRStage] Widen along the street safety gate to include Navya turning to Tara, brows drawn. Leave the hidden card exposed in place, the pointer at −5, the last-change window at −2 and +3 on the card shelf.
+[CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
+[CRTalk] We didn’t put that there.
+[PNEnd] END PANEL CH01-PAGE018-PANEL02

@@ -1,0 +1,135 @@
+[PGHeading] The Street That Would Not Light — PAGE 091
+[PGID] CH01-PAGE091     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.4
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE091
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: Q07
+[PGCopy] Leave room above mouths for tails that do not cross.
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE091
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: Q07
+[PGCopy] Open the actual primary file named by the beat. Apply the stated changes.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: Q07
+[PGCopy] Remove image headers, arrows and callouts.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.4
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.4
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: Q07
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: Q07
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: Q07
+[PGCopy] Night    Moonlight stays cool, with local working pools.
+[PGMeta] Carried forward from: What stays in the same place / S06     /     Applies to: Q07
+[PGCopy] S06    Square mirror recess. Fixed wall lamp and padded tray left, tile crate right.
+[PGMeta] Carried forward from: 08C / T1.4     /     Applies to: T1.4
+[PGCopy] Use the 5 cm example. Pause before the perfect-square list.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.4
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.4
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: Q07
+[PGMeta] Carried forward from: 08A-D     /     Applies to: Q07
+[PGCopy] Use the open tile crate at right for 80 intact tiles, stacked inside with no loose tiles on the floor.
+[PGMeta] Carried forward from: 08A-D     /     Applies to: Q07
+[PGCopy] Ahana sets the work lamp on the paving beside the padded tray.
+[PGMeta] Carried forward from: 08B-B     /     Applies to: Q07
+[PGCopy] Ahana crouches on his open side and gently lays the same tile face up and flat. His reflection disappears.
+[PGMeta] Carried forward from: 08C     /     Applies to: Q07
+[PGCopy] M01    •    Empty frame between padded tray and tile crate, unaltered mounting.
+[PGMeta] Carried forward from: 08C     /     Applies to: Q07
+[PGCopy] Ahana stays low beside Tez on the left.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: Q07
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: Q07
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: 48     /     Teaching page 42     /     Applies to: T1.4 / Fig. 48
+[PGCopy] Label the two 5 cm sides and each of five rows of five equal tiles by a clear grid. Point to a single gold 1 cm² tile. All 25 tiles count.
+[PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.4 / 48
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRSilent] BEGIN PRINT TEACHING    /    T1.4    •    Draft 12, pp. 42–48    /    Return at 08D
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE091     /     CH01-PAGE091-PANEL01 · CH01-PAGE091-PANEL02 · CH01-PAGE091-PANEL03
+[PNHeading] PANEL CH01-PAGE091-PANEL01
+[PNID] SOURCE: T1.4 / Draft 12, p. 42
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4
+[PNMeta] SOURCE: 48     /     Teaching page 42     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4 / Fig. 48
+[PNCopy] Label the two 5 cm sides and each of five rows of five equal tiles by a clear grid. Point to a single gold 1 cm² tile. All 25 tiles count.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4 / 48
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] 1.4   SQUARES AND SQUARE ROOTS
+# How many tiles cover the square?
+A square gives us two questions. If we know the length of a side, how much space does it cover? If we know the area, can we work backwards to find a side?
+## Start with one tile
+The gold tile is 1 cm long and 1 cm wide. Its area is 1 square centimetre, written 1 cm². Count how many tiles make one full row. How many rows are there?
+[Legend] Five rows of five tiles cover a square with sides of 5 cm. Fig. 48
+You could count all 25 tiles, or multiply 5 by itself. Multiplying a number by itself is called squaring. We read 5² as “five squared”.
+[Working] 5² = 5 × 5 = 25
+[Working] 7² = 7 × 7 = 49
+The raised 2 tells us to use two copies of 5 in the multiplication. What would 5 × 2 give? Just 10 tiles. That would fill only two rows.
+Our square has a side of 5 cm and an area of 25 cm².
+[PNEnd] END PANEL CH01-PAGE091-PANEL01
+[PNHeading] PANEL CH01-PAGE091-PANEL02
+[PNID] SOURCE: T1.4 / Q07
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Open the actual primary file named by the beat. Apply the stated changes.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Remove image headers, arrows and callouts.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Night    Moonlight stays cool, with local working pools.
+[PNMeta] SOURCE: What stays in the same place / S06     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] S06    Square mirror recess. Fixed wall lamp and padded tray left, tile crate right.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNMeta] SOURCE: 08A-D     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Use the open tile crate at right for 80 intact tiles, stacked inside with no loose tiles on the floor.
+[PNMeta] SOURCE: 08A-D     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Ahana sets the work lamp on the paving beside the padded tray.
+[PNMeta] SOURCE: 08B-B     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Ahana crouches on his open side and gently lays the same tile face up and flat. His reflection disappears.
+[PNMeta] SOURCE: 08C     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] M01    •    Empty frame between padded tray and tile crate, unaltered mounting.
+[PNMeta] SOURCE: 08C     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] Ahana stays low beside Tez on the left.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE091-PANEL02 / Q07
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRCue] COMPANION   /   Q07     •     M01    /    S06-D01     •     Square mirror recess
+[CRStage] Ahana crouches beside Tez at the empty mirror frame. She traces a square in the air with her left index finger. Leave her sketchbook packed.
+[CRLabel] PRINT COMPANION SPEECH    /    Ahana    •    Tail to Ahana’s mouth
+[CRTalk] Two rows of five? That’s a lovely rectangle. My square wants the other three rows back.
+[PNEnd] END PANEL CH01-PAGE091-PANEL02
+[PNHeading] PANEL CH01-PAGE091-PANEL03
+[PNID] SOURCE: T1.4 / PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE091-PANEL03 / T1.4 / PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE091-PANEL03 / T1.4 / PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE091-PANEL03 / T1.4 / PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: 08C / T1.4     /     APPLIES TO: CH01-PAGE091-PANEL03 / T1.4 / PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[PNCopy] Pause before the perfect-square list.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE091-PANEL03 / T1.4 / PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE091-PANEL03 / T1.4 / PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRLabel] PRINT FRIENDLY NARRATOR BRIDGE    /    BEFORE THE LIST
+[CRVoice] Before you check the list, how many tiles would you try along one side of the 81-tile mirror?
+## Perfect squares
+Cover the next line. Can you list the squares of the numbers from 1 to 10?
+[Check] Check your list
+I got 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. These are perfect squares. Zero belongs too, since 0² = 0. The square of a positive number is always positive.
+Calculator check   Enter 7, press x² and, if needed, press =. You should get 49.
+[PNEnd] END PANEL CH01-PAGE091-PANEL03

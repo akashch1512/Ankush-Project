@@ -1,0 +1,128 @@
+[PGHeading] The Street That Would Not Light — PAGE 015
+[PGID] CH01-PAGE015     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE015
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 02C-A · 02C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 02C-A · 02C-B
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE015
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE015
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 02C-A · 02C-B
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE015
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 02C-A · 02C-B
+[PGMeta] Carried forward from: The street at a glance / Map     /     Applies to: 02C-A · 02C-B
+[PGCopy] Map    From Entry Court, the parked cart precedes the lift on the left.
+[PGMeta] Carried forward from: The street at a glance / Map     /     Applies to: 02C-A · 02C-B
+[PGCopy] The lower store is eight levels directly below the lift.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 02C-B
+[PGCopy] The Carrying Helper travels with the supply cart.
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 02C-A · 02C-B
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 02C-A
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 02C-A
+[PGCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 02C-A · 02C-B
+[PGCopy] Night    Moonlight stays cool, with local working pools.
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 02C-A
+[PGCopy] Until the second pull, overhead arches and the moonline remain dark. Progress lights are independent of the two lift warnings, the blue and gold timing lamps and the glow of the loose lantern blocks.
+[PGMeta] Carried forward from: Cast and sets     /     Applies to: 02C-B / Carrying Helper
+[PGMeta] Carried forward from: What stays in the same place / S01 · S02     /     Applies to: 02C-A
+[PGMeta] Carried forward from: What stays in the same place / S01 · S02     /     Applies to: 02C-A · 02C-B
+[PGCopy] The lower safety gate is at −8 in the same shaft. Show one lift car.
+[PGMeta] Carried forward from: 01C     /     Applies to: 02C-A
+[PGCopy] Closed street safety gate on the left of this view, lift controller fixed to its right jamb.
+[PGMeta] Carried forward from: 01D-A     /     Applies to: 02C-B / lower landing
+[PGCopy] Lower landing at −8. Look across the timber threshold under the store lamp.
+[PGMeta] Carried forward from: 01E-A     /     Applies to: 02C-A
+[PGCopy] Keep the lower panel shut.
+[PGMeta] Carried forward from: 02B     /     Applies to: 02C-A
+[PGCopy] Empty lift car at 0 behind the street safety gate, lift controller to its right.
+[PGMeta] Carried forward from: 02B     /     Applies to: 02C-A · 02C-B / lighting
+[PGCopy] The fixed lamp and Ahana’s work lamp each cast a small pool.
+[PGMeta] Carried forward from: 02B-A     /     Applies to: 02C-A
+[PGCopy] Size both cards to fit the slots in S01-D02. Move closer for legibility without enlarging the cards.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 02C-A · 02C-B · CH01-PAGE015
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 02C-A
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 02C-A · 02C-B
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / S01     /     Applies to: 02C-A · 02C-B
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 02C    /    First stop
+[CRBase] M01    •    Street safety gate foreground. Follow the one shaft down past the rails. Leave the loaded supply cart at −8 with the Carrying Helper. Keep the lift controller fixed upstairs.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE015     /     CH01-PAGE015-PANEL01 · CH01-PAGE015-PANEL02
+[PNHeading] PANEL CH01-PAGE015-PANEL01
+[PNID] SOURCE: 02C / 02C-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] Map    From Entry Court, the parked cart precedes the lift on the left.
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] The lower store is eight levels directly below the lift.
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: What stays in the same place / S01 · S02     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: 01C     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] Closed street safety gate on the left of this view, lift controller fixed to its right jamb.
+[PNMeta] SOURCE: 01E-A     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] Keep the lower panel shut.
+[PNMeta] SOURCE: 02B     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] Empty lift car at 0 behind the street safety gate, lift controller to its right.
+[PNMeta] SOURCE: 02B     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] The fixed lamp and Ahana’s work lamp each cast a small pool.
+[PNMeta] SOURCE: 02B-A     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] Size both cards to fit the slots in S01-D02. Move closer for legibility without enlarging the cards.
+[PNMeta] SOURCE: 02C     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] Keep the lift controller fixed upstairs.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S01     /     APPLIES TO: CH01-PAGE015-PANEL01 / 02C-A
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   02C-A     /     S01-D02     /     Goods-lift bay and controller
+[CRStage] At the card shelf the −5 card is in the first slot. Navya presses START with her right index finger. Leave −3 on the shelf and the pointer at 0 at contact. Blank last-change window, red warning lights off. Hide the extra card. Show only Navya’s hand in this crop.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Navya slides in the −5 card and presses START.
+[PNEnd] END PANEL CH01-PAGE015-PANEL01
+[PNHeading] PANEL CH01-PAGE015-PANEL02
+[PNID] SOURCE: 02C / 02C-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNCopy] Map    From Entry Court, the parked cart precedes the lift on the left.
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNCopy] The lower store is eight levels directly below the lift.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNCopy] The Carrying Helper travels with the supply cart.
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNCopy] Night    Moonlight stays cool, with local working pools.
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B / Carrying Helper
+[PNMeta] SOURCE: What stays in the same place / S01 · S02     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNCopy] The lower safety gate is at −8 in the same shaft. Show one lift car.
+[PNMeta] SOURCE: 01D-A     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B / lower landing
+[PNCopy] Lower landing at −8. Look across the timber threshold under the store lamp.
+[PNMeta] SOURCE: 02B     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B / lighting
+[PNCopy] The fixed lamp and Ahana’s work lamp each cast a small pool.
+[PNMeta] SOURCE: 02C     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNCopy] M01    •    Street safety gate foreground. Follow the one shaft down past the rails. Leave the loaded supply cart at −8 with the Carrying Helper. Keep the lift controller fixed upstairs.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S01     /     APPLIES TO: CH01-PAGE015-PANEL02 / 02C-B
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   02C-B     /     S01-D01     /     Goods-lift bay and controller
+[CRStage] From behind the street safety gate, look down the shaft. Lower the single empty lift car to −5. The street landing is empty. Keep the lift controller outside this view. If the lower landing is visible, keep the supply cart there beside the Carrying Helper.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] The empty lift goes down five levels, from 0 to −5.
+[PNEnd] END PANEL CH01-PAGE015-PANEL02

@@ -1,0 +1,54 @@
+[PGHeading] The Street That Would Not Light — PAGE 118
+[PGID] CH01-PAGE118     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: R01
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE118
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE118
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE118-PANEL01
+[PNID] SOURCE: R01 / Draft 12, p. 59
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE118-PANEL01 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE118-PANEL01 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE118-PANEL01 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE118-PANEL01 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE118-PANEL01 / R01
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] KEY IDEAS   •   CHAPTER 01
+# Which method fits the question?
+## A first shared total or a first return
+Find the LCM, the smallest positive multiple the numbers share.
+In steps of 6      6, 12, 18, 24, 30, 36, 42, 48, …
+In steps of 8      8, 16, 24, 32, 40, 48, …
+The first two matches are 24 and 48. So LCM(6, 8) = 24.
+[PNEnd] END PANEL CH01-PAGE118-PANEL01
+[PNHeading] PANEL CH01-PAGE118-PANEL02
+[PNID] SOURCE: R01 / Draft 12, p. 59
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## How many identical packs can we make?
+Find the HCF, the greatest factor the numbers share.
+[Working] Factors of 6     1, 2, 3, 6        Factors of 8     1, 2, 4, 8
+The common factors are 1 and 2. So HCF(6, 8) = 2.
+[PNEnd] END PANEL CH01-PAGE118-PANEL02

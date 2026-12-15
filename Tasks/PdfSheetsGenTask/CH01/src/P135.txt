@@ -1,0 +1,99 @@
+[PGHeading] The Street That Would Not Light — PAGE 135
+[PGID] CH01-PAGE135     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE135
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 10I-A
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 10I-A
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE135
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE135
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 10I-A
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE135
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 10I-A
+[PGMeta] Carried forward from: The street at a glance / Map     /     Applies to: 10I-A
+[PGCopy] The mirror farther left faces the cube on the right. The moonline runs along the right paving edge.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 10I-A
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 10I-A
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 10I-A
+[PGCopy] Keep all five board names in order.
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 10I-A
+[PGCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 10I-A
+[PGCopy] Night    Moonlight stays cool, with local working pools.
+[PGMeta] Carried forward from: Readiness board on the cube wall / top to bottom / 09C-C onwards     /     Applies to: 10I-A
+[PGCopy] 09C-C onwards    CUBE is fifth.
+[PGMeta] Carried forward from: What stays in the same place / S07     /     Applies to: 10I-A
+[PGCopy] S07    Face the cube plinth. Readiness board to its right, down-pull handle beyond it. The brass cover lies over the moonline joint at the front-right corner.
+[PGMeta] Carried forward from: 09C-A     /     Applies to: 10I-A
+[PGCopy] Show four blocks along each visible edge.
+[PGMeta] Carried forward from: 09C-A     /     Applies to: 10I-A
+[PGCopy] Keep the plinth height fixed.
+[PGMeta] Carried forward from: 09C-C     /     Applies to: 10I-A
+[PGCopy] Frame secured.
+[PGMeta] Carried forward from: 10F     /     Applies to: 10I-A
+[PGCopy] M01    •    Front-right corner of the plinth. Keep the seam and paving joints fixed.
+[PGMeta] Carried forward from: 10H     /     Applies to: 10I-A
+[PGCopy] Tara holds the work lamp, staff still against the wall. Vihaan, Tez and the Carrying Helper wait outside the route.
+[PGMeta] Carried forward from: 10H-A     /     Applies to: 10I-A
+[PGCopy] The screws are back in place and Navya’s tool is stowed. She has replaced the original brass cover flush with the paving.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 10I-A · CH01-PAGE135
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 10I-A
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / S07     /     Applies to: 10I-A
+[PGCopy] S07    B01 towers  •  D01 cube  •  D02 board  •  D03 crooked cover  •  D04 gap
+[PGMeta] SURFACE OWNER: CH01-PAGE040 / 04C-B / 02 PRINT ON OBJECT     /     APPLIES TO: 10I-A
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 10I    /    Across the join
+[CRBase] M01    •    At the same down-pull handle. Tara has the work lamp and the children have a clear view along the paving. Keep the repaired brass cover flat. Preserve the five white indicators.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE135     /     CH01-PAGE135-PANEL01
+[PNHeading] PANEL CH01-PAGE135-PANEL01
+[PNID] SOURCE: 10I / 10I-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] The mirror farther left faces the cube on the right. The moonline runs along the right paving edge.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] Keep all five board names in order.
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] Night    Moonlight stays cool, with local working pools.
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 09C-C onwards     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] 09C-C onwards    CUBE is fifth.
+[PNMeta] SOURCE: What stays in the same place / S07     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] S07    Face the cube plinth. Readiness board to its right, down-pull handle beyond it. The brass cover lies over the moonline joint at the front-right corner.
+[PNMeta] SOURCE: 09C-A     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] Show four blocks along each visible edge.
+[PNMeta] SOURCE: 09C-A     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] Keep the plinth height fixed.
+[PNMeta] SOURCE: 09C-C     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] Frame secured.
+[PNMeta] SOURCE: 10F     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] M01    •    Front-right corner of the plinth. Keep the seam and paving joints fixed.
+[PNMeta] SOURCE: 10H     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] Tara holds the work lamp, staff still against the wall. Vihaan, Tez and the Carrying Helper wait outside the route.
+[PNMeta] SOURCE: 10H-A     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] The screws are back in place and Navya’s tool is stowed. She has replaced the original brass cover flush with the paving.
+[PNMeta] SOURCE: 10I     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] M01    •    At the same down-pull handle. Tara has the work lamp and the children have a clear view along the paving. Keep the repaired brass cover flat. Preserve the five white indicators.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S07     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNCopy] S07    B01 towers  •  D01 cube  •  D02 board  •  D03 crooked cover  •  D04 gap
+[PNMeta] SURFACE OWNER: CH01-PAGE040-PANEL02 / 04C-B / 02 PRINT ON OBJECT     /     APPLIES TO: CH01-PAGE135-PANEL01 / 10I-A
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   10I-A     /     S07-D03     /     Cube plinth, handle and moonline joint
+[CRStage] Use a low diagonal view from the cube plinth. Show Ahana’s right hand at the bottom of the second pull and the brass cover in the same frame. Handle down. The light continues on both sides of the opaque brass cover, with no exposed moonline under it. Hold the full arch view for the next image.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Ahana pulls again.
+[CRLabel] 02     PRINT CAPTION
+[CRCap] This time the light races past the join.
+[PNEnd] END PANEL CH01-PAGE135-PANEL01

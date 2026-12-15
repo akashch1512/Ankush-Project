@@ -1,0 +1,136 @@
+[PGHeading] The Street That Would Not Light — PAGE 038
+[PGID] CH01-PAGE038     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.1C
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE038
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: Q03
+[PGCopy] Leave room above mouths for tails that do not cross.
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE038
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: Q03
+[PGCopy] Open the actual primary file named by the beat. Apply the stated changes.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: Q03
+[PGCopy] Remove image headers, arrows and callouts.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.1C
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.1C
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: Q03
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: Q03
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: Q03
+[PGCopy] Night    Moonlight stays cool, with local working pools.
+[PGMeta] Carried forward from: 04A / T1.1C     /     Applies to: Q03 · T1.1C
+[PGCopy] The two checks belong to Sean’s shortfall before the orange stories.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.1C
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.1C
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: Q03
+[PGMeta] Carried forward from: 01C     /     Applies to: Q03
+[PGCopy] Closed street safety gate on the left of this view, lift controller fixed to its right jamb.
+[PGMeta] Carried forward from: 04A     /     Applies to: Q03
+[PGCopy] Lift car at 0.
+[PGMeta] Carried forward from: 04A     /     Applies to: Q03
+[PGCopy] Carrying Helper and supply cart remain behind the closed street safety gate.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: Q03
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: Q03
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE038-PANEL01
+[PNID] SOURCE: T1.1C / Draft 12, p. 21
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE038-PANEL01 / T1.1C
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL01 / T1.1C
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL01 / T1.1C
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE038-PANEL01 / T1.1C
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE038-PANEL01 / T1.1C
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] PRACTICE 1A   •   INTEGERS
+# What does the answer mean?
+## 6   Sarah’s apples
+Sarah has 7 apples. She gives 4 away and buys another 3. How many apples does she have?
+[Check] Check your method
+Giving away 4 leaves Sarah with 3 apples. Buying 3 more gives her 6 apples.
+[Working] 7 − 4 + 3 = 3 + 3 = 6
+[PNEnd] END PANEL CH01-PAGE038-PANEL01
+[PNHeading] PANEL CH01-PAGE038-PANEL02
+[PNID] SOURCE: T1.1C / Draft 12, p. 21
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: 04A / T1.1C     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
+[PNCopy] The two checks belong to Sean’s shortfall before the orange stories.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## 7   Sean’s meal
+Sean has $10. He must pay $8 for a meal and $3 for a drink. How much more money does he need?
+[Check] Check your method
+Keep track of Sean’s money as if he paid both bills.
+[Working] 10 − 8 − 3 = 2 − 3 = −1
+What does −1 mean here? Sean is $1 short, so he needs $1 more. Check it another way. The meal and drink cost $8 + $3 = $11. He has $10. The difference is $1.
+[PNEnd] END PANEL CH01-PAGE038-PANEL02
+[PNHeading] PANEL CH01-PAGE038-PANEL03
+[PNID] SOURCE: T1.1C / Q03
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] Open the actual primary file named by the beat. Apply the stated changes.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] Remove image headers, arrows and callouts.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] Night    Moonlight stays cool, with local working pools.
+[PNMeta] SOURCE: 04A / T1.1C     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] The two checks belong to Sean’s shortfall before the orange stories.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNMeta] SOURCE: 01C     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] Closed street safety gate on the left of this view, lift controller fixed to its right jamb.
+[PNMeta] SOURCE: 04A     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] Lift car at 0.
+[PNMeta] SOURCE: 04A     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] Carrying Helper and supply cart remain behind the closed street safety gate.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE038-PANEL03 / Q03
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRCue] COMPANION   /   Q03     •     M01    /    S01-D05     •     Goods-lift bay and controller
+[CRStage] Vihaan looks down at the two checks, then at the reader with a rueful grin. Show just the controller edge. Keep the street safety gate closed.
+[CRLabel] PRINT COMPANION SPEECH    /    Vihaan    •    Tail to Vihaan’s mouth
+[CRTalk] I tried both methods. Sean’s still a dollar short.
+[PNEnd] END PANEL CH01-PAGE038-PANEL03
+[PNHeading] PANEL CH01-PAGE038-PANEL04
+[PNID] SOURCE: T1.1C / Draft 12, p. 21
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE038-PANEL04 / T1.1C
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL04 / T1.1C
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL04 / T1.1C
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE038-PANEL04 / T1.1C
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE038-PANEL04 / T1.1C
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## 8   Tell two stories about oranges
+Tell a story about buying and selling oranges for each expression.
+(a) 16 + (−3) + 5  (b) 14 + 2 − 10
+[Check] One possible answer for each
+(a) I have 16 oranges on my stall. I sell 3, then buy 5 more. How many do I have now? Selling 3 changes my stock by −3.
+[Working] 16 + (−3) + 5 = 16 − 3 + 5 = 13 + 5 = 18
+I have 18 oranges.
+(b) I have 14 oranges. I buy 2 more, then sell 10. How many are left?
+[Working] 14 + 2 − 10 = 16 − 10 = 6
+I have 6 oranges left. Your stories can be different. Check that each starts with the right number of oranges and makes the changes in order.
+[PNEnd] END PANEL CH01-PAGE038-PANEL04

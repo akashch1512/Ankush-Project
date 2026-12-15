@@ -1,0 +1,91 @@
+[PGHeading] The Street That Would Not Light — PAGE 001
+[PGID] CH01-PAGE001     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE001
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 01A-A
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 01A-A
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE001
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE001
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 01A-A
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE001
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 01A-A
+[PGCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 01A-A
+[PGCopy] Keep exact lettering, grids, indicators and counts editable.
+[PGMeta] Carried forward from: The street at a glance / Entry     /     Applies to: 01A-A
+[PGCopy] Entry    Begin in the darkness established by the prologue. Ahana already has Tara’s work lamp. Tez leads. No visitors or rides enter Lantern Street.
+[PGMeta] Carried forward from: The street at a glance / Map     /     Applies to: 01A-A
+[PGCopy] Map    From Entry Court, the parked cart precedes the lift on the left. The mirror farther left faces the cube on the right. The moonline runs along the right paving edge. The shutters at the far end lead to Food Street.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 01A-A
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 01A-A
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 01A-A
+[PGMeta] Carried forward from: Readiness board on the cube wall / top to bottom / 01A–04C-A     /     Applies to: 01A-A
+[PGCopy] 01A–04C-A    All five dark. Ignore bright lamps in sources for later moments.
+[PGMeta] Carried forward from: What stays in the same place / M01     /     Applies to: 01A-A
+[PGMeta] Carried forward from: What stays in the same place / S01 · S02     /     Applies to: 01A-A
+[PGMeta] Carried forward from: What stays in the same place / S01 · S02     /     Applies to: 01A-A
+[PGCopy] Show one lift car.
+[PGMeta] Carried forward from: What stays in the same place / S06     /     Applies to: 01A-A
+[PGCopy] S06    Square mirror recess. Fixed wall lamp and padded tray left, tile crate right.
+[PGMeta] Carried forward from: What stays in the same place / S06     /     Applies to: 01A-A
+[PGCopy] The V stays hidden until 11A.
+[PGMeta] Carried forward from: 01B     /     Applies to: 01A-A / cart geometry
+[PGCopy] Keep the wheels parked against the wall and the cart handle sloping down to its grip on the paving.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 01A-A · CH01-PAGE001
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 01A-A
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 01A-A / D01
+[PGCopy] M01    D01 entrance cart  •  D02 bench and fittings  •  D03 restored reverse  •  D04 closed shutters
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 01A    /    Just enough light
+[CRBase] M01    •    M01 from Entry Court, looking towards the closed Food Street shutters. Full-moon night. Near left, the entrance cart comes before the lift. Keep the broad aisle, the right bench and the silver line in the paving. Use S01-B01 for the lift controller and S06-B01 for the crooked mirror tiles. Remove the stock and loose props from view in the shadows. Dim the reference to moonlight and a small pool from Ahana’s work lamp. The fixed lift lamp is low.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE001     /     CH01-PAGE001-PANEL01
+[PNHeading] PANEL CH01-PAGE001-PANEL01
+[PNID] SOURCE: 01A / 01A-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Entry     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] Entry    Begin in the darkness established by the prologue. Ahana already has Tara’s work lamp. Tez leads. No visitors or rides enter Lantern Street.
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 01A–04C-A     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] 01A–04C-A    All five dark. Ignore bright lamps in sources for later moments.
+[PNMeta] SOURCE: What stays in the same place / M01     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: What stays in the same place / S01 · S02     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] S01 · S02    The lift controller stays right of the street safety gate. Number strip on the left, movement cards in the top slots, last-change window on the right, three buttons, card shelf, two red warning lights and the lower panel. Keep +2, +1, 0, −1 through −8 in order.
+[PNMeta] SOURCE: What stays in the same place / S01 · S02     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] Show one lift car.
+[PNMeta] SOURCE: What stays in the same place / S06     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] S06    Square mirror recess. Fixed wall lamp and padded tray left, tile crate right.
+[PNMeta] SOURCE: What stays in the same place / S06     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] The V stays hidden until 11A.
+[PNMeta] SOURCE: 01A     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] M01    •    M01 from Entry Court, looking towards the closed Food Street shutters. Full-moon night. Near left, the entrance cart comes before the lift. Keep the broad aisle, the right bench and the silver line in the paving. Use S01-B01 for the lift controller and S06-B01 for the crooked mirror tiles. Remove the stock and loose props from view in the shadows. Dim the reference to moonlight and a small pool from Ahana’s work lamp. The fixed lift lamp is low.
+[PNMeta] SOURCE: 01B     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A / cart geometry
+[PNCopy] Keep the wheels parked against the wall and the cart handle sloping down to its grip on the paving.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE001-PANEL01 / 01A-A / D01
+[PNCopy] M01    D01 entrance cart  •  D02 bench and fittings  •  D03 restored reverse  •  D04 closed shutters
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   01A-A     /     M01     /     Lantern Street from Entry Court
+[CRStage] Wide at walking height. Borrow the parked cart from M01-D01. Tez leads along the left edge into the path of its low cart handle. Leave a visible gap. Ahana follows one step behind, lamp low in her right hand. Vihaan walks on her left, Navya on her right. Tara follows with staff in right hand. All look into the gloom. Leave the dark canopy clear for the title.
+[CRLabel] 01     PRINT CHAPTER TITLE
+[CRTitle] The Street That Would Not Light
+[CRLabel] 02     PRINT CAPTION
+[CRCap] Ahana’s work lamp lights a little circle of Lantern Street. Beyond it, arch after arch disappears into the dark.
+[CRLabel] 03     PRINT CAPTION
+[CRCap] Every lantern overhead is out.
+[PNEnd] END PANEL CH01-PAGE001-PANEL01

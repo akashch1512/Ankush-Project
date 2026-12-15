@@ -1,0 +1,129 @@
+[PGHeading] The Street That Would Not Light — PAGE 089
+[PGID] CH01-PAGE089     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE089
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 08B-A · 08B-B
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 08B-A · 08B-B
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE089
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE089
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 08B-A · 08B-B
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE089
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 08B-A · 08B-B
+[PGCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 08B-A · 08B-B
+[PGCopy] Keep exact lettering, grids, indicators and counts editable.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 08B-A · 08B-B
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 08B-A · 08B-B
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 08B-A · 08B-B
+[PGMeta] Carried forward from: What stays in the same place / S06     /     Applies to: 08B-A · 08B-B
+[PGMeta] Carried forward from: What stays in the same place / S06     /     Applies to: 08B-A · 08B-B
+[PGCopy] The V stays hidden until 11A.
+[PGMeta] Carried forward from: 07E-D     /     Applies to: 08B-A / board lamps · 08B-B / board lamps
+[PGCopy] Top three white. MIRROR and CUBE dark.
+[PGMeta] Carried forward from: 08A     /     Applies to: 08B-A · 08B-B
+[PGCopy] Work lamps brighten. The three white indicators stay steady. Keep arches dark, the silver track unlit and the shutters closed.
+[PGMeta] Carried forward from: 08A-C     /     Applies to: 08B-A · 08B-B
+[PGCopy] From the lane, keep wall lamp left, tile crate right, shallow frame below the canopy gap.
+[PGMeta] Carried forward from: 08A-C     /     Applies to: 08B-A · 08B-B
+[PGCopy] Carrying Helper parks clear of the recess. No readable V.
+[PGMeta] Carried forward from: 08A-D     /     Applies to: 08B-A · 08B-B
+[PGCopy] Use the open tile crate at right for 80 intact tiles, stacked inside with no loose tiles on the floor.
+[PGMeta] Carried forward from: 08A-D     /     Applies to: 08B-A
+[PGCopy] One tile rests tilted on the padded tray at left.
+[PGMeta] Carried forward from: 08A-D     /     Applies to: 08B-A · 08B-B
+[PGCopy] Ahana sets the work lamp on the paving beside the padded tray. Remove the scattered patches.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 08B-A · 08B-B · CH01-PAGE089
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 08B-A · 08B-B
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / S06     /     Applies to: 08B-A · 08B-B
+[PGCopy] S06    B01 crooked  •  D01 empty  •  D02 complete  •  D03 low  •  D04 inner rim
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 08B    /    What Tez sees
+[CRBase] M01    •    Low beside the left padded tray. The frame stays empty. Tez stands beside Ahana, facing the one tilted tile. Use the existing shoulder fade from the prologue and keep it identical in the reflection. Leave the group quietly at the right of the recess.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE089     /     CH01-PAGE089-PANEL01 · CH01-PAGE089-PANEL02
+[PNHeading] PANEL CH01-PAGE089-PANEL01
+[PNID] SOURCE: 08B / 08B-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: What stays in the same place / S06     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: What stays in the same place / S06     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] The V stays hidden until 11A.
+[PNMeta] SOURCE: 07E-D     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A / board lamps
+[PNCopy] Top three white. MIRROR and CUBE dark.
+[PNMeta] SOURCE: 08A     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: 08A-C     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] From the lane, keep wall lamp left, tile crate right, shallow frame below the canopy gap.
+[PNMeta] SOURCE: 08A-C     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] Carrying Helper parks clear of the recess. No readable V.
+[PNMeta] SOURCE: 08A-D     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] Use the open tile crate at right for 80 intact tiles, stacked inside with no loose tiles on the floor. One tile rests tilted on the padded tray at left. Ahana sets the work lamp on the paving beside the padded tray. Remove the scattered patches.
+[PNMeta] SOURCE: 08B     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] M01    •    Low beside the left padded tray. The frame stays empty. Tez stands beside Ahana, facing the one tilted tile. Use the existing shoulder fade from the prologue and keep it identical in the reflection. Leave the group quietly at the right of the recess.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S06     /     APPLIES TO: CH01-PAGE089-PANEL01 / 08B-A
+[PNCopy] S06    B01 crooked  •  D01 empty  •  D02 complete  •  D03 low  •  D04 inner rim
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   08B-A     /     S06-D01     /     Square mirror recess
+[CRStage] Move to Tez’s eye level. Angle the tile on its padding to catch the pale stripes on his shoulder. His head turns away, ears folding back. Ahana notices. Keep the real shoulder and its single reflection in the same view.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Tez catches sight of his stripes in the loose mirror tile. He turns his pale shoulder away.
+[PNEnd] END PANEL CH01-PAGE089-PANEL01
+[PNHeading] PANEL CH01-PAGE089-PANEL02
+[PNID] SOURCE: 08B / 08B-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: What stays in the same place / S06     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: What stays in the same place / S06     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] The V stays hidden until 11A.
+[PNMeta] SOURCE: 07E-D     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B / board lamps
+[PNCopy] Top three white. MIRROR and CUBE dark.
+[PNMeta] SOURCE: 08A     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: 08A-C     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] From the lane, keep wall lamp left, tile crate right, shallow frame below the canopy gap.
+[PNMeta] SOURCE: 08A-C     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] Carrying Helper parks clear of the recess. No readable V.
+[PNMeta] SOURCE: 08A-D     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] Use the open tile crate at right for 80 intact tiles, stacked inside with no loose tiles on the floor.
+[PNMeta] SOURCE: 08A-D     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] Ahana sets the work lamp on the paving beside the padded tray. Remove the scattered patches.
+[PNMeta] SOURCE: 08B     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] M01    •    Low beside the left padded tray. The frame stays empty.
+[PNMeta] SOURCE: 08B     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] Use the existing shoulder fade from the prologue and keep it identical in the reflection. Leave the group quietly at the right of the recess.
+[PNMeta] SOURCE: 08B-A     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B / eye level
+[PNCopy] Move to Tez’s eye level.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S06     /     APPLIES TO: CH01-PAGE089-PANEL02 / 08B-B
+[PNCopy] S06    B01 crooked  •  D01 empty  •  D02 complete  •  D03 low  •  D04 inner rim
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   08B-B     /     S06-D01     /     Square mirror recess
+[CRStage] Keep Tez’s paws and the work lamp fixed. Ahana crouches on his open side and gently lays the same tile face up and flat. His reflection disappears. Her gaze stays on him. Leave quiet space around them.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Ahana lays the tile flat. She stays beside him.
+[PNEnd] END PANEL CH01-PAGE089-PANEL02

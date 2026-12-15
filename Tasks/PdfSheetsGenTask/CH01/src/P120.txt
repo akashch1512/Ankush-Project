@@ -1,0 +1,69 @@
+[PGHeading] The Street That Would Not Light — PAGE 120
+[PGID] CH01-PAGE120     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: R01
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE120
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE120
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE120-PANEL01
+[PNID] SOURCE: R01 / Draft 12, p. 60
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE120-PANEL01 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE120-PANEL01 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE120-PANEL01 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE120-PANEL01 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE120-PANEL01 / R01
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] CHAPTER 01 REVISION
+# 1   Evaluate
+Try the revision questions on paper. Cover each solution until you finish that part. Give yourself one mark per part when you reach the checklist.
+(a) 7 + (−3) (b) −6 + (−5) (c) 17 − (−2) (d) −6 − (−3)
+[Check] Check your method
+[Working] (a) 7 + (−3) = 7 − 3 = 4
+[Working] (b) −6 + (−5) = −6 − 5 = −11
+[Working] (c) 17 − (−2) = 17 + 2 = 19
+[Working] (d) −6 − (−3) = −6 + 3 = −3
+[PNEnd] END PANEL CH01-PAGE120-PANEL01
+[PNHeading] PANEL CH01-PAGE120-PANEL02
+[PNID] SOURCE: R01 / Draft 12, p. 60
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE120-PANEL02 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE120-PANEL02 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE120-PANEL02 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE120-PANEL02 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE120-PANEL02 / R01
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## 2   Evaluate
+(a) −11 + 5 − 8 (b) 120 − 80 − 50 (c) −15 × 8
+(d) 64 ÷ (−16) (e) (−82 − 18) ÷ 4 − 12
+(f) [32 − (−49 ÷ 7) × 4] + 80
+[Check] Check your method
+[Working] (a) −11 + 5 − 8 = −6 − 8 = −14
+[Working] (b) 120 − 80 − 50 = 40 − 50 = −10
+[Working] (c) −15 × 8 = −(15 × 8) = −120
+[Working] (d) 64 ÷ (−16) = −(64 ÷ 16) = −4
+[Working] (e) (−82 − 18) ÷ 4 − 12 = −100 ÷ 4 − 12 = −25 − 12 = −37
+(f) Begin with the inner brackets. −49 ÷ 7 = −7. Still inside the square brackets, multiply −7 by 4 before subtracting.
+[Working] [32 − (−49 ÷ 7) × 4] + 80
+[Working] = [32 − (−7) × 4] + 80
+[Working] = [32 − (−28)] + 80
+[Working] = [32 + 28] + 80
+[Working] = 60 + 80 = 140
+The change from 32 − (−28) to 32 + 28 is just like cancelling the penalty. You’re taking away a loss of 28.
+[PNEnd] END PANEL CH01-PAGE120-PANEL02

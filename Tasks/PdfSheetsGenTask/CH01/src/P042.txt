@@ -1,0 +1,206 @@
+[PGHeading] The Street That Would Not Light — PAGE 042
+[PGID] CH01-PAGE042     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE042
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE042
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: 05A-A · 05B-B · CH01-PAGE042
+[PGCopy] Leave room above mouths for tails that do not cross.
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE042
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE042
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE042
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 05A-A
+[PGCopy] When two references appear, use the second for the named detail only.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGCopy] Keep exact lettering, grids, indicators and counts editable.
+[PGMeta] Carried forward from: The street at a glance / Bench     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGMeta] Carried forward from: The street at a glance / Bench     /     Applies to: 05A-A
+[PGCopy] The entrance cart, travelling supply cart, Food Street obstruction and cup trolley are different objects.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 05A-A · 05B-B
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 05A-A · 05B-B
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGMeta] Carried forward from: Readiness board on the cube wall / top to bottom / 04C-B     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGCopy] 04C-B    LIFT turns white once the cart can leave.
+[PGMeta] Carried forward from: Cast and sets     /     Applies to: 05A-B · 05B-A · 05B-B
+[PGCopy] The carved bird stays on the bird rail. Never use Pip for it.
+[PGMeta] Carried forward from: What stays in the same place / S03     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGMeta] Carried forward from: 04D-D     /     Applies to: 05A-A / painted lamp
+[PGCopy] Lower to the supply cart.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B · CH01-PAGE042
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / S03     /     Applies to: 05A-A · 05A-B · 05B-A · 05B-B
+[PGCopy] S03    B01 timing start  •  D01 shared opening  •  D02 end stop
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 05A    /    The bird that won’t budge
+[CRBase] M01    •    Cross to the right wall. Facing the bench, work at its left end towards Food Street. The supply cart is parked parallel to the wall beyond the working edge. The marked box sits open on the supply cart beside the timing bench. Keep the painted lamp on its lid. The carved bird is already on the bird rail. Keep the supply cart clear of the children. Padded kit boxes wait to the right. Only LIFT is white.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE042     /     CH01-PAGE042-PANEL01 · CH01-PAGE042-PANEL02
+[PNHeading] PANEL CH01-PAGE042-PANEL01
+[PNID] SOURCE: 05A / 05A-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: The street at a glance / Bench     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNCopy] Bench    Facing the right wall, timing is at the left towards Food Street, kits in the centre and hooks at the right towards Entry Court. Use one continuous bench. The entrance cart, travelling supply cart, Food Street obstruction and cup trolley are different objects.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 04C-B     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNCopy] 04C-B    LIFT turns white once the cart can leave.
+[PNMeta] SOURCE: What stays in the same place / S03     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: 04D-D     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A / painted lamp
+[PNCopy] Lower to the supply cart.
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNCopy] M01    •    Cross to the right wall. Facing the bench, work at its left end towards Food Street. The supply cart is parked parallel to the wall beyond the working edge. The marked box sits open on the supply cart beside the timing bench. Keep the painted lamp on its lid. The carved bird is already on the bird rail. Keep the supply cart clear of the children. Padded kit boxes wait to the right. Only LIFT is white.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S03     /     APPLIES TO: CH01-PAGE042-PANEL01 / 05A-A
+[PNCopy] S03    B01 timing start  •  D01 shared opening  •  D02 end stop
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   05A-A     /     S03-B01     /     Timing bench · left end
+[CRStage] Face the bird rail. Bird at left start, blue catch left, gold right, both down. Start card 6 stands apart from the beat counter at 0. Tara’s left hand starts the trial, staff in her right. Ahana lights the bird rail from the aisle, Vihaan and Navya bend to see. Tez waits by Ahana.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] The helper wheels the supply cart across the street. A little carved bird on the timing bench helps them test the moving lanterns.
+[CRLabel] 02     PRINT SPEECH     /     Tara    •    Tail to Tara’s mouth
+[CRTalk] See those two catches? Watch what happens when they lift.
+[PNEnd] END PANEL CH01-PAGE042-PANEL01
+[PNHeading] PANEL CH01-PAGE042-PANEL02
+[PNID] SOURCE: 05A / 05A-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Bench     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 04C-B     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] 04C-B    LIFT turns white once the cart can leave.
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] The carved bird stays on the bird rail. Never use Pip for it.
+[PNMeta] SOURCE: What stays in the same place / S03     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] M01    •    Cross to the right wall. Facing the bench, work at its left end towards Food Street. The supply cart is parked parallel to the wall beyond the working edge. The marked box sits open on the supply cart beside the timing bench. Keep the painted lamp on its lid. The carved bird is already on the bird rail. Keep the supply cart clear of the children. Padded kit boxes wait to the right. Only LIFT is white.
+[PNMeta] SOURCE: 05A-A     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] Face the bird rail.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S03     /     APPLIES TO: CH01-PAGE042-PANEL02 / 05A-B
+[PNCopy] S03    B01 timing start  •  D01 shared opening  •  D02 end stop
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   05A-B     /     S03-B01     /     Timing bench · left end
+[CRStage] Same direction, close. Change beat counter to 4. Blue lamp on and blue catch clear, gold lamp off and gold catch down. Keep start card 6 still and the bird at its mark.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Beat four. The blue catch lifts. The gold one holds the bird back.
+[PNEnd] END PANEL CH01-PAGE042-PANEL02
+[CRScene] 05B    /    A long wait
+[CRBase] M01    •    Left end of the bench. Same bird rail and one bird. Keep the separate start card at 6. The lamps on the timing mechanism belong only to the timing test.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE042     /     CH01-PAGE042-PANEL03 · CH01-PAGE042-PANEL04
+[PNHeading] PANEL CH01-PAGE042-PANEL03
+[PNID] SOURCE: 05B / 05B-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Bench     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 04C-B     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] 04C-B    LIFT turns white once the cart can leave.
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] The carved bird stays on the bird rail. Never use Pip for it.
+[PNMeta] SOURCE: What stays in the same place / S03     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] Facing the bench, work at its left end towards Food Street.
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] The carved bird is already on the bird rail.
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] Only LIFT is white.
+[PNMeta] SOURCE: 05A-A     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] Face the bird rail.
+[PNMeta] SOURCE: 05A-B     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A / direction and start mark
+[PNCopy] Same direction, close.
+[PNMeta] SOURCE: 05A-B     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A / direction and start mark
+[PNCopy] Keep start card 6 still and the bird at its mark.
+[PNMeta] SOURCE: 05B     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] M01    •    Left end of the bench. Same bird rail and one bird. Keep the separate start card at 6. The lamps on the timing mechanism belong only to the timing test.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S03     /     APPLIES TO: CH01-PAGE042-PANEL03 / 05B-A
+[PNCopy] S03    B01 timing start  •  D01 shared opening  •  D02 end stop
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   05B-A     /     S03-B01     /     Timing bench · left end
+[CRStage] Match the close-up at live beat 6. Gold lamp on and catch clear. Blue lamp off and catch down. The bird has not travelled.
+[CRLabel] 01     PRINT CAPTION
+[CRCap] Beat six. The bird is supposed to start now. The gold catch lifts… but the blue catch is back down.
+[PNEnd] END PANEL CH01-PAGE042-PANEL03
+[PNHeading] PANEL CH01-PAGE042-PANEL04
+[PNID] SOURCE: 05B / 05B-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] Never mirror lettering or switch a fixed fitting to the opposite wall.
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] Keep exact lettering, grids, indicators and counts editable.
+[PNMeta] SOURCE: The street at a glance / Bench     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 04C-B     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] 04C-B    LIFT turns white once the cart can leave.
+[PNMeta] SOURCE: Cast and sets     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] The carved bird stays on the bird rail. Never use Pip for it.
+[PNMeta] SOURCE: What stays in the same place / S03     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] Facing the bench, work at its left end towards Food Street.
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] The carved bird is already on the bird rail.
+[PNMeta] SOURCE: 05A     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] Only LIFT is white.
+[PNMeta] SOURCE: 05A-A     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B / lighting and group
+[PNCopy] Ahana lights the bird rail from the aisle, Vihaan and Navya bend to see. Tez waits by Ahana.
+[PNMeta] SOURCE: 05B     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] M01    •    Left end of the bench. Same bird rail and one bird. Keep the separate start card at 6. The lamps on the timing mechanism belong only to the timing test.
+[PNMeta] SOURCE: 05B-A     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] Gold lamp on and catch clear. Blue lamp off and catch down. The bird has not travelled.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S03     /     APPLIES TO: CH01-PAGE042-PANEL04 / 05B-B
+[PNCopy] S03    B01 timing start  •  D01 shared opening  •  D02 end stop
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   05B-B     /     S03-B01     /     Timing bench · left end
+[CRStage] Low two-shot along the bench edge. Tez rests all paws on the paving, tilts his head towards the stranded bird and lets his ears droop. Keep gold raised at 6. No second bird or Pip.
+[CRLabel] 01     PRINT SPEECH     /     Tez    •    Tail to Tez’s mouth
+[CRTalk] I know. Long night.
+[PNEnd] END PANEL CH01-PAGE042-PANEL04

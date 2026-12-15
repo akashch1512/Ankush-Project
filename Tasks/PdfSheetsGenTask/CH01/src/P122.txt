@@ -1,0 +1,67 @@
+[PGHeading] The Street That Would Not Light — PAGE 122
+[PGID] CH01-PAGE122     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: R01
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE122
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE122
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGMeta] Carried forward from: 61     /     Teaching page 61     /     Applies to: R01 / Fig. 61
+[PGCopy] Show the original uncut cuboid in blue. Label the 30 cm length, 12 cm depth and 18 cm height. Keep the scale disclaimer and withhold the cuts.
+[PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: R01 / 61 · 62
+[PGMeta] Carried forward from: 62     /     Teaching page 62     /     Applies to: R01 / Fig. 62
+[PGCopy] Repeat the view as five across, two deep and three high. Label 6 cm edges. The separate top plan shows ten cubes in a layer. There are three such layers.
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE122-PANEL01
+[PNID] SOURCE: R01 / Draft 12, p. 61
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01
+[PNMeta] SOURCE: 61     /     Teaching page 61     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01 / Fig. 61
+[PNCopy] Show the original uncut cuboid in blue. Label the 30 cm length, 12 cm depth and 18 cm height. Keep the scale disclaimer and withhold the cuts.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01 / 61
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## 4   Cut a cuboid into cubes
+The cuboid shown is to be cut exactly into identical cubes, with no material remaining.
+(a) What is the largest possible size of the cubes?
+(b) How many cubes will there be?
+[Legend] Look for a side length that fits all three dimensions. Fig. 61
+[PNEnd] END PANEL CH01-PAGE122-PANEL01
+[PNHeading] PANEL CH01-PAGE122-PANEL02
+[PNID] SOURCE: R01 / Draft 12, pp. 61–62
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01
+[PNMeta] SOURCE: 62     /     Teaching page 62     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01 / Fig. 62
+[PNCopy] Repeat the view as five across, two deep and three high. Label 6 cm edges. The separate top plan shows ten cubes in a layer. There are three such layers.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01 / 62
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Check] Check your method
+(a) The factors of 12 are 1, 2, 3, 4, 6 and 12. Only 1, 2, 3 and 6 also divide 18 and 30. Their HCF is 6, so the largest cubes measure 6 cm × 6 cm × 6 cm.
+[Topic] CHAPTER 01 REVISION
+# 4   How many cubes fit?
+(b) Divide each dimension by the edge length of one cube, 6 cm.
+[Working] 30 ÷ 6 = 5 along       12 ÷ 6 = 2 deep       18 ÷ 6 = 3 high
+[Legend] Five by two makes ten cubes in a layer. Stack three layers. Fig. 62
+There are 5 × 2 × 3 = 30 cubes.
+[PNEnd] END PANEL CH01-PAGE122-PANEL02

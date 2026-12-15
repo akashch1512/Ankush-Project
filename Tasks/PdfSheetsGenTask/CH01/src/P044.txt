@@ -1,0 +1,66 @@
+[PGHeading] The Street That Would Not Light — PAGE 044
+[PGID] CH01-PAGE044     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.2A
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE044
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE044
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.2A
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.2A
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: 05C / T1.2A     /     Applies to: T1.2A
+[PGCopy] Practise on the supplied lists.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.2A
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.2A
+[PGMeta] Carried forward from: 30     /     Teaching page 22     /     Applies to: T1.2A / Fig. 30
+[PGCopy] Use one scale. Place positive multiples of 3 and 4 through 36 on separate rows with matching 12, 24, 36 in gold vertical bands. Their first positive match is 12.
+[PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.2A / 30
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRSilent] BEGIN PRINT TEACHING    /    T1.2A    •    Draft 12, pp. 22–23    /    Return at 05D
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE044     /     CH01-PAGE044-PANEL01 · CH01-PAGE044-PANEL02
+[PNHeading] PANEL CH01-PAGE044-PANEL01
+[PNID] SOURCE: T1.2A / Draft 12, p. 22
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE044-PANEL01 / T1.2A
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE044-PANEL01 / T1.2A
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE044-PANEL01 / T1.2A
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE044-PANEL01 / T1.2A
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE044-PANEL01 / T1.2A
+[PNMeta] SOURCE: 30     /     Teaching page 22     /     APPLIES TO: CH01-PAGE044-PANEL01 / T1.2A / Fig. 30
+[PNCopy] Use one scale. Place positive multiples of 3 and 4 through 36 on separate rows with matching 12, 24, 36 in gold vertical bands. Their first positive match is 12.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE044-PANEL01 / T1.2A / 30
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] 1.2   MULTIPLES AND FACTORS
+# When do two counts meet?
+Two alarms start together. When will they ring together again? If you’re packing gifts, how many identical packs can you make? We’ll learn how to tell which question needs multiples and which needs factors.
+## Count in threes
+One group of 3 gives 3. Two groups give 6. Add another group and you have 9. Keep counting.
+[Working] 1 × 3 = 3       2 × 3 = 6       3 × 3 = 9       4 × 3 = 12
+The answers are multiples of 3. To find the positive multiples of any positive integer, multiply it by 1, 2, 3 and so on. Now count in fours too. Trace the top row, then the bottom row. Which numbers sit exactly above each other?
+[Legend] The rows use the same scale. Follow the gold strips to find the matches. Fig. 30
+The rows meet at 12, 24 and 36. These are common multiples of 3 and 4. Counting on gives 39, 42, 45, 48 in threes and 40, 44, 48 in fours. There’s another match at 48.
+[PNEnd] END PANEL CH01-PAGE044-PANEL01
+[PNHeading] PANEL CH01-PAGE044-PANEL02
+[PNID] SOURCE: T1.2A / Draft 12, p. 22
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE044-PANEL02 / T1.2A
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE044-PANEL02 / T1.2A
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE044-PANEL02 / T1.2A
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE044-PANEL02 / T1.2A
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE044-PANEL02 / T1.2A
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## Which match comes first?
+Look at the positive multiples of 4 in order. 4 and 8 miss the top row. 12 is in both rows. We call the smallest positive match the lowest common multiple, or LCM. You may also hear “least common multiple”.
+[Working] 4 × 3 = 12       3 × 4 = 12
+[Tip] Zero is a multiple of both numbers too, since 0 × 3 = 0 and 0 × 4 = 0. The LCM is the first match after zero. That’s the wait until two alarms ring together again.
+[PNEnd] END PANEL CH01-PAGE044-PANEL02

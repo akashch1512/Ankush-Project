@@ -1,0 +1,76 @@
+[PGHeading] The Street That Would Not Light — PAGE 116
+[PGID] CH01-PAGE116     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: R01
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE116
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE116
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: R01
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: 10A / R01     /     Applies to: R01
+[PGCopy] Key Ideas, all nine revision tasks, score out of 27 and reflection.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
+[PGMeta] Carried forward from: 58     /     Teaching page 57     /     Applies to: R01 / Fig. 58
+[PGCopy] 6 to 10, four steps right. Use the short recap scale 5–12. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
+[PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: R01 / 58 · 59
+[PGMeta] Carried forward from: 59     /     Teaching page 57     /     Applies to: R01 / Fig. 59
+[PGCopy] 8 to 3, five steps left. Use the short recap scale 2–9. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRSilent] BEGIN PRINT TEACHING    /    R01    •    Draft 12, pp. 57–66    /    Return at 10B
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE116     /     CH01-PAGE116-PANEL01 · CH01-PAGE116-PANEL02
+[PNHeading] PANEL CH01-PAGE116-PANEL01
+[PNID] SOURCE: R01 / Draft 12, p. 57
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01
+[PNMeta] SOURCE: 58     /     Teaching page 57     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01 / Fig. 58
+[PNCopy] 6 to 10, four steps right. Use the short recap scale 5–12. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01 / 58 · 59
+[PNMeta] SOURCE: 59     /     Teaching page 57     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01 / Fig. 59
+[PNCopy] 8 to 3, five steps left. Use the short recap scale 2–9. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] KEY IDEAS   •   CHAPTER 01
+# How do the signs work?
+## Adding and subtracting
+Add a positive number to move right. Start at 6 and add 4.
+[Legend] 6 + 4 = 10 Fig. 58
+Subtract a positive number to move left. Start at 8 and subtract 5.
+[Legend] 8 − 5 = 3 Fig. 59
+Adding a negative moves you left. Subtracting a negative moves you right.
+[Working] 2 + (−3) = 2 − 3 = −1
+[Working] 2 − (−3) = 2 + 3 = 5
+[PNEnd] END PANEL CH01-PAGE116-PANEL01
+[PNHeading] PANEL CH01-PAGE116-PANEL02
+[PNID] SOURCE: R01 / Draft 12, p. 57
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE116-PANEL02 / R01
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE116-PANEL02 / R01
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE116-PANEL02 / R01
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE116-PANEL02 / R01
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE116-PANEL02 / R01
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## Multiplying and dividing
+For two non-zero numbers, different signs give a negative answer.
+[Working] 3 × (−2) = −(3 × 2) = −6
+[Working] −3 × 2 = −(3 × 2) = −6
+[Working] 64 ÷ (−4) = −(64 ÷ 4) = −16
+[Working] (−64) ÷ 4 = −(64 ÷ 4) = −16
+Matching signs give a positive answer.
+[Working] (−3) × (−2) = 6          (−12) ÷ (−3) = 4
+Check a division by multiplying back. For example, (−16) × (−4) = 64. You can multiply by zero, but you cannot divide by zero.
+[PNEnd] END PANEL CH01-PAGE116-PANEL02

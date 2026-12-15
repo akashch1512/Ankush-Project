@@ -1,0 +1,55 @@
+[PGHeading] The Street That Would Not Light — PAGE 079
+[PGID] CH01-PAGE079     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.3
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE079
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE079
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: 07A / T1.3     /     Applies to: T1.3
+[PGCopy] Keep all eleven tests.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE079-PANEL01
+[PNID] SOURCE: T1.3 / Draft 12, p. 39
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE079-PANEL01 / T1.3
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE079-PANEL01 / T1.3
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE079-PANEL01 / T1.3
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: 07A / T1.3     /     APPLIES TO: CH01-PAGE079-PANEL01 / T1.3
+[PNCopy] Keep all eleven tests.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE079-PANEL01 / T1.3
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE079-PANEL01 / T1.3
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## 2   Try all eleven divisors
+For each number, check divisibility by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 and 100.
+(a) 28 350  (b) 15 876  (c) 7 654 320
+[Check] Check your method
+Write down the digit sum and the last three digits of each number. Then work through the test for 7. Use each new result for the next step.
+(a) 28 350 ends in 350. Its digit sum is 2 + 8 + 3 + 5 + 0 = 18.
+[Working] 2835 − 2 × 0 = 2835
+[Working] 283 − 2 × 5 = 273
+[Working] 27 − 2 × 3 = 21
+21 is divisible by 7, so 28 350 passes.
+(b) 15 876 ends in 876. Its digit sum is 1 + 5 + 8 + 7 + 6 = 27.
+[Working] 1587 − 2 × 6 = 1575
+[Working] 157 − 2 × 5 = 147
+[Working] 14 − 2 × 7 = 0
+0 is divisible by 7, so 15 876 passes.
+(c) 7 654 320 ends in 320. Its digit sum is 7 + 6 + 5 + 4 + 3 + 2 + 0 = 27.
+[Working] 765 432 − 2 × 0 = 765 432
+[Working] 76 543 − 2 × 2 = 76 539
+[Working] 7653 − 2 × 9 = 7635
+[Working] 763 − 2 × 5 = 753
+[Working] 75 − 2 × 3 = 69
+69 is one less than 70, so 7 654 320 fails the test for 7.
+[PNEnd] END PANEL CH01-PAGE079-PANEL01

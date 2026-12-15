@@ -1,0 +1,36 @@
+[PGHeading] The Street That Would Not Light — PAGE 070
+[PGID] CH01-PAGE070     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.3
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE070
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE070
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE070-PANEL01
+[PNID] SOURCE: T1.3 / Draft 12, p. 34
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE070-PANEL01 / T1.3
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE070-PANEL01 / T1.3
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE070-PANEL01 / T1.3
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE070-PANEL01 / T1.3
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE070-PANEL01 / T1.3
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## Divisible by 6
+Look at the multiples of 3 again. Read only the even ones.
+[Working] 3,    6,    9,    12,    15,    18,    21,    24,    27,    30, …
+You get 6, 12, 18, 24, 30, … . Every second multiple of 3 is even. That’s why a number must pass both the 2 and the 3 tests to be divisible by 6.
+3456 ends in 6. It’s even. Its digit sum is 3 + 4 + 5 + 6 = 18. Since 18 is divisible by 3, 3456 passes both tests.
+482 is even, too. But 4 + 8 + 2 = 14. That fails the test for 3, so 482 fails the test for 6.
+[Tip] If a number has fewer digits than a test asks for, use the whole number. To test 8 for divisibility by 4, just check 8 ÷ 4 = 2.
+[PNEnd] END PANEL CH01-PAGE070-PANEL01

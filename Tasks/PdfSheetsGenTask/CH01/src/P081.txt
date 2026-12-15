@@ -1,0 +1,91 @@
+[PGHeading] The Street That Would Not Light — PAGE 081
+[PGID] CH01-PAGE081     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.3
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE081
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: Q06
+[PGCopy] Leave room above mouths for tails that do not cross.
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE081
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: Q06
+[PGCopy] Open the actual primary file named by the beat. Apply the stated changes.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: Q06
+[PGCopy] Remove image headers, arrows and callouts.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: Q06
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: Q06
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: Q06
+[PGCopy] Night    Moonlight stays cool, with local working pools.
+[PGMeta] Carried forward from: 07A / T1.3     /     Applies to: Q06
+[PGCopy] Seals intact and dust covered.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: Q06
+[PGMeta] Carried forward from: 07A     /     Applies to: Q06
+[PGCopy] M01    •    Face the right end from the aisle. Preserve the right upright, brass clips, seals and bench edge.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: Q06
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: Q06
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: 47     /     Teaching page 40     /     Applies to: T1.3 / Table 47
+[PGCopy] Show possible sums 15, 18 and 21, then subtract 14 to get candidate digits 1, 4 and 7. Reject 4 because 18 is divisible by 9. Keep the navy header above aligned rows and use words as well as colour.
+[PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 47
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE081-PANEL01
+[PNID] SOURCE: T1.3 / Draft 12, p. 40
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE081-PANEL01 / T1.3
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE081-PANEL01 / T1.3
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE081-PANEL01 / T1.3
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE081-PANEL01 / T1.3
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE081-PANEL01 / T1.3
+[PNMeta] SOURCE: 47     /     Teaching page 40     /     APPLIES TO: CH01-PAGE081-PANEL01 / T1.3 / Table 47
+[PNCopy] Show possible sums 15, 18 and 21, then subtract 14 to get candidate digits 1, 4 and 7. Reject 4 because 18 is divisible by 9. Keep the navy header above aligned rows and use words as well as colour.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE081-PANEL01 / T1.3 / 47
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## 3   Which digits could go in the square?
+The five-digit number 2345□ is divisible by 3 but not by 9. What could the missing digit be?
+[Check] Check your method
+Add the known digits. 2 + 3 + 4 + 5 = 14. The missing digit can be anything from 0 to 9, so the smallest possible sum is 14 and the largest is 23. Which multiples of 3 lie between them?
+| Digit sum | Missing digit | Does it pass both conditions? |
+| 15 | 15 − 14 = 1 | Yes. 15 divides by 3 but not by 9. |
+| 18 | 18 − 14 = 4 | No. 18 also divides by 9. |
+| 21 | 21 − 14 = 7 | Yes. 21 divides by 3 but not by 9. |
+[Legend] Table 47
+Only 1 and 7 work. The two numbers are 23 451 and 23 457. If you chose 4 too, look again at “but not by 9”.
+[PNEnd] END PANEL CH01-PAGE081-PANEL01
+[PNHeading] PANEL CH01-PAGE081-PANEL02
+[PNID] SOURCE: T1.3 / Q06
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNCopy] Open the actual primary file named by the beat. Apply the stated changes.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNCopy] Remove image headers, arrows and callouts.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNCopy] Night    Moonlight stays cool, with local working pools.
+[PNMeta] SOURCE: 07A / T1.3     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNCopy] Seals intact and dust covered.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNMeta] SOURCE: 07A     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNCopy] M01    •    Face the right end from the aisle. Preserve the right upright, brass clips, seals and bench edge.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE081-PANEL02 / Q06
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRCue] COMPANION   /   Q06     •     M01    /    S05-B01     •     Sealed-hook rack · right end
+[CRStage] Ahana tilts her head towards the missing digit, amused. Work lamp in her right hand. Frame only the edge of the sealed-hook rack.
+[CRLabel] PRINT COMPANION SPEECH    /    Ahana    •    Tail to Ahana’s mouth
+[CRTalk] I nearly stopped at 1. Imagine leaving 7 outside knocking!
+[PNEnd] END PANEL CH01-PAGE081-PANEL02

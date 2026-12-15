@@ -1,1 +1,75 @@
-# manuscript maths pre-scan: 0 statements hold. FAIL = evaluates false: a manuscript error, a deliberate mistake shown to students, or a scan artefact (words cut the statement). Read each in src/Pxxx.txt. SKIP = not evaluable
+# manuscript maths pre-scan: 411 statements hold. FAIL = evaluates false: a manuscript error, a deliberate mistake shown to students, or a scan artefact (words cut the statement). Read each in src/Pxxx.txt. SKIP = not evaluable
+P009	FAIL	2 + 3 = 1
+P009	FAIL	2 − 3 = −5
+P011	FAIL	3 − 4 + 5 = −7 + 5 = −2
+P013	FAIL	2 + (−4) = −2 − 4 = −6
+P021	SKIP	2. 7 − (−2) = 9
+P022	FAIL	2 − (−1) = −2 + 1 = −1
+P024	FAIL	6 − (−7) + (−1) = −6 + 7 − 1 = 1 − 1 = 0
+P028	SKIP	2 × 3 = 3 + 3 = 6         3 × 2 = 2 + 2 + 2 = 6
+P029	FAIL	3 × (−1) = −3         (−1) × 3 = −3
+P029	FAIL	3 × (−2) = −6         (−2) × 3 = −6
+P029	FAIL	3 × 2 = −(3 × 2) = −6
+P029	FAIL	4 × 5 = −(4 × 5) = −20
+P030	FAIL	3 + (−2) = −5
+P031	FAIL	6 ÷ 2 = −3
+P032	FAIL	45 ÷ (−9) = −5         (−45) ÷ 9 = −5
+P032	FAIL	81 ÷ (−27) = −3       (−81) ÷ 27 = −3
+P033	FAIL	45 ÷ 9 = −(45 ÷ 9) = −5
+P033	FAIL	75 ÷ 15 = −(75 ÷ 15) = −5
+P035	FAIL	2 + (−3) = −2 − 3 = −5
+P035	FAIL	2 − (−5) = −2 + 5 = 3
+P035	FAIL	5 − (−7) = −5 + 7 = 2
+P036	FAIL	3 − (−1) − (−5) = −3 + 1 + 5 = −2 + 5 = 3
+P036	FAIL	5 + (−15) − (−12) = −5 − 15 + 12 = −20 + 12 = −8
+P036	FAIL	7 × 17 = −(7 × 17) = −119
+P036	FAIL	180 ÷ 15 = −(180 ÷ 15) = −12
+P037	FAIL	−2 = 24 − 2 = 22
+P037	SKIP	22 ≠ 26. (
+P044	SKIP	1 × 3 = 3       2 × 3 = 6       3 × 3 = 9       4 × 3 = 12
+P044	SKIP	4 × 3 = 12       3 × 4 = 12
+P045	SKIP	5) = 30
+P046	SKIP	6 × 4 = 24         8 × 3 = 24
+P046	SKIP	9) = 36
+P053	SKIP	15) = 3
+P053	SKIP	117) = 9
+P055	SKIP	9 × 19 = 171        9 × 3 = 27        9 × 7 = 63
+P067	FAIL	7 ÷ 2 = 3
+P069	SKIP	123 456 ÷ 3 = 41 152
+P069	SKIP	37 524 = 375 × 100 + 24
+P071	FAIL	7 = 7 × (−1)
+P073	SKIP	824. 824 ÷ 8 = 103
+P075	SKIP	38 − 2 × 4 = 30. 30
+P079	SKIP	765 432 − 2 × 0 = 765 432
+P079	SKIP	76 543 − 2 × 2 = 76 539
+P096	SKIP	423² − 21² − √(10 404) = 178 929 − 441 − 102
+P098	SKIP	4² − 3² = 16 − 9 = 7          4 + 3 = 7
+P098	SKIP	40 000 − 39 601 = 399
+P098	FAIL	√32 + √25 = √(32 + 25) = √57
+P098	FAIL	√32 + √25 ≈ 5.66 + 5 = 10.66
+P099	SKIP	5² = 5 × 5 = 25       12² = 12 × 12 = 144
+P109	SKIP	64³ = 4096 × 64 = 262 144
+P110	FAIL	(3 + 5)³ < 3³ + 5³
+P111	FAIL	6³ − 16 ÷ 2² + 6 = 56
+P116	FAIL	(−3) × (−2) = 6          (−12) ÷ (−3) = 4
+P118	SKIP	8) = 24
+P118	SKIP	8) = 2
+P120	FAIL	6 + (−5) = −6 − 5 = −11
+P120	FAIL	6 − (−3) = −6 + 3 = −3
+P120	FAIL	11 + 5 − 8 = −6 − 8 = −14
+P120	FAIL	15 × 8 = −(15 × 8) = −120
+P121	SKIP	120 ÷ 3 = 40         120 ÷ 5 = 24         120 ÷ 8 = 15
+P123	SKIP	1 234 567 − 2 × 8 = 1 234 551
+P123	SKIP	123 455 − 2 × 1 = 123 453
+P123	SKIP	12 345 − 2 × 3 = 12 339
+P125	SKIP	100 ÷ 2 = 50       100 ÷ 4 = 25       100 ÷ 5 = 20
+P125	SKIP	100 ÷ 10 = 10       100 ÷ 25 = 4
+P126	SKIP	10 800 = 7 × 1542 + 6
+P126	SKIP	12 600 = 7 × 1800
+P126	SKIP	12 600 ÷ 100 = 126
+P126	SKIP	12 600 ÷ 8 = 1575
+P126	SKIP	12 600 ÷ 9 = 1400
+P126	SKIP	12 600 ÷ 7 = 1800
+P129	SKIP	6. 6 + 6 = 12
+P144	FAIL	4 − (−7) = −11
+P144	FAIL	3² + 4² = 7²

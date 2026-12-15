@@ -1,0 +1,60 @@
+[PGHeading] The Street That Would Not Light — PAGE 092
+[PGID] CH01-PAGE092     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.4
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE092
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE092
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.4
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.4
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: 08C / T1.4     /     Applies to: T1.4
+[PGCopy] Preserve the scope of each radical including the long bar over the sum.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.4
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.4
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE092-PANEL01
+[PNID] SOURCE: T1.4 / Draft 12, p. 43
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE092-PANEL01 / T1.4
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE092-PANEL01 / T1.4
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE092-PANEL01 / T1.4
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: 08C / T1.4     /     APPLIES TO: CH01-PAGE092-PANEL01 / T1.4
+[PNCopy] Preserve the scope of each radical including the long bar over the sum.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE092-PANEL01 / T1.4
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE092-PANEL01 / T1.4
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] 1.4   SQUARES AND SQUARE ROOTS
+# What if you know the area?
+Take the same 25 tiles. Could you make a square with four tiles on each side? You would use 4 × 4 = 16. Six on each side would take 6 × 6 = 36. We need a number that gives exactly 25 when multiplied by itself.
+## A square root takes us back to a side
+Five works. Write √25 and read it as “the square root of 25”.
+√25 = 5 because 5² = 25
+A square with area 25 cm² has a side of 5 cm. The answer is a length, so we use centimetres again.
+[PNEnd] END PANEL CH01-PAGE092-PANEL01
+[PNHeading] PANEL CH01-PAGE092-PANEL02
+[PNID] SOURCE: T1.4 / Draft 12, p. 43
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE092-PANEL02 / T1.4
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE092-PANEL02 / T1.4
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE092-PANEL02 / T1.4
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE092-PANEL02 / T1.4
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE092-PANEL02 / T1.4
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## Which root does √ mean?
+Both 2 × 2 = 4 and (−2) × (−2) = 4. So 2 and −2 are both square roots of 4. The sign √ asks for the root that is positive or zero.
+√4 = 2 because 2² = 4
+√100 = 10 because 10² = 100
+√169 = 13 because 13² = 169
+Calculator check   Press √, then enter 121 and press =. Check that all three digits sit under the bar. You should get 11. Check by multiplying 11 × 11 = 121.
+[PNEnd] END PANEL CH01-PAGE092-PANEL02

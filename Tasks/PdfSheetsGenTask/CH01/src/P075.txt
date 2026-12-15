@@ -1,0 +1,58 @@
+[PGHeading] The Street That Would Not Light — PAGE 075
+[PGID] CH01-PAGE075     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.3
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE075
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE075
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.3
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: 07A / T1.3     /     Applies to: T1.3
+[PGCopy] Keep all eleven tests.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
+[PGMeta] Carried forward from: 43     /     Teaching page 37     /     Applies to: T1.3 / Table 43
+[PGCopy] Keep 3840 and eleven divisors in order. Show each test and result. The second 7 step reaches 30. Mark 7, 9, 25 and 100 as No. Keep the navy header above aligned rows and use words as well as colour.
+[PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 43
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE075-PANEL01
+[PNID] SOURCE: T1.3 / Draft 12, p. 37
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: 07A / T1.3     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
+[PNCopy] Keep all eleven tests.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
+[PNMeta] SOURCE: 43     /     Teaching page 37     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3 / Table 43
+[PNCopy] Keep 3840 and eleven divisors in order. Show each test and result. The second 7 step reaches 30. Mark 7, 9, 25 and 100 as No. Keep the navy header above aligned rows and use words as well as colour.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3 / 43
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[Topic] 1.3   DIVISIBILITY TESTS
+# Example 12   Eleven checks on 3840
+Check whether 3840 is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 or 100.
+[Check] Let’s work it through
+A divisor is the number you’re dividing by. First add the digits just once. 3 + 8 + 4 + 0 = 15. We can use that sum for 3, 6 and 9.
+| Divisor | Working for 3840 | Divisible? |
+| 2 | Last digit 0 is even. | Yes |
+| 3 | Digit sum 15 = 3 × 5. | Yes |
+| 4 | 40 ÷ 4 = 10. | Yes |
+| 5 | Last digit is 0. | Yes |
+| 6 | Both the 2-test and the 3-test pass. | Yes |
+| 7 | 384 − 2 × 0 = 384. Then 38 − 2 × 4 = 30. 30 is not a multiple of 7. | No |
+| 8 | 840 ÷ 8 = 105. | Yes |
+| 9 | Digit sum 15 is not a multiple of 9. | No |
+| 10 | Last digit is 0. | Yes |
+| 25 | Ending 40 is not 00, 25, 50 or 75. | No |
+| 100 | Ending 40 is not 00. | No |
+[Legend] Table 43
+So the divisors that work are 2, 3, 4, 5, 6, 8 and 10. Look at the row for 7. We had to use the test twice before the result was easy to recognise.
+[PNEnd] END PANEL CH01-PAGE075-PANEL01

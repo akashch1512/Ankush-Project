@@ -1,0 +1,140 @@
+[PGHeading] The Street That Would Not Light — PAGE 115
+[PGID] CH01-PAGE115     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: CH01-PAGE115
+[PGMeta] Carried forward from: How to read and extract a scene / One image at a time     /     Applies to: 10A-A · 10A-B
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: 10A-A · 10A-B
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE115
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: 10A-A · 10A-B · CH01-PAGE115
+[PGCopy] Leave room above mouths for tails that do not cross.
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE115
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: CH01-PAGE115
+[PGCopy] Reference order    The map fixes physical positions. The master fixes the setting.
+[PGMeta] Carried forward from: How to read and extract a scene / Reference order     /     Applies to: 10A-A · 10A-B
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: CH01-PAGE115
+[PGCopy] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location.
+[PGMeta] Carried forward from: How to read and extract a scene / A change of view     /     Applies to: 10A-A · 10A-B
+[PGMeta] Carried forward from: The street at a glance / Map     /     Applies to: 10A-A · 10A-B
+[PGCopy] The mirror farther left faces the cube on the right. The moonline runs along the right paving edge.
+[PGMeta] Carried forward from: The street at a glance / Cast     /     Applies to: 10A-A · 10A-B
+[PGMeta] Carried forward from: The street at a glance / Hands     /     Applies to: 10A-A · 10A-B
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 10A-A · 10A-B
+[PGCopy] Keep all five board names in order.
+[PGMeta] Carried forward from: The street at a glance / Fixed lettering     /     Applies to: 10A-A · 10A-B
+[PGCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PGMeta] Carried forward from: The street at a glance / Night     /     Applies to: 10A-A · 10A-B
+[PGMeta] Carried forward from: Readiness board on the cube wall / top to bottom / 09C-C onwards     /     Applies to: 10A-A · 10A-B
+[PGCopy] 09C-C onwards    CUBE is fifth.
+[PGMeta] Carried forward from: What stays in the same place / S07     /     Applies to: 10A-A · 10A-B
+[PGCopy] S07    Face the cube plinth. Readiness board to its right, down-pull handle beyond it.
+[PGMeta] Carried forward from: 09A     /     Applies to: 10A-A · 10A-B
+[PGCopy] Keep the moonline along the paving edge, its brass cover closed.
+[PGMeta] Carried forward from: 09C-A     /     Applies to: 10A-A · 10A-B
+[PGCopy] Show four blocks along each visible edge.
+[PGMeta] Carried forward from: 09C-A     /     Applies to: 10A-A · 10A-B
+[PGCopy] Keep the plinth height fixed.
+[PGMeta] Carried forward from: 09C-C     /     Applies to: 10A-A · 10A-B
+[PGCopy] Frame secured. Now show all five indicators white. Keep the handle up and brass cover closed. Hold a dark arch above the lit readiness board.
+[PGMeta] Carried forward from: Reference files and handover / Location key     /     Applies to: 10A-A · 10A-B · CH01-PAGE115
+[PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: 10A-A · 10A-B
+[PGCopy] M01    Cube plinth beneath lantern towers.png
+[PGMeta] Carried forward from: Reference files and handover / S07     /     Applies to: 10A-A · 10A-B
+[PGCopy] S07    B01 towers  •  D01 cube  •  D02 board  •  D03 crooked cover  •  D04 gap
+[PGMeta] SURFACE OWNER: CH01-PAGE040 / 04C-B / 02 PRINT ON OBJECT     /     APPLIES TO: 10A-A · 10A-B
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[CRScene] 10A    /    Before they try the street
+[CRBase] M01    •    At the finished cube. Staff against the wall, work lamp on safe paving. The Carrying Helper stands back. Ahana faces the readiness board, Tez at her ankle. Navya has picked up the work record and holds it in her left hand. Vihaan looks over her shoulder. All five white. Main arches dark.
+[PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE115     /     CH01-PAGE115-PANEL01 · CH01-PAGE115-PANEL02
+[PNHeading] PANEL CH01-PAGE115-PANEL01
+[PNID] SOURCE: 10A / 10A-A
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] The mirror farther left faces the cube on the right. The moonline runs along the right paving edge.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] Keep all five board names in order.
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 09C-C onwards     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] 09C-C onwards    CUBE is fifth.
+[PNMeta] SOURCE: What stays in the same place / S07     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] S07    Face the cube plinth. Readiness board to its right, down-pull handle beyond it.
+[PNMeta] SOURCE: 09A     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] Keep the moonline along the paving edge, its brass cover closed.
+[PNMeta] SOURCE: 09C-A     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] Show four blocks along each visible edge.
+[PNMeta] SOURCE: 09C-A     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] Keep the plinth height fixed.
+[PNMeta] SOURCE: 09C-C     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: 10A     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] M01    •    At the finished cube. Staff against the wall, work lamp on safe paving. The Carrying Helper stands back. Ahana faces the readiness board, Tez at her ankle. Navya has picked up the work record and holds it in her left hand. Vihaan looks over her shoulder. All five white. Main arches dark.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S07     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNCopy] S07    B01 towers  •  D01 cube  •  D02 board  •  D03 crooked cover  •  D04 gap
+[PNMeta] SURFACE OWNER: CH01-PAGE040-PANEL02 / 04C-B / 02 PRINT ON OBJECT     /     APPLIES TO: CH01-PAGE115-PANEL01 / 10A-A
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   10A-A     /     S07-D01     /     Cube plinth, handle and moonline joint
+[CRStage] Medium on Navya’s right finger indicating the five fixed lights. Keep the complete frame visible and the raised handle untouched.
+[CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
+[CRTalk] That’s the last light!
+[PNEnd] END PANEL CH01-PAGE115-PANEL01
+[PNHeading] PANEL CH01-PAGE115-PANEL02
+[PNID] SOURCE: 10A / 10A-B
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / One image at a time     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: How to read and extract a scene / Reading path     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] Leave room above mouths for tails that do not cross.
+[PNMeta] SOURCE: How to read and extract a scene / Reference order     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: How to read and extract a scene / A change of view     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: The street at a glance / Map     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] The mirror farther left faces the cube on the right. The moonline runs along the right paving edge.
+[PNMeta] SOURCE: The street at a glance / Cast     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: The street at a glance / Hands     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] Keep all five board names in order.
+[PNMeta] SOURCE: The street at a glance / Fixed lettering     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] Show only the inscriptions visible in the crop. Never copy guide labels from reference art.
+[PNMeta] SOURCE: The street at a glance / Night     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: Readiness board on the cube wall / top to bottom / 09C-C onwards     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] 09C-C onwards    CUBE is fifth.
+[PNMeta] SOURCE: What stays in the same place / S07     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] S07    Face the cube plinth. Readiness board to its right, down-pull handle beyond it.
+[PNMeta] SOURCE: 09A     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] Keep the moonline along the paving edge, its brass cover closed.
+[PNMeta] SOURCE: 09C-A     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] Show four blocks along each visible edge.
+[PNMeta] SOURCE: 09C-A     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] Keep the plinth height fixed.
+[PNMeta] SOURCE: 09C-C     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: 10A     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] M01    •    At the finished cube. Staff against the wall, work lamp on safe paving. The Carrying Helper stands back. Ahana faces the readiness board, Tez at her ankle. Navya has picked up the work record and holds it in her left hand. Vihaan looks over her shoulder. All five white. Main arches dark.
+[PNMeta] SOURCE: 10A-A     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] Keep the complete frame visible and the raised handle untouched.
+[PNMeta] SOURCE: Reference files and handover / Location key     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNMeta] SOURCE: Reference files and handover / M01     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] M01    Cube plinth beneath lantern towers.png
+[PNMeta] SOURCE: Reference files and handover / S07     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNCopy] S07    B01 towers  •  D01 cube  •  D02 board  •  D03 crooked cover  •  D04 gap
+[PNMeta] SURFACE OWNER: CH01-PAGE040-PANEL02 / 04C-B / 02 PRINT ON OBJECT     /     APPLIES TO: CH01-PAGE115-PANEL02 / 10A-B
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+[CRMeta] CH01   10A-B     /     S07-D01     /     Cube plinth, handle and moonline joint
+[CRStage] Hold the group. Navya lowers her finger to the work record and opens it towards her friends. Leave the handle visible beyond them to hold the question through the review.
+[CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
+[CRTalk] Before we try the handle, let’s go over how we did it.
+[CRLabel] 02     PRINT FRIENDLY NARRATOR BRIDGE
+[CRVoice] You’ve helped with every job. Can you use the same ideas to solve a new set of problems?
+[PNEnd] END PANEL CH01-PAGE115-PANEL02

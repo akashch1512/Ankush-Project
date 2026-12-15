@@ -1,0 +1,56 @@
+[PGHeading] The Street That Would Not Light — PAGE 110
+[PGID] CH01-PAGE110     /     NON-PRINTING PAGE ASSIGNMENT
+[PGMark] NON-PRINTING PRODUCTION CONTEXT
+[PGMeta] Carried forward from: How to read and extract a scene / Print fields     /     Applies to: T1.5
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE110
+[PGMeta] Carried forward from: How to read and extract a scene / Reading path     /     Applies to: CH01-PAGE110
+[PGCopy] Avoid a tall panel spanning two ambiguous rows.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.5
+[PGCopy] Run the complete lesson in order.
+[PGMeta] Carried forward from: How to read and extract a scene / A teaching pause     /     Applies to: T1.5
+[PGCopy] Keep the reader’s attempt ahead of the check.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.5
+[PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.5
+[PGMeta] Carried forward from: 55     /     Teaching page 54     /     Applies to: T1.5 / Table 55
+[PGCopy] Keep the four pairs 1 and 2, 2 and 3, 3 and 5, 4 and 6. Show brackets only around the sums to be cubed. Compare 512 with 152 in the third row. Keep the navy header above aligned rows and use words as well as colour.
+[PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.5 / 55
+[PGStop] END NON-PRINTING PRODUCTION CONTEXT
+[PNHeading] PANEL CH01-PAGE110-PANEL01
+[PNID] SOURCE: T1.5 / Draft 12, p. 54
+[PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE110-PANEL01 / T1.5
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE110-PANEL01 / T1.5
+[PNCopy] Run the complete lesson in order.
+[PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE110-PANEL01 / T1.5
+[PNCopy] Keep the reader’s attempt ahead of the check.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE110-PANEL01 / T1.5
+[PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
+[PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE110-PANEL01 / T1.5
+[PNMeta] SOURCE: 55     /     Teaching page 54     /     APPLIES TO: CH01-PAGE110-PANEL01 / T1.5 / Table 55
+[PNCopy] Keep the four pairs 1 and 2, 2 and 3, 3 and 5, 4 and 6. Show brackets only around the sums to be cubed. Compare 512 with 152 in the third row. Keep the navy header above aligned rows and use words as well as colour.
+[PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE110-PANEL01 / T1.5 / 55
+[PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
+[PNMark] ORIGINAL PANEL CONTENT
+## 6   Cube a sum or add two cubes?
+(a) Use a calculator to evaluate both expressions in each pair.
+(i) (1 + 2)³ and 1³ + 2³
+(ii) (2 + 3)³ and 2³ + 3³
+(iii) (3 + 5)³ and 3³ + 5³
+(iv) (4 + 6)³ and 4³ + 6³
+(b) What do you notice about the results?
+(c) Which statements are true?
+(i) (3 + 5)³ > 3³ + 5³
+(ii) (3 + 5)³ ≠ 3³ + 5³
+(iii) (3 + 5)³ < 3³ + 5³
+[Check] Check your method
+(a) In the first column of answers, add inside the brackets and cube the total. In the second, cube each number separately, then add.
+| Pair | Cube the sum | Add the cubes |
+| (i) | (1 + 2)³ = 3³ = 27 | 1³ + 2³ = 1 + 8 = 9 |
+| (ii) | (2 + 3)³ = 5³ = 125 | 2³ + 3³ = 8 + 27 = 35 |
+| (iii) | (3 + 5)³ = 8³ = 512 | 3³ + 5³ = 27 + 125 = 152 |
+| (iv) | (4 + 6)³ = 10³ = 1000 | 4³ + 6³ = 64 + 216 = 280 |
+[Legend] Table 55
+(b) In each of these four pairs, cubing the sum gives a greater result.
+(c) Use row (iii). 512 is greater than 152. That also means they are unequal. Statements (i) and (ii) are true. Statement (iii) is false.
+[PNEnd] END PANEL CH01-PAGE110-PANEL01
