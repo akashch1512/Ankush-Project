@@ -4671,6 +4671,28 @@
      "note": "contact sheet QC: cast count and sheet identity plausible, held props/hands as brief, reserves calm, no lettering, restored-street lamp rule broadly followed; minor art flaws accepted"
     }
    ]
+  },
+  "P014-1v12": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P014-2v12": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
+  },
+  "P014-3v12": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P015-1v12": {
+   "status": "todo",
+   "attempts": [],
+   "note": ""
   }
  },
  "fix_queue": []

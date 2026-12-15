@@ -1533,6 +1533,51 @@
    ],
    "size": "2048x688",
    "quality": "high"
+  },
+  "P014-1v12": {
+   "prompt": "prompts/P014-1v12.md",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
+   ],
+   "size": "1024x1024",
+   "quality": "high"
+  },
+  "P014-2v12": {
+   "prompt": "prompts/P014-2v12.md",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "item:P014-1v12"
+   ],
+   "size": "1536x1024",
+   "quality": "high"
+  },
+  "P014-3v12": {
+   "prompt": "prompts/P014-3v12.md",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-B01.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png"
+   ],
+   "size": "1024x1024",
+   "quality": "high"
+  },
+  "P015-1v12": {
+   "prompt": "prompts/P015-1v12.md",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "item:P014-1v12"
+   ],
+   "size": "1024x1536",
+   "quality": "high"
   }
  }
 }
