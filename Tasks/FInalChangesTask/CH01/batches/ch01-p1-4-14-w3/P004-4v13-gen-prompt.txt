@@ -1,0 +1,20 @@
+Use case: ChandRush CH01 comic panel P004-4v13, visual beat CH01 02A C: Tara meets Ahana's eyes and indicates the 0 on the strip with her free left hand.
+Asset: one 3:2 landscape graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate S01-D02 (the controller with its number strip). Keep its architecture and every object exactly (its painted strip figures stay). Camera: medium two-shot from the paving: the number strip's 0 and its lower half at the left edge, Tara centre, Ahana right; the top 36 percent calm dark wall.
+- Image 2: size chart 'children + Tara'. Use ONLY for relative heights (and for the look of any character who has no sheet attached). Ignore its layout, background and any text.
+- Image 3: character sheet of Tara. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: the previous panel's finish (strip, lighting and costumes continuity only; never a face source)
+Character rules (binding): every character exactly as on the attached sheet or size chart (face, hair, outfit, colours, warm-brown skin tone). Heights as the size chart: Ahana, Vihaan and Navya each about 0.75 of Tara's height; Tez the tiger cub about 0.22 of Tara's height, his head below Ahana's knee; same ground plane. Hands have exactly five fingers; no extra limbs. Ahana's brass hand-lantern is the ONLY thing she holds and it is always in her RIGHT hand (seen from behind, her right hand is on the screen-right side of her body; seen from the front, it is on screen-left); her left hand holds nothing. Tara's brass staff is always in her RIGHT hand. Tara is a calm, wise old lady, never animated: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, calm eyes, no grin, no open mouth, no raised eyebrows, no head tilt, small slow gestures, upright posture; her face matches the Tara sheet.
+Characters and action (one per item):
+1. Tara (Image 3): centre, head at y about 0.42, standing in three-quarter view FACING SCREEN-LEFT towards the strip, her head turned back to meet Ahana's eyes; her LEFT arm (the arm nearer the camera) is extended and her hand indicates the 0 on the strip at the left; her brass staff stands upright in her RIGHT hand, on the far side of her body (screen-right of her torso, behind her); calm, composed, serene.
+2. Ahana (Image 4): right, head at y about 0.48, facing Tara, listening, intent; the brass hand-lantern in her RIGHT hand; left hand empty.
+Two characters only. The pointer stays at 0.
+Props and states: strip numbers in view as painted by the plate (short figures); both red warning lamps OFF (dark glass).
+Physical inscriptions: the plate's own strip figures only.
+Reserved empty areas for lettering: the top 36 percent over the dark wall above both heads, full width; the bottom 8 percent kept simple paving.
+Lighting (exact): night, full moon, cool moonlight. Every fixed street lamp except the lift's single wall lamp beside the controller is OFF and dark. The lift wall lamp is lit (amber). BOTH red warning lamps on the controller are OFF: dark red glass, no glow, no red light on the brass or paving. The lamp inside the lift car is off. The other warm light is Ahana's brass hand-lantern.
+
+Style: match Image 1's finish: premium semi-realistic painterly 2.5D graphic-novel illustration; characters in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by moonlight and the lamps stated.
+Do not show: any speech bubble, caption, title, label, sign text, arrow, watermark, signature or lettering of any kind; extra characters; duplicate or invented props (no second stick, no extra lantern, no extra handle); any glowing red lamp; moved or invented background objects; mirrored outfits.

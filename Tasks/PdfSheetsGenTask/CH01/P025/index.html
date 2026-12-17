@@ -7,121 +7,20 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  .page.ledger { color:#1d2433; font-family:"Source Sans 3",sans-serif; overflow:hidden; background:#EEF0EC;  }
-  .blk { position:absolute; }
-  .tbox { font-size:14pt; line-height:18pt; }
-  .tbox .th { font:700 16pt/20pt "Source Sans 3",sans-serif; color:#122A45; margin:0 0 3pt; white-space:nowrap; }
-  .tbox p { margin:0 0 3pt; }
-  .tbox .row { display:block; white-space:nowrap; margin:0 0 2pt; }
-  .tbox .eqr { display:block; white-space:nowrap; margin:0 0 4pt; font-weight:600; line-height:20pt; }
-  .lb { font-weight:700; color:#1F6F6B; }
-  .gap { display:inline-block; width:12pt; }
-  .pagemark svg { display:none; }
-  .bal { position:absolute; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3",sans-serif; padding:7pt 12pt 8pt; border-radius:14pt; border:.8pt solid #2a2f3a; box-shadow:0 1pt 3pt rgba(0,0,0,.3); text-align:center; }
-  .bal svg { position:absolute; overflow:visible; }
-
+  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
 </style>
 </head>
 <body>
 <div class="page ledger" id="page" data-chapter="CH01" data-page="P025">
-<svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
- <defs>
-  <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e4318"/><stop offset=".22" stop-color="#f3d58f"/><stop offset=".5" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
-  <linearGradient id="pipeV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".3" stop-color="#f3d58f"/><stop offset=".6" stop-color="#c98f45"/><stop offset="1" stop-color="#6e4318"/></linearGradient>
-  <linearGradient id="nose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dca0"/><stop offset=".5" stop-color="#c98f45"/><stop offset="1" stop-color="#7c4c1a"/></linearGradient>
-  <linearGradient id="navyS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1f3d"/><stop offset="1" stop-color="#234d95"/></linearGradient>
-  <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
- </defs>
- <!-- navy lacquer hairlines at left and right -->
- <rect x="0" y="0" width="7" height="648" fill="url(#navyS)"/>
- <rect x="857" y="0" width="7" height="648" fill="#0d1f3d"/>
- <path d="M7.5 0 V648" stroke="#c9a24a" stroke-width=".7"/><path d="M856.5 0 V648" stroke="#c9a24a" stroke-width=".7"/>
- <!-- top: brass pipe rail with clamps and two blank sign cards -->
- <path d="M0 22 H864" stroke="#3d240b" stroke-opacity=".25" stroke-width="4" filter="url(#soft)"/>
- <rect x="0" y="8" width="864" height="11" fill="url(#pipe)"/>
- <path d="M0 10.4 H864" stroke="#fff0c4" stroke-width=".7" stroke-opacity=".8"/>
- <g fill="url(#nose)" stroke="#5a3510" stroke-width=".5">
-  <rect x="58" y="5" width="9" height="17" rx="1.6"/><rect x="298" y="5" width="9" height="17" rx="1.6"/>
-  <rect x="520" y="5" width="9" height="17" rx="1.6"/><rect x="800" y="5" width="9" height="17" rx="1.6"/>
- </g>
- <g>
-  <path d="M742 19 V26 M786 19 V26" stroke="#b3722f" stroke-width="1"/>
-  <rect x="728" y="26" width="28" height="19" rx="1.5" fill="#FBF7EE" stroke="#b3722f" stroke-width=".7"/>
-  <rect x="772" y="26" width="28" height="19" rx="1.5" fill="#FBF7EE" stroke="#b3722f" stroke-width=".7"/>
-  <circle cx="742" cy="28.5" r="1.2" fill="#6e4318"/><circle cx="786" cy="28.5" r="1.2" fill="#6e4318"/>
- </g>
- <!-- bottom: cream marble counter lip, brass nosing, brass pipe end -->
- <image href="assets/img/MARBLE.jpg" x="0" y="612" width="552" height="36" preserveAspectRatio="none"/>
- <rect x="0" y="612" width="552" height="36" fill="#cfd8e6" fill-opacity=".14"/>
- <rect x="0" y="610" width="552" height="4.2" fill="url(#nose)" stroke="#5a3510" stroke-width=".4"/>
- <rect x="0" y="614.2" width="552" height="2" fill="#0c1933" fill-opacity=".18"/>
- <rect x="24" y="560" width="13" height="52" fill="url(#pipeV)" stroke="#5a3510" stroke-width=".5"/>
- <rect x="20" y="604" width="21" height="8" rx="1.5" fill="url(#nose)" stroke="#5a3510" stroke-width=".5"/>
- <rect x="22" y="556" width="17" height="6" rx="1.5" fill="url(#nose)" stroke="#5a3510" stroke-width=".5"/>
- <circle cx="25.5" cy="608" r="1.2" fill="#fff0c4"/><circle cx="35.5" cy="608" r="1.2" fill="#fff0c4"/>
-<rect x="547" y="609" width="6" height="39" rx="1.5" fill="url(#nose)" stroke="#5a3510" stroke-width=".5"/></svg>
-<div class="blk" style="left:40pt; top:30pt; font-weight:700; font-size:34pt; line-height:42pt; color:#122A45; letter-spacing:.01em">Practice 1A</div>
-<div class="tbox" style="left:272pt; top:34pt; width:430pt;">Try each question before uncovering the working. Use the number line if a negative sign makes you hesitate.</div>
-<div class="tbox" style="left:40pt; top:96pt; width:384pt;"><div class="th">1 Evaluate</div><span class="row"><span class="lb">(a)</span> 7 + (−3) <span class="gap"></span><span class="lb">(b)</span> −2 + (−3) <span class="gap"></span><span class="lb">(c)</span> 17 − (−2)</span><span class="row"><span class="lb">(d)</span> −2 − (−5) <span class="gap"></span><span class="lb">(e)</span> −5 − (−7) <span class="gap"></span><span class="lb">(f)</span> 0 − (−9)</span></div>
-<div class="tbox" style="left:40pt; top:196pt; width:384pt;"><div class="th">Check your method</div><span class="eqr"><span class="lb">(a)</span> <b data-math="7 + (−3) = 7 − 3 = 4" style="font-weight:inherit; white-space:nowrap">7 + (−3) = 7 − 3 = 4</b></span><span class="eqr"><span class="lb">(b)</span> <b data-math="−2 + (−3) = −2 − 3 = −5" style="font-weight:inherit; white-space:nowrap">−2 + (−3) = −2 − 3 = −5</b></span><span class="eqr"><span class="lb">(c)</span> <b data-math="17 − (−2) = 17 + 2 = 19" style="font-weight:inherit; white-space:nowrap">17 − (−2) = 17 + 2 = 19</b></span><span class="eqr"><span class="lb">(d)</span> <b data-math="−2 − (−5) = −2 + 5 = 3" style="font-weight:inherit; white-space:nowrap">−2 − (−5) = −2 + 5 = 3</b></span><span class="eqr"><span class="lb">(e)</span> <b data-math="−5 − (−7) = −5 + 7 = 2" style="font-weight:inherit; white-space:nowrap">−5 − (−7) = −5 + 7 = 2</b></span><span class="eqr"><span class="lb">(f)</span> <b data-math="0 − (−9) = 0 + 9 = 9" style="font-weight:inherit; white-space:nowrap">0 − (−9) = 0 + 9 = 9</b></span><p style="margin:2pt 0 0">In (d), only −(−5) changes to +5. The starting number stays −2.</p></div>
-<div class="tbox" style="left:444pt; top:96pt; width:380pt;"><div class="th">2 Evaluate</div><span class="row"><span class="lb">(a)</span> 4 + 9 − 6 <span class="gap"></span><span class="lb">(b)</span> 17 − 7 − 8</span><span class="row"><span class="lb">(c)</span> 4 − 5 + 6 − 7 <span class="gap"></span><span class="lb">(d)</span> 6 − 8 − 9 + 2</span></div>
-<div class="tbox" style="left:444pt; top:196pt; width:380pt;"><div class="th">Check your method</div><p>Follow addition and subtraction from left to right:</p><span class="eqr"><span class="lb">(a)</span> <b data-math="4 + 9 − 6 = 13 − 6 = 7" style="font-weight:inherit; white-space:nowrap">4 + 9 − 6 = 13 − 6 = 7</b></span><span class="eqr"><span class="lb">(b)</span> <b data-math="17 − 7 − 8 = 10 − 8 = 2" style="font-weight:inherit; white-space:nowrap">17 − 7 − 8 = 10 − 8 = 2</b></span><span class="eqr"><span class="lb">(c)</span> <b data-math="4 − 5 + 6 − 7 = −1 + 6 − 7 = 5 − 7 = −2" style="font-weight:inherit; white-space:nowrap">4 − 5 + 6 − 7 = −1 + 6 − 7 = 5 − 7 = −2</b></span><span class="eqr"><span class="lb">(d)</span> <b data-math="6 − 8 − 9 + 2 = −2 − 9 + 2 = −11 + 2 = −9" style="font-weight:inherit; white-space:nowrap">6 − 8 − 9 + 2 = −2 − 9 + 2 = −11 + 2 = −9</b></span></div>
-<svg class="blk" style="left:624pt; top:352pt; width:150pt; height:112pt" viewBox="0 0 150 112" aria-hidden="true">
- <circle cx="75" cy="56" r="50" fill="url(#nose)" stroke="#5a3510" stroke-width=".8"/>
- <circle cx="75" cy="56" r="40" fill="#122A45" stroke="#c9a24a" stroke-width="1"/>
- <circle cx="75" cy="56" r="33" fill="none" stroke="#2f8f89" stroke-width=".7" stroke-dasharray="2 3"/>
- <path d="M84 36 A21 21 0 1 0 84 76 A15 21 0 1 1 84 36 Z" fill="#f3d58f"/>
- <circle cx="58" cy="44" r="1.3" fill="#dfeaff"/><circle cx="96" cy="48" r="1" fill="#dfeaff"/><circle cx="100" cy="68" r="1.4" fill="#dfeaff"/><circle cx="50" cy="70" r=".9" fill="#dfeaff"/>
- <g fill="url(#rv)" stroke="#5a3510" stroke-width=".4"><circle cx="75" cy="9" r="3.4"/><circle cx="75" cy="103" r="3.4"/><circle cx="29" cy="56" r="3.4"/><circle cx="121" cy="56" r="3.4"/></g>
-</svg>
-<svg class="blk" style="left:40pt; top:478pt; width:784pt; height:96pt" viewBox="0 0 784 96" aria-hidden="true">
- <defs>
-  <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a58a3"/><stop offset=".25" stop-color="#1b3d7c"/><stop offset="1" stop-color="#0d1f3d"/></linearGradient>
-  <linearGradient id="rul" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dca0"/><stop offset=".35" stop-color="#d9a55a"/><stop offset=".8" stop-color="#b3722f"/><stop offset="1" stop-color="#7c4c1a"/></linearGradient>
-  <linearGradient id="cur" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f8f89"/><stop offset=".5" stop-color="#58b9b0"/><stop offset="1" stop-color="#1F6F6B"/></linearGradient>
-  <linearGradient id="pen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dca0"/><stop offset=".5" stop-color="#c98f45"/><stop offset="1" stop-color="#7a4a18"/></linearGradient>
-  <radialGradient id="rv" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff0c4"/><stop offset=".5" stop-color="#d7a256"/><stop offset="1" stop-color="#6e4318"/></radialGradient>
- </defs>
- <!-- navy lacquer rail -->
- <rect x="0" y="12" width="784" height="78" rx="3" fill="url(#rail)" stroke="#0c1933" stroke-width=".8"/>
- <rect x="1" y="13" width="782" height="76" rx="2.5" fill="none" stroke="#5f8bd6" stroke-opacity=".5" stroke-width=".6"/>
- <path d="M0 40 H784 M0 70 H784" stroke="#0a1730" stroke-opacity=".35" stroke-width=".4" stroke-dasharray="90 8 140 6 60 12"/>
- <!-- rivets, with a faint moon catch on the upper-left of each -->
- <g>
- <g><circle cx="14" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="13" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="14" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="13" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="74" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="73" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="74" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="73" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="134" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="133" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="134" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="133" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="194" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="193" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="194" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="193" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="254" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="253" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="254" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="253" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="314" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="313" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="314" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="313" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="374" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="373" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="374" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="373" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="434" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="433" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="434" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="433" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="494" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="493" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="494" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="493" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="554" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="553" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="554" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="553" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="614" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="613" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="614" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="613" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="674" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="673" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="674" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="673" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="734" cy="21" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="733" cy="20" r=".9" fill="#dfeaff" fill-opacity=".9"/></g><g><circle cx="734" cy="81" r="3.2" fill="url(#rv)" stroke="#5a3510" stroke-width=".4"/><circle cx="733" cy="80" r=".9" fill="#dfeaff" fill-opacity=".9"/></g>
- </g>
- <!-- pencil groove along the rail -->
- <rect x="130" y="73" width="430" height="9" rx="4.5" fill="#06101f" stroke="#0a1730" stroke-width=".5"/>
- <g transform="translate(150 73.2)">
-   <rect x="22" y="0" width="150" height="8.6" rx="1.2" fill="url(#pen)" stroke="#5a3510" stroke-width=".4"/>
-   <path d="M22 2.8 H172 M22 5.8 H172" stroke="#fff0c4" stroke-opacity=".5" stroke-width=".4"/>
-   <path d="M0 4.3 L22 0 V8.6 Z" fill="#e9d3a4" stroke="#5a3510" stroke-width=".4"/>
-   <path d="M0 4.3 L7 2.6 V6 Z" fill="#1d2433"/>
-   <rect x="172" y="0" width="14" height="8.6" rx="2" fill="#122A45" stroke="#0c1933" stroke-width=".4"/>
-   <path d="M175 0 V8.6 M178 0 V8.6" stroke="#c9a24a" stroke-width=".6"/>
- </g>
- <!-- brass ruler: -10 to 10, one interval = 28 pt -->
- <g transform="translate(98 26)">
-  <rect x="0" y="0" width="588" height="42" rx="2" fill="url(#rul)" stroke="#5a3510" stroke-width=".7"/>
-  <path d="M1 1.4 H587" stroke="#fff0c4" stroke-width=".9" stroke-opacity=".8"/>
-  <path d="M14 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M42 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M70 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M98 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M126 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M154 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M182 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M210 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M238 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M266 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M294 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M322 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M350 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M378 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M406 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M434 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M462 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M490 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M518 0 V17" stroke="#4a2c0c" stroke-width="1.1"/><path d="M546 0 V11" stroke="#4a2c0c" stroke-width="0.8"/><path d="M574 0 V17" stroke="#4a2c0c" stroke-width="1.1"/>
-  <text x="14" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−10</text><text x="70" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−8</text><text x="126" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−6</text><text x="182" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−4</text><text x="238" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#8a2e12">−2</text><text x="294" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#0e4a46">0</text><text x="350" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">2</text><text x="406" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">4</text><text x="462" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">6</text><text x="518" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">8</text><text x="574" y="36" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="13" fill="#122A45">10</text>
-  <!-- slide cursor at 0 -->
-  <g transform="translate(294 0)">
-   <rect x="-9" y="-6" width="18" height="26" rx="2.5" fill="url(#cur)" stroke="#0e4a46" stroke-width=".8" fill-opacity=".82"/>
-   <path d="M0 -6 V20" stroke="#fff" stroke-opacity=".9" stroke-width=".7"/>
-   <path d="M-8 -5 H8" stroke="#bfeee8" stroke-width=".7" stroke-opacity=".8"/>
-   <!-- navy flag with a moon notch -->
-   <path d="M0 -6 V-22" stroke="#6e4318" stroke-width="1.2"/>
-   <path d="M1 -22 H20 L16 -16.5 L20 -11 H1 Z" fill="#122A45" stroke="#c9a24a" stroke-width=".6"/>
-   <path d="M20 -22 A5.6 5.6 0 0 0 20 -11 A4.1 5.6 0 0 1 20 -22 Z" fill="#EEF0EC" transform="translate(-6.2 0)"/>
-   <circle cx="0" cy="-23" r="1.6" fill="#d7a256" stroke="#6e4318" stroke-width=".4"/>
-  </g>
- </g>
-</svg>
-<div class="pagemark" style="--pm-bg:#EEF0EC; --pm-ink:#122A45; --pm-ring:#b3722f; --pm-coin:rgba(247,241,227,.85); --pm-shadow:none"><span class="pm-label">CH 01 · NUMBERS · PG 25</span></div>
+
+  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
+       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
+       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
+       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
+
 </div>
 <script>
+  /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
   (function () {
     var p = document.getElementById("page");
     function fit() {

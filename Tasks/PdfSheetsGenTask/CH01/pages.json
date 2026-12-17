@@ -35,7 +35,9 @@
       "kind": "new",
       "item": "P001-1v13",
       "size": "1536x1024",
-      "why": "Old P001-1 breaks the P001->P002 collision: Tez is already level with / past the cart handle's grip (lower-left, walking away beside it) and Tara leads the group; V13 + Brief V03: Tez leads and must still be BEHIND the grip, on the line of the handle, with a visible gap of paving before it, so on P002-1 his forehead meets the SAME stationary handle."
+      "why": "Old P001-1 breaks the P001->P002 collision: Tez is already level with / past the cart handle's grip (lower-left, walking away beside it) and Tara leads the group; V13 + Brief V03: Tez leads and must still be BEHIND the grip, on the line of the handle, with a visible gap of paving before it, so on P002-1 his forehead meets the SAME stationary handle.",
+      "image": "FInalChangesTask/CH01/out/P001-1v13.png",
+      "status": "accepted-at-cap"
      },
      "background": {
       "record": "M01-D01",
@@ -219,7 +221,8 @@
       "image": "FInalChangesTask/CH01/out/P002-1.png",
       "size": "1536x1024",
       "crop": "cover crop 548x200: window about y 0.24-0.80 of the image, full width (Ahana's leg and shoe at left, Tez's forehead on the handle, the cart continuous to the wheels)",
-      "why": "consistent with V13 and the new P001-1: side view at Tez's eye level, Tez travelling screen-right (into the street) meets the grip end of the SAME handle (attached under the cart's bed, clear of the wheels; wheels against the wall); four paws down; Ahana's near shoe one step behind; lantern in her RIGHT (near) hand, its pool behind Tez. Checked at 1:1."
+      "why": "consistent with V13 and the new P001-1: side view at Tez's eye level, Tez travelling screen-right (into the street) meets the grip end of the SAME handle (attached under the cart's bed, clear of the wheels; wheels against the wall); four paws down; Ahana's near shoe one step behind; lantern in her RIGHT (near) hand, its pool behind Tez. Checked at 1:1.",
+      "status": "approved"
      },
      "background": {
       "record": "M01-D01",
@@ -298,7 +301,9 @@
       "kind": "new",
       "item": "P002-2v13",
       "size": "1536x1024",
-      "why": "Old P002-2 breaks continuity and the Brief: Ahana holds a second wooden stick (a duplicate cart handle) in her left hand (Brief V03: 'Ahana holds only her lamp'), the camera flips to the down-street axis with all five facing the reader as if they had turned back, Ahana stands upright instead of bending with her left palm on her knee, and Tez is left of her instead of below-right. V13: 'Widen along the same axis'."
+      "why": "Old P002-2 breaks continuity and the Brief: Ahana holds a second wooden stick (a duplicate cart handle) in her left hand (Brief V03: 'Ahana holds only her lamp'), the camera flips to the down-street axis with all five facing the reader as if they had turned back, Ahana stands upright instead of bending with her left palm on her knee, and Tez is left of her instead of below-right. V13: 'Widen along the same axis'.",
+      "image": "FInalChangesTask/CH01/out/P002-2v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "M01-D01",
@@ -432,7 +437,9 @@
       "kind": "new",
       "item": "P002-3v13",
       "size": "1024x1536",
-      "why": "Old P002-3 shows the cart's wheel end with NO handle in view (V13: 'Keep the cart handle clearly in view beside Tez'), Ahana's lamp hangs low (V13: raised to light both faces) and both look at each other instead of Ahana's eyes turning to the handle with Tez following her gaze; it must also match the new P002-2 positions."
+      "why": "Old P002-3 shows the cart's wheel end with NO handle in view (V13: 'Keep the cart handle clearly in view beside Tez'), Ahana's lamp hangs low (V13: raised to light both faces) and both look at each other instead of Ahana's eyes turning to the handle with Tez following her gaze; it must also match the new P002-2 positions.",
+      "image": "FInalChangesTask/CH01/out/P002-3v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "M01-D01",
@@ -586,7 +593,9 @@
       "item": "P003-1v13",
       "size": "1536x1024",
       "base": "PdfSheetsGenTask/CH01/P003/assets/img/P003-1.jpg",
-      "why": "Old P003-1: Tara turns the lamp up with her RIGHT hand and holds the staff in her LEFT (V13: left hand on the switch, staff in her right hand, as P001/P003-4/P017), Ahana leans to the bars with the lantern in her LEFT hand (her right on every other panel), and both red warning lamps glow (V13: warnings off, P003-P025). Regenerate from the old image as composition base: same camera, plate and positions, those three things corrected."
+      "why": "Old P003-1: Tara turns the lamp up with her RIGHT hand and holds the staff in her LEFT (V13: left hand on the switch, staff in her right hand, as P001/P003-4/P017), Ahana leans to the bars with the lantern in her LEFT hand (her right on every other panel), and both red warning lamps glow (V13: warnings off, P003-P025). Regenerate from the old image as composition base: same camera, plate and positions, those three things corrected.",
+      "image": "FInalChangesTask/CH01/out/P003-1v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-B01",
@@ -719,7 +728,8 @@
       "image": "PdfSheetsGenTask/CH01/P003/assets/img/P003-2.jpg",
       "size": "1024x1536",
       "crop": "cover crop 332x286 (aspect 1.16): window full width, about y 0.32-0.90 of the tall image: the lower shaft walls, the closed lower gate, the store lamp, the helper and the supply cart on the timber landing",
-      "why": "same moment: far below at -8 the Wooden Carrying Helper taps the small metal box on its supply cart, eyes up"
+      "why": "same moment: far below at -8 the Wooden Carrying Helper taps the small metal box on its supply cart, eyes up",
+      "status": "approved"
      },
      "background": {
       "record": "S02-B01",
@@ -792,7 +802,9 @@
       "item": "P003-3v13",
       "size": "1024x1024",
       "base": "PdfSheetsGenTask/CH01/P003/assets/img/P003-3.jpg",
-      "why": "Old P003-3: Tara points sideways with her RIGHT hand and holds the staff in her LEFT, so the staff jumps to her right hand on the adjacent P003-4 (V13: 'pointing down with her left index finger', staff right); both red warning lamps glow. Regenerate from the old image as composition base with those fixed."
+      "why": "Old P003-3: Tara points sideways with her RIGHT hand and holds the staff in her LEFT, so the staff jumps to her right hand on the adjacent P003-4 (V13: 'pointing down with her left index finger', staff right); both red warning lamps glow. Regenerate from the old image as composition base with those fixed.",
+      "image": "FInalChangesTask/CH01/out/P003-3v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-B01",
@@ -915,7 +927,9 @@
       "size": "1024x1024",
       "edit_of": "PdfSheetsGenTask/CH01/P003/assets/img/P003-4.jpg",
       "instruction": "Switch both red warning lamps on the controller OFF (dark red glass, no glow, no red light on the brass). Change nothing else.",
-      "why": "Staging, hands (staff right, left palm to the slots) and positions match V13; only the lit red warning lamps contradict V13 (warnings off P003-P025) and the corrected adjacent panels. One-call edit."
+      "why": "Staging, hands (staff right, left palm to the slots) and positions match V13; only the lit red warning lamps contradict V13 (warnings off P003-P025) and the corrected adjacent panels. One-call edit.",
+      "image": "FInalChangesTask/CH01/out/P003-4v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-B01",
@@ -1084,7 +1098,9 @@
       "size": "1536x1024",
       "edit_of": "FInalChangesTask/CH01/out/P004-1.png",
       "instruction": "Switch both red warning lamps on the controller OFF (dark red glass, no glow, no red light on the brass or paving). Change nothing else.",
-      "why": "V13 01E-A: 'turn off both red warning lights' (they glow in the old art). Everything else holds: one empty car flush at 0, cards loose on the shelf, Navya with a card at the shelf, Ahana's lantern in her RIGHT hand. One-call edit."
+      "why": "V13 01E-A: 'turn off both red warning lights' (they glow in the old art). Everything else holds: one empty car flush at 0, cards loose on the shelf, Navya with a card at the shelf, Ahana's lantern in her RIGHT hand. One-call edit.",
+      "image": "FInalChangesTask/CH01/out/P004-1v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-B01",
@@ -1202,7 +1218,9 @@
       "item": "P004-2v13",
       "size": "1024x1536",
       "base": "FInalChangesTask/CH01/out/P004-2.png",
-      "why": "Old P004-2: Ahana holds the lantern in her LEFT hand (right hand at her chin) while every adjacent panel has it in her RIGHT; Tara's staff is in her left hand; red lamps glow. Regenerate from the old image as composition base with the lantern in Ahana's RIGHT hand (left hand at her chin), Tara's staff in her RIGHT hand, red lamps off, Vihaan's fingertip beside -8."
+      "why": "Old P004-2: Ahana holds the lantern in her LEFT hand (right hand at her chin) while every adjacent panel has it in her RIGHT; Tara's staff is in her left hand; red lamps glow. Regenerate from the old image as composition base with the lantern in Ahana's RIGHT hand (left hand at her chin), Tara's staff in her RIGHT hand, red lamps off, Vihaan's fingertip beside -8.",
+      "image": "FInalChangesTask/CH01/out/P004-2v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-D02",
@@ -1318,7 +1336,9 @@
       "size": "1024x1024",
       "edit_of": "FInalChangesTask/CH01/out/P004-4.png",
       "instruction": "Switch both red warning lamps on the controller OFF (dark red glass, no glow). Change nothing else.",
-      "why": "Staging matches V13 02A-B (Ahana looks up at Tara, open LEFT hand to the loose cards, lantern in her RIGHT hand lighting them, Vihaan's hand lowered); only the lit red lamps contradict V13. One-call edit."
+      "why": "Staging matches V13 02A-B (Ahana looks up at Tara, open LEFT hand to the loose cards, lantern in her RIGHT hand lighting them, Vihaan's hand lowered); only the lit red lamps contradict V13. One-call edit.",
+      "image": "FInalChangesTask/CH01/out/P004-3v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-B01",
@@ -1412,7 +1432,9 @@
       "kind": "new",
       "item": "P004-4v13",
       "size": "1536x1024",
-      "why": "V13 02A-C: 'Tara meets Ahana's eyes and indicates 0 with her free left hand'. The V12 zoom of old P004-2 cannot show that gesture, and its source swaps Ahana's lantern to her left hand and Tara's staff to her left. New medium two-shot over the same strip."
+      "why": "V13 02A-C: 'Tara meets Ahana's eyes and indicates 0 with her free left hand'. The V12 zoom of old P004-2 cannot show that gesture, and its source swaps Ahana's lantern to her left hand and Tara's staff to her left. New medium two-shot over the same strip.",
+      "image": "FInalChangesTask/CH01/out/P004-4v13.png",
+      "status": "accepted-at-cap"
      },
      "background": {
       "record": "S01-D02",
@@ -3087,7 +3109,9 @@
       "kind": "new",
       "item": "P014-1v13",
       "size": "1024x1024",
-      "why": "P014-1v12 gives Ahana a different lamp (a brass torch/spotlight with a cone head, not the hand-lantern of P001-P004: Brief V03 'keep the same lamp in Ahana's right hand'), draws the two cards wider than the rail slots (Brief: 'Both cards fit the slots') and Navya looks at the controller instead of sideways at Ahana (V13)."
+      "why": "P014-1v12 gives Ahana a different lamp (a brass torch/spotlight with a cone head, not the hand-lantern of P001-P004: Brief V03 'keep the same lamp in Ahana's right hand'), draws the two cards wider than the rail slots (Brief: 'Both cards fit the slots') and Navya looks at the controller instead of sideways at Ahana (V13).",
+      "image": "FInalChangesTask/CH01/out/P014-1v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-D02",
@@ -3191,7 +3215,9 @@
       "kind": "new",
       "item": "P014-2v13",
       "size": "1536x1024",
-      "why": "P014-2v12: the torch-style lamp again, held in Ahana's LEFT hand while she points with her right (V13: her LEFT finger stops below -3; Brief: the same lamp in her right hand); cards drawn wider than the slots."
+      "why": "P014-2v12: the torch-style lamp again, held in Ahana's LEFT hand while she points with her right (V13: her LEFT finger stops below -3; Brief: the same lamp in her right hand); cards drawn wider than the slots.",
+      "image": "FInalChangesTask/CH01/out/P014-2v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-D02",
@@ -3297,7 +3323,9 @@
       "kind": "new",
       "item": "P014-3v13",
       "size": "1024x1024",
-      "why": "P014-3v12 has the lantern in Ahana's LEFT hand (seen from behind, held out to screen-left); Brief V03: 'On page 14, keep the same lamp in Ahana's right hand'."
+      "why": "P014-3v12 has the lantern in Ahana's LEFT hand (seen from behind, held out to screen-left); Brief V03: 'On page 14, keep the same lamp in Ahana's right hand'.",
+      "image": "FInalChangesTask/CH01/out/P014-3v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-B01",
@@ -3394,7 +3422,9 @@
       "kind": "new",
       "item": "P014-4v13",
       "size": "1536x1024",
-      "why": "Old P011-3 (reused in V12): Ahana holds the lantern in her LEFT hand, both red warning lamps glow, Navya handles several cards on the shelf (V13: only the two chosen cards, both still on the shelf), and Tara grips the gate (V13: everyone stays clear of the gate)."
+      "why": "Old P011-3 (reused in V12): Ahana holds the lantern in her LEFT hand, both red warning lamps glow, Navya handles several cards on the shelf (V13: only the two chosen cards, both still on the shelf), and Tara grips the gate (V13: everyone stays clear of the gate).",
+      "image": "FInalChangesTask/CH01/out/P014-4v13.png",
+      "status": "approved"
      },
      "background": {
       "record": "S01-B01",
