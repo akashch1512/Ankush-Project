@@ -171,24 +171,24 @@
     "varies": "vs P002 (royal-blue strip grid): single arch hero, indigo radial page.",
     "scene": {
      "plate": "BagroundGenTask/out/plates/M01-D01.png",
-     "grade": "night, cool indigo; ALL fixed lamps off; only Ahana's work-lamp pool is warm; as the built V06 P001",
+     "grade": "night, cool indigo; ALL fixed lamps off incl. the plate's lit wall lamp; the only warm light is Ahana's lantern pool (her right hand); Tara's staff in her right hand",
      "mirror": false,
      "blank": [],
-     "crop": "arch mask only; reuse P001-1.png as is"
+     "crop": "P001-1v13 (new, wide 768x512 arch-masked): see the camera in panels[0]: from Entry Court looking down the street, the stationary cart (M01-D01, near-left wall) already in view well AHEAD of Tez, not passed; arch mask only, no other crop."
     },
-    "cast": "Tara, Vihaan, Ahana, Navya, Tez by name from the sheets (refs on the panel). Entry: walk in from behind, small in a wide shot.",
+    "cast": "Tez, Ahana, Vihaan, Navya, Tara by name from the sheets, backs/three-quarter backs to the reader walking INTO the picture; Tez leads at lower-left and is still short of the cart (it stays ahead and left of him), Ahana one step behind with the lantern, Tara nearest the camera at the back. Entry: walk in from behind, wide shot.",
     "panes": {
-     "title": "no box: display caps ~40 pt brass #f6dca0 with soft glow in the spandrel, reads first",
-     "captions": ".tbox x2 in reading order, lower-right inside the arch in the empty reserve, 330 pt wide, clear of heads"
+     "title": "no box: display caps ~40 pt brass #f6dca0, soft glow in the spandrel, reads first; clear of Tara/crew heads",
+     "captions": ".tbox x2 in reading order ('Ahana's work lamp...' then 'Every lantern overhead is out.'), lower-right inside the arch reserve, 330 pt wide, >=12 pt from every head; pnum 1 at the arch window's upper-left corner (outside the title)"
     },
     "border": "B1: brass pinstripe 20 pt from trim, quarter-moon corner caps; royal-blue rail bottom x 24-552 only; faint arch bloom behind the hero.",
-    "continuity": "Starts the night. P002 continues on the same cart/handle (M01-D01).",
+    "continuity": "Starts the night. Tez has NOT passed the cart; P002-1 continues from his position, the cart handle (body-mounted, pointing back to Entry Court) is the same object. Ahana's lantern in her right hand.",
     "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
-    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page.",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 1</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
     "needs_new_art": true,
     "night": true,
-    "v13": "2026-12-17 continuity re-plan: panel art changed (see panels[].art); art-director refresh this brief's scene/crop lines before the build."
+    "v13": "2026-12-17 refreshed after panel re-plan: P001-1v13 replaces the old arch hero; crop/cast above follow panels[0]."
    }
   },
   {
@@ -539,18 +539,18 @@
      "grade": "as P001: night, lamps dark, lamp pool warm",
      "mirror": false,
      "blank": [],
-     "crop": "panel art reused as is"
+     "crop": "P002-1 reuse side view at the left wall (Entry Court screen-left, travel screen-right), cart + handle stationary, Tez a visible gap short of the grip; P002-2v13 and P002-3v13 are new close shots of the same handle/cart (never a new handle)."
     },
-    "cast": "Tez enters in profile from the left; Ahana as shoes/shins then stepping in with the lamp raised; Vihaan, Navya, Tara behind the light.",
+    "cast": "Tez enters in profile from the left, Ahana as shoes/shins then stepping in with the lantern in her right hand, others behind the light; Tara far left standing tall.",
     "panes": {
-     "P002-1": "narration .tbox top band",
-     "P002-2": "two white balloons, Ahana's above Tez's, tails to mouths",
-     "P002-3": "one white balloon at the top"
+     "P002-1": "caption .tbox on the calm upper wall; pnum 1",
+     "P002-2": "two balloons (Ahana first, Tez answer) above the heads in the dark arch; pnum 2",
+     "P002-3": "one balloon top of the narrow column, short tail to Ahana's mouth; pnum 3"
     },
     "border": "gold pinstripe, brass corner caps, small unlit lantern on a bracket top-left.",
-    "continuity": "Follows P001; P003 moves to the lift bay.",
+    "continuity": "P001 -> P002-1: Tez is still approaching the stationary cart; the handle is fixed to the cart body clear of the wheels. Nobody holds it.",
     "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
-    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page.",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 2</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
     "needs_new_art": true,
     "night": true,
@@ -1035,19 +1035,19 @@
      "grade": "night; the lift wall lamp warm, all else moonlit",
      "mirror": false,
      "blank": [],
-     "crop": "existing built art kept"
+     "crop": "P003-1v13/-3v13/-4v13 are new S01-B01 bay views (same camera as P004 for the street gate and controller on the right jamb); P003-2 reuses the S02-B01 landing crop. Red warning lamps OFF, lower panel shut."
     },
     "cast": "Ahana, Vihaan, Navya, Tara, Tez at the gate; the wooden helper far below in P003-2.",
     "panes": {
-     "P003-1": "two narration .tbox in order",
-     "P003-2": "one narration .tbox",
-     "P003-3": "balloon upper-right",
-     "P003-4": "balloon upper-right"
+     "P003-1": "2 captions .tbox, reading order (lamp, then knock), top beam reserve; pnum 1",
+     "P003-2": "caption .tbox at the top over the -8 landing, helper stays below it; pnum 2",
+     "P003-3": "balloon above the heads on the shaft-bay wall (Tara, long), short tail down; pnum 3",
+     "P003-4": "balloon (Tara) above heads; pnum 4"
     },
     "border": "brass double rails; bottom rail stops at x 552.",
     "continuity": "Follows P002; P004 is the controller.",
     "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
-    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page.",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 3</span></div>; --pm-bg: #1a1230. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
     "needs_new_art": true,
     "night": true,
@@ -1529,7 +1529,7 @@
     "idea": "Conversation around the controller: the job, the cards, pointer at 0 and store at -8; Ahana's question, then Tara's challenge and a bridge to the lesson.",
     "hero": "Tall strip panel P004-2: the pointer at 0 beside the shaft scale.",
     "illustrate": "none painted; the strip's own numbers stay as in the existing art.",
-    "colour": "Ember wall lamp and brass against slate night; red warning lamps tiny blooms.",
+    "colour": "Ember wall-lamp key and brass against slate night; the one warm wall lamp, red warning lamps OFF.",
     "delights": [
      "the two red lamps glow as tiny soft blooms",
      "the brass floor plate marked 0 catches the lamp",
@@ -1541,19 +1541,19 @@
      "grade": "night; ember wall-lamp key, cool moon fill; red lamps on",
      "mirror": false,
      "blank": [],
-     "crop": "existing panel art reused (P004-4 reuses P004-2.png zoom)"
+     "crop": "new S01-B01 / S01-D02 views per panels; no red lamps lit (P004's old 'red lamps on' is retired by V13)."
     },
-    "cast": "Navya, Vihaan, Ahana, Tez, Tara by name; observer shot behind the crew then close.",
+    "cast": "Navya, Vihaan, Ahana, Tez, Tara by name: observer shot behind the crew in P004-1, then the close strip shot (P004-2) and two faces (P004-3/-4); Tara is the small tall figure at the right edge in P004-1 (accepted).",
     "panes": {
-     "P004-1": ".tbox captions in order, top band",
-     "P004-2": "caption, Vihaan balloon, then bottom caption",
-     "P004-3": "Ahana balloon top",
-     "P004-4": "caption(s) then Tara balloon top; the lesson bridge sentence last"
+     "P004-1": "2 captions .tbox in order (job, then cards) in the top 25% wall reserve; pnum 1",
+     "P004-2": "caption .tbox top then one balloon (Vihaan, store at minus eight) lower; pnum 2",
+     "P004-3": "balloon (Ahana) above heads, tail to mouth; pnum 3",
+     "P004-4": "2 captions .tbox then balloon (Tara); keep Tara's face clear; pnum 4"
     },
     "border": "hinge corner caps; bottom rail stops at x 552.",
     "continuity": "Continues P003; ends on the question P005-P013 answer, P014 resumes here.",
     "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
-    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page.",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 4</span></div>; --pm-bg: #10161f. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
     "needs_new_art": true,
     "night": true,
@@ -3534,15 +3534,15 @@
     },
     "cast": "Navya, Ahana, Tara, Tez by name; faces at the controller, wide with a wall roof so balloons sit above speakers.",
     "panes": {
-     "P014-1": "Navya balloon top",
-     "P014-2": "Ahana balloon top right",
-     "P014-3": "Ahana balloon top",
-     "P014-4": "narration .tbox"
+     "P014-1": "balloon (Navya or Ahana per plan) in the wall roof above heads; pnum 1",
+     "P014-2": "balloon above the speaker (Ahana), tail short; pnum 2",
+     "P014-3": "balloon (Ahana) above her head; pnum 3",
+     "P014-4": "caption .tbox in the wall reserve above Tara; pnum 4"
     },
     "border": "card-slot frieze; bottom frieze stops at x 552.",
-    "continuity": "Resumes P004's controller after the lesson; P015 presses START.",
+    "continuity": "Follows the teaching pages: cards -5 and -3 sit side by side on the shelf, NOT inserted; the same lantern in Ahana's right hand; car empty at 0.",
     "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
-    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page.",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
     "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 14</span></div>; --pm-bg: #10161f. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
     "needs_new_art": true,
     "night": true,
@@ -4088,7 +4088,41 @@
    "maths_checked": [
     "-5 + (-3) = -8: three more levels down from -5 reaches -8 (caption): correct"
    ],
-   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Characters: only the Wooden Carrying Helper is visible (children upstairs, out of view). Lift: car -5 -> -8 (panel 1); lower gate closed -> open -> closed; cart on landing -> crossing the sill -> inside, wheels locked. Upstairs off panel: -3 in slot 1, pointer -8. Previous page P015 (car at -5); next P017 (car climbs to -3, then CLICK drops to -5)."
+   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Characters: only the Wooden Carrying Helper is visible (children upstairs, out of view). Lift: car -5 -> -8 (panel 1); lower gate closed -> open -> closed; cart on landing -> crossing the sill -> inside, wheels locked. Upstairs off panel: -3 in slot 1, pointer -8. Previous page P015 (car at -5); next P017 (car climbs to -3, then CLICK drops to -5).",
+   "art": {
+    "idea": "Down in the store: three beats of a hand-over, the car arrives level, the cart rolls in, the thumbs up. The page is a loading dock at -8.",
+    "hero": "P016-3 wide: the helper inside the car behind the closed gate, thumbs up, warm store lamp on his wood; or P016-2 mid-roll if the grid reads better (plan: P016-3 wider, bottom).",
+    "illustrate": "none (story page); the plate's -8 stays painted, no extra numbers.",
+    "colour": "Indigo timber and cold shaft blue against the warm amber store lamp (the one warm key); brass gate ribs catch it.",
+    "delights": [
+     "warm store-lamp glow runs across the wet-looking timber threshold as a long reflection",
+     "brass gate ribs throw thin striped shadows over the cart bed in P016-2",
+     "a worn rope-coil and wheel-lock lever glint at the cart foot in P016-3 (no marks on it)"
+    ],
+    "varies": "vs P015 two tall shaft panels and P017 three tall strips: low wide dock shots, warm lamp.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S02-B01.png (P016-1, -3), S02-D01.png (P016-2)",
+     "grade": "store lamp lit warm, rest night blue-black; same camera across P016-1/-3",
+     "mirror": false,
+     "blank": [
+      "any painted digits other than the plate's -8 floor/jamb plate"
+     ],
+     "crop": "P016-1v13 and P016-2v13 new; P016-3 reuse P012-3 (helper's gaze at the reader is an accepted deviation)"
+    },
+    "cast": "Wooden Carrying Helper only, from the helpers sheet: at the cart's left end in P016-1, behind the cart pushing in P016-2, inside the car locking wheels then thumbs up in P016-3. Entry: side-on through the gate ribs, wood-grain hero, never a robot.",
+    "panes": {
+     "P016-1": "narration .tbox top band over the timber beam (92 chars, 2 lines); pnum 1 clear",
+     "P016-2": "narration .tbox top band over the dark beam; pnum 2",
+     "P016-3": "2 captions .tbox in reading order in the upper-left reserve, then Ahana's balloon (off-frame voice) with its tail rising to the upper edge; pnum 3. Bottom-right 248x296 corner is a wordless brass shaft-rail ornament (no text)"
+    },
+    "border": "indigo timber frame, brass gate-rib verticals at the gutters, shaft-rail ornament in the lower-right corner [592,322,248,296]; bottom rail x 24-552.",
+    "continuity": "After P015: car goes -5 to -8, -3 slot card off panel. Cart loaded, small metal box on top, ends locked inside, lower gate closed again. P017 starts with the car loaded at -8.",
+    "needs_new_art": true,
+    "night": true,
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 16</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop."
+   }
   },
   {
    "page": "P017",
@@ -4405,7 +4439,39 @@
     "-3 + 3 = 0 (three more levels to the street): correct",
     "-3 - 2 = -5 (drops two levels): correct"
    ],
-   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Upstairs blocking (P017-P019, P025-1): gate bars at the left; Vihaan beside the number strip and Ahana a little to his left (towards the gate), both facing the controller; Navya at the slots/shelf on the right; Tara behind Navya on the right, LEFT index finger on HOLD from P017-3 to P025-1, staff in her RIGHT hand; Tez at their heels. Lift: loaded car -8 -> -3 (panel 1) -> -5 (panel 2) -> held (panel 3). Previous P016 (car loaded at -8); next P018 (the hidden -2 card)."
+   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Upstairs blocking (P017-P019, P025-1): gate bars at the left; Vihaan beside the number strip and Ahana a little to his left (towards the gate), both facing the controller; Navya at the slots/shelf on the right; Tara behind Navya on the right, LEFT index finger on HOLD from P017-3 to P025-1, staff in her RIGHT hand; Tez at their heels. Lift: loaded car -8 -> -3 (panel 1) -> -5 (panel 2) -> held (panel 3). Previous P016 (car loaded at -8); next P018 (the hidden -2 card).",
+   "art": {
+    "idea": "The climb and the stumble: three tall shaft strips, up to -3, CLICK, down to -5, HOLD.",
+    "hero": "P017-2: the car dropping, the helper steadying beside the locked cart in the shaft view.",
+    "illustrate": "the wall scale already painted on S01-D01 is the only numeric; no overlays but the captions. Wordless motion: car at different heights.",
+    "colour": "Cold blue-black shaft with a warm rising car glow; one pulse of amber at the HOLD button in P017-3.",
+    "delights": [
+     "a small spark of brass and a dust puff where the car brakes in P017-2 (no letters)",
+     "the car's lamp-glow slides upward across the wall scale from strip 1 to strip 2",
+     "the HOLD button's amber glints on Tara's calm left fingers in P017-3"
+    ],
+    "varies": "vs P016 low wide panels and P018 close slot: tall narrow strips, vertical flow.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S01-D01.png (P017-1, -2), S01-D02.png (P017-3)",
+     "grade": "night, blue-black shaft, store lamp far below; same shaft camera in -1/-2 (behind the street gate looking down, scale on the right)",
+     "mirror": false,
+     "blank": [],
+     "crop": "P017-1v13/-2v13/-3v13 new"
+    },
+    "cast": "Wooden Carrying Helper rides on the car floor beside the locked cart, hand on it, in -1/-2 (one figure, same pose family, steadies himself in -2); P017-3: Tara upper-right calm, left hand on HOLD, staff right hand; Navya's profile lower right. Entry: vertical shaft then close hands.",
+    "panes": {
+     "P017-1": "2 captions .tbox in order, top 25% calm wall reserve; pnum 1",
+     "P017-2": "caption .tbox top; pnum 2",
+     "P017-3": "caption .tbox top above Tara's head; keep >=12 pt from her face; pnum 3"
+    },
+    "border": "three vertical guide-rail frames in brass; gutters read as shaft ribs; bottom rail x 24-552.",
+    "continuity": "Car loaded: -8 to -3, drop to -5, HOLD engaged from P017-3. Slot 1 +5 front, -2 concealed behind it (not yet seen).",
+    "needs_new_art": true,
+    "night": true,
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 17</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop."
+   }
   },
   {
    "page": "P018",
@@ -4697,7 +4763,40 @@
    "maths_checked": [
     "-2 card explains the drop from -3 to -5: -3 + (-2) = -5: correct"
    ],
-   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Blocking as P017. The loaded car stays held at -5 (off panel). Previous P017 (HOLD); next P019 (CANCEL LAST CHANGE discussion)."
+   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Blocking as P017. The loaded car stays held at -5 (off panel). Previous P017 (HOLD); next P019 (CANCEL LAST CHANGE discussion).",
+   "art": {
+    "idea": "The discovery: a second card hidden behind +5. The page is the slot, close.",
+    "hero": "P018-1: the slot opening with the exposed -2 card behind the tilted +5, Navya's face in profile beside it.",
+    "illustrate": "card faces are painted blank by the art; the HTML overlay puts +5 and -2 on them, same sizes as P019.",
+    "colour": "Ember wall-lamp key warm on cream card edges against slate-teal wall; cool moon fill.",
+    "delights": [
+     "a flake of dust drifts in the lamp beam over the slot",
+     "Ahana's lantern throws a soft glow at the left edge only (forearm, no face)",
+     "a faint scuff on the metal slot lip, the card tucked under it"
+    ],
+    "varies": "vs P017 tall shaft strips and P019 four-panel grid: two big close panels.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S01-D02.png",
+     "grade": "night, ember key, red lamps OFF",
+     "mirror": false,
+     "blank": [
+      "card faces and the number strip digits"
+     ],
+     "crop": "P018-1v13 and P018-2v13 new"
+    },
+    "cast": "Navya (face in profile) right; Ahana forearm and lantern only at the left edge; Tara's left hand only at the right edge in P018-1; P018-2 the whole crew behind Navya, Tara tallest, Tez at their heels. Entry: close hand-and-card, then step back.",
+    "panes": {
+     "P018-1": "caption .tbox top over the wall + balloon (Navya) beside her head, short tail; pnum 1",
+     "P018-2": "balloon (We didn't put that there) in the upper wall reserve, tail to the speaker; pnum 2"
+    },
+    "border": "brass card-slot frieze left and right (slot lip, hinge), bottom rail x 24-552.",
+    "continuity": "After P017-3: HOLD engaged, car held at -5; +5 tilted forward, -2 exposed behind it; +3 laid beside the +2.",
+    "needs_new_art": true,
+    "night": true,
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 18</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop."
+   }
   },
   {
    "page": "P019",
@@ -5220,7 +5319,42 @@
    "maths_checked": [
     "last move = -2 (down two levels): correct; cancelling it is answered on P025 (-5 + 2 = -3), not here: question before solution"
    ],
-   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Blocking as P017. Do NOT show the answer (-3) anywhere on this page. Previous P018; next P020 opens lesson T1.1B; the story returns at P025 (03E)."
+   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Blocking as P017. Do NOT show the answer (-3) anywhere on this page. Previous P018; next P020 opens lesson T1.1B; the story returns at P025 (03E).",
+   "art": {
+    "idea": "A choice at the controller: use +2, or press CANCEL LAST CHANGE. The page is an argument around the panel.",
+    "hero": "P019-2: Tara calm and upright, the question about the direction the lift went.",
+    "illustrate": "none beyond the painted controller; the HTML adds the card faces.",
+    "colour": "Slate teal with ember key; a cold blue edge on the CANCEL and HOLD buttons; no red.",
+    "delights": [
+     "a brass reflection runs along the CANCEL button's bevel in P019-1",
+     "a moon glint on the bell of Tara's staff in P019-2",
+     "Vihaan's shadow falls across the shelf in P019-3, one card half lit"
+    ],
+    "varies": "vs P018 two big panels: 4-panel dialogue grid, faces turning in turn.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S01-D02.png",
+     "grade": "night ember key; red lamps OFF",
+     "mirror": false,
+     "blank": [
+      "button labels, card faces, number strip"
+     ],
+     "crop": "P019-1v13..P019-4v13 new, one per panel"
+    },
+    "cast": "Vihaan, Ahana, Navya, Tara, Tez by name (P019-1 group; Tara tall at right; Tez at Vihaan's heels); Vihaan alone in profile in P019-3; Navya and Tara in P019-4. Entry: group then single close-ups in turn.",
+    "panes": {
+     "P019-1": "2 balloons in reading order (This +2 ..., Wait. What if ...) above heads; pnum 1",
+     "P019-2": "balloon (Tara) in the wall reserve above her head, tail short; pnum 2",
+     "P019-3": "balloon (Vihaan), short; pnum 3",
+     "P019-4": "caption .tbox (scorer bridge) then balloon (Navya) so the bridge reads second to last; heads clear; pnum 4"
+    },
+    "border": "brass controller-bezel frame with small corner screws; bottom rail x 24-552.",
+    "continuity": "Car held at -5 (HOLD engaged); +5 tilted, -2 exposed; +2 and +3 on the shelf.",
+    "needs_new_art": true,
+    "night": true,
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 19</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop."
+   }
   },
   {
    "page": "P020",
@@ -5330,7 +5464,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Manuscript: 'Trace the game score 9 to 4 and back to 9.' Teal subject headings; keep the actual question prominent."
+   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Manuscript: 'Trace the game score 9 to 4 and back to 9.' Teal subject headings; keep the actual question prominent.",
+   "art": {
+    "idea": "The scorer's score-board: a penalty put on, then the same penalty cancelled; two moves on one scale, the second retracing the first.",
+    "hero": "Figs 16 and 17 stacked, aligned on the same 0-10 scale so the second arrow visibly retraces the first.",
+    "illustrate": "Fig. 16: 0-10 line, start dot at 9, arrow to 4, -5; Fig. 17: same scale and pt/step, dot at 4, arrow to 9, +5, directly under Fig. 16. Exact SVG (pagekit numberline); every tick numbered, true minus, equal spaces, rust start dot, teal endpoint, one arrow per move. Equations 9 + (-5) = 9 - 5 = 4 and 4 - (-5) = 4 + 5 = 9 as manuscript.",
+    "colour": "Cream; royal blue and brass border; terracotta start dot, teal endpoint (manual V09).",
+    "delights": [
+     "brass score-board pegs set into the border's corner caps",
+     "a pencil groove along the top rail"
+    ],
+    "varies": "vs P019 story grid and P021 table: two stacked figures on a ledger sheet.",
+    "panes": {
+     "P020-1": "one numbered panel block: question .tbox; '1 Put the penalty on the score' .tbox + Fig. 16 + equation; '2 Cancel the same penalty' .tbox + Fig. 17 + equation; explanation; tip .tbox small, last; pnum 1 at the block's upper-left"
+    },
+    "border": "B1 Ledger Plate: royal-blue lacquer band, brass pinstripe, moon-and-star medallion top-left, brass score-board pegs in the corner caps; bottom rail x 24-552.",
+    "continuity": "Follows P019 bridge ('imagine you have lost points'); P021 continues.",
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Teaching page: calm light field #F7F1E3, one manuscript panel block per numbered panel, questions before answers, answers/checks lower in the same block. No art scene, no companion figure, no quote. >=12 pt between any text and decoration. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 20</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
+    "needs_new_art": false,
+    "scene": {
+     "plate": null,
+     "grade": "none: flat warm paper",
+     "mirror": false,
+     "blank": [],
+     "crop": "none"
+    },
+    "cast": "none (no companion, no quote on this page)"
+   }
   },
   {
    "page": "P021",
@@ -5515,7 +5677,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Table rows 7 − 3 ... 7 − 0 are printed with their answers (4-7); 8 and 9 appear only in the check."
+   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Table rows 7 − 3 ... 7 − 0 are printed with their answers (4-7); 8 and 9 appear only in the check.",
+   "art": {
+    "idea": "A pattern table: the less you subtract, the more you keep, down through zero and past it.",
+    "hero": "Table 18 (subtract 3, 2, 1, 0, -1, -2 from 7: answers 4, 5, 6, 7, 8, 9), the last rows ringed.",
+    "illustrate": "Table 18 exact from the manuscript as a real HTML table: columns Number to subtract, Calculation, Answer; true minus U+2212; teal on the answers 8 and 9; terracotta on the 'Number to subtract' of the last two rows. No other drawings.",
+    "colour": "Cream; brass table frame; teal tracks the growing answers, terracotta the second pattern.",
+    "delights": [
+     "a brass stepped band descends the border's left edge, one step per row of the table",
+     "a small brass index tab at the table's right edge"
+    ],
+    "varies": "vs P020 figure page: a table page, border built of steps.",
+    "panes": {
+     "P021-1": "numbered block 1: intro .tbox, 'Start with 7 each time' question .tbox, Table 18, 'Check your method' .tbox lower (7 - (-1) = 7 + 1 = 8; 7 - (-2) = 7 + 2 = 9; 9 + (-2) = 7); pnum 1",
+     "P021-2": "numbered block 2: 'Compare the two patterns' question .tbox, then 'Check your thinking' (7 + (-2) = 5; 7 - (-2) = 9), tip .tbox last; pnum 2"
+    },
+    "border": "B1 Ledger Plate: royal lacquer with a stepped brass staircase border (not near the table), medallion bottom-left; bottom rail x 24-552.",
+    "continuity": "Follows P020; P022 continues.",
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Teaching page: calm light field #F7F1E3, one manuscript panel block per numbered panel, questions before answers, answers/checks lower in the same block. No art scene, no companion figure, no quote. >=12 pt between any text and decoration. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 21</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
+    "needs_new_art": false,
+    "scene": {
+     "plate": null,
+     "grade": "none: flat warm paper",
+     "mirror": false,
+     "blank": [],
+     "crop": "none"
+    },
+    "cast": "none (no companion, no quote on this page)"
+   }
   },
   {
    "page": "P022",
@@ -5660,7 +5851,36 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page)."
+   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page).",
+   "art": {
+    "idea": "How far to the right? A subtraction becomes a move rightwards, shown three times on three short lines.",
+    "hero": "Fig. 19 to Fig. 21: three number lines, each with one arrow to the right.",
+    "illustrate": "Fig. 19 --from -1 --to 6 jump 0 to 4 (+4), dot 0; Fig. 20 --from 3 --to 9 jump 5 to 7 (+2), dot 5; Fig. 21 --from -4 --to 3 jump -3 to 2 (+5), dot -3. Exact SVG, every tick numbered, true minus, rust start dot, teal endpoint, one arrow each. Equations as manuscript (0 - (-4) = 0 + 4 = 4; 5 - (-2) = 5 + 2 = 7; -3 - (-5) = -3 + 5 = 2).",
+    "colour": "Cream; royal rail; teal endpoints, terracotta start dots.",
+    "delights": [
+     "a brass carriage slider sits on the border's bottom rail",
+     "engraved ticks run along the right border edge"
+    ],
+    "varies": "vs P021 table and P023 two-row lines: three single lines.",
+    "panes": {
+     "P022-1": "numbered block 1: Example 4 question .tbox, 'Let's work it through' with (a)-(c) each followed by its figure, check line; pnum 1",
+     "P022-2": "numbered block 2: 'Now you try' .tbox with 0 - (-5), 7 - (-8), -2 - (-1), then 'Check your method' lower; pnum 2"
+    },
+    "border": "B1 Ledger Plate: royal lacquer band, track-rail border with brass slider; bottom rail x 24-552.",
+    "continuity": "Follows P021; P023 continues.",
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Teaching page: calm light field #F7F1E3, one manuscript panel block per numbered panel, questions before answers, answers/checks lower in the same block. No art scene, no companion figure, no quote. >=12 pt between any text and decoration. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 22</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
+    "needs_new_art": false,
+    "scene": {
+     "plate": null,
+     "grade": "none: flat warm paper",
+     "mirror": false,
+     "blank": [],
+     "crop": "none"
+    },
+    "cast": "none (no companion, no quote on this page)"
+   }
   },
   {
    "page": "P023",
@@ -5806,7 +6026,37 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Each part prints its row label exactly as the manuscript: '(a)   2 + (−3) − (−5)' then the sentence and 'Fig. 22' (and likewise (b) Fig. 23, (c) Fig. 24). 'Keep the two arrows for each part of Example 5 separate.'"
+   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Each part prints its row label exactly as the manuscript: '(a)   2 + (−3) − (−5)' then the sentence and 'Fig. 22' (and likewise (b) Fig. 23, (c) Fig. 24). 'Keep the two arrows for each part of Example 5 separate.'",
+   "art": {
+    "idea": "Which signs change? Each mixed sum is shown on two aligned rows: as written, then rewritten.",
+    "hero": "Figs 22, 23, 24: three paired-row number lines, one per panel.",
+    "illustrate": "Fig. 22 two rows, row 1 --from -2 --to 5 jump 2 to -1 (-3), row 2 the (-5) removal to 4; Fig. 23 --from 9 --to 18 jump 10 to 17 (+7) then -5 to 12; Fig. 24 --from -2 --to 7 jump 6 to -1 (-7) then +1 to 0. Use the rows exactly as the plan's figure specs say; aligned rows, equal pt per step, every tick numbered, true minus, one arrow per move. Equations: 2 + (-3) - (-5) = 4; 10 - (-7) + (-5) = 12; 6 + (-7) - (-1) = 0.",
+    "colour": "Cream; two roles only: royal for the written sum, terracotta for the rewritten second row.",
+    "delights": [
+     "two parallel brass rails run along the border's edge",
+     "a small brass clip joins the two rails at the corner"
+    ],
+    "varies": "vs P022 single lines: paired rows, three stacked panels.",
+    "panes": {
+     "P023-1": "numbered block 1: Example 4/5 question .tbox, 'Let's work it through' (a) with Fig. 22; pnum 1",
+     "P023-2": "numbered block 2: (b) with Fig. 23; pnum 2",
+     "P023-3": "numbered block 3: (c) with Fig. 24; pnum 3"
+    },
+    "border": "B1 Ledger Plate: royal lacquer double-rail border (two parallel brass rails) with a corner clip; bottom rail x 24-552.",
+    "continuity": "Follows P022; P024 continues.",
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Teaching page: calm light field #F7F1E3, one manuscript panel block per numbered panel, questions before answers, answers/checks lower in the same block. No art scene, no companion figure, no quote. >=12 pt between any text and decoration. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 23</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
+    "needs_new_art": false,
+    "scene": {
+     "plate": null,
+     "grade": "none: flat warm paper",
+     "mirror": false,
+     "blank": [],
+     "crop": "none"
+    },
+    "cast": "none (no companion, no quote on this page)"
+   }
   },
   {
    "page": "P024",
@@ -5874,7 +6124,35 @@
    ],
    "asides": [],
    "spot_art": [],
-   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Short page: keep a calm, generous layout (no invented figure)."
+   "notes": "Teaching page (story paused at -5, HOLD engaged; returns at 03E = P025). Questions before answers: each 'Check' sits below/after its question (covered flap or lower on the page). Number lines exact SVG, editable maths tagged data-math. No companion (no manuscript quote on this page). Short page: keep a calm, generous layout (no invented figure).",
+   "art": {
+    "idea": "Your turn: three mixed sums to try, then the check, on a quiet single sheet.",
+    "hero": "The three practice lines, the check lower in the block.",
+    "illustrate": "none beyond text and equations: -6 - (-7) + (-1) = 0, 3 - (-2) + (-3) = 2, 4 + (-2) - (-5) = 7 with the step lines as in 'Check your method'. No figures.",
+    "colour": "Cream; royal border; teal on the final answers only.",
+    "delights": [
+     "a row of moon phases in the border's top rail",
+     "brass pinhead rivets along the lower rail"
+    ],
+    "varies": "vs P023 figure page: pure text sheet with a moonlit border.",
+    "panes": {
+     "P024-1": "one block: 'Now you try' .tbox with (a)-(c) first, 'Check your method' .tbox lower; pnum 1"
+    },
+    "border": "B1 Ledger Plate: royal lacquer with moon-phase row and brass rivets; bottom rail x 24-552.",
+    "continuity": "Follows P023; P025 returns to the story.",
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Teaching page: calm light field #F7F1E3, one manuscript panel block per numbered panel, questions before answers, answers/checks lower in the same block. No art scene, no companion figure, no quote. >=12 pt between any text and decoration. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 24</span></div>; --pm-bg: #f7f1e3. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop.",
+    "needs_new_art": false,
+    "scene": {
+     "plate": null,
+     "grade": "none: flat warm paper",
+     "mirror": false,
+     "blank": [],
+     "crop": "none"
+    },
+    "cast": "none (no companion, no quote on this page)"
+   }
   },
   {
    "page": "P025",
@@ -6205,7 +6483,41 @@
     "slip line 2: -5 - (-2) = -5 + 2 = -3: correct (the prediction)",
     "rises two levels from -5 to -3: correct"
    ],
-   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Blocking as P017. Navya's slip carries the two manuscript calculations in reading order: −3 + (−2) = −5, then −5 − (−2) = −5 + 2 = −3 (after her balloon). Previous P024 (lesson); story continues from P019-4."
+   "notes": "Same full-moon night. Lantern Street is moonlit only: every fixed street lamp is dark (arch and hanging lanterns, sconces, stall/canopy lights, the M01 plate's lit wall lamp); the only warm lights are Ahana's brass hand-lantern (ALWAYS in her RIGHT hand) and, from P003-1 on, the lift bay's single fixed wall lamp above the controller that Tara turns up (before P003 it glows low). The -8 store lamp is lit. Readiness board: all five dark. Characters by NAME from CharacterPack-2026-11-28 only, one sheet per visible character (cap 6 images: plate first, size chart second), heights from the size chart (children ~0.75 x Tara, Tez ~0.22, Wooden Carrying Helper ~0.89); Tara calm and composed, staff ALWAYS in her RIGHT hand; the helper is the Wooden Carrying Helper (Wooden Fair Helpers sheet), never a robot. Ahana's lamp is the same small brass hand-lantern (top ring handle, glass chimney) on every panel, carried by its ring in her RIGHT hand; she holds nothing else unless the manuscript says so. Controller (S01-D02 layout, never moved or mirrored): number strip on the left (+2 ... 0 ... -8, one pointer), three rail slots on top (slot 1, the left one = the working/return slot), the one-value last-change window top right, START / HOLD / CANCEL LAST CHANGE buttons in a column, the card shelf below them, two red warning lamps (OFF on every page P001-P025), the lower hinged panel (shut). New art paints tick plates, button plates, the window and card faces BLANK (blank cream cards sized to fit the slots); all numbers/words are HTML overlays. Blocking as P017. Navya's slip carries the two manuscript calculations in reading order: −3 + (−2) = −5, then −5 − (−2) = −5 + 2 = −3 (after her balloon). Previous P024 (lesson); story continues from P019-4.",
+   "art": {
+    "idea": "Prediction and proof: Navya says -3, Tara frees HOLD, CANCEL, and the car rises two levels. The page ends on the lift going up.",
+    "hero": "P025-3: the car rising in the shaft with the cart and helper, lit warm from below.",
+    "illustrate": "Navya's working slip (HTML overlay): -3 + (-2) = -5, on a small paper slip with a pencil, placed with panel 1's balloon after the prediction line; exact values from the manuscript.",
+    "colour": "Gold glow rises up the cold shaft; Tara's calm hand and Navya's maroon cuff warm in the close.",
+    "delights": [
+     "a thin ribbon of gold light climbs the shaft wall behind the car in P025-3",
+     "HOLD lamp dim after release in P025-2",
+     "a dust curl lifts from the car floor as it starts to move"
+    ],
+    "varies": "vs P024 teaching and P026 next: tall close crops, the first page that moves upward again.",
+    "scene": {
+     "plate": "BagroundGenTask/out/plates/S01-D02.png (P025-1, -2), S01-D01.png (P025-3 zoom of P017-1)",
+     "grade": "night; P025-3 warmed by the rising car lamp only",
+     "mirror": false,
+     "blank": [
+      "button labels, slip text, number strip digits"
+     ],
+     "crop": "P025-1v13 and P025-2v13 new; P025-3 zoom of P017-1"
+    },
+    "cast": "Navya centre-right at the shelf, Tara tall at right, Ahana and Vihaan at the left edge (P025-1); only Tara's left hand and Navya's hand in P025-2; helper's hand on the locked cart in P025-3. Entry: hands first, then the helper above the car.",
+    "panes": {
+     "P025-1": "Navya's balloon above her head, working slip at the shelf after it; pnum 1",
+     "P025-2": "caption .tbox top (Tara releases, Navya cancels); pnum 2",
+     "P025-3": "caption .tbox top (rises from -5 to -3); pnum 3"
+    },
+    "border": "royal-blue lacquer with brass pinstripe, a thin gold rise-line at the right edge ending in an arrow of light.",
+    "continuity": "Car at -5 when contact; HOLD released in P025-2; -2 drop undone; +3 still to use for later pages.",
+    "needs_new_art": true,
+    "night": true,
+    "text_boxes": ".tbox from design/base.css (cream #f7f1e3, ink #1d2433, Source Serif 4 14/18, copper hairline .7pt, top 1.2pt, 3pt corners, soft shadow, padding 5/10/6); balloons stay white balloons with tails; no speaker names printed",
+    "reserve_rule": "Every text pane sits in a reserve the art leaves clear (>= 12 pt from any head/face); questions before answers; answers/checks covered or lower on the page. Panel numbers: every panel carries <span class=\"pnum\">n</span> at its upper-left corner (restart at 1); keep the 30x24 pt corner clear of captions, balloons, tails and ornaments.",
+    "pagemark": "<div class=\"pagemark\"><span class=\"pm-label\">CH 01 · NUMBERS · PG 25</span></div>; --pm-bg: #0a1126. No border, rail, rule, ornament or art edge under/over/through x 560-820, y 624-648; every bottom rail/rule stops at x <= 552 (last panel row ends by y 618). Check the 2x crop."
+   }
   },
   {
    "page": "P026",
