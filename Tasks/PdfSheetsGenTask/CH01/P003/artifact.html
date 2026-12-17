@@ -217,6 +217,17 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   min-width: 16pt; height: 16pt; padding: 0 3pt; border-radius: 8pt; border: 1.1pt solid var(--pm-ring, #c9973f);
   background: var(--pm-coin, rgba(0,0,0,.18)); font: 700 8pt/1 "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: 0; }
 
+/* Artifact viewer adds img{max-width:100%;height:auto}; keep zoomed panel art at its set size (2026-11-30) */
+.page img { max-width: none !important; max-height: none !important; }
+
+/* Panel number (Production Brief V03, 2026-12-17): small number at each panel's upper-left, restarting at 1 per page.
+   Use <span class="pnum">1</span> as the first child of the panel (.pn, .panel or any absolutely placed panel box).
+   For a teaching block that is not positioned, add style="position:relative" to the block. */
+.page .pnum { position: absolute; left: 4pt; top: 4pt; z-index: 40; min-width: 12pt; height: 12pt; padding: 0 3pt; box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 2pt;
+  background: rgba(13,22,38,.82); color: #f3e6c4; border: .6pt solid #b3722f;
+  font: 700 7.5pt/1 "Source Sans 3", sans-serif; letter-spacing: 0; pointer-events: none; }
+
 /* ChandRush creative kit A4 "Step Inside" (2026-11-22). Governs the look; ART-DIRECTION.md explains when to use what.
    The page IS the location: a crisp location plate fills the sheet, and the reading sits on panes of glass cut from
    that same picture. Characters stand in the scene. Maths is drawn as light and brass on top of the world.
@@ -337,12 +348,11 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   .knock { position: absolute; z-index: 7; margin: 0; white-space: nowrap; pointer-events: none;
            font-family: "Source Serif 4", Georgia, serif; font-weight: 700; letter-spacing: 2pt; color: #f6dca0;
            text-shadow: -1pt -1pt 0 #1a0f22, 1pt -1pt 0 #1a0f22, -1pt 1pt 0 #1a0f22, 1pt 1pt 0 #1a0f22, 0 0 6pt rgba(246, 220, 160, .55), 0 2pt 4pt rgba(0, 0, 0, .6); }
-  .knock.k1 { left: 38pt; top: 160pt; font-size: 21pt; line-height: 24pt; transform: rotate(-7deg); transform-origin: left center; opacity: .88; }
-  .knock.k2 { left: 52pt; top: 190pt; font-size: 27pt; line-height: 30pt; transform: rotate(-7deg); transform-origin: left center; }
+  .knock.k1 { left: 56pt; top: 148pt; font-size: 21pt; line-height: 24pt; transform: rotate(-7deg); transform-origin: left center; opacity: .88; }
+  .knock.k2 { left: 62pt; top: 176pt; font-size: 24pt; line-height: 28pt; transform: rotate(-7deg); transform-origin: left center; }
 
 .page img{max-width:none!important;max-height:none!important}
 </style>
-<!-- CH01 V12 rebuild 2026-12-15 (manuscript V12): intentionally replaces the pre-V12 page -->
 <div class="page shaft" id="page" data-chapter="CH01" data-page="P003">
 
 <svg class="blk" style="left:0; top:0; width:864pt; height:648pt; z-index:0" viewBox="0 0 864 648" aria-hidden="true">
@@ -376,10 +386,10 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   <g fill="#b3722f" stroke="#5a3510" stroke-width=".35"><circle cx="60" cy="626" r="1.5"/><circle cx="156" cy="626" r="1.5"/><circle cx="252" cy="626" r="1.5"/><circle cx="348" cy="626" r="1.5"/><circle cx="444" cy="626" r="1.5"/><circle cx="540" cy="626" r="1.5"/></g>
 </svg>
 
-<div class="pnl " style="left:24pt; top:24pt; width:476pt; height:286pt"><img src="assets/img/P003-1.jpg" alt="" style="left:0.00pt; top:0.00pt; width:476.00pt; height:317.30pt"></div>
-<div class="pnl shaftp" style="left:508pt; top:24pt; width:332pt; height:286pt"><img src="assets/img/P003-2.jpg" alt="" style="left:0.00pt; top:-159.40pt; width:332.00pt; height:498.00pt"></div>
-<div class="pnl " style="left:24pt; top:318pt; width:404pt; height:300pt"><img src="assets/img/P003-3.jpg" alt="" style="left:0.00pt; top:0.00pt; width:404.00pt; height:404.00pt"></div>
-<div class="pnl " style="left:436pt; top:318pt; width:404pt; height:300pt"><img src="assets/img/P003-4.jpg" alt="" style="left:0.00pt; top:0.00pt; width:404.00pt; height:404.00pt"></div>
+<div class="pnl " style="left:24pt; top:24pt; width:476pt; height:286pt"><span class="pnum">1</span><img src="assets/img/P003-1.jpg" alt="" style="left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%"></div>
+<div class="pnl shaftp" style="left:508pt; top:24pt; width:332pt; height:286pt"><span class="pnum">2</span><img src="assets/img/P003-2.jpg" alt="" style="left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:50% 75%"></div>
+<div class="pnl " style="left:24pt; top:318pt; width:404pt; height:300pt"><span class="pnum">3</span><img src="assets/img/P003-3.jpg" alt="" style="left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%"></div>
+<div class="pnl " style="left:436pt; top:318pt; width:404pt; height:300pt"><span class="pnum">4</span><img src="assets/img/P003-4.jpg" alt="" style="left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%"></div>
 <svg class="blk" style="left:0; top:0; width:864pt; height:648pt; z-index:3; pointer-events:none" viewBox="0 0 864 648" aria-hidden="true">
   <defs><linearGradient id="railV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6e4318"/><stop offset=".35" stop-color="#d6a64e"/><stop offset=".55" stop-color="#f3d58f"/><stop offset="1" stop-color="#8a5622"/></linearGradient></defs>
   <!-- the shaft's side frames as brass gate rails -->
@@ -395,13 +405,13 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   <g fill="#fff0c4"><path d="M71 168 l1 3.4 l3.4 1 l-3.4 1 l-1 3.4 l-1 -3.4 l-3.4 -1 l3.4 -1 Z" fill-opacity=".7"/></g>
 </svg>
 
-<div class="tbox" style="left:30pt; top:30pt; width:272pt">Tara turns up the lamp beside the lift.<br>A knock echoes up the lift shaft.</div>
+<div class="tbox" style="left:46pt; top:32pt; width:226pt">Tara turns up the lamp beside the lift.<br>A knock echoes up the lift shaft.</div>
 <p class="knock k1">KNOCK</p>
 <p class="knock k2">KNOCK</p>
-<div class="tbox" style="left:520pt; top:32pt; width:308pt">Far below, the wooden helper is tapping a metal box.</div>
-<svg class="bln-art" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="246.00" y="324.00" width="188.40" height="88.00" rx="22.00"/><path d="M255.0 411.0 Q247.5 416.0 242.0 421.0 Q264.5 416.0 277.0 411.0 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.7" stroke-linejoin="round"><rect x="246.00" y="324.00" width="188.40" height="88.00" rx="22.00"/><path d="M255.0 411.0 Q247.5 416.0 242.0 421.0 Q264.5 416.0 277.0 411.0 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="246.00" y="324.00" width="188.40" height="88.00" rx="22.00"/><path d="M255.0 411.0 Q247.5 416.0 242.0 421.0 Q264.5 416.0 277.0 411.0 Z"/></g><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="650.00" y="322.00" width="219.00" height="70.00" rx="22.00"/><path d="M653.0 391.0 Q638.5 401.5 626.0 412.0 Q655.5 401.5 675.0 391.0 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.7" stroke-linejoin="round"><rect x="650.00" y="322.00" width="219.00" height="70.00" rx="22.00"/><path d="M653.0 391.0 Q638.5 401.5 626.0 412.0 Q655.5 401.5 675.0 391.0 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="650.00" y="322.00" width="219.00" height="70.00" rx="22.00"/><path d="M653.0 391.0 Q638.5 401.5 626.0 412.0 Q655.5 401.5 675.0 391.0 Z"/></g></svg>
-<div class="bln-txt" style="left:246.00pt; top:324.00pt; width:188.40pt; height:88.00pt"><span>That helper took our<br>supplies down to the<br>store. Then someone sent<br>the lift back up empty.</span></div>
-<div class="bln-txt" style="left:650.00pt; top:322.00pt; width:219.00pt; height:70.00pt"><span>They changed the instructions,<br>too. Now the helper’s stuck<br>down there.</span></div>
+<div class="tbox" style="left:536pt; top:32pt; width:292pt">Far below, the wooden helper is tapping a metal box.</div>
+<svg class="bln-art" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="243.00" y="324.00" width="188.37" height="88" rx="22"/><path d="M244.0 354.0 Q233.2 362.7 229.0 376.0 Q235.0 369.3 244.0 370.0 Z"/><rect x="622.00" y="322.00" width="193.04" height="70" rx="22"/><path d="M623.0 348.0 Q611.3 356.6 606.0 370.0 Q613.2 363.2 623.0 364.0 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.7" stroke-linejoin="round"><rect x="243.00" y="324.00" width="188.37" height="88" rx="22"/><path d="M244.0 354.0 Q233.2 362.7 229.0 376.0 Q235.0 369.3 244.0 370.0 Z"/><rect x="622.00" y="322.00" width="193.04" height="70" rx="22"/><path d="M623.0 348.0 Q611.3 356.6 606.0 370.0 Q613.2 363.2 623.0 364.0 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="243.00" y="324.00" width="188.37" height="88" rx="22"/><path d="M244.0 354.0 Q233.2 362.7 229.0 376.0 Q235.0 369.3 244.0 370.0 Z"/><rect x="622.00" y="322.00" width="193.04" height="70" rx="22"/><path d="M623.0 348.0 Q611.3 356.6 606.0 370.0 Q613.2 363.2 623.0 364.0 Z"/></g></svg>
+<div class="bln-txt" style="left:243.00pt; top:324.00pt; width:188.37pt; height:88pt"><span>That helper took our<br>supplies down to the<br>store. Then someone sent<br>the lift back up empty.</span></div>
+<div class="bln-txt" style="left:622.00pt; top:322.00pt; width:193.04pt; height:70pt"><span>Someone changed the lift<br>instructions, too. Now the<br>helper’s stuck down there.</span></div>
 <div class="pagemark" style="--pm-ink:#f3d58f; --pm-bg:#5a3c27"><span class="pm-label">CH 01 · NUMBERS · PG 3</span></div>
 </div>
 <script>

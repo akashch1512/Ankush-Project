@@ -217,6 +217,17 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   min-width: 16pt; height: 16pt; padding: 0 3pt; border-radius: 8pt; border: 1.1pt solid var(--pm-ring, #c9973f);
   background: var(--pm-coin, rgba(0,0,0,.18)); font: 700 8pt/1 "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: 0; }
 
+/* Artifact viewer adds img{max-width:100%;height:auto}; keep zoomed panel art at its set size (2026-11-30) */
+.page img { max-width: none !important; max-height: none !important; }
+
+/* Panel number (Production Brief V03, 2026-12-17): small number at each panel's upper-left, restarting at 1 per page.
+   Use <span class="pnum">1</span> as the first child of the panel (.pn, .panel or any absolutely placed panel box).
+   For a teaching block that is not positioned, add style="position:relative" to the block. */
+.page .pnum { position: absolute; left: 4pt; top: 4pt; z-index: 40; min-width: 12pt; height: 12pt; padding: 0 3pt; box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 2pt;
+  background: rgba(13,22,38,.82); color: #f3e6c4; border: .6pt solid #b3722f;
+  font: 700 7.5pt/1 "Source Sans 3", sans-serif; letter-spacing: 0; pointer-events: none; }
+
 /* ChandRush creative kit A4 "Step Inside" (2026-11-22). Governs the look; ART-DIRECTION.md explains when to use what.
    The page IS the location: a crisp location plate fills the sheet, and the reading sits on panes of glass cut from
    that same picture. Characters stand in the scene. Maths is drawn as light and brass on top of the world.
@@ -325,7 +336,6 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 
 .page img{max-width:none!important;max-height:none!important}
 </style>
-<!-- CH01 V12 rebuild 2026-12-15 (manuscript V12): intentionally replaces the pre-V12 page -->
 <div class="page cartp" id="page" data-chapter="CH01" data-page="P002">
 
 <svg class="blk" style="z-index:0" viewBox="0 0 864 648" aria-hidden="true">
@@ -372,14 +382,14 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
  <path d="M650 70 a15 15 0 1 0 11.2 25 a11.4 11.4 0 1 1 -11.2 -25 Z" fill="#f1d79a" fill-opacity=".9"/>
  <path d="M672 62 l1.6 4 l4.2 .3 l-3.3 2.7 l1.1 4.2 l-3.6 -2.3 l-3.6 2.3 l1.1 -4.2 l-3.3 -2.7 l4.2 -.3 Z" fill="#f6dca0" fill-opacity=".9"/>
 </svg>
-<div class="pnl g1" style="left:24pt; top:24pt; width:548pt; height:200pt"><img src="assets/img/P002-1.jpg" alt="" style="left:0.00pt; top:-69.40pt; width:548.00pt; height:365.40pt"></div>
-<div class="pnl g2" style="left:24pt; top:232pt; width:548pt; height:386pt"><img src="assets/img/P002-2.jpg" alt="" style="left:-15.50pt; top:0.00pt; width:579.00pt; height:386.00pt"></div>
-<div class="pnl g3" style="left:580pt; top:232pt; width:260pt; height:386pt"><img src="assets/img/P002-3.jpg" alt="" style="left:0.00pt; top:-2.00pt; width:260.00pt; height:390.00pt"></div>
-<div class="tbox" style="left:302pt; top:32pt; width:262pt">Just beyond the circle, Tez walks straight into a cart handle.</div>
-<svg class="bln-art" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="104.00" y="240.00" width="134.30" height="34.00" rx="17.00"/><path d="M235.0 273.0 Q241.5 326.5 250.0 380.0 Q258.5 326.5 257.0 273.0 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.7" stroke-linejoin="round"><rect x="104.00" y="240.00" width="134.30" height="34.00" rx="17.00"/><path d="M235.0 273.0 Q241.5 326.5 250.0 380.0 Q258.5 326.5 257.0 273.0 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="104.00" y="240.00" width="134.30" height="34.00" rx="17.00"/><path d="M235.0 273.0 Q241.5 326.5 250.0 380.0 Q258.5 326.5 257.0 273.0 Z"/></g><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="34.00" y="292.00" width="166.40" height="34.00" rx="17.00"/><path d="M141.0 325.0 Q156.5 396.5 174.0 468.0 Q173.5 396.5 163.0 325.0 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.7" stroke-linejoin="round"><rect x="34.00" y="292.00" width="166.40" height="34.00" rx="17.00"/><path d="M141.0 325.0 Q156.5 396.5 174.0 468.0 Q173.5 396.5 163.0 325.0 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="34.00" y="292.00" width="166.40" height="34.00" rx="17.00"/><path d="M141.0 325.0 Q156.5 396.5 174.0 468.0 Q173.5 396.5 163.0 325.0 Z"/></g><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="598.00" y="240.00" width="205.30" height="52.00" rx="22.00"/><path d="M721.0 291.0 Q730.5 312.5 742.0 334.0 Q747.5 312.5 743.0 291.0 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.7" stroke-linejoin="round"><rect x="598.00" y="240.00" width="205.30" height="52.00" rx="22.00"/><path d="M721.0 291.0 Q730.5 312.5 742.0 334.0 Q747.5 312.5 743.0 291.0 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="598.00" y="240.00" width="205.30" height="52.00" rx="22.00"/><path d="M721.0 291.0 Q730.5 312.5 742.0 334.0 Q747.5 312.5 743.0 291.0 Z"/></g></svg>
-<div class="bln-txt" style="left:104.00pt; top:240.00pt; width:134.30pt; height:34.00pt"><span>Are you all right?</span></div>
-<div class="bln-txt" style="left:34.00pt; top:292.00pt; width:166.40pt; height:34.00pt"><span>I knew that was there.</span></div>
-<div class="bln-txt" style="left:598.00pt; top:240.00pt; width:205.30pt; height:52.00pt"><span>Then I’d better light<br>the way for you and the cart.</span></div>
+<div class="pnl g1" style="left:24pt; top:24pt; width:548pt; height:200pt"><span class="pnum">1</span><img src="assets/img/P002-1.jpg" alt="" style="left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%"></div>
+<div class="pnl g2" style="left:24pt; top:232pt; width:548pt; height:386pt"><span class="pnum">2</span><img src="assets/img/P002-2.jpg" alt="" style="left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%"></div>
+<div class="pnl g3" style="left:580pt; top:232pt; width:260pt; height:386pt"><span class="pnum">3</span><img src="assets/img/P002-3.jpg" alt="" style="left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%"></div>
+<div class="tbox" style="left:394pt; top:30pt; width:170pt">Just beyond the circle, Tez walks straight into a cart handle.</div>
+<svg class="bln-art" viewBox="0 0 864 648" aria-hidden="true"><g transform="translate(0.5 1.3)" fill="rgba(8,14,28,.42)" stroke="none"><rect x="95.00" y="240.00" width="134.34" height="34" rx="17"/><path d="M192.0 273.0 Q229.8 328.9 274.0 380.0 Q237.6 328.6 208.0 273.0 Z"/><rect x="335.00" y="262.00" width="166.37" height="34" rx="17"/><path d="M354.0 295.0 Q344.5 376.2 343.0 458.0 Q352.6 375.8 370.0 295.0 Z"/><rect x="592.00" y="240.00" width="205.33" height="52" rx="22"/><path d="M614.0 291.0 Q637.0 339.5 667.0 384.0 Q644.8 339.0 630.0 291.0 Z"/></g><g fill="#FFFDF6" stroke="#1d2433" stroke-width="1.7" stroke-linejoin="round"><rect x="95.00" y="240.00" width="134.34" height="34" rx="17"/><path d="M192.0 273.0 Q229.8 328.9 274.0 380.0 Q237.6 328.6 208.0 273.0 Z"/><rect x="335.00" y="262.00" width="166.37" height="34" rx="17"/><path d="M354.0 295.0 Q344.5 376.2 343.0 458.0 Q352.6 375.8 370.0 295.0 Z"/><rect x="592.00" y="240.00" width="205.33" height="52" rx="22"/><path d="M614.0 291.0 Q637.0 339.5 667.0 384.0 Q644.8 339.0 630.0 291.0 Z"/></g><g fill="#FFFDF6" stroke="none"><rect x="95.00" y="240.00" width="134.34" height="34" rx="17"/><path d="M192.0 273.0 Q229.8 328.9 274.0 380.0 Q237.6 328.6 208.0 273.0 Z"/><rect x="335.00" y="262.00" width="166.37" height="34" rx="17"/><path d="M354.0 295.0 Q344.5 376.2 343.0 458.0 Q352.6 375.8 370.0 295.0 Z"/><rect x="592.00" y="240.00" width="205.33" height="52" rx="22"/><path d="M614.0 291.0 Q637.0 339.5 667.0 384.0 Q644.8 339.0 630.0 291.0 Z"/></g></svg>
+<div class="bln-txt" style="left:95.00pt; top:240.00pt; width:134.34pt; height:34pt"><span>Are you all right?</span></div>
+<div class="bln-txt" style="left:335.00pt; top:262.00pt; width:166.37pt; height:34pt"><span>I knew that was there.</span></div>
+<div class="bln-txt" style="left:592.00pt; top:240.00pt; width:205.33pt; height:52pt"><span>Then I’d better light<br>the way for you and the cart.</span></div>
 <div class="pagemark" style="--pm-bg:#0c1933"><span class="pm-label">CH 01 · NUMBERS · PG 2</span></div>
 </div>
 <script>

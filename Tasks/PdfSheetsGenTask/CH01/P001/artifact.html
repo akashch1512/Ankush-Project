@@ -217,6 +217,17 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   min-width: 16pt; height: 16pt; padding: 0 3pt; border-radius: 8pt; border: 1.1pt solid var(--pm-ring, #c9973f);
   background: var(--pm-coin, rgba(0,0,0,.18)); font: 700 8pt/1 "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: 0; }
 
+/* Artifact viewer adds img{max-width:100%;height:auto}; keep zoomed panel art at its set size (2026-11-30) */
+.page img { max-width: none !important; max-height: none !important; }
+
+/* Panel number (Production Brief V03, 2026-12-17): small number at each panel's upper-left, restarting at 1 per page.
+   Use <span class="pnum">1</span> as the first child of the panel (.pn, .panel or any absolutely placed panel box).
+   For a teaching block that is not positioned, add style="position:relative" to the block. */
+.page .pnum { position: absolute; left: 4pt; top: 4pt; z-index: 40; min-width: 12pt; height: 12pt; padding: 0 3pt; box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 2pt;
+  background: rgba(13,22,38,.82); color: #f3e6c4; border: .6pt solid #b3722f;
+  font: 700 7.5pt/1 "Source Sans 3", sans-serif; letter-spacing: 0; pointer-events: none; }
+
 /* ChandRush creative kit A4 "Step Inside" (2026-11-22). Governs the look; ART-DIRECTION.md explains when to use what.
    The page IS the location: a crisp location plate fills the sheet, and the reading sits on panes of glass cut from
    that same picture. Characters stand in the scene. Maths is drawn as light and brass on top of the world.
@@ -326,7 +337,6 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 
 .page img{max-width:none!important;max-height:none!important}
 </style>
-<!-- CH01 V12 rebuild 2026-12-15 (manuscript V12): intentionally replaces the pre-V12 page -->
 <div class="page thresh" id="page" data-chapter="CH01" data-page="P001">
 
 <svg class="blk" style="z-index:0" viewBox="0 0 864 648" aria-hidden="true">
@@ -380,8 +390,8 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 
 <h1 class="ttl">The Street That Would Not Light</h1>
 <svg class="blk" style="z-index:5" viewBox="0 0 864 648" aria-hidden="true"><path d="M236.5 252 L237.6 257.6 L243 259 L237.6 260.4 L236.5 266 L235.4 260.4 L230 259 L235.4 257.6 Z" fill="#e9f2ff" fill-opacity=".85"/></svg>
-<div class="tbox" style="left:502pt; top:486pt; width:300pt">Ahana’s work lamp lights a little circle of Lantern Street. Beyond it, arch after arch disappears into the dark.</div>
-<div class="tbox" style="left:502pt; top:558pt; width:300pt">Every lantern overhead is out.</div>
+<span class="pnum" style="left:58pt; top:302pt">1</span>
+<div style="position:absolute; left:612pt; top:432pt; width:196pt; z-index:6; display:flex; flex-direction:column; gap:8pt"><div class="tbox flow">Ahana’s work lamp lights a little circle of Lantern Street. Beyond it, arch after arch disappears into the dark.</div><div class="tbox flow">Every lantern overhead is out.</div></div>
 <div class="pagemark" style="--pm-bg:#0a1126"><span class="pm-label">CH 01 · NUMBERS · PG 1</span></div>
 </div>
 <script>
