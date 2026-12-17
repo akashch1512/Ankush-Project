@@ -217,6 +217,17 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   min-width: 16pt; height: 16pt; padding: 0 3pt; border-radius: 8pt; border: 1.1pt solid var(--pm-ring, #c9973f);
   background: var(--pm-coin, rgba(0,0,0,.18)); font: 700 8pt/1 "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: 0; }
 
+/* Artifact viewer adds img{max-width:100%;height:auto}; keep zoomed panel art at its set size (2026-11-30) */
+.page img { max-width: none !important; max-height: none !important; }
+
+/* Panel number (Production Brief V03, 2026-12-17): small number at each panel's upper-left, restarting at 1 per page.
+   Use <span class="pnum">1</span> as the first child of the panel (.pn, .panel or any absolutely placed panel box).
+   For a teaching block that is not positioned, add style="position:relative" to the block. */
+.page .pnum { position: absolute; left: 4pt; top: 4pt; z-index: 40; min-width: 12pt; height: 12pt; padding: 0 3pt; box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 2pt;
+  background: rgba(13,22,38,.82); color: #f3e6c4; border: .6pt solid #b3722f;
+  font: 700 7.5pt/1 "Source Sans 3", sans-serif; letter-spacing: 0; pointer-events: none; }
+
 /* ChandRush creative kit A4 "Step Inside" (2026-11-22). Governs the look; ART-DIRECTION.md explains when to use what.
    The page IS the location: a crisp location plate fills the sheet, and the reading sits on panes of glass cut from
    that same picture. Characters stand in the scene. Maths is drawn as light and brass on top of the world.
@@ -336,8 +347,7 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 
 .page img{max-width:none!important;max-height:none!important}
 </style>
-<!-- CH01 V12 rebuild 2026-12-15: replaces the pre-V12 page -->
-<div class="page ledger" id="page" data-chapter="CH01" data-page="P009">
+<div class="page ledger" id="page" data-chapter="CH01" data-page="P009"><span class="pnum" style="left:32pt; top:80pt">1</span><span class="pnum" style="left:32pt; top:298pt">2</span><span class="pnum" style="left:32pt; top:506pt">3</span>
 <svg class="blk" style="left:0; top:0; width:864pt; height:648pt" viewBox="0 0 864 648" aria-hidden="true">
 <defs>
     <linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f3d"/><stop offset=".55" stop-color="#1b3d7c"/><stop offset="1" stop-color="#2a58a3"/></linearGradient>
@@ -480,7 +490,7 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 <circle cx="42" cy="62.5" r="6.5" fill="none" stroke="#1E9A5C" stroke-width="2.4"/>
 <circle cx="276" cy="62" r="6.5" fill="#EA7A1C" stroke="#7a3a08" stroke-width="1"/>
 </svg><div class="lg">Seven steps below zero, then nine more, take you to −16. <b>Fig. 06</b></div></div></div>
-<div class="tbox mq" style="left:40pt; top:514pt; width:330pt; height:92pt"><div class="sh">Now you try</div><p>Work out (a) −2 + 3 and (b) −2 − 3 without a calculator. Check with one afterwards if you like.</p></div>
+<div class="tbox mq" style="left:40pt; top:514pt; width:330pt; height:92pt"><div class="sh">Now you try</div><p>Work out (a) −2 + 3 and (b) −2 − 3 without a calculator. You can use one to check later.</p></div>
 <div class="tbox lift" style="left:384pt; top:514pt; width:440pt; height:92pt"><div class="sh">Check your method</div><p>(a) Count right from −2. You land on −1, 0, 1. So <span class="ie" data-math="−2 + 3 = 1">−2 + 3 = 1.</span></p><p>(b) Count left from −2. You land on −3, −4, −5. So <span class="ie" data-math="−2 − 3 = −5">−2 − 3 = −5.</span></p></div>
 <svg class="blk" style="left:384pt; top:507pt; width:440pt; height:14pt" viewBox="0 0 440 14" aria-hidden="true"><rect x="0" y="3" width="440" height="7" rx="1.5" fill="#c98f45" stroke="#5a3510" stroke-width=".5"/><path d="M2 4.6 H438" stroke="#fff0c4" stroke-width=".8" opacity=".8"/>
 <rect x="200" y="0" width="40" height="14" rx="3" fill="#d9a55a" stroke="#5a3510" stroke-width=".6"/><circle cx="220" cy="7" r="3" fill="#7a4a18"/><circle cx="220" cy="7" r="2" fill="#f3d58f"/>
