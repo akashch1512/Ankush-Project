@@ -7,17 +7,35 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/kit.css">
 <style>
-  /* page-specific placement and theme overrides only; reusable styles belong in design/base.css */
+  .page.act { overflow:hidden; background:radial-gradient(ellipse 70% 60% at 30% 20%,#1d2a38 0%,#10171f 60%,#0a0f18 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #9a8a6a; box-sizing:border-box; background:#0a1226; box-shadow:0 2pt 8pt rgba(0,0,0,.55); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { left:0; top:0; max-width:none; }
+  .act .pn::after { content:""; position:absolute; inset:0; border:1.4pt solid rgba(10,15,24,.9); pointer-events:none; }
+  .act .bb { position:absolute; z-index:5; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3", sans-serif; text-align:center;
+     border-radius:16pt; box-sizing:border-box; padding:0 9pt; display:flex; align-items:center; justify-content:center; box-shadow:0 3pt 8pt rgba(2,5,14,.5); }
+  .act .bb svg.tl { position:absolute; left:0; top:0; width:1pt; height:1pt; overflow:visible; }
+  .act .bb svg.tl path { fill:#fff; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; }
+  .act .tbox { position:absolute; z-index:4; }
+  .act .ov { position:absolute; z-index:3; font:700 8pt/1 "Source Sans 3", sans-serif; color:#3a2a14; text-align:center; white-space:nowrap; display:flex; align-items:center; justify-content:center; box-sizing:border-box; }
+  .act .ov.win { background:#e9dcb8; color:#3a2a14; box-shadow:inset 0 0 3pt rgba(60,40,10,.45); }
+  .act .ov.pl { color:#4a3418; text-shadow:0 .4pt 0 rgba(255,235,190,.5); line-height:1; }
+  .act .slip { position:absolute; z-index:3; background:#f3ead2; box-shadow:0 1.5pt 4pt rgba(0,0,0,.5); font:700 13pt/15pt "Caveat", cursive; color:#26323f; padding:3pt 5pt; box-sizing:border-box; white-space:nowrap; }
+  .act .click { position:absolute; z-index:4; font:800 34pt/1 "Big Shoulders Display", sans-serif; letter-spacing:.06em; color:#ffe7ae; text-shadow:0 0 0 #000, 1.5pt 1.5pt 0 #2a1706, -1pt -1pt 0 #2a1706, 1pt -1pt 0 #2a1706, -1pt 1pt 0 #2a1706, 0 0 10pt rgba(247,198,132,.8); }
+
 </style>
 </head>
 <body>
-<div class="page ledger" id="page" data-chapter="CH01" data-page="P025">
-
-  <!-- Build the page from its art-direction brief (pages.json "art"), ART-DIRECTION.md and the kit
-       (kit.css; snippets in design/kit-gallery-1.html and kit-gallery-2.html). patterns.md grids are optional starting points.
-       Place blocks with class="abs" and inline left/top/width/height in pt (sheet = 864 x 648 pt).
-       Every printed equation carries data-math="..." (see pipeline/mathcheck.py). -->
-
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P025">
+<div class="pagemark" style="--pm-ink:#cdbf9a;--pm-ring:#9a8a6a;--pm-coin:rgba(0,0,0,.3);--pm-bg:#0a1126"><span class="pm-label">CH 01 · NUMBERS · PG 25</span></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true"><defs><radialGradient id="am"><stop offset="0" stop-color="#f7c684" stop-opacity=".7"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient></defs>
+<g fill="none" stroke="#c98a3c" stroke-width=".8"><path d="M24 13 H840 M24 635 H552" stroke-width=".6"/></g>
+<g fill="#1b2733" stroke="#c98a3c" stroke-width=".8"><circle cx="13" cy="13" r="11"/><circle cx="13" cy="13" r="6.5" stroke-width=".5"/><circle cx="851" cy="13" r="11"/><circle cx="851" cy="13" r="6.5" stroke-width=".5"/><circle cx="13" cy="635" r="11"/><circle cx="13" cy="635" r="6.5" stroke-width=".5"/><circle cx="851" cy="635" r="11"/><circle cx="851" cy="635" r="6.5" stroke-width=".5"/></g>
+<g fill="#f6dca0" stroke="none"><circle cx="70" cy="13" r="1.7"/><circle cx="160" cy="13" r="1.7"/><circle cx="250" cy="13" r="1.7"/><circle cx="340" cy="13" r="1.7"/><circle cx="430" cy="13" r="1.7"/><circle cx="520" cy="13" r="1.7"/><circle cx="610" cy="13" r="1.7"/><circle cx="700" cy="13" r="1.7"/><circle cx="790" cy="13" r="1.7"/><circle cx="70" cy="635" r="1.7"/><circle cx="160" cy="635" r="1.7"/><circle cx="250" cy="635" r="1.7"/><circle cx="340" cy="635" r="1.7"/><circle cx="430" cy="635" r="1.7"/><circle cx="520" cy="635" r="1.7"/></g><circle cx="13" cy="13" r="9" fill="url(#am)"/><circle cx="13" cy="13" r="2.4" fill="#f7c684"/><path d="M852 618 V44" stroke="#f7c684" stroke-width="1.6" fill="none"/><path d="M852 26 L846 46 L858 46 Z" fill="#f7c684"/><circle cx="852" cy="30" r="8" fill="url(#am)"/></svg>
+<div class="pn" style="left:24pt;top:24pt;width:404pt;height:594pt"><span class="pnum">1</span><img class="cv" src="assets/img/P025-1.jpg" alt="" style="left:-0.0pt;top:-6.0pt;width:404.0pt;height:606.0pt"><div class="bb" style="left:10.0pt;top:4.0pt;width:266pt;height:64pt"><span data-math="−5 − (−2) = −3">The lift’s at −5. Cancel the two-level drop and the lift goes back up to −3!</span><svg class="tl" viewBox="0 0 1 1"><path d="M209.0 63 Q220.0 137.5 230.0 208.0 Q228.0 129.5 223.0 63 Z"/></svg></div><span class="ov " style="left:167.0pt;top:77.0pt;width:18pt;height:34pt;font-size:9pt;transform:rotate(3deg);">+5</span><span class="ov win" style="left:241.0pt;top:87.0pt;width:22pt;height:34pt;font-size:10pt;transform:rotate(0deg);">−2</span><span class="ov " style="left:235.0pt;top:262.5pt;width:26pt;height:9pt;font-size:7pt;transform:rotate(2deg);">+2</span><div class="slip" style="left:120.0pt;top:254.0pt;width:116pt;height:38pt;transform:rotate(-2deg)"><div data-math="−3 + (−2) = −5">−3 + (−2) = −5</div><div data-math="−5 − (−2) = −5 + 2 = −3">−5 − (−2) = −5 + 2 = −3</div></div></div>
+<div class="pn" style="left:436pt;top:24pt;width:196pt;height:594pt"><span class="pnum">2</span><img class="cv" src="assets/img/P025-2.jpg" alt="" style="left:-156.0pt;top:-0.0pt;width:396.0pt;height:594.0pt"><div class="tbox" style="left:6.0pt;top:4.0pt;width:184pt">Tara releases HOLD. Navya presses CANCEL LAST CHANGE.</div><span class="ov " style="left:35.0pt;top:97.0pt;width:30pt;height:40pt;font-size:11pt;transform:rotate(0deg);">+5</span><span class="ov win" style="left:121.5pt;top:96.0pt;width:25pt;height:46pt;font-size:11pt;transform:rotate(0deg);">−2</span><span class="ov " style="left:46.0pt;top:347.0pt;width:34pt;height:22pt;font-size:10pt;transform:rotate(-4deg);">+2</span><span class="ov pl" style="left:82.0pt;top:285.0pt;width:60pt;height:18pt;font-size:8pt;transform:rotate(0deg);flex-direction:column;">CANCEL<br>LAST CHANGE</span></div>
+<div class="pn" style="left:640pt;top:24pt;width:200pt;height:594pt"><span class="pnum">3</span><img class="cv" src="assets/img/P025-3.jpg" alt="" style="left:-0.0pt;top:-0.1pt;width:200.0pt;height:594.2pt"><div class="tbox" style="left:6.0pt;top:6.0pt;width:188pt"><span data-math="−5 + 2 = −3">The lift rises two levels, from −5 to −3.</span> Just as Navya said.</div></div>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */

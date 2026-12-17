@@ -217,6 +217,17 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
   min-width: 16pt; height: 16pt; padding: 0 3pt; border-radius: 8pt; border: 1.1pt solid var(--pm-ring, #c9973f);
   background: var(--pm-coin, rgba(0,0,0,.18)); font: 700 8pt/1 "Source Sans 3", "Source Sans Pro", sans-serif; letter-spacing: 0; }
 
+/* Artifact viewer adds img{max-width:100%;height:auto}; keep zoomed panel art at its set size (2026-11-30) */
+.page img { max-width: none !important; max-height: none !important; }
+
+/* Panel number (Production Brief V03, 2026-12-17): small number at each panel's upper-left, restarting at 1 per page.
+   Use <span class="pnum">1</span> as the first child of the panel (.pn, .panel or any absolutely placed panel box).
+   For a teaching block that is not positioned, add style="position:relative" to the block. */
+.page .pnum { position: absolute; left: 4pt; top: 4pt; z-index: 40; min-width: 12pt; height: 12pt; padding: 0 3pt; box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 2pt;
+  background: rgba(13,22,38,.82); color: #f3e6c4; border: .6pt solid #b3722f;
+  font: 700 7.5pt/1 "Source Sans 3", sans-serif; letter-spacing: 0; pointer-events: none; }
+
 /* ChandRush creative kit A4 "Step Inside" (2026-11-22). Governs the look; ART-DIRECTION.md explains when to use what.
    The page IS the location: a crisp location plate fills the sheet, and the reading sits on panes of glass cut from
    that same picture. Characters stand in the scene. Maths is drawn as light and brass on top of the world.
@@ -306,36 +317,34 @@ table.tbl td { padding: 4pt 8pt; border-top: .6pt solid rgba(0,0,0,.12); }
 .folio svg { width: 20pt; height: 20pt; filter: drop-shadow(0 0 4pt rgba(207,224,250,.45)); }
 
 
-  .blk { position:absolute; }
-  .ground { position:absolute; inset:0; background:radial-gradient(ellipse 55% 45% at 3% 2%,rgba(198,40,40,.45),rgba(198,40,40,0) 70%),radial-gradient(ellipse 30% 20% at 50% 1%,rgba(198,40,40,.14),rgba(198,40,40,0) 70%),linear-gradient(172deg,#1c1610 0%,#14100c 55%,#0a0a0c 100%); }
-  .panel { position:absolute; overflow:hidden; background:#0c1428; border-radius:1.5pt;
-     outline:1.1pt solid #b3722f; outline-offset:0; box-shadow:0 0 0 2.6pt rgba(6,8,14,.8), 0 3pt 9pt 2pt rgba(0,0,0,.55); }
-  .panel img.art { position:absolute; display:block; max-width:none; }
-  .panel::after { content:""; position:absolute; inset:0; box-shadow: inset 0 0 14pt rgba(4,6,16,.4); pointer-events:none; }
-  .tbox p { margin:0; font:inherit; }
-  .tbox { z-index:5; --tb-line:#b3722f; }
-  .bub { position:absolute; z-index:6; box-sizing:border-box; background:#fffdf6; color:#1a1030;
-     border:.8pt solid #2a1a3a; border-radius:14pt; padding:0 10pt; display:flex; align-items:center; justify-content:center; text-align:center;
-     font-family:"Source Sans 3",sans-serif; font-weight:600; box-shadow:0 2pt 6pt rgba(5,3,16,.45); }
-  svg.tl { position:absolute; z-index:7; overflow:visible; }
-  .cardv { position:absolute; z-index:4; font-family:"Source Serif 4",serif; font-weight:700; color:#2b2118; line-height:1; white-space:nowrap; opacity:.92; }
-  .cardv.sm { font-weight:700; }
+  .page.act { overflow:hidden; background:radial-gradient(ellipse 70% 60% at 30% 20%,#1d2a38 0%,#10171f 60%,#0a0f18 100%); }
+  .act .pn { position:absolute; overflow:hidden; border:1pt solid #9a8a6a; box-sizing:border-box; background:#0a1226; box-shadow:0 2pt 8pt rgba(0,0,0,.55); }
+  .act .pn img { position:absolute; display:block; }
+  .act .pn img.cv { left:0; top:0; max-width:none; }
+  .act .pn::after { content:""; position:absolute; inset:0; border:1.4pt solid rgba(10,15,24,.9); pointer-events:none; }
+  .act .bb { position:absolute; z-index:5; background:#fff; color:#18202e; font:600 14pt/18pt "Source Sans 3", sans-serif; text-align:center;
+     border-radius:16pt; box-sizing:border-box; padding:0 9pt; display:flex; align-items:center; justify-content:center; box-shadow:0 3pt 8pt rgba(2,5,14,.5); }
+  .act .bb svg.tl { position:absolute; left:0; top:0; width:1pt; height:1pt; overflow:visible; }
+  .act .bb svg.tl path { fill:#fff; }
+  .act .rail { position:absolute; left:0; top:0; width:864pt; height:648pt; }
+  .act .tbox { position:absolute; z-index:4; }
+  .act .ov { position:absolute; z-index:3; font:700 8pt/1 "Source Sans 3", sans-serif; color:#3a2a14; text-align:center; white-space:nowrap; display:flex; align-items:center; justify-content:center; box-sizing:border-box; }
+  .act .ov.win { background:#e9dcb8; color:#3a2a14; box-shadow:inset 0 0 3pt rgba(60,40,10,.45); }
+  .act .ov.pl { color:#4a3418; text-shadow:0 .4pt 0 rgba(255,235,190,.5); line-height:1; }
+  .act .slip { position:absolute; z-index:3; background:#f3ead2; box-shadow:0 1.5pt 4pt rgba(0,0,0,.5); font:700 11pt/12pt "Caveat", cursive; color:#26323f; padding:3pt 5pt; box-sizing:border-box; white-space:nowrap; }
+  .act .click { position:absolute; z-index:4; font:800 34pt/1 "Big Shoulders Display", sans-serif; letter-spacing:.06em; color:#ffe7ae; text-shadow:0 0 0 #000, 1.5pt 1.5pt 0 #2a1706, -1pt -1pt 0 #2a1706, 1pt -1pt 0 #2a1706, -1pt 1pt 0 #2a1706, 0 0 10pt rgba(247,198,132,.8); }
 
 
 .page img{max-width:none!important;max-height:none!important}
 </style>
-<div class="page a4" id="page" data-chapter="CH01" data-page="P018">
-<div class="pagemark" style="--pm-bg:#0a0a0c;--pm-ink:#f1cf86"><span class="pm-label">CH 01 · NUMBERS · PG 18</span></div>
-<div class="ground"></div>
-<svg class="blk" style="left:0;top:0;width:864pt;height:648pt" viewBox="0 0 864 648" aria-hidden="true">
-<path fill="none" stroke="#b3722f" stroke-width="1" d="M540 641.5 H6.5 V6.5 H857.5 V641.5 H840"/>
-<path fill="none" stroke="#c98f45" stroke-opacity=".7" stroke-width=".5" d="M540 637 H11 V11 H853 V637 H840"/>
-<path fill="none" stroke="#b3722f" stroke-opacity=".6" stroke-width=".4" d="M44 6.5 V11 M74 6.5 V11 M104 6.5 V11 M134 6.5 V11 M164 6.5 V11 M194 6.5 V11 M224 6.5 V11 M254 6.5 V11 M284 6.5 V11 M314 6.5 V11 M344 6.5 V11 M374 6.5 V11 M404 6.5 V11 M434 6.5 V11 M464 6.5 V11 M494 6.5 V11 M524 6.5 V11 M554 6.5 V11 M584 6.5 V11 M614 6.5 V11 M644 6.5 V11 M674 6.5 V11 M704 6.5 V11 M734 6.5 V11 M764 6.5 V11 M794 6.5 V11 M824 6.5 V11 M44 637 V641.5 M74 637 V641.5 M104 637 V641.5 M134 637 V641.5 M164 637 V641.5 M194 637 V641.5 M224 637 V641.5 M254 637 V641.5 M284 637 V641.5 M314 637 V641.5 M344 637 V641.5 M374 637 V641.5 M404 637 V641.5 M434 637 V641.5 M464 637 V641.5 M494 637 V641.5 M524 637 V641.5 M6.5 44 H11 M853 44 H857.5 M6.5 74 H11 M853 74 H857.5 M6.5 104 H11 M853 104 H857.5 M6.5 134 H11 M853 134 H857.5 M6.5 164 H11 M853 164 H857.5 M6.5 194 H11 M853 194 H857.5 M6.5 224 H11 M853 224 H857.5 M6.5 254 H11 M853 254 H857.5 M6.5 284 H11 M853 284 H857.5 M6.5 314 H11 M853 314 H857.5 M6.5 344 H11 M853 344 H857.5 M6.5 374 H11 M853 374 H857.5 M6.5 404 H11 M853 404 H857.5 M6.5 434 H11 M853 434 H857.5 M6.5 464 H11 M853 464 H857.5 M6.5 494 H11 M853 494 H857.5 M6.5 524 H11 M853 524 H857.5 M6.5 554 H11 M853 554 H857.5 M6.5 584 H11 M853 584 H857.5 M6.5 614 H11 M853 614 H857.5 "/>
-<circle cx="15" cy="15" r="8.2" fill="#b3722f" stroke="#5a3510" stroke-width=".7"/><circle cx="15" cy="15" r="6.4" fill="#c98f45"/><path d="M9.8 15 H20.2" stroke="#3a2210" stroke-width="1.5" transform="rotate(20 15 15)"/><path d="M11 12.4 Q15 10 19 12" stroke="#fff0c4" stroke-opacity=".7" fill="none" stroke-width=".7"/><circle cx="849" cy="15" r="8.2" fill="#b3722f" stroke="#5a3510" stroke-width=".7"/><circle cx="849" cy="15" r="6.4" fill="#c98f45"/><path d="M843.8 15 H854.2" stroke="#3a2210" stroke-width="1.5" transform="rotate(-35 849 15)"/><path d="M845 12.4 Q849 10 853 12" stroke="#fff0c4" stroke-opacity=".7" fill="none" stroke-width=".7"/><circle cx="15" cy="633" r="8.2" fill="#b3722f" stroke="#5a3510" stroke-width=".7"/><circle cx="15" cy="633" r="6.4" fill="#c98f45"/><path d="M9.8 633 H20.2" stroke="#3a2210" stroke-width="1.5" transform="rotate(70 15 633)"/><path d="M11 630.4 Q15 628 19 630" stroke="#fff0c4" stroke-opacity=".7" fill="none" stroke-width=".7"/><circle cx="849" cy="633" r="8.2" fill="#b3722f" stroke="#5a3510" stroke-width=".7"/><circle cx="849" cy="633" r="6.4" fill="#c98f45"/><path d="M843.8 633 H854.2" stroke="#3a2210" stroke-width="1.5" transform="rotate(5 849 633)"/><path d="M845 630.4 Q849 628 853 630" stroke="#fff0c4" stroke-opacity=".7" fill="none" stroke-width=".7"/>
-</svg>
-<div class="panel" style="left:24pt;top:24pt;width:500pt;height:596pt"><img class="art" src="assets/img/P018-1.jpg" alt="" style="left:0pt;top:-40pt;width:500pt;height:750pt"><div class="tbox" style="left:6pt;top:6pt;width:488pt"><p>Two red warning lights shine on the control box. Tara keeps the lift stopped and opens the little panel below them.</p></div><div class="tbox" style="left:6pt;top:60pt;width:488pt"><p>Inside are four numbered setting wheels for the safety gate’s catches. Each catch needs the same small correction before it can release. A fixed maintenance plate says TOTAL CORRECTION −8; FOUR EQUAL SETTINGS. The wheels have been left at +2, 0, −1 and +3.</p></div></div>
-<div class="panel" style="left:532pt;top:24pt;width:308pt;height:294pt"><img class="art" src="assets/img/P018-2.jpg" alt="" style="left:0pt;top:-7pt;width:308pt;height:308pt"><div class="bub" style="left:6pt;top:6pt;width:232pt;height:56pt;font-size:14.5pt;line-height:18pt">These numbers adjust the catches, not the lift’s floor.</div><svg class="tl" viewBox="0 0 1 1" style="left:0;top:0;width:1pt;height:1pt" aria-hidden="true"><path d="M200 61 Q214 92 227 123 Q206 98 218 61 Z" fill="#fffdf6"/></svg></div>
-<div class="panel" style="left:532pt;top:326pt;width:308pt;height:294pt"><img class="art" src="assets/img/P018-3.jpg" alt="" style="left:0pt;top:-7pt;width:308pt;height:308pt"><div class="bub" style="left:4pt;top:4pt;width:286pt;height:68pt;font-size:14.5pt;line-height:18pt">The car stays here. What equal setting belongs on each wheel so that all four give a total of minus eight?</div><svg class="tl" viewBox="0 0 1 1" style="left:0;top:0;width:1pt;height:1pt" aria-hidden="true"><path d="M196 71 Q210 90 225 108 Q208 96 214 71 Z" fill="#fffdf6"/></svg></div>
+<div class="page ledger act" id="page" data-chapter="CH01" data-page="P018">
+<div class="pagemark" style="--pm-ink:#cdbf9a;--pm-ring:#9a8a6a;--pm-coin:rgba(0,0,0,.3);--pm-bg:#0a1126"><span class="pm-label">CH 01 · NUMBERS · PG 18</span></div>
+<svg class="rail" viewBox="0 0 864 648" aria-hidden="true"><defs><radialGradient id="am"><stop offset="0" stop-color="#f7c684" stop-opacity=".7"/><stop offset="1" stop-color="#f7c684" stop-opacity="0"/></radialGradient></defs>
+<g fill="none" stroke="#b3722f" stroke-width=".8"><path d="M24 13 H840 M24 635 H552" stroke-width=".6"/></g>
+<g fill="#1b2733" stroke="#b3722f" stroke-width=".8"><circle cx="13" cy="13" r="11"/><circle cx="13" cy="13" r="6.5" stroke-width=".5"/><circle cx="851" cy="13" r="11"/><circle cx="851" cy="13" r="6.5" stroke-width=".5"/><circle cx="13" cy="635" r="11"/><circle cx="13" cy="635" r="6.5" stroke-width=".5"/><circle cx="851" cy="635" r="11"/><circle cx="851" cy="635" r="6.5" stroke-width=".5"/></g>
+<g fill="#f6dca0" stroke="none"><circle cx="70" cy="13" r="1.7"/><circle cx="160" cy="13" r="1.7"/><circle cx="250" cy="13" r="1.7"/><circle cx="340" cy="13" r="1.7"/><circle cx="430" cy="13" r="1.7"/><circle cx="520" cy="13" r="1.7"/><circle cx="610" cy="13" r="1.7"/><circle cx="700" cy="13" r="1.7"/><circle cx="790" cy="13" r="1.7"/><circle cx="70" cy="635" r="1.7"/><circle cx="160" cy="635" r="1.7"/><circle cx="250" cy="635" r="1.7"/><circle cx="340" cy="635" r="1.7"/><circle cx="430" cy="635" r="1.7"/><circle cx="520" cy="635" r="1.7"/></g><circle cx="13" cy="13" r="9" fill="url(#am)"/><circle cx="13" cy="13" r="2.4" fill="#f7c684"/><g fill="none" stroke="#b3722f" stroke-width="1.6"><path d="M428 40 V600 M428 40 h-4 M428 600 h-4"/></g><g fill="#2a2013" stroke="#c98a3c" stroke-width=".8"><rect x="426" y="300" width="4" height="28" rx="1"/></g><g fill="#f6dca0"><circle cx="428" cy="70" r="1.8"/><circle cx="428" cy="160" r="1.8"/><circle cx="428" cy="250" r="1.8"/><circle cx="428" cy="340" r="1.8"/><circle cx="428" cy="430" r="1.8"/><circle cx="428" cy="520" r="1.8"/></g></svg>
+<div class="pn" style="left:24pt;top:24pt;width:400pt;height:594pt"><span class="pnum">1</span><img class="cv" src="assets/img/P018-1.jpg" alt="" style="left:-0.0pt;top:-3.0pt;width:400.0pt;height:600.0pt"><div class="tbox" style="left:10.0pt;top:6.0pt;width:216pt">Navya looks inside the slot. There’s a second card tucked behind the +5 card.</div><div class="bb" style="left:238.0pt;top:4.0pt;width:152pt;height:64pt">Minus two! That’s why the lift went down again.<svg class="tl" viewBox="0 0 1 1"><path d="M1.0 63 Q9.5 121.0 17.0 175.0 Q17.5 113.0 15.0 63 Z"/></svg></div><span class="ov " style="left:137.0pt;top:75.0pt;width:22pt;height:34pt;font-size:10pt;transform:rotate(5deg);">+5</span><span class="ov " style="left:130.0pt;top:79.0pt;width:8pt;height:30pt;font-size:6pt;transform:rotate(-90deg);">−2</span><span class="ov win" style="left:194.0pt;top:85.0pt;width:20pt;height:36pt;font-size:10pt;transform:rotate(0deg);">−2</span><span class="ov " style="left:163.0pt;top:317.0pt;width:26pt;height:18pt;font-size:10pt;transform:rotate(3deg);">+3</span><span class="ov " style="left:190.0pt;top:317.0pt;width:26pt;height:18pt;font-size:10pt;transform:rotate(3deg);">+2</span></div>
+<div class="pn" style="left:432pt;top:24pt;width:408pt;height:594pt"><span class="pnum">2</span><img class="cv" src="assets/img/P018-2.jpg" alt="" style="left:-0.0pt;top:-9.0pt;width:408.0pt;height:612.0pt"><div class="bb" style="left:208.0pt;top:4.0pt;width:150pt;height:46pt">We didn’t put that there.<svg class="tl" viewBox="0 0 1 1"><path d="M65.0 45 Q84.0 105.5 102.0 162.0 Q92.0 97.5 79.0 45 Z"/></svg></div><span class="ov " style="left:185.0pt;top:92.0pt;width:16pt;height:34pt;font-size:8pt;transform:rotate(5deg);">+5</span><span class="ov win" style="left:243.0pt;top:104.0pt;width:20pt;height:28pt;font-size:9pt;transform:rotate(0deg);">−2</span><span class="ov " style="left:188.0pt;top:250.5pt;width:26pt;height:11pt;font-size:7pt;transform:rotate(0deg);">+3</span><span class="ov " style="left:222.0pt;top:250.5pt;width:24pt;height:11pt;font-size:7pt;transform:rotate(0deg);">+2</span></div>
 </div>
 <script>
   /* screen only: scale the 12x9 in sheet to fit the window; printing ignores this */
