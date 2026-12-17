@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 45
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE077-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 38
+[PNID] SOURCE: T1.3 / Draft 13, p. 38
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE077-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE077-PANEL01 / T1.3
@@ -41,7 +41,7 @@
 | 3 | 27 = 3 × 9. | Yes |
 | 4 | Ending 00 represents 0, divisible by 4. | Yes |
 | 5 | Last digit is 0. | Yes |
-| 6 | Both the 2-test and the 3-test pass. | Yes |
+| 6 | Divisible by both 2 and 3. | Yes |
 | 7 | The test above ends at 21 = 7 × 3. | Yes |
 | 8 | 800 ÷ 8 = 100. | Yes |
 | 9 | 27 = 9 × 3. | Yes |
@@ -49,5 +49,5 @@
 | 25 | Last two digits are 00. | Yes |
 | 100 | Last two digits are 00. | Yes |
 [Legend] Table 45
-All eleven tests pass. Notice how much work the last two zeros and the digit sum did for us.
+3 628 800 is divisible by all eleven numbers. The digit sum helped us check 3, 6 and 9.
 [PNEnd] END PANEL CH01-PAGE077-PANEL01

@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE120-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 60
+[PNID] SOURCE: R01 / Draft 13, p. 60
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE120-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE120-PANEL01 / R01
@@ -28,7 +28,7 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] CHAPTER 01 REVISION
 # 1   Evaluate
-Try the revision questions on paper. Cover each solution until you finish that part. Give yourself one mark per part when you reach the checklist.
+Try the questions on paper. Cover each solution until you finish that part. Mark your answers using the checklist after Question 9.
 (a) 7 + (−3) (b) −6 + (−5) (c) 17 − (−2) (d) −6 − (−3)
 [Check] Check your method
 [Working] (a) 7 + (−3) = 7 − 3 = 4
@@ -37,7 +37,7 @@ Try the revision questions on paper. Cover each solution until you finish that p
 [Working] (d) −6 − (−3) = −6 + 3 = −3
 [PNEnd] END PANEL CH01-PAGE120-PANEL01
 [PNHeading] PANEL CH01-PAGE120-PANEL02
-[PNID] SOURCE: R01 / Draft 12, p. 60
+[PNID] SOURCE: R01 / Draft 13, p. 60
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE120-PANEL02 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE120-PANEL02 / R01

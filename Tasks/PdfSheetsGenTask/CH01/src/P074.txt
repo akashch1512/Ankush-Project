@@ -32,7 +32,7 @@
 [PGCopy] M01    Cube plinth beneath lantern towers.png
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE074-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 36
+[PNID] SOURCE: T1.3 / Draft 13, p. 36
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE074-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE074-PANEL01 / T1.3
@@ -45,10 +45,10 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Divisible by 10
-Complete groups of ten leave no ones over. The last digit must be 0. Both 1230 and 4570 pass. 1235 and 1489 fail.
+A multiple of 10 ends in 0. That’s why 1230 and 4570 are divisible by 10. The numbers 1235 and 1489 are not.
 [PNEnd] END PANEL CH01-PAGE074-PANEL01
 [PNHeading] PANEL CH01-PAGE074-PANEL02
-[PNID] SOURCE: T1.3 / Draft 12, p. 36
+[PNID] SOURCE: T1.3 / Draft 13, p. 36
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE074-PANEL02 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE074-PANEL02 / T1.3
@@ -62,10 +62,10 @@ Complete groups of ten leave no ones over. The last digit must be 0. Both 1230 a
 [PNMark] ORIGINAL PANEL CONTENT
 ## Divisible by 25
 Count in twenty-fives. You get 25, 50, 75, 100, 125, 150, 175, 200, … . Four lots of 25 make 100, so the endings 25, 50, 75, 00 repeat.
-6725, 3550, 8675 and 14 500 pass. 17 345 and 68 520 end in 45 and 20. Neither works.
+6725, 3550, 8675 and 14 500 are divisible by 25. The endings of 17 345 and 68 520 are 45 and 20. Neither ending is on our list.
 [PNEnd] END PANEL CH01-PAGE074-PANEL02
 [PNHeading] PANEL CH01-PAGE074-PANEL03
-[PNID] SOURCE: T1.3 / Draft 12, p. 36
+[PNID] SOURCE: T1.3 / Draft 13, p. 36
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE074-PANEL03 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE074-PANEL03 / T1.3
@@ -78,7 +78,7 @@ Count in twenty-fives. You get 25, 50, 75, 100, 125, 150, 175, 200, … . Four l
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Divisible by 100
-The last two digits must be 00. 6800 and 451 200 pass. 6210 and 7505 fail. Look at 6210. One final zero works for 10. For 100, you need two.
+Positive multiples of 100 end in 00. Both 6800 and 451 200 end in 00. Neither 6210 nor 7505 does. Look at 6210. Its last digit is 0, so it’s divisible by 10. Its last two digits are 10, so it’s not divisible by 100.
 [PNEnd] END PANEL CH01-PAGE074-PANEL03
 [PNHeading] PANEL CH01-PAGE074-PANEL04
 [PNID] SOURCE: T1.3 / Q05

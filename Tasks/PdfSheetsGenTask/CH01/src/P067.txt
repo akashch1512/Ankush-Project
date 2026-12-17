@@ -16,10 +16,10 @@
 [PGCopy] Draw ten gold counters enclosed in five separate pairs. One ten uses all ten counters. Do not draw 452 counters.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 40
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    T1.3    •    Draft 12, pp. 32–41    /    Return at 07B
+[CRSilent] BEGIN PRINT TEACHING    /    T1.3    •    Draft 13, pp. 32–41    /    Return at 07B
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE067     /     CH01-PAGE067-PANEL01 · CH01-PAGE067-PANEL02
 [PNHeading] PANEL CH01-PAGE067-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 32
+[PNID] SOURCE: T1.3 / Draft 13, p. 32
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE067-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE067-PANEL01 / T1.3
@@ -34,13 +34,13 @@
 [Topic] 1.3   DIVISIBILITY TESTS
 # Will anything be left over?
 Can you tell whether 452 objects will split into pairs without counting out 452 objects? We’ll learn which digits to look at and when to add them.
-One whole number is divisible by another when you can divide by it with no remainder. 24 ÷ 2 = 12, so 24 is divisible by 2. But 7 objects make three pairs with one left over. 7 ÷ 2 = 3½, so 7 is not divisible by 2.
+A whole number is divisible by another when the division leaves no remainder. The divisor cannot be 0. For example, 24 ÷ 2 = 12, so 24 is divisible by 2. But 7 objects make three pairs with 1 left over. So 7 is not divisible by 2, even though 7 ÷ 2 = 3½.
 ## Divisible by 2
 Count in twos. You get 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, … . Look at the last digits. They keep repeating.
 [Tip] A whole number is divisible by 2 if its last digit (the units digit) is 0, 2, 4, 6 or 8. We call these numbers even. Odd numbers leave one over when we make pairs.
 [PNEnd] END PANEL CH01-PAGE067-PANEL01
 [PNHeading] PANEL CH01-PAGE067-PANEL02
-[PNID] SOURCE: T1.3 / Draft 12, p. 32
+[PNID] SOURCE: T1.3 / Draft 13, p. 32
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE067-PANEL02 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE067-PANEL02 / T1.3

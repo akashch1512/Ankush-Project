@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.1A / 02
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE007-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 2
+[PNID] SOURCE: T1.1A / Draft 13, p. 2
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE007-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE007-PANEL01 / T1.1A
@@ -37,10 +37,10 @@ Follow the numbers from left to right. Start at −3. Which number comes just be
 [Legend] From −10 to 10 in steps of one Fig. 02
 From 0, count in steps of one in either direction. All the numbers you land on, together with 0, are integers. The negative ones lie to the left and the positive ones to the right. The whole numbers are 0, 1, 2, 3, … . Zero is neither positive nor negative.
 You passed −1 just before 0 and 1 just after it. Where would ½ go? Halfway between 0 and 1. It is not an integer.
-We often leave out the plus sign. +4 and 4 mean the same thing. Leave the minus sign off −4, though, and you land on the other side of zero!
+We often leave out the plus sign. +4 and 4 mean the same thing. What happens if you leave out the minus sign in −4? You move to the other side of zero!
 [PNEnd] END PANEL CH01-PAGE007-PANEL01
 [PNHeading] PANEL CH01-PAGE007-PANEL02
-[PNID] SOURCE: T1.1A / Draft 12, p. 2
+[PNID] SOURCE: T1.1A / Draft 13, p. 2
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE007-PANEL02 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE007-PANEL02 / T1.1A

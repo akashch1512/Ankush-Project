@@ -25,7 +25,7 @@
 [PGCopy] −3 to −5, two left. Start below zero and finish farther left. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE012-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 7
+[PNID] SOURCE: T1.1A / Draft 13, p. 7
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE012-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE012-PANEL01 / T1.1A
@@ -56,7 +56,7 @@ The + tells us to add. The number in brackets tells us which way to move. Adding
 [Working] 5 + (−3) = 5 − 3 = 2
 [PNEnd] END PANEL CH01-PAGE012-PANEL01
 [PNHeading] PANEL CH01-PAGE012-PANEL02
-[PNID] SOURCE: T1.1A / Draft 12, p. 7
+[PNID] SOURCE: T1.1A / Draft 13, p. 7
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE012-PANEL02 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE012-PANEL02 / T1.1A

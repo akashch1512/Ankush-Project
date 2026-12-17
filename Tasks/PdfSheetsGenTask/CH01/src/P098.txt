@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.4 / 49
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE098-PANEL01
-[PNID] SOURCE: T1.4 / Draft 12, p. 47
+[PNID] SOURCE: T1.4 / Draft 13, p. 47
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE098-PANEL01 / T1.4
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE098-PANEL01 / T1.4
@@ -40,13 +40,13 @@ Imagine 16 tiles in a square. Take away a 3 by 3 square from the corner. Trace t
 [Legend] The blue row has four tiles. Only three more gold tiles go up the side. Fig. 49
 The corner belongs to the blue row. We’ve counted it already. That’s why we have 4 + 3 tiles left.
 [Working] 4² − 3² = 16 − 9 = 7          4 + 3 = 7
-Whenever the sides differ by one tile, you get one full row of the larger square and one extra strip as long as the smaller side.
-(c) Now use that border for 200 and 199. No need to draw 40 000 tiles!
+Try any two squares whose sides differ by one tile. You’ll have one full row along the bottom of the larger square. The tiles above the corner make a strip as long as one side of the smaller square.
+(c) Imagine a square with 200 tiles in each row. Take away a 199 by 199 square from the corner. How many tiles are in the bottom row? How many more are in the strip?
 [Working] 200² − 199² = 200 + 199 = 399
 Check on your calculator. 40 000 − 39 601 = 399.
 [PNEnd] END PANEL CH01-PAGE098-PANEL01
 [PNHeading] PANEL CH01-PAGE098-PANEL02
-[PNID] SOURCE: T1.4 / Draft 12, p. 47
+[PNID] SOURCE: T1.4 / Draft 13, p. 47
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE098-PANEL02 / T1.4
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE098-PANEL02 / T1.4

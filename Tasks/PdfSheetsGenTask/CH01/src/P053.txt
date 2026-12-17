@@ -16,7 +16,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.2B
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE053-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 25
+[PNID] SOURCE: T1.2B / Draft 13, p. 25
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE053-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE053-PANEL01 / T1.2B
@@ -39,10 +39,10 @@ Find the factor pairs first. Then look for numbers in both lists.
 [Working] 15 = 1 × 15 = 3 × 5
 [Working] Factors of 12     1, 2, 3, 4, 6, 12
 [Working] Factors of 15     1, 3, 5, 15
-The common factors are 1 and 3. The greater is 3, so HCF(12, 15) = 3. Check with 12 ÷ 3 = 4 and 15 ÷ 3 = 5.
+The common factors are 1 and 3. The greater is 3, so HCF(12, 15) = 3. Check by dividing both numbers by 3. You get 12 ÷ 3 = 4 and 15 ÷ 3 = 5.
 [PNEnd] END PANEL CH01-PAGE053-PANEL01
 [PNHeading] PANEL CH01-PAGE053-PANEL02
-[PNID] SOURCE: T1.2B / Draft 12, p. 25
+[PNID] SOURCE: T1.2B / Draft 13, p. 25
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE053-PANEL02 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE053-PANEL02 / T1.2B
@@ -64,7 +64,7 @@ We already have the factors of 36. For 117, start with 1 × 117. Then try each p
 The common factors are 1, 3 and 9. The greatest is 9, so HCF(36, 117) = 9.
 [PNEnd] END PANEL CH01-PAGE053-PANEL02
 [PNHeading] PANEL CH01-PAGE053-PANEL03
-[PNID] SOURCE: T1.2B / Draft 12, p. 25
+[PNID] SOURCE: T1.2B / Draft 13, p. 25
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE053-PANEL03 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE053-PANEL03 / T1.2B

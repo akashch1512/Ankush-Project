@@ -37,13 +37,13 @@
 [PGMeta] Carried forward from: Reference files and handover / M01     /     Applies to: Q09
 [PGCopy] M01    Cube plinth beneath lantern towers.png
 [PGMeta] Carried forward from: 53     /     Teaching page 53     /     Applies to: T1.5 / Fig. 53
-[PGCopy] Four unscaled shapes in order. Square of area 64 cm², square of side 64 cm, cube of volume 64 cm³, cube of edge 64 cm. Keep the four blanks and their units. No answers here.
+[PGCopy] Show two squares, then two cubes. Give 64 cm², 64 cm, 64 cm³ and 64 cm in order. Mark one side or edge with a thicker line. Use “Side of square” and “Edge of cube”. Keep all four blanks and their units. No answers here.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.5 / 53 · 54
 [PGMeta] Carried forward from: 54     /     Teaching page 54     /     Applies to: T1.5 / Fig. 54
-[PGCopy] Repeat the same four shapes and givens. Fill with √64 cm, 64² cm², ∛64 cm and 64³ cm³ in order. Keep each result directly under its own shape.
+[PGCopy] Repeat Figure 53, including its thick lines and “Edge of cube” label. Fill with √64 cm, 64² cm², ∛64 cm and 64³ cm³ in order. Keep each result directly under its own shape.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE109-PANEL01
-[PNID] SOURCE: T1.5 / Draft 12, p. 53
+[PNID] SOURCE: T1.5 / Draft 13, p. 53
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE109-PANEL01 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE109-PANEL01 / T1.5
@@ -56,16 +56,16 @@
 [PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE109-PANEL01 / T1.5
 [PNMeta] SOURCE: 53     /     Teaching page 53     /     APPLIES TO: CH01-PAGE109-PANEL01 / T1.5 / Fig. 53
-[PNCopy] Four unscaled shapes in order. Square of area 64 cm², square of side 64 cm, cube of volume 64 cm³, cube of edge 64 cm. Keep the four blanks and their units. No answers here.
+[PNCopy] Show two squares, then two cubes. Give 64 cm², 64 cm, 64 cm³ and 64 cm in order. Mark one side or edge with a thicker line. Use “Side of square” and “Edge of cube”. Keep all four blanks and their units. No answers here.
 [PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE109-PANEL01 / T1.5 / 53
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## 5   Which expression belongs in each blank?
 The diagrams are not drawn to scale. Fill the blanks using 64², 64³, √64 and ∛64. Use the area of a square and the volume of a cube to check your choices.
-[Legend] Read from left to right. Check the units before you choose. Fig. 53
+[Legend] The thick line shows one side of a square or one edge of a cube. Check the units. Fig. 53
 [PNEnd] END PANEL CH01-PAGE109-PANEL01
 [PNHeading] PANEL CH01-PAGE109-PANEL02
-[PNID] SOURCE: T1.5 / Draft 12, pp. 53–54
+[PNID] SOURCE: T1.5 / Draft 13, pp. 53–54
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE109-PANEL02 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE109-PANEL02 / T1.5
@@ -76,7 +76,7 @@ The diagrams are not drawn to scale. Fill the blanks using 64², 64³, √64 and
 [PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE109-PANEL02 / T1.5
 [PNMeta] SOURCE: 54     /     Teaching page 54     /     APPLIES TO: CH01-PAGE109-PANEL02 / T1.5 / Fig. 54
-[PNCopy] Repeat the same four shapes and givens. Fill with √64 cm, 64² cm², ∛64 cm and 64³ cm³ in order. Keep each result directly under its own shape.
+[PNCopy] Repeat Figure 53, including its thick lines and “Edge of cube” label. Fill with √64 cm, 64² cm², ∛64 cm and 64³ cm³ in order. Keep each result directly under its own shape.
 [PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE109-PANEL02 / T1.5 / 54
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
@@ -87,7 +87,7 @@ First cube. ∛64 = 4. The edge is 4 cm because 4 × 4 × 4 = 64.
 Second cube. 64³ = 4096 × 64 = 262 144. The volume is 262 144 cm³.
 [Topic] PRACTICE 1E   •   CUBES AND CUBE ROOTS
 # 5   Check the four expressions
-[Legend] The two side lengths use roots. Area uses a square and volume uses a cube. Fig. 54
+[Legend] Find the side of a square with a square root and the edge of a cube with a cube root. Fig. 54
 [PNEnd] END PANEL CH01-PAGE109-PANEL02
 [PNHeading] PANEL CH01-PAGE109-PANEL03
 [PNID] SOURCE: T1.5 / Q09

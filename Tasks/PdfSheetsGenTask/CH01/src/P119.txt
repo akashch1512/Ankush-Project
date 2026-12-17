@@ -37,7 +37,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: R01 / 60
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE119-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 59
+[PNID] SOURCE: R01 / Draft 13, p. 59
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE119-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE119-PANEL01 / R01
@@ -52,19 +52,19 @@
 [PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE119-PANEL01 / R01 / 60
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
-## Does a number divide exactly?
+## How can I tell if a number is divisible by another?
 | Divisor | What must be true? |
 | 2 | The final digit is 0, 2, 4, 6 or 8. |
 | 3 | The digit sum is divisible by 3. |
 | 4 | The number made by the last two digits is divisible by 4. |
 | 5 | The final digit is 0 or 5. |
 | 6 | The number is divisible by both 2 and 3. |
-| 7 | Double the last digit. Subtract that from the remaining number. The result must be a multiple of 7, including 0. Repeat if needed. |
+| 7 | Cover the last digit. Subtract twice that digit from the number still visible. The result must be a multiple of 7. Zero counts too. |
 | 8 | The number made by the last three digits is divisible by 8. |
 | 9 | The digit sum is divisible by 9. |
 | 10 | The final digit is 0. |
-| 25 | The last two digits are 00, 25, 50 or 75. |
-| 100 | The last two digits are 00. |
+| 25 | The number is 0 or ends in 00, 25, 50 or 75. |
+| 100 | The number is 0 or ends in 00. |
 [Legend] Table 60
 [PNEnd] END PANEL CH01-PAGE119-PANEL01
 [PNHeading] PANEL CH01-PAGE119-PANEL02

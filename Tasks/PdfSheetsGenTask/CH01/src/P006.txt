@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.1A
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE006-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 2
+[PNID] SOURCE: T1.1A / Draft 13, p. 2
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE006-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE006-PANEL01 / T1.1A
@@ -28,7 +28,7 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] 1.1   FOUR OPERATIONS ON INTEGERS
 # Which button could 0 replace?
-Let’s get comfortable with numbers on both sides of zero. We’ll learn to add, subtract, multiply and divide with them. First, let’s see where they belong.
+Where would you put −1, 0 and 1 on a number line? Let’s look at a lift first. Then we’ll learn to add, subtract, multiply and divide with positive and negative numbers.
 A lift has a G button for the ground floor. The basement just below it is marked −1. Which button could we replace with 0?
 [Check] Start at ground level
 0 could replace G. Go up one floor from there and you reach 1. Go down one floor and you reach −1. The minus sign tells you that this floor is below ground, just as −5°C is below zero on a thermometer.

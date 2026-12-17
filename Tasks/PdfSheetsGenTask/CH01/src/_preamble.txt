@@ -1,7 +1,7 @@
-[CRMeta] CHANDRUSH     /     CHAPTER 01                                        INTEGRATED EDITION     •     V10
+[CRMeta] CHANDRUSH     /     CHAPTER 01                                        PANELISED EDITION     •     V13
 [CRTitle] The Street That Would Not Light
 [CRVoice] Story, complete teaching and illustration directions
-[CRBody] Begin the reader’s chapter at 01A. This is a script for pagination and panelisation. The folios in this file are for editorial review. Keep the visual beats in sequence when the comic pages are built.
+[CRBody] Use the numbered graphic pages and panels in order. Each panel has one assigned moment. Print its assigned words once. Keep production notes, source references and repeated context out of the artwork.
 [CRScene] How to read and extract a scene
 [CRBody] One image at a time    Combine the scene setup with one beat, its named image and its ordered print fields. Repeat the applicable setup in every receiving panel. A beat describes the instant to draw. A caption can describe how the characters got there. Never replay a completed action.
 [CRBody] Print fields    Print only the words beneath PRINT labels, plus the teaching inside each lesson. Field names, IDs, speaker names, tail instructions, technical links and the production appendix stay off the artwork. Inscriptions belong on the named surface. A silent beat still needs an image.
@@ -10,7 +10,7 @@
 [CRBody] A change of view    A crop can hide a landmark. A reverse angle needs a new view of the same location. Never mirror lettering or switch a fixed fitting to the opposite wall. When two references appear, use the second for the named detail only. Keep exact lettering, grids, indicators and counts editable.
 [CRBody] A teaching pause    The characters wait. Run the complete lesson in order. Return to their last position. Keep the reader’s attempt ahead of the check. A companion addresses the reader briefly without changing the story. Keep each inset with its named teaching point.
 [CRScene] Sources and scope
-[CRNote] Book-wise Story V16 sets events, motives and later payoffs. V10 restores the second kit question and clarifies illustration continuity from V09. Draft 12 replaces the earlier teaching. Its source folios are used only for tracing material. Its optional questions sit after the adventure. The visual notes are retained at the back.
+[CRNote] Book-wise Story V16 governs events and discoveries. V13 retains the 144 pages and 326 panels of V12. Teaching follows Draft 13. Source page numbers identify lessons only. Extra practice follows the adventure. Visual instructions follow the chapter.
 [CRMeta] DO NOT PRINT     /     PRODUCTION CONTINUITY
 [CRTitle] The street at a glance
 [CRBody] Entry    Begin in the darkness established by the prologue. Ahana already has Tara’s work lamp. Tez leads. No visitors or rides enter Lantern Street. The Bell is missing. The wooden crews can work in parallel.
@@ -47,23 +47,23 @@
 [CRBody] M02 · M03    Old Blue Gate exterior waiting lane for 11C only. Return to M01 at 11D. At 11E and 11F, face into Food Street from Lantern Street. Preserve the crooked cart and the separate sixteen-cup trolley.
 [CRMeta] DO NOT PRINT     /     EDITORIAL ROUTE
 [CRTitle] Nine returns to the story
-[CRCue] 02A    /    T1.1A     •     DRAFT 12   pp. 1–8     /    RESUME AT 02B
+[CRCue] 02A    /    T1.1A     •     DRAFT 13   pp. 1–8     /    RESUME AT 02B
 [CRNote] Empty lift car at 0. Last-change window blank. The hidden card is covered. Begin with the temperature question. Show Sam above Sarah on the left. Put 6 + 9 and 6 − 9 over separate scales. Give each new move its own labelled ticks.
-[CRCue] 03D    /    T1.1B     •     DRAFT 12   pp. 9–12     /    RESUME AT 03E
+[CRCue] 03D    /    T1.1B     •     DRAFT 13   pp. 9–12     /    RESUME AT 03E
 [CRNote] Loaded lift car held at −5. Last move −2. The +2 and +3 cards are loose. Trace the game score 9 to 4 and back to 9. Restore the two-level drop only on returning to the lift. Keep the two arrows for each part of Example 5 separate.
-[CRCue] 04A    /    T1.1C     •     DRAFT 12   pp. 13–21     /    RESUME AT 04B
+[CRCue] 04A    /    T1.1C     •     DRAFT 13   pp. 13–21     /    RESUME AT 04B
 [CRNote] Lift car at 0. Four unequal settings. Two red warning lights. Street safety gate shut. Read aligned patterns downwards. Keep signs with their numbers. The two checks belong to Sean’s shortfall before the orange stories.
-[CRCue] 05C    /    T1.2A     •     DRAFT 12   pp. 22–23     /    RESUME AT 05D
+[CRCue] 05C    /    T1.2A     •     DRAFT 13   pp. 22–23     /    RESUME AT 05D
 [CRNote] Start card 6. Bird at start. LIFT white. Practise on the supplied lists. Return to just the two catches before marking a match. Stop before Factors.
-[CRCue] 06A    /    T1.2B     •     DRAFT 12   pp. 24–31     /    RESUME AT 06B
+[CRCue] 06A    /    T1.2B     •     DRAFT 13   pp. 24–31     /    RESUME AT 06B
 [CRNote] Empty padded kit box and sample board. Two lights white. Retain the HCF, LCM, HCF order in Examples 9–11. The last practice needs all three cars at the start at once.
-[CRCue] 07A    /    T1.3     •     DRAFT 12   pp. 32–41     /    RESUME AT 07B
+[CRCue] 07A    /    T1.3     •     DRAFT 13   pp. 32–41     /    RESUME AT 07B
 [CRNote] Four wrong pairings. Seals intact and dust covered. Keep all eleven tests. Preserve the separate checks, the counterexample and John’s rule. Pause on the unchanged rack before solving.
-[CRCue] 08C    /    T1.4     •     DRAFT 12   pp. 42–48     /    RESUME AT 08D
+[CRCue] 08C    /    T1.4     •     DRAFT 13   pp. 42–48     /    RESUME AT 08D
 [CRNote] Empty mirror. 80 in the tile crate and one flat on the padded tray. Use the 5 cm example. Pause before the perfect-square list. Preserve the scope of each radical including the long bar over the sum.
-[CRCue] 09A    /    T1.5     •     DRAFT 12   pp. 49–56     /    RESUME AT 09B
+[CRCue] 09A    /    T1.5     •     DRAFT 13   pp. 49–56     /    RESUME AT 09B
 [CRNote] 64 blocks in towers. Frame up, four white lamps. Observe the two layers first. Allow an edge prediction before the cube list. Keep the four shape blanks before their matched answers.
-[CRCue] 10A    /    R01     •     DRAFT 12   pp. 57–66     /    RESUME AT 10B
+[CRCue] 10A    /    R01     •     DRAFT 13   pp. 57–66     /    RESUME AT 10B
 [CRNote] Five white lamps. Down-pull handle raised, moonline and arches dark. Key Ideas, all nine revision tasks, score out of 27 and reflection. Resume the story at the raised handle. Unscored practice follows the chapter as a separate extra.
 [CRScene] At the teaching boundary
 [CRNote] Start the opening lesson with the temperature question. The invitation to join the crew and the hint about 0 finish the strip scene. Each teaching block starts on the following review sheet and runs until the next scene. Teal subject headings identify the lesson. Keep the actual question prominent. Graphic page breaks may change.

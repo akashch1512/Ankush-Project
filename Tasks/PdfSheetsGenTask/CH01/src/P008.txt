@@ -21,7 +21,7 @@
 [PGCopy] 6 to −3, nine spaces left. Show six spaces to 0 and three beyond. Put below 6 − 9 alone. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE008-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 3
+[PNID] SOURCE: T1.1A / Draft 13, p. 3
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE008-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE008-PANEL01 / T1.1A
@@ -47,7 +47,7 @@ Put a finger on 6. To add 9, take nine steps to the right. The first step takes 
 [Working] 6 + 9 = 15
 [PNEnd] END PANEL CH01-PAGE008-PANEL01
 [PNHeading] PANEL CH01-PAGE008-PANEL02
-[PNID] SOURCE: T1.1A / Draft 12, p. 3
+[PNID] SOURCE: T1.1A / Draft 13, p. 3
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE008-PANEL02 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE008-PANEL02 / T1.1A
@@ -63,7 +63,7 @@ Put a finger on 6. To add 9, take nine steps to the right. The first step takes 
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## 6 − 9
-Go back to 6. To subtract 9, take nine steps to the left. Six steps bring you to 0. You still have three steps left to take.
+Start at 6 again. To subtract 9, move nine steps to the left. Six steps take you to 0. Now move three more steps in the same direction.
 [Legend] After 0, the next three numbers are −1, −2 and −3. Fig. 04
 [Working] 6 − 9 = −3
 [Tip] Zero is a place you can pass through. The spaces on both sides are the same size.

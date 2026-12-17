@@ -19,7 +19,7 @@
 [PGCopy] Repeat the view as five across, two deep and three high. Label 6 cm edges. The separate top plan shows ten cubes in a layer. There are three such layers.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE122-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 61
+[PNID] SOURCE: R01 / Draft 13, p. 61
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE122-PANEL01 / R01
@@ -35,13 +35,13 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## 4   Cut a cuboid into cubes
-The cuboid shown is to be cut exactly into identical cubes, with no material remaining.
-(a) What is the largest possible size of the cubes?
-(b) How many cubes will there be?
-[Legend] Look for a side length that fits all three dimensions. Fig. 61
+Cut the cuboid into identical cubes with no material left over.
+(a) What is the greatest possible edge length of each cube?
+(b) How many cubes of that size will you get?
+[Legend] The edge length of each cube must fit exactly along the length, width and height of the cuboid. Fig. 61
 [PNEnd] END PANEL CH01-PAGE122-PANEL01
 [PNHeading] PANEL CH01-PAGE122-PANEL02
-[PNID] SOURCE: R01 / Draft 12, pp. 61–62
+[PNID] SOURCE: R01 / Draft 13, pp. 61–62
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE122-PANEL02 / R01
@@ -60,7 +60,7 @@ The cuboid shown is to be cut exactly into identical cubes, with no material rem
 (a) The factors of 12 are 1, 2, 3, 4, 6 and 12. Only 1, 2, 3 and 6 also divide 18 and 30. Their HCF is 6, so the largest cubes measure 6 cm × 6 cm × 6 cm.
 [Topic] CHAPTER 01 REVISION
 # 4   How many cubes fit?
-(b) Divide each dimension by the edge length of one cube, 6 cm.
+(b) Divide each measurement of the cuboid by the edge length of one cube, 6 cm.
 [Working] 30 ÷ 6 = 5 along       12 ÷ 6 = 2 deep       18 ÷ 6 = 3 high
 [Legend] Five by two makes ten cubes in a layer. Stack three layers. Fig. 62
 There are 5 × 2 × 3 = 30 cubes.

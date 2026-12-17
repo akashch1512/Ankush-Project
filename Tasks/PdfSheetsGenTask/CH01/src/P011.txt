@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.1A / 11
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE011-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 6
+[PNID] SOURCE: T1.1A / Draft 13, p. 6
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE011-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE011-PANEL01 / T1.1A
@@ -38,10 +38,10 @@ Work these out without a calculator. You may use one afterwards to check. Write 
 [Working] (a) 6 + 3 − 5 = 9 − 5 = 4
 [Working] (b) 7 − 4 − 5 = 3 − 5 = −2
 [Working] (c) −3 − 4 + 5 = −7 + 5 = −2
-Those starts are 9, 3 and −7. In (c), start again at −7. Move five steps right and you are still two steps below zero.
+Your second move starts at 9 in (a), at 3 in (b) and at −7 in (c). From −7, move five steps right. You’re still two steps below zero.
 [PNEnd] END PANEL CH01-PAGE011-PANEL01
 [PNHeading] PANEL CH01-PAGE011-PANEL02
-[PNID] SOURCE: T1.1A / Draft 12, p. 6
+[PNID] SOURCE: T1.1A / Draft 13, p. 6
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE011-PANEL02 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE011-PANEL02 / T1.1A
@@ -56,8 +56,8 @@ Those starts are 9, 3 and −7. In (c), start again at −7. Move five steps rig
 [PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE011-PANEL02 / T1.1A / 11
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
-## Keep the 7 still
-Read down the table. Each time, we add 1 less than before. Put a finger on 7 + 0. What happens to the answer if we take one more step down the table? Fill in both squares.
+## Start with 7 each time
+Read down the first column. The number you add gets smaller by 1 each time. Find 7 + 0. What happens to the answer in the next row? Fill in both squares.
 | Number to add | Calculation | Answer |
 | 3 | 7 + 3 | 10 |
 | 2 | 7 + 2 | 9 |

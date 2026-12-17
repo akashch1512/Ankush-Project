@@ -248,5 +248,5 @@
 [CRMeta] CH01   01D-C     /     S01-B01     /     Goods-lift bay and controller
 [CRStage] Keep their feet fixed. Tara turns to Navya, left palm open towards the slots. Navya follows the gesture. Keep the lift controller fixed to the right of the street safety gate. No movement recorded.
 [CRLabel] 01     PRINT SPEECH     /     Tara    •    Tail to Tara’s mouth
-[CRTalk] They changed the instructions, too. Now the helper’s stuck down there.
+[CRTalk] Someone changed the lift instructions, too. Now the helper’s stuck down there.
 [PNEnd] END PANEL CH01-PAGE003-PANEL04

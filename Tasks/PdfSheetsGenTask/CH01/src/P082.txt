@@ -16,7 +16,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE082-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 41
+[PNID] SOURCE: T1.3 / Draft 13, p. 41
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE082-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE082-PANEL01 / T1.3
@@ -35,13 +35,13 @@
 ## 4   Check Mary’s rule
 Mary thinks a number is divisible by 4 if its digit sum is divisible by 4. How could you show her that this rule doesn’t work?
 [Check] One possible answer
-Try 22. Its digit sum is 2 + 2 = 4. Mary’s test predicts that 22 will divide by 4. But 22 = 4 × 5 + 2. There are 2 left over.
-It can go wrong the other way as well. 12 ÷ 4 = 3 exactly, but 1 + 2 = 3 fails Mary’s test.
+Try 22. Its digits add up to 2 + 2 = 4. Mary’s rule says 22 should be divisible by 4. But 22 = 4 × 5 + 2. There are 2 left over.
+Now try 12. Its digits add up to 1 + 2 = 3. Mary’s rule would give the answer “no”. But 12 ÷ 4 = 3 exactly.
 Just one example where the rule fails is enough to disprove it. An example like this is called a counterexample.
 [Tip] Show Mary the last two digits together. In 132, check 32 ÷ 4 = 8. Adding the digits answers a different question.
 [PNEnd] END PANEL CH01-PAGE082-PANEL01
 [PNHeading] PANEL CH01-PAGE082-PANEL02
-[PNID] SOURCE: T1.3 / Draft 12, p. 41
+[PNID] SOURCE: T1.3 / Draft 13, p. 41
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE082-PANEL02 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE082-PANEL02 / T1.3
@@ -56,8 +56,8 @@ Just one example where the rule fails is enough to disprove it. An example like 
 ## 5   Help John find a test
 John wants a divisibility test for 15. Is there one? If so, explain it to him.
 [Check] Check your thinking
-Yes. Ask John to try 345 and 350. Both pass the test for 5. Will both pass the test for 3?
-345 ends in 5. Its digits add up to 3 + 4 + 5 = 12. It passes both tests. Check with 345 ÷ 15 = 23.
-350 ends in 0. Its digits add up to 3 + 5 + 0 = 8. It fails the test for 3, so it can’t divide by 15 exactly.
-John’s rule can be “Look for a last digit of 0 or 5. Then add the digits and check that the sum divides by 3. You need both.”
+Yes. Try 345 and 350. Both are divisible by 5. Are both divisible by 3?
+345 ends in 5. Its digits add up to 3 + 4 + 5 = 12. It passes both tests. Check with 345 ÷ 15 = 23.
+350 ends in 0. Its digits add up to 3 + 5 + 0 = 8. Since 8 is not divisible by 3, 350 is not divisible by 15.
+You could tell John, “Check that the last digit is 0 or 5. Then add the digits. Is the sum divisible by 3? If both checks give yes, the number is divisible by 15.”
 [PNEnd] END PANEL CH01-PAGE082-PANEL02

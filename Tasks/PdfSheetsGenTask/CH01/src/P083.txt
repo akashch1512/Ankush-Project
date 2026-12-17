@@ -83,7 +83,7 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [CRMeta] CH01   07B-A     /     S05-B01     /     Sealed-hook rack · right end
-[CRStage] Hold a straight-on view of the original rack. Navya and Vihaan exchange a look over their blank dispatch list. Include every label. Break before the answer.
+[CRStage] Hold a straight-on view of the original rack. Navya and Vihaan exchange a look over their blank dispatch list. Include every label. Break before the answer. Set the top row to 5, 4, 25, 9 WORKERS over 348, 355, 414, 525 HOOKS respectively. Print each unit on each label. Leave the dispatch list blank. Keep the question outside both rows.
 [CRLabel] 01     PRINT FRIENDLY NARRATOR BRIDGE
-[CRVoice] Your turn. Match 348, 355, 414 and 525 hooks to teams of 4, 5, 9 and 25. Use each team once.
+[CRVoice] Your turn. Which carton should each team get? Use each carton once. Share the hooks equally among the workers in each team, with none left over.
 [PNEnd] END PANEL CH01-PAGE083-PANEL01

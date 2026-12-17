@@ -106,7 +106,7 @@
 [CRMeta] CH01   04C-A     /     S01-D05     /     Goods-lift bay and controller
 [CRStage] Adapt the closed view. Lower panel shut, red warning lights off, bars slid aside. The Carrying Helper, with wheel restraints released, pushes the loaded supply cart halfway across the sill. Tara stands at the lift controller with her retrieved staff. Keep children and Tez off its path.
 [CRLabel] 01     PRINT CAPTION
-[CRCap] Both red lights go out. The street safety gate slides open. The helper unlocks the wheels and rolls the cart onto the street.
+[CRCap] Both red lights go out. The street safety gate slides open. The helper unlocks the cart’s wheels and rolls the cart onto the street.
 [PNEnd] END PANEL CH01-PAGE040-PANEL01
 [PNHeading] PANEL CH01-PAGE040-PANEL02
 [PNID] SOURCE: 04C / 04C-B

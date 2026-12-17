@@ -20,10 +20,10 @@
 [PGCopy] Use a vertical scale at left in 1°C steps. Align Sam’s warm town with +12°C and Sarah’s snowy town with −12°C. Zero is midway. Let the child trace the rise before revealing −2°C.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.1A / 01
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    T1.1A    •    Draft 12, pp. 1–8    /    Return at 02B
+[CRSilent] BEGIN PRINT TEACHING    /    T1.1A    •    Draft 13, pp. 1–8    /    Return at 02B
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE005     /     CH01-PAGE005-PANEL01 · CH01-PAGE005-PANEL02
 [PNHeading] PANEL CH01-PAGE005-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 1
+[PNID] SOURCE: T1.1A / Draft 13, p. 1
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE005-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE005-PANEL01 / T1.1A
@@ -44,7 +44,7 @@
 [Legend] Sam and Sarah are the same distance from zero, on opposite sides. Fig. 01
 [PNEnd] END PANEL CH01-PAGE005-PANEL01
 [PNHeading] PANEL CH01-PAGE005-PANEL02
-[PNID] SOURCE: T1.1A / Draft 12, p. 1
+[PNID] SOURCE: T1.1A / Draft 13, p. 1
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE005-PANEL02 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE005-PANEL02 / T1.1A
@@ -59,8 +59,8 @@
 ## What if Sarah’s town warms up by 10°C?
 Put your finger on −12°C. Trace upwards towards zero. Will you reach zero in ten steps? Will Sam still feel more comfortable than Sarah? How can you tell?
 [Check] Let’s check
-It takes 12 steps to get from −12°C to 0°C. After 10 steps, Sarah is still 2 degrees below zero.
+From −12°C, it takes 12 steps to reach 0°C. After 10 steps, you’re still 2 below zero.
 [Working] −12 + 10 = −2
 Sarah’s town is now at −2°C. Sam’s town is still at +12°C. If they both wore the same clothes, Sam would probably still feel more comfortable.
-[Tip] We’ll use numbers on both sides of zero, find equal groups, spot which divisions work and explore squares and cubes.
+[Tip] We’ll use numbers on both sides of zero, make equal groups, check for remainders and explore squares and cubes.
 [PNEnd] END PANEL CH01-PAGE005-PANEL02

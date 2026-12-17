@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE070-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 34
+[PNID] SOURCE: T1.3 / Draft 13, p. 34
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE070-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE070-PANEL01 / T1.3
@@ -29,8 +29,8 @@
 ## Divisible by 6
 Look at the multiples of 3 again. Read only the even ones.
 [Working] 3,    6,    9,    12,    15,    18,    21,    24,    27,    30, …
-You get 6, 12, 18, 24, 30, … . Every second multiple of 3 is even. That’s why a number must pass both the 2 and the 3 tests to be divisible by 6.
-3456 ends in 6. It’s even. Its digit sum is 3 + 4 + 5 + 6 = 18. Since 18 is divisible by 3, 3456 passes both tests.
-482 is even, too. But 4 + 8 + 2 = 14. That fails the test for 3, so 482 fails the test for 6.
+You get 6, 12, 18, 24, 30, … . These are the multiples of 6. A number is divisible by 6 if it is divisible by both 2 and 3.
+3456 ends in 6, so it’s even. Its digits add up to 3 + 4 + 5 + 6 = 18. Since 18 is divisible by 3, 3456 passes both tests. It’s divisible by 6.
+482 is even too. But 4 + 8 + 2 = 14. We can’t divide 14 by 3 exactly, so 482 is not divisible by 6.
 [Tip] If a number has fewer digits than a test asks for, use the whole number. To test 8 for divisibility by 4, just check 8 ÷ 4 = 2.
 [PNEnd] END PANEL CH01-PAGE070-PANEL01

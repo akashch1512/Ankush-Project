@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE118-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 59
+[PNID] SOURCE: R01 / Draft 13, p. 59
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE118-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE118-PANEL01 / R01
@@ -28,14 +28,14 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] KEY IDEAS   •   CHAPTER 01
 # Which method fits the question?
-## A first shared total or a first return
-Find the LCM, the smallest positive multiple the numbers share.
+## When will two lights flash together again?
+The lights flash together now. One flashes every 6 seconds and the other every 8 seconds. Find the LCM, the smallest positive multiple they share.
 In steps of 6      6, 12, 18, 24, 30, 36, 42, 48, …
 In steps of 8      8, 16, 24, 32, 40, 48, …
-The first two matches are 24 and 48. So LCM(6, 8) = 24.
+24 is the first number in both lists. LCM(6, 8) = 24. The lights next flash together 24 seconds later.
 [PNEnd] END PANEL CH01-PAGE118-PANEL01
 [PNHeading] PANEL CH01-PAGE118-PANEL02
-[PNID] SOURCE: R01 / Draft 12, p. 59
+[PNID] SOURCE: R01 / Draft 13, p. 59
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
@@ -47,8 +47,8 @@ The first two matches are 24 and 48. So LCM(6, 8) = 24.
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE118-PANEL02 / R01
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
-## How many identical packs can we make?
-Find the HCF, the greatest factor the numbers share.
+## What’s the greatest number of identical packs we can make with nothing left over?
+We have 6 pens and 8 pencils. The number of packs must divide both 6 and 8 exactly. Find their HCF, the greatest factor they share.
 [Working] Factors of 6     1, 2, 3, 6        Factors of 8     1, 2, 4, 8
-The common factors are 1 and 2. So HCF(6, 8) = 2.
+We could make 1 pack or 2 packs. HCF(6, 8) = 2, so the most we can make is 2 packs. Each has 3 pens and 4 pencils.
 [PNEnd] END PANEL CH01-PAGE118-PANEL02

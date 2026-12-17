@@ -18,10 +18,10 @@
 [PGCopy] Draw two gold 2 by 2 layer plans with four unit cubes each, then a stack arrow to a 2 by 2 by 2 solid. Mark three 2 cm edges. Eight blocks include hidden cubes.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.5 / 51
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    T1.5    •    Draft 12, pp. 49–56    /    Return at 09B
+[CRSilent] BEGIN PRINT TEACHING    /    T1.5    •    Draft 13, pp. 49–56    /    Return at 09B
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE103     /     CH01-PAGE103-PANEL01 · CH01-PAGE103-PANEL02
 [PNHeading] PANEL CH01-PAGE103-PANEL01
-[PNID] SOURCE: T1.5 / Draft 12, p. 49
+[PNID] SOURCE: T1.5 / Draft 13, p. 49
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE103-PANEL01 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE103-PANEL01 / T1.5
@@ -38,16 +38,16 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] 1.5   CUBES AND CUBE ROOTS
 # What happens when we build upwards?
-Tiles covered a flat square. Now we’ll stack little blocks to fill a cube. We’ll find its volume, then use the volume to find an edge.
+We used tiles to cover a square. Now we’ll stack blocks to fill a cube. Look at the cube below. Trace the line where two faces meet. That line is an edge. We’ll use the edge length to find the volume, then work backwards.
 A block 1 cm long, 1 cm wide and 1 cm high takes up 1 cubic centimetre of space. We write this as 1 cm³.
 ## Make a layer, then stack another
-Put 2 blocks along and 2 across. That’s 2 × 2 = 4 blocks in the first layer. Put a second layer of four on top. How many blocks are there now?
+Make two rows of two blocks. That’s 2 × 2 = 4 blocks in one layer. Put a second layer of four on top. How many blocks are there now?
 [Legend] Each plan shows a layer from above. Stack the two layers to make one cube. Fig. 51
 [Working] 4 + 4 = 8 blocks          2 × 2 × 2 = 8 blocks
 The cube has an edge length of 2 cm and a volume of 8 cm³.
 [PNEnd] END PANEL CH01-PAGE103-PANEL01
 [PNHeading] PANEL CH01-PAGE103-PANEL02
-[PNID] SOURCE: T1.5 / Draft 12, p. 49
+[PNID] SOURCE: T1.5 / Draft 13, p. 49
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE103-PANEL02 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE103-PANEL02 / T1.5
@@ -65,8 +65,8 @@ The cube has an edge length of 2 cm and a volume of 8 cm³.
 To cube a number, multiply three copies of that number together. Read 2³ as “two cubed”.
 [Working] 2³ = 2 × 2 × 2 = 8
 [Working] 5³ = 5 × 5 × 5 = 25 × 5 = 125
-2 × 3 gives 6. Two layers of four need 8 blocks. Now you can see why the three copies in 2³ matter.
-Cubing whole numbers gives perfect cubes. Try 1 to 10. Which edge would you try for a cube of 64 blocks?
+What if you tried 2 × 3? You’d get 6. Our two layers of four blocks need 8. That’s why 2³ means 2 × 2 × 2.
+Cubing whole numbers gives perfect cubes. Cube the numbers from 1 to 10. How many blocks do you think go along each edge of a cube made of 64 blocks?
 [Check] Check your list
 I got 1, 8, 27, 64, 125, 216, 343, 512, 729 and 1000. Zero counts too, since 0³ = 0.
 Calculator check   Enter 5³ with the x³ key or the power key. You should get 125.

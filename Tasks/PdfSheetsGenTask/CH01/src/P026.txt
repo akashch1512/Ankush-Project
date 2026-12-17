@@ -150,7 +150,7 @@
 [CRLabel] 01     PRINT CAPTION
 [CRCap] Navya uses the +3 card. The lift goes up three levels, from −3 to 0.
 [CRLabel] 02     PRINT SPEECH     /     Ahana    •    Tail to Ahana’s mouth
-[CRTalk] The lift floor’s level with the street.
+[CRTalk] The lift floor is at the same height as the street.
 [CRLabel] 03     PRINT CAPTION
 [CRCap] But the safety gate won’t open.
 [PNEnd] END PANEL CH01-PAGE026-PANEL02

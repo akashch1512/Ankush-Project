@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.2B
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE052-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 24
+[PNID] SOURCE: T1.2B / Draft 13, p. 24
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE052-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE052-PANEL01 / T1.2B
@@ -31,5 +31,5 @@ Read both numbers from each pair. Write each factor only once, even the 6 in 6 �
 [Working] Factors of 36     1, 2, 3, 4, 6, 9, 12, 18, 36
 [Working] Factors of 24     1, 2, 3, 4, 6, 8, 12, 24
 The common factors are 1, 2, 3, 4, 6 and 12. The greatest of these is 12. We call it the highest common factor, or HCF.
-[Tip] 12 divides into 36 three times and into 24 twice. If these were two piles of counters, you could make 12 equal packs with three from the first pile and two from the second.
+[Tip] Imagine you have 36 red counters and 24 blue ones. You can make at most 12 identical packs with none left over. Each pack gets 36 ÷ 12 = 3 red counters and 24 ÷ 12 = 2 blue counters.
 [PNEnd] END PANEL CH01-PAGE052-PANEL01

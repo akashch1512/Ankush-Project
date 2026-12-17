@@ -90,7 +90,7 @@
 [CRMeta] CH01   08A-A     /     M01     /     Lantern Street from Entry Court
 [CRStage] Reframe along the bench. Broken patches strike the blue wall just above the emptied rack, catching Ahana’s eye. Tara turns across the street. Vihaan and Navya follow her gaze. Tez stays close. The Carrying Helper has the empty supply cart.
 [CRLabel] 01     PRINT CAPTION
-[CRCap] Something bright skips across the wall above the bench. Then another patch. And another.
+[CRCap] A patch of light skips across the wall above the bench. Then another. And another.
 [PNEnd] END PANEL CH01-PAGE088-PANEL01
 [PNHeading] PANEL CH01-PAGE088-PANEL02
 [PNID] SOURCE: 08A / 08A-B

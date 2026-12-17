@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.1C
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE032-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 16
+[PNID] SOURCE: T1.1C / Draft 13, p. 16
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE032-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE032-PANEL01 / T1.1C
@@ -38,7 +38,7 @@ Work out (−100) ÷ 4, (−42) ÷ 7, (−25) ÷ 5 and (−18) ÷ 3. What do you
 A negative number divided by a positive number gives a negative quotient.
 [PNEnd] END PANEL CH01-PAGE032-PANEL01
 [PNHeading] PANEL CH01-PAGE032-PANEL02
-[PNID] SOURCE: T1.1C / Draft 12, p. 16
+[PNID] SOURCE: T1.1C / Draft 13, p. 16
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE032-PANEL02 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE032-PANEL02 / T1.1C
@@ -60,7 +60,7 @@ Try 100 ÷ (−4), 42 ÷ (−7), 25 ÷ (−5) and 18 ÷ (−3). What do you noti
 Now the negative number comes after ÷. The signs are still different, so the quotient is still negative.
 [PNEnd] END PANEL CH01-PAGE032-PANEL02
 [PNHeading] PANEL CH01-PAGE032-PANEL03
-[PNID] SOURCE: T1.1C / Draft 12, p. 16
+[PNID] SOURCE: T1.1C / Draft 13, p. 16
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE032-PANEL03 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE032-PANEL03 / T1.1C
@@ -72,11 +72,11 @@ Now the negative number comes after ÷. The signs are still different, so the qu
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE032-PANEL03 / T1.1C
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
-## (e)   Test your idea on two more pairs
+## (e)   Try two more sets of divisions
 Set A has 45 ÷ (−9) and (−45) ÷ 9.
 Set B has 81 ÷ (−27) and (−81) ÷ 27.
 [Check] Check your method
 [Working] 45 ÷ (−9) = −5         (−45) ÷ 9 = −5
 [Working] 81 ÷ (−27) = −3       (−81) ÷ 27 = −3
-45 ÷ 9 gives 5 and 81 ÷ 27 gives 3. In each pair, just one number is negative. All four answers agree with our idea.
+45 ÷ 9 = 5 and 81 ÷ 27 = 3. Now look at the signs in Sets A and B. In each division, one number is negative and the other is positive. So all four answers are negative.
 [PNEnd] END PANEL CH01-PAGE032-PANEL03

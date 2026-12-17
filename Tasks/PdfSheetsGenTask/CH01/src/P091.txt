@@ -44,10 +44,10 @@
 [PGCopy] Label the two 5 cm sides and each of five rows of five equal tiles by a clear grid. Point to a single gold 1 cm² tile. All 25 tiles count.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.4 / 48
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    T1.4    •    Draft 12, pp. 42–48    /    Return at 08D
+[CRSilent] BEGIN PRINT TEACHING    /    T1.4    •    Draft 13, pp. 42–48    /    Return at 08D
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE091     /     CH01-PAGE091-PANEL01 · CH01-PAGE091-PANEL02 · CH01-PAGE091-PANEL03
 [PNHeading] PANEL CH01-PAGE091-PANEL01
-[PNID] SOURCE: T1.4 / Draft 12, p. 42
+[PNID] SOURCE: T1.4 / Draft 13, p. 42
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE091-PANEL01 / T1.4
@@ -71,7 +71,7 @@ The gold tile is 1 cm long and 1 cm wide. Its area is 1 square centimetre, wri
 You could count all 25 tiles, or multiply 5 by itself. Multiplying a number by itself is called squaring. We read 5² as “five squared”.
 [Working] 5² = 5 × 5 = 25
 [Working] 7² = 7 × 7 = 49
-The raised 2 tells us to use two copies of 5 in the multiplication. What would 5 × 2 give? Just 10 tiles. That would fill only two rows.
+Look at 5². The small 2 tells us to multiply 5 by itself. What would 5 × 2 give? Just 10 tiles. That fills only two rows of five.
 Our square has a side of 5 cm and an area of 25 cm².
 [PNEnd] END PANEL CH01-PAGE091-PANEL01
 [PNHeading] PANEL CH01-PAGE091-PANEL02

@@ -15,11 +15,11 @@
 [PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
 [PGMeta] Carried forward from: 42     /     Teaching page 35     /     Applies to: T1.3 / Table 42
-[PGCopy] Keep the remaining digits together in 231, 155, 244. Show the doubles 2, 10, 8 and the results 21, 5, 16. Only the first passes. Keep the navy header above aligned rows and use words as well as colour.
+[PGCopy] Keep 231, 155 and 244 in order. Show doubles 2, 10 and 8, then results 21, 5 and 16. Only 231 is divisible by 7. Keep 244 with the explanation. Four groups of 21 use eight tens and four ones. Show the remaining 16 tens as 160.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 42
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE071-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 35
+[PNID] SOURCE: T1.3 / Draft 13, p. 35
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE071-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE071-PANEL01 / T1.3
@@ -32,26 +32,26 @@
 [PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE071-PANEL01 / T1.3
 [PNMeta] SOURCE: 42     /     Teaching page 35     /     APPLIES TO: CH01-PAGE071-PANEL01 / T1.3 / Table 42
-[PNCopy] Keep the remaining digits together in 231, 155, 244. Show the doubles 2, 10, 8 and the results 21, 5, 16. Only the first passes. Keep the navy header above aligned rows and use words as well as colour.
+[PNCopy] Keep 231, 155 and 244 in order. Show doubles 2, 10 and 8, then results 21, 5 and 16. Only 231 is divisible by 7. Keep 244 with the explanation. Four groups of 21 use eight tens and four ones. Show the remaining 16 tens as 160.
 [PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE071-PANEL01 / T1.3 / 42
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] 1.3   DIVISIBILITY TESTS
 # Divisible by 7
-This test has a few steps. Keep the digits you haven’t used together. Let’s try 126.
+Can we tell if 126 is divisible by 7 without dividing 126 by 7? Try these four steps.
 ## 1   Separate the last digit
 The last digit is 6. Cover it. The number you can still see is 12.
 ## 2   Double the digit you covered
 [Working] 2 × 6 = 12
-## 3   Subtract the double from the number you can see
+## 3   Subtract the answer in step 2 from the 12 you can see
 [Working] 12 − (6 × 2) = 12 − 12 = 0
 ## 4   Check the result
-Is 0 divisible by 7? Yes. 7 × 0 = 0. That means 126 passes. Check by dividing the original number. 126 ÷ 7 = 18.
-[Tip] If the result is a multiple of 7, the original number is too. If it’s still too big to tell, use the same steps on your result.
-| Number | Double the last | Subtract | Multiple of 7? |
+Is 0 divisible by 7? Yes, because 7 × 0 = 0. So 126 is divisible by 7. Check with 126 ÷ 7 = 18.
+[Tip] If the result is a multiple of 7, so is the original number. If you’re unsure, repeat the steps with the result.
+| Number | Double the last digit | Subtract | Multiple of 7? |
 | 231 | 2 × 1 = 2 | 23 − 2 = 21 | Yes, 7 × 3 |
 | 155 | 2 × 5 = 10 | 15 − 10 = 5 | No |
 | 244 | 2 × 4 = 8 | 24 − 8 = 16 | No |
 [Legend] Table 42
-Can the answer be negative? Try 14. You get 1 − 2 × 4 = −7. That works too, because −7 = 7 × (−1).
+Can the result be negative? Try 14. You get 1 − 2 × 4 = −7. Yes, −7 is a multiple of 7 because −7 = 7 × (−1).
 [PNEnd] END PANEL CH01-PAGE071-PANEL01

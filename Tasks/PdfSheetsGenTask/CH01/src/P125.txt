@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: R01 / 64
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE125-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 63
+[PNID] SOURCE: R01 / Draft 13, p. 63
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE125-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE125-PANEL01 / R01
@@ -33,14 +33,14 @@
 Find the smallest positive number divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 and 100.
 [Check] Check your method
 ## Step 1   Which tests are already covered?
-We need a multiple of 100. That takes care of five more divisors.
+Our number must be a multiple of 100. Which other numbers divide 100 exactly?
 [Working] 100 ÷ 2 = 50       100 ÷ 4 = 25       100 ÷ 5 = 20
 [Working] 100 ÷ 10 = 10       100 ÷ 25 = 4
-A multiple of 9 is already a multiple of 3. We also know our answer must be even, because it ends in 00. Passing both 2 and 3 takes care of 6.
-[Tip] We’ve narrowed the search to a common multiple of 100, 8, 9 and 7. Let’s find the first one.
+That covers five more divisors. A multiple of 9 is also a multiple of 3. Our answer must be even and divisible by 3, so it will be divisible by 6 too.
+[Tip] We only need to find the smallest positive number that is a multiple of 100, 8, 9 and 7.
 [PNEnd] END PANEL CH01-PAGE125-PANEL01
 [PNHeading] PANEL CH01-PAGE125-PANEL02
-[PNID] SOURCE: R01 / Draft 12, p. 64
+[PNID] SOURCE: R01 / Draft 13, p. 64
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE125-PANEL02 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE125-PANEL02 / R01
@@ -57,15 +57,15 @@ A multiple of 9 is already a multiple of 3. We also know our answer must be even
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] CHAPTER 01 REVISION
 # 6   Find the first match
-## Step 2   Fit 100 and 8
+## Step 2   Find the LCM of 100 and 8
 Try 100, then 200.
 [Working] 100 = 8 × 12 + 4
 [Working] 200 = 8 × 25
-100 leaves 4 over. 200 is the first match. So we only need to try 200, 400, 600, … from now on.
+100 leaves a remainder of 4 when divided by 8. The LCM of 100 and 8 is 200. From now on, we only need to try multiples of 200.
 ## Step 3   Include 9
-Read the digit sum below each multiple of 200. Where does the sum first divide by 9 exactly?
+Read the digit sum below each multiple of 200. Which sum is the first one divisible by 9?
 | Multiple of 200 | 200 | 400 | 600 | 800 | 1000 | 1200 | 1400 | 1600 | 1800 |
 | Digit sum | 2 | 4 | 6 | 8 | 1 | 3 | 5 | 7 | 9 |
 [Legend] Table 64
-The first match is 1800. The next matches will be 3600, 5400 and so on. All are multiples of 1800.
+The first sum that works is 9, under 1800. So the LCM of 100, 8 and 9 is 1800. Now try 1800, 3600, 5400 and so on.
 [PNEnd] END PANEL CH01-PAGE125-PANEL02

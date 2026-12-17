@@ -39,7 +39,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: R01 / 65
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE126-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 64
+[PNID] SOURCE: R01 / Draft 13, p. 64
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE126-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE126-PANEL01 / R01
@@ -65,8 +65,8 @@ Try each multiple of 1800 in order. Watch what’s left over when you divide by 
 | 10 800 | 10 800 = 7 × 1542 + 6 | 6 |
 | 12 600 | 12 600 = 7 × 1800 | 0 |
 [Legend] Table 65
-12 600 is the first with nothing left over. We skipped no earlier match, so it’s the smallest positive number that works.
-[Tip] Check by dividing. 12 600 ÷ 100 = 126, 12 600 ÷ 8 = 1575, 12 600 ÷ 9 = 1400 and 12 600 ÷ 7 = 1800. Step 1 explains why the other seven divisors work too.
+12 600 is the first number in the table with a remainder of 0. We tried every multiple of 1800 in order, so this is the smallest positive number that works.
+[Tip] Check by dividing. 12 600 ÷ 100 = 126, 12 600 ÷ 8 = 1575, 12 600 ÷ 9 = 1400 and 12 600 ÷ 7 = 1800. Step 1 explains why the other seven divisors work too.
 [PNEnd] END PANEL CH01-PAGE126-PANEL01
 [PNHeading] PANEL CH01-PAGE126-PANEL02
 [PNID] SOURCE: R01 / Q11

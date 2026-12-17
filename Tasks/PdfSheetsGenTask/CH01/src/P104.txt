@@ -35,7 +35,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.5 / 52
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE104-PANEL01
-[PNID] SOURCE: T1.5 / Draft 12, p. 50
+[PNID] SOURCE: T1.5 / Draft 13, p. 50
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE104-PANEL01 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE104-PANEL01 / T1.5
@@ -87,7 +87,7 @@ One layer has 3 × 3 = 9 blocks. Three layers give 9 × 3 = 27. So this cube has
 [CRTalk] The block in the very middle thinks I can’t count it. Nice try.
 [PNEnd] END PANEL CH01-PAGE104-PANEL02
 [PNHeading] PANEL CH01-PAGE104-PANEL03
-[PNID] SOURCE: T1.5 / Draft 12, p. 50
+[PNID] SOURCE: T1.5 / Draft 13, p. 50
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE104-PANEL03 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE104-PANEL03 / T1.5
@@ -101,11 +101,11 @@ One layer has 3 × 3 = 9 blocks. Three layers give 9 × 3 = 27. So this cube has
 [PNMark] ORIGINAL PANEL CONTENT
 ## The cube root finds the repeated number
 [Working] 3 × 3 × 3 = 27, so ∛27 = 3
-Read the sign ∛ as “cube root”. The small 3 asks which number you used three times in the multiplication. Compare that with √, where you used a number twice.
-Try undoing the smaller cube we built. ∛8 = 2 because 2 × 2 × 2 = 8.
+Read ∛ as “cube root”. The small 3 tells you to look for three equal factors. For √, look for two equal factors.
+Think of our cube of 8 blocks. ∛8 = 2 because 2 × 2 × 2 = 8.
 [PNEnd] END PANEL CH01-PAGE104-PANEL03
 [PNHeading] PANEL CH01-PAGE104-PANEL04
-[PNID] SOURCE: T1.5 / Draft 12, p. 50
+[PNID] SOURCE: T1.5 / Draft 13, p. 50
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE104-PANEL04 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE104-PANEL04 / T1.5
@@ -117,9 +117,9 @@ Try undoing the smaller cube we built. ∛8 = 2 because 2 × 2 × 2 = 8.
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE104-PANEL04 / T1.5
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
-[Try] Check your choice of edge
-For the cube made of 64 little blocks, use the edge you chose. How many blocks go in one layer? How many layers do you need?
+[Try] Check your prediction
+Go back to the cube made of 64 blocks. Try the number of blocks you chose for each edge. How many blocks go in one layer? How many layers do you need?
 [Check] Check your method
-Enter ∛64 on your calculator. It gives 4. One layer holds 4 × 4 = 16 blocks. Four layers use 16 × 4 = 64. The length, width and height are equal.
-[Tip] Same number, different units. A square of area 64 cm² has an 8 cm side because 8 × 8 = 64. A cube of volume 64 cm³ has a 4 cm edge because 4 × 4 × 4 = 64.
+Enter ∛64 on your calculator. It gives 4. So 4 blocks fit along each edge. One layer holds 4 × 4 = 16 blocks. We need 64 ÷ 16 = 4 layers. Check with 16 × 4 = 64.
+[Tip] A square with an area of 64 cm² has a side of 8 cm because 8 × 8 = 64. A cube with a volume of 64 cm³ has an edge of 4 cm because 4 × 4 × 4 = 64.
 [PNEnd] END PANEL CH01-PAGE104-PANEL04

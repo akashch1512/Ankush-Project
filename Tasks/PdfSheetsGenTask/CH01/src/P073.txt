@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE073-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 36
+[PNID] SOURCE: T1.3 / Draft 13, p. 36
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE073-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE073-PANEL01 / T1.3
@@ -29,13 +29,13 @@
 [Topic] 1.3   DIVISIBILITY TESTS
 # From eights to hundreds
 ## Divisible by 8
-Check the last three digits. The number they form must divide by 8 exactly. Every complete thousand already fits, since 1000 = 8 × 125.
-7656 is 7000 + 656. Check the last part. 656 ÷ 8 = 82, so it passes.
-14 824 ends in 824. 824 ÷ 8 = 103, so it passes.
-1273 and 4825 fail. 273 = 8 × 34 + 1 and 825 = 8 × 103 + 1.
+Every thousand is divisible by 8 because 1000 = 8 × 125. So just check the number made by the last three digits.
+7656 = 7000 + 656. Since 656 ÷ 8 = 82, 7656 is divisible by 8.
+14 824 ends in 824. Since 824 ÷ 8 = 103, 14 824 is divisible by 8 too.
+Look at 1273 and 4825. The last three digits give 273 and 825. Each leaves a remainder of 1 when divided by 8. You can check with 273 = 8 × 34 + 1 and 825 = 8 × 103 + 1.
 [PNEnd] END PANEL CH01-PAGE073-PANEL01
 [PNHeading] PANEL CH01-PAGE073-PANEL02
-[PNID] SOURCE: T1.3 / Draft 12, p. 36
+[PNID] SOURCE: T1.3 / Draft 13, p. 36
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE073-PANEL02 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE073-PANEL02 / T1.3
@@ -48,8 +48,8 @@ Check the last three digits. The number they form must divide by 8 exactly. Ever
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Divisible by 9
-Add the digits. The sum must divide by 9 exactly. Remember the four rows of ten in 42? Taking 9 from each row gave 36, leaving 4 + 2 = 6. The 36 divides by 9, but the 6 doesn’t. So 42 passes the test for 3 and fails the test for 9.
-Just as before, 9, 99 and 999 are all multiples of 9. That’s why the digit sum works for larger numbers too.
+Add the digits. Is the sum divisible by 9? Think of the four rows of ten in 42. Taking 9 from each row gave 36. That left 4 + 2 = 6. We can make groups of 3 from those 6 squares, but we can’t make a group of 9. So 42 is divisible by 3 but not by 9.
+For larger numbers, remember that 9, 99 and 999 are all multiples of 9. Each ten, hundred or thousand leaves 1 to count.
 4536 gives 4 + 5 + 3 + 6 = 18. That’s 9 × 2, so it passes.
 125 793 gives 1 + 2 + 5 + 7 + 9 + 3 = 27. That’s 9 × 3, so it passes.
 149 gives 1 + 4 + 9 = 14 and 62 341 gives 6 + 2 + 3 + 4 + 1 = 16. Both fail.

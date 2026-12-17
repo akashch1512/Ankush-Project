@@ -36,7 +36,7 @@
 [PGCopy] M01    Cube plinth beneath lantern towers.png
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE038-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 21
+[PNID] SOURCE: T1.1C / Draft 13, p. 21
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE038-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL01 / T1.1C
@@ -51,13 +51,13 @@
 [Topic] PRACTICE 1A   •   INTEGERS
 # What does the answer mean?
 ## 6   Sarah’s apples
-Sarah has 7 apples. She gives 4 away and buys another 3. How many apples does she have?
+Sarah has 7 apples. She gives away 4 and buys 3 more. How many does she have now?
 [Check] Check your method
 Giving away 4 leaves Sarah with 3 apples. Buying 3 more gives her 6 apples.
 [Working] 7 − 4 + 3 = 3 + 3 = 6
 [PNEnd] END PANEL CH01-PAGE038-PANEL01
 [PNHeading] PANEL CH01-PAGE038-PANEL02
-[PNID] SOURCE: T1.1C / Draft 12, p. 21
+[PNID] SOURCE: T1.1C / Draft 13, p. 21
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL02 / T1.1C
@@ -111,7 +111,7 @@ What does −1 mean here? Sean is $1 short, so he needs $1 more. Check it anothe
 [CRTalk] I tried both methods. Sean’s still a dollar short.
 [PNEnd] END PANEL CH01-PAGE038-PANEL03
 [PNHeading] PANEL CH01-PAGE038-PANEL04
-[PNID] SOURCE: T1.1C / Draft 12, p. 21
+[PNID] SOURCE: T1.1C / Draft 13, p. 21
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE038-PANEL04 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE038-PANEL04 / T1.1C

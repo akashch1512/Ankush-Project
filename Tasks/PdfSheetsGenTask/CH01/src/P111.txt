@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.5
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE111-PANEL01
-[PNID] SOURCE: T1.5 / Draft 12, p. 55
+[PNID] SOURCE: T1.5 / Draft 13, p. 55
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE111-PANEL01 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE111-PANEL01 / T1.5
@@ -31,11 +31,11 @@
 Put brackets into this calculation to make it true. Keep every number and sign in the same order.
 [Working] 6³ − 16 ÷ 2² + 6 = 56
 [Check] Check your method
-First work out the powers. 6³ = 216 and 2² = 4. Without any new brackets you get 216 − 16 ÷ 4 + 6 = 216 − 4 + 6 = 218. That’s a long way from 56.
+First work out the powers. You get 6³ = 216 and 2² = 4. Now try the calculation without brackets. You get 216 − 16 ÷ 4 + 6 = 216 − 4 + 6 = 218. How can we get 56?
 ## Work backwards from 56
 1   Suppose we keep + 6 as the last step. Which number did we have just before that?
 [Working] 56 − 6 = 50
-2   Suppose the step before that was dividing by 4. Which number divided by 4 gives 50?
+2   Just before adding 6, we divide by 4. What number divided by 4 gives 50?
 [Working] 50 × 4 = 200
 3   Look back at 216 and 16. Can we make 200 from them? Yes. 216 − 16 = 200. We need to do this subtraction before the division. Put brackets around 6³ − 16.
 ## Read it forwards to check

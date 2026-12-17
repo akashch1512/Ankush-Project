@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.2B
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE058-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 29
+[PNID] SOURCE: T1.2B / Draft 13, p. 29
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE058-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE058-PANEL01 / T1.2B
@@ -34,6 +34,6 @@
 (a) Every multiple of 9 is already a multiple of 3. List multiples of 9 until you find one that is also in the seven times table.
 [Working] 9, 18, 27, 36, 45, 54, 63
 The first match is 63. We have 63 = 7 × 9 and 63 = 3 × 21. LCM = 63.
-(b) Try 12, 24, 36. All three divide by 6. The first that divides by 9 is 36, since 9 × 4 = 36. LCM = 36.
-(c) Try 8, 16, 24, 32, 40. All divide by 2. The first that divides by 5 is 40. LCM = 40.
+(b) Try 12, 24, 36. All three are multiples of 6. The first multiple of 9 in this list is 36, since 9 × 4 = 36. LCM = 36.
+(c) Try 8, 16, 24, 32, 40. All are even. The first multiple of 5 in this list is 40. LCM = 40.
 [PNEnd] END PANEL CH01-PAGE058-PANEL01

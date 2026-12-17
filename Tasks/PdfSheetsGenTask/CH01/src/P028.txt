@@ -20,10 +20,10 @@
 [PGMeta] Carried forward from: 26     /     Teaching page 13     /     Applies to: T1.1C / Table 26
 [PGCopy] Fix 3 on the left in one column and on the right in the other. Vary the partner from 3 to −2. Leave four squares for answers. Swapping factors preserves each product. Keep the navy header above aligned rows and use words as well as colour.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    T1.1C    •    Draft 12, pp. 13–21    /    Return at 04B
+[CRSilent] BEGIN PRINT TEACHING    /    T1.1C    •    Draft 13, pp. 13–21    /    Return at 04B
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE028     /     CH01-PAGE028-PANEL01 · CH01-PAGE028-PANEL02 · CH01-PAGE028-PANEL03
 [PNHeading] PANEL CH01-PAGE028-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 13
+[PNID] SOURCE: T1.1C / Draft 13, p. 13
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE028-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE028-PANEL01 / T1.1C
@@ -46,7 +46,7 @@ Count the groups on the left, then the lanterns in one group. Try the same thing
 The numbers we multiply are called factors. The answer is the product. Swapping the factors keeps the product the same.
 [PNEnd] END PANEL CH01-PAGE028-PANEL01
 [PNHeading] PANEL CH01-PAGE028-PANEL02
-[PNID] SOURCE: T1.1C / Draft 12, p. 13
+[PNID] SOURCE: T1.1C / Draft 13, p. 13
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE028-PANEL02 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE028-PANEL02 / T1.1C
@@ -64,7 +64,7 @@ What could −2 describe? Think of a game. You lose 2 points in each of 3 rounds
 Your score has dropped by 6 points altogether.
 [PNEnd] END PANEL CH01-PAGE028-PANEL02
 [PNHeading] PANEL CH01-PAGE028-PANEL03
-[PNID] SOURCE: T1.1C / Draft 12, p. 13
+[PNID] SOURCE: T1.1C / Draft 13, p. 13
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE028-PANEL03 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE028-PANEL03 / T1.1C
@@ -80,7 +80,7 @@ Your score has dropped by 6 points altogether.
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Look for a pattern
-Keep 3 in the first position on the left and in the second position on the right. Fill the four squares. Explain to a partner why one positive factor and one negative factor give a negative product in either order.
+In the left column, 3 is always the first factor. In the right column, 3 is always the second factor. Fill in the four squares. Explain to a partner why multiplying a positive number by a negative number gives a negative answer in either order.
 | First factor stays 3 | Second factor stays 3 |
 | 3 × 3 = 9 | 3 × 3 = 9 |
 | 3 × 2 = 6 | 2 × 3 = 6 |

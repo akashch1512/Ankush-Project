@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.1C / 28
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE031-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 15
+[PNID] SOURCE: T1.1C / Draft 13, p. 15
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE031-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE031-PANEL01 / T1.1C
@@ -35,7 +35,7 @@
 ## How does division undo multiplication?
 If 3 × 2 = 6, then 6 ÷ 2 = 3. Likewise, 4 × 3 = 12 tells us 12 ÷ 3 = 4. Multiplication and division are inverse operations. One undoes the other.
 ## Find the missing numbers
-The number you divide by is the divisor. The answer is the quotient. To find it, ask which number you could multiply by the divisor to get back to the start. Each shape stands for the same number both times in its row.
+The number you divide by is the divisor. The answer is the quotient. Multiply the quotient by the divisor. You should get the number you started with. Write the same number in both shapes in each row.
 [Working] (a)   (−6) ÷ 2 = □          −6 = □ × 2
 [Working] (b)   (−12) ÷ 4 = ○        −12 = ○ × 4
 [Check] Check your method

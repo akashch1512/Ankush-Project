@@ -46,7 +46,7 @@
 [PGCopy] 3 to −3, six left. Match the scale above. Mark the halfway point at zero. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE010-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 5
+[PNID] SOURCE: T1.1A / Draft 13, p. 5
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE010-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE010-PANEL01 / T1.1A
@@ -66,7 +66,7 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] 1.1   TWO MOVES IN A ROW
-# Example 2   Where does move two start?
+# Example 2   Where does the second move start?
 Work out (a) 2 + 3 − 4 and (b) 10 − 7 − 6 without a calculator. You may check afterwards with one.
 With just + and −, work from left to right. Start each new move where the last one finished.
 ## (a)   2 + 3 − 4
@@ -77,7 +77,7 @@ Next, start at 5. Take four steps left.
 [Working] 2 + 3 − 4 = 5 − 4 = 1
 [PNEnd] END PANEL CH01-PAGE010-PANEL01
 [PNHeading] PANEL CH01-PAGE010-PANEL02
-[PNID] SOURCE: T1.1A / Draft 12, p. 5
+[PNID] SOURCE: T1.1A / Draft 13, p. 5
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE010-PANEL02 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE010-PANEL02 / T1.1A
@@ -130,5 +130,5 @@ Next, start at 3. Three steps left reach 0. Three more reach −3.
 [CRCue] COMPANION   /   Q01     •     M01    /    S01-B01     •     Goods-lift bay and controller
 [CRStage] Vihaan grins at the reader from beside the street safety gate. Trace one gap on a practice number line, clear of the printed line. Lift car at 0.
 [CRLabel] PRINT COMPANION SPEECH    /    Vihaan    •    Tail to Vihaan’s mouth
-[CRTalk] I counted the ticks and got an extra step. Good thing I wasn’t on a staircase.
+[CRTalk] I counted the marks and got an extra step. Good thing I wasn’t on a staircase.
 [PNEnd] END PANEL CH01-PAGE010-PANEL03

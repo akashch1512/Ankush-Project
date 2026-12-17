@@ -1,4 +1,4 @@
-# manuscript maths pre-scan: 411 statements hold. FAIL = evaluates false: a manuscript error, a deliberate mistake shown to students, or a scan artefact (words cut the statement). Read each in src/Pxxx.txt. SKIP = not evaluable
+# manuscript maths pre-scan: 420 statements hold. FAIL = evaluates false: a manuscript error, a deliberate mistake shown to students, or a scan artefact (words cut the statement). Read each in src/Pxxx.txt. SKIP = not evaluable
 P009	FAIL	2 + 3 = 1
 P009	FAIL	2 − 3 = −5
 P011	FAIL	3 − 4 + 5 = −7 + 5 = −2
@@ -37,8 +37,7 @@ P055	SKIP	9 × 19 = 171        9 × 3 = 27        9 × 7 = 63
 P067	FAIL	7 ÷ 2 = 3
 P069	SKIP	123 456 ÷ 3 = 41 152
 P069	SKIP	37 524 = 375 × 100 + 24
-P071	FAIL	7 = 7 × (−1)
-P073	SKIP	824. 824 ÷ 8 = 103
+P071	FAIL	7 = 7 × (−1)
 P075	SKIP	38 − 2 × 4 = 30. 30
 P079	SKIP	765 432 − 2 × 0 = 765 432
 P079	SKIP	76 543 − 2 × 2 = 76 539
@@ -66,10 +65,10 @@ P125	SKIP	100 ÷ 2 = 50       100 ÷ 4 = 25       100 ÷ 5 = 20
 P125	SKIP	100 ÷ 10 = 10       100 ÷ 25 = 4
 P126	SKIP	10 800 = 7 × 1542 + 6
 P126	SKIP	12 600 = 7 × 1800
-P126	SKIP	12 600 ÷ 100 = 126
-P126	SKIP	12 600 ÷ 8 = 1575
-P126	SKIP	12 600 ÷ 9 = 1400
-P126	SKIP	12 600 ÷ 7 = 1800
+P126	SKIP	12 600 ÷ 100 = 126
+P126	SKIP	12 600 ÷ 8 = 1575
+P126	SKIP	12 600 ÷ 9 = 1400
+P126	SKIP	12 600 ÷ 7 = 1800
 P129	SKIP	6. 6 + 6 = 12
 P144	FAIL	4 − (−7) = −11
 P144	FAIL	3² + 4² = 7²

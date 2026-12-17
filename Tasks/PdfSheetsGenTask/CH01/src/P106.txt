@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.5
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE106-PANEL01
-[PNID] SOURCE: T1.5 / Draft 12, p. 51
+[PNID] SOURCE: T1.5 / Draft 13, p. 51
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE106-PANEL01 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE106-PANEL01 / T1.5
@@ -26,14 +26,14 @@
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE106-PANEL01 / T1.5
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
-## Example 16   Which way are we going?
+## Example 16   Cube or cube root?
 Evaluate (a) ∛8 + 2³, (b) ∛125 − 5³ and (c) ∛64 × 5 − 3³.
 [Check] Let’s work it through
-(a) Undo the cube of 2 on the left. Make the cube of 2 on the right.
+(a) On the left, find the cube root of 8. On the right, cube 2.
 [Working] ∛8 + 2³ = 2 + 8 = 10
 (b) The cube root of 125 gives 5. The cube of 5 gives 125. You’re taking a bigger number away from a smaller one.
 [Working] ∛125 − 5³ = 5 − 125 = −120
-(c) Only 64 sits under the root bar. Find the root and the cube, then multiply before you subtract.
+(c) Only 64 is under the cube root bar. Find the cube root of 64 and the cube of 3. Then multiply before you subtract.
 [Working] ∛64 × 5 − 3³ = 4 × 5 − 27 = 20 − 27 = −7
 [Try] Now you try
 Evaluate (a) ∛64 × 5, (b) ∛216 × 3 − 5³ and (c) 5 × ∛343.

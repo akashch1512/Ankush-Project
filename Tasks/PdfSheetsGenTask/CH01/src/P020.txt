@@ -20,10 +20,10 @@
 [PGMeta] Carried forward from: 17     /     Teaching page 9     /     Applies to: T1.1B / Fig. 17
 [PGCopy] 4 to 9, five right. Keep 0–10 and the previous scale. Begin at the current 4. The arrow undoes the same penalty. Follow with 4 − (−5) = 9. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    T1.1B    •    Draft 12, pp. 9–12    /    Return at 03E
+[CRSilent] BEGIN PRINT TEACHING    /    T1.1B    •    Draft 13, pp. 9–12    /    Return at 03E
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE020     /     CH01-PAGE020-PANEL01
 [PNHeading] PANEL CH01-PAGE020-PANEL01
-[PNID] SOURCE: T1.1B / Draft 12, p. 9
+[PNID] SOURCE: T1.1B / Draft 13, p. 9
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE020-PANEL01 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE020-PANEL01 / T1.1B
@@ -42,16 +42,16 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] 1.1   SUBTRACTING A NEGATIVE NUMBER
 # What if the penalty was a mistake?
-You have 9 points in a game. The scorer writes a penalty of −5 next to your name. What will the scoreboard show?
+You have 9 points in a game. The scorer gives you a penalty. That means you lose points. The scorer writes −5 next to your name. What will your score be?
 ## 1   Put the penalty on the score
 Start at 9. Follow the arrow five places to the left.
 [Legend] The score drops from 9 to 4. Fig. 16
 [Working] 9 + (−5) = 9 − 5 = 4
 ## 2   Cancel the same penalty
-The scorer spots a mistake. The −5 belongs to someone else! Your score already shows 4. Would taking away another 5 put things right?
+The scorer sees a mistake. The penalty was for someone else! Your score is now 4. Should the scorer take away 5 more points or give you 5 points back?
 Put your finger on 4. To undo the penalty, trace the first arrow backwards. This is the move you make now.
 [Legend] The five points come back. You’re back at 9. Fig. 17
 [Working] 4 − (−5) = 4 + 5 = 9
-In 4 − (−5), the first minus sign says “undo this change”. The second is part of the change, −5. The score is 4. The change you undo is −5. Can you see why both numbers matter?
+Look at 4 − (−5). The 4 is your score now. The first minus sign tells you to subtract. The minus sign inside the brackets tells you that −5 was a loss. When you cancel that loss, you get your 5 points back.
 [Tip] Subtracting a negative number has the same effect as adding its positive partner. Start at the score you have now.
 [PNEnd] END PANEL CH01-PAGE020-PANEL01

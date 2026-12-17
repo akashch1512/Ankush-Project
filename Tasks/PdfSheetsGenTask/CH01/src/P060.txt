@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.2B / 36
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE060-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 30
+[PNID] SOURCE: T1.2B / Draft 13, p. 30
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE060-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE060-PANEL01 / T1.2B
@@ -38,7 +38,7 @@ Oranges are sold in bags of 18 and apples in boxes of 24. Amy wants to buy the s
 [Check] Check your method
 Amy can buy only whole bags of oranges and whole boxes of apples. Each new bag adds 18 oranges. Each new box adds 24 apples. Read the totals underneath the bars. Where do the ends first line up after 0?
 [Legend] The top bar grows by 18 oranges at a time. The lower bar grows by 24 apples. Fig. 36
-The first shared total is 72. This is the LCM of 18 and 24. The total tells us how many of each fruit Amy buys. Divide to find how many bags and boxes she needs.
+72 is the first number after 0 that appears on both bars. It’s the LCM of 18 and 24. How many bags of 18 and boxes of 24 does Amy need?
 72 ÷ 18 = 4 bags of oranges
 72 ÷ 24 = 3 boxes of apples
 Amy buys 72 oranges and 72 apples. She needs four bags and three boxes.

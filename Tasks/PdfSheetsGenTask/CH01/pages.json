@@ -3,9 +3,10 @@
  "book": "ChandRush: The Midnight Mela",
  "chapter_label": "Chapter 1 · Numbers",
  "sources": {
-  "manuscript": "Reference/Chap1 Corrected/CH01-PANELIZED-MANUSCRIPT-V12.docx",
+  "manuscript": "Reference/Chap1 Corrected/CH01-PANELIZED-MANUSCRIPT-V13.docx",
   "register": "Reference/Chap1 Corrected/CH01-LOCATION-IMAGE-REGISTER-V10.docx",
-  "plates": "BagroundGenTask/out/plates/"
+  "plates": "BagroundGenTask/out/plates/",
+  "brief": "Reference/Chap1 Corrected/ChandRush-Claude-Production-Brief-V03.md"
  },
  "pages": [
   {
@@ -23841,5 +23842,6 @@
    }
   }
  ],
- "notes_v12": "P001-P015 replanned from V12 (2026-12-15). P016+ are still the V06 plan and do not match V12 src."
+ "notes_v12": "P001-P015 replanned from V12 (2026-12-15). P016+ are still the V06 plan and do not match V12 src.",
+ "notes_v13": "2026-12-17: manuscript V13 + Production Brief V03. P001-P025 to be re-planned/updated for V13 (continuity, panel numbers). P026+ still older plans."
 }

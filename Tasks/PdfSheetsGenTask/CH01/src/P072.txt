@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE072-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 35
+[PNID] SOURCE: T1.3 / Draft 13, p. 35
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE072-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE072-PANEL01 / T1.3
@@ -24,10 +24,11 @@
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE072-PANEL01 / T1.3
 [PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE072-PANEL01 / T1.3
+[PNCopy] Keep a calculation, its labelled picture below it and its check together. Where a split is unavoidable, cue the continuation without disclosing the answer. Preserve the mathematical signs, lengths, units, blanks and root bars. Use the linked visual instructions at the back. Give maths-only pages gentle fair motifs at the edges, with clear space for the work. For the reference to the last row, place a small crop of the 244 row from Table 42 beside the explanation. Show 2 × 4 = 8 and 24 − 8 = 16. Keep the four groups of 21 and the remaining 16 tens visible. Do not repeat the full table or add a second caption.
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
-## Why does this work?
-Try 231 again. We turned 23 into 21. Ten lots of 21 give 210. How far is that from 231? Exactly 21, which is three sevens.
-Try it on 244. The smaller result is 16. Ten lots of 16 give 160. The gap is 244 − 160 = 84, which is 21 × 4.
-Why 21 times the last digit? Doubling it and taking that many tens away sets aside 20 copies of it. The last digit itself adds one more. Those 21 copies always make whole sevens. And multiplying by 10 can’t supply a missing factor of 7. That’s why we can check the smaller number.
+## Why can we check 16 instead of 244?
+Why do we subtract 8? Look at the last row. 244 is 24 tens and 4 ones. Put 2 tens with each of the 4 ones. That uses 4 × 2 = 8 tens. You have 24 − 8 = 16 tens left.
+How much did we take away? Each group is worth 10 + 10 + 1 = 21. Four groups make 4 × 21 = 84. The last digit tells us how many groups of 21 to subtract. Each group is three sevens. Taking away whole groups of 7 leaves the same remainder when we divide by 7.
+Why check 16? We have 244 − 84 = 160 left. That’s 10 × 16. The only positive factors of 7 are 1 and 7. Since 10 = 2 × 5, a factor of 7 would have to come from 16. Count in sevens. You go straight from 14 to 21. So 16 is not a multiple of 7. That means 160 isn’t either, and 244 is not divisible by 7.
 [PNEnd] END PANEL CH01-PAGE072-PANEL01

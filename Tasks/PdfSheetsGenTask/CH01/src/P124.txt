@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: R01 / 63
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE124-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 63
+[PNID] SOURCE: R01 / Draft 13, p. 63
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE124-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE124-PANEL01 / R01
@@ -39,7 +39,7 @@
 | 3 | Yes   digit sum 9. | Yes   digit sum 36. |
 | 4 | Yes   ending 04 is 4. | No   78 is not a multiple of 4. |
 | 5 | No   ends in 4. | No   ends in 8. |
-| 6 | Yes   passes both 2 and 3. | Yes   passes both 2 and 3. |
+| 6 | Yes   divisible by 2 and 3. | Yes   divisible by 2 and 3. |
 | 7 | Yes   test gives 42. | No   repeated test gives 9. |
 | 8 | Yes   504 ÷ 8 = 63. | No   678 = 8 × 84 + 6. |
 | 9 | Yes   digit sum 9. | Yes   digit sum 36. |

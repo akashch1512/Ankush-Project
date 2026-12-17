@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.1C
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE036-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 20
+[PNID] SOURCE: T1.1C / Draft 13, p. 20
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE036-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE036-PANEL01 / T1.1C
@@ -32,14 +32,14 @@
 (a) 4 + (−7) − (−3) (b) 5 − (−8) + (−7)
 (c) −3 − (−1) − (−5) (d) −5 + (−15) − (−12)
 [Check] Check your method
-In (a), a loss of 7 takes 4 to −3. Undoing a loss of 3 then takes −3 to 0. Try reading the other changes in pairs like this.
+In (a), start at 4. Lose 7 points to reach −3. Now cancel a loss of 3. You’re back at 0. Try reading the changes in (b), (c) and (d) one at a time.
 [Working] (a) 4 + (−7) − (−3) = 4 − 7 + 3 = −3 + 3 = 0
 [Working] (b) 5 − (−8) + (−7) = 5 + 8 − 7 = 13 − 7 = 6
 [Working] (c) −3 − (−1) − (−5) = −3 + 1 + 5 = −2 + 5 = 3
 [Working] (d) −5 + (−15) − (−12) = −5 − 15 + 12 = −20 + 12 = −8
 [PNEnd] END PANEL CH01-PAGE036-PANEL01
 [PNHeading] PANEL CH01-PAGE036-PANEL02
-[PNID] SOURCE: T1.1C / Draft 12, p. 20
+[PNID] SOURCE: T1.1C / Draft 13, p. 20
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE036-PANEL02 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE036-PANEL02 / T1.1C
@@ -54,7 +54,7 @@ In (a), a loss of 7 takes 4 to −3. Undoing a loss of 3 then takes −3 to 0. T
 ## 4   Evaluate
 (a) 12 × (−5) (b) −7 × 17 (c) −180 ÷ 15 (d) 125 ÷ (−5)
 [Check] Check your method
-Each pair has different signs. All four products or quotients will be negative.
+In each calculation, one number is positive and the other is negative. All four answers will be negative.
 [Working] (a) 12 × (−5) = −(12 × 5) = −60
 [Working] (b) −7 × 17 = −(7 × 17) = −119
 [Working] (c) −180 ÷ 15 = −(180 ÷ 15) = −12

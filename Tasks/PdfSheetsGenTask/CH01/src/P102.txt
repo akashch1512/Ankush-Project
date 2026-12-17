@@ -200,7 +200,7 @@
 [CRLabel] 01     PRINT SPEECH     /     Tara    •    Tail to Tara’s mouth
 [CRTalk] Someone took the blocks out and stacked them in towers. Now the frame won’t close.
 [CRLabel] 02     PRINT CAPTION
-[CRCap] There are 64 blocks. The cube must be just as high as it is wide and deep.
+[CRCap] There are 64 blocks. The cube’s length, width and height must all be equal.
 [PNEnd] END PANEL CH01-PAGE102-PANEL03
 [PNHeading] PANEL CH01-PAGE102-PANEL04
 [PNID] SOURCE: 09A / 09A-D

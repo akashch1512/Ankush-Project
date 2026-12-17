@@ -80,3 +80,8 @@ First open a pr to master branch and then write strong instructions to use this 
 
 ## 2026-12-15
 - User: "you had created chapter 01 of the graphic novel. i want to re create the first 15 pages of the graphic novel. i have changed the manuscript slightly. please read the new manuscript and create only the first 15 pages. use the old background images and character sheets." (CH01-PANELIZED-MANUSCRIPT-V12.docx saved to Reference/Chap1 Corrected/)
+
+## 2026-12-17
+- User: CH07 manuscript V03, register V03 and master locations → "please create the sub locations basis the master location and location register." (done: 17 plates in BagroundGenTask/ch07/out/)
+- User: "i have revised the manuscript of chapter 01. i have also revised the production instruction … please create the first 25 pages of chapter 01 basis the new manuscript and the new production instructions. use the existing background images for the scenes. make sure that there is continuity in the scenes of the graphic novel. the scenes and the graphic novel pages should be reader facing." (CH01-PANELIZED-MANUSCRIPT-V13.docx and ChandRush-Claude-Production-Brief-V03.md saved to Reference/Chap1 Corrected/)
+- Answers: run 25 pages as 5 batches of 5 with no stops; "reader facing" = "the pages should be such that it makes sense to the reader. there should be continuity in the scenes. the position, action and placement of the scenes should be such that it makes the scene clear and understandable to the reader. the character doesnt need to be reader facing in every scene."; "page 1 & 2 had a continuity issue. on page 1 tez has walked past the hand cart. on page 2 tez collides with the same hand cart. such continuity issue should be solved in the new pages"; panel numbers: "Yes, on final pages".

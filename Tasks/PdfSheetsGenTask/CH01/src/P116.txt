@@ -20,10 +20,10 @@
 [PGMeta] Carried forward from: 59     /     Teaching page 57     /     Applies to: R01 / Fig. 59
 [PGCopy] 8 to 3, five steps left. Use the short recap scale 2–9. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    R01    •    Draft 12, pp. 57–66    /    Return at 10B
+[CRSilent] BEGIN PRINT TEACHING    /    R01    •    Draft 13, pp. 57–66    /    Return at 10B
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE116     /     CH01-PAGE116-PANEL01 · CH01-PAGE116-PANEL02
 [PNHeading] PANEL CH01-PAGE116-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 57
+[PNID] SOURCE: R01 / Draft 13, p. 57
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE116-PANEL01 / R01
@@ -52,7 +52,7 @@ Adding a negative moves you left. Subtracting a negative moves you right.
 [Working] 2 − (−3) = 2 + 3 = 5
 [PNEnd] END PANEL CH01-PAGE116-PANEL01
 [PNHeading] PANEL CH01-PAGE116-PANEL02
-[PNID] SOURCE: R01 / Draft 12, p. 57
+[PNID] SOURCE: R01 / Draft 13, p. 57
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE116-PANEL02 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE116-PANEL02 / R01
@@ -65,12 +65,12 @@ Adding a negative moves you left. Subtracting a negative moves you right.
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Multiplying and dividing
-For two non-zero numbers, different signs give a negative answer.
+Look at the two numbers you’re multiplying or dividing. If one is positive and the other is negative, the answer is negative.
 [Working] 3 × (−2) = −(3 × 2) = −6
 [Working] −3 × 2 = −(3 × 2) = −6
 [Working] 64 ÷ (−4) = −(64 ÷ 4) = −16
 [Working] (−64) ÷ 4 = −(64 ÷ 4) = −16
-Matching signs give a positive answer.
+If both are positive or both are negative, the answer is positive.
 [Working] (−3) × (−2) = 6          (−12) ÷ (−3) = 4
 Check a division by multiplying back. For example, (−16) × (−4) = 64. You can multiply by zero, but you cannot divide by zero.
 [PNEnd] END PANEL CH01-PAGE116-PANEL02

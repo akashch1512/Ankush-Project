@@ -134,7 +134,7 @@
 [CRMeta] CH01   10A-B     /     S07-D01     /     Cube plinth, handle and moonline joint
 [CRStage] Hold the group. Navya lowers her finger to the work record and opens it towards her friends. Leave the handle visible beyond them to hold the question through the review.
 [CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
-[CRTalk] Before we try the handle, let’s go over how we did it.
+[CRTalk] That handle should light up the arches. Let’s check our work before we pull it.
 [CRLabel] 02     PRINT FRIENDLY NARRATOR BRIDGE
 [CRVoice] You’ve helped with every job. Can you use the same ideas to solve a new set of problems?
 [PNEnd] END PANEL CH01-PAGE115-PANEL02

@@ -21,7 +21,7 @@
 [PGCopy] −7 to −16, nine left. Keep 0 and all intervening integers in view. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE009-PANEL01
-[PNID] SOURCE: T1.1A / Draft 12, p. 4
+[PNID] SOURCE: T1.1A / Draft 13, p. 4
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE009-PANEL01 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE009-PANEL01 / T1.1A
@@ -48,7 +48,7 @@ From −7, move three steps right. Say the numbers you land on as you go.
 [Working] −7 + 3 = −4
 [PNEnd] END PANEL CH01-PAGE009-PANEL01
 [PNHeading] PANEL CH01-PAGE009-PANEL02
-[PNID] SOURCE: T1.1A / Draft 12, p. 4
+[PNID] SOURCE: T1.1A / Draft 13, p. 4
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE009-PANEL02 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE009-PANEL02 / T1.1A
@@ -70,7 +70,7 @@ This time start at −7 and move nine steps left. You were already seven steps b
 Check by going back nine steps to the right. −16 + 9 = −7.
 [PNEnd] END PANEL CH01-PAGE009-PANEL02
 [PNHeading] PANEL CH01-PAGE009-PANEL03
-[PNID] SOURCE: T1.1A / Draft 12, p. 4
+[PNID] SOURCE: T1.1A / Draft 13, p. 4
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE009-PANEL03 / T1.1A
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE009-PANEL03 / T1.1A
@@ -83,7 +83,7 @@ Check by going back nine steps to the right. −16 + 9 = −7.
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [Try] Now you try
-Work out (a) −2 + 3 and (b) −2 − 3 without a calculator. Check with one afterwards if you like.
+Work out (a) −2 + 3 and (b) −2 − 3 without a calculator. You can use one to check later.
 [Check] Check your method
 (a) Count right from −2. You land on −1, 0, 1. So −2 + 3 = 1.
 (b) Count left from −2. You land on −3, −4, −5. So −2 − 3 = −5.

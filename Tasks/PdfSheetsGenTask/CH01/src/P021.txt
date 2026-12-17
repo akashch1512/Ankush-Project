@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.1B / 18
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE021-PANEL01
-[PNID] SOURCE: T1.1B / Draft 12, p. 10
+[PNID] SOURCE: T1.1B / Draft 13, p. 10
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE021-PANEL01 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE021-PANEL01 / T1.1B
@@ -36,7 +36,7 @@
 # What happens when we subtract less?
 Imagine you have 7 points. Would you rather lose 3 points or 2? Losing 2 leaves you with one more point. Let’s see what happens when that pattern reaches zero.
 ## Start with 7 each time
-Read down the table. You subtract 1 less in each row. Which way do the answers go? Fill in the two squares before you look below.
+Read down the table. The number you subtract gets smaller by 1 each time. What happens to the answers? Fill in both squares before you look below.
 | Number to subtract | Calculation | Answer |
 | 3 | 7 − 3 | 4 |
 | 2 | 7 − 2 | 5 |
@@ -52,7 +52,7 @@ Subtracting 3, 2, 1 and 0 gives 4, 5, 6, 7. Each answer is one more than the las
 Notice the two minus signs in the last row. You’re undoing a loss of 2. Check by putting that loss back. 9 + (−2) = 7.
 [PNEnd] END PANEL CH01-PAGE021-PANEL01
 [PNHeading] PANEL CH01-PAGE021-PANEL02
-[PNID] SOURCE: T1.1B / Draft 12, p. 10
+[PNID] SOURCE: T1.1B / Draft 13, p. 10
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE021-PANEL02 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE021-PANEL02 / T1.1B

@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.1C
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE029-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 14
+[PNID] SOURCE: T1.1C / Draft 13, p. 14
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE029-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE029-PANEL01 / T1.1C
@@ -29,13 +29,13 @@
 [Topic] 1.1   MULTIPLICATION
 # Why does the product drop by 3?
 [Check] Check your method
-On the left, take 1 from each of three groups. On the right, remove one group of 3. Either way you lose 3. Keep the same step as you pass zero. The products go 9, 6, 3, 0, −3, −6.
+In the left column, each of the three groups loses 1. In the right column, you take away one group of 3. Both answers drop by 3 each time. Continue the pattern past zero. You get 9, 6, 3, 0, −3, −6.
 [Working] 3 × (−1) = −3         (−1) × 3 = −3
 [Working] 3 × (−2) = −6         (−2) × 3 = −6
 You could tell your partner, “Three losses of 2 give a change of −6. Swapping the factors gives the same product.”
 [PNEnd] END PANEL CH01-PAGE029-PANEL01
 [PNHeading] PANEL CH01-PAGE029-PANEL02
-[PNID] SOURCE: T1.1C / Draft 12, p. 14
+[PNID] SOURCE: T1.1C / Draft 13, p. 14
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE029-PANEL02 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE029-PANEL02 / T1.1C
@@ -55,7 +55,7 @@ Fill each space with positive or negative.
 Write negative in both spaces. The last row above shows why.
 [PNEnd] END PANEL CH01-PAGE029-PANEL02
 [PNHeading] PANEL CH01-PAGE029-PANEL03
-[PNID] SOURCE: T1.1C / Draft 12, p. 14
+[PNID] SOURCE: T1.1C / Draft 13, p. 14
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE029-PANEL03 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE029-PANEL03 / T1.1C

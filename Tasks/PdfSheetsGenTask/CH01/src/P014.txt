@@ -91,9 +91,9 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [CRMeta] CH01   02B-A     /     S01-D02     /     Goods-lift bay and controller
-[CRStage] Look past Navya’s shoulder at the card shelf. Size both cards to fit the slots in S01-D02. Move closer for legibility without enlarging the cards. Replace the exposed −2 card with an empty slot and leave the last-change window blank. Navya has picked out −5 and −3 and laid them side by side, in that order. Remove the red glow and keep the pointer at 0. Navya touches the card shelf below −5 and looks sideways at Ahana. Leave her mouth visible.
+[CRStage] Look past Navya’s shoulder at the card shelf. Size both cards to fit the slots in S01-D02. Move closer for legibility without enlarging the cards. Replace the exposed −2 card with an empty slot and leave the last-change window blank. Navya has picked out −5 and −3 and laid them side by side, in that order. Remove the red glow and keep the pointer at 0. Navya touches the card shelf below −5 and looks sideways at Ahana. Leave her mouth visible. Keep the −5 and −3 cards below the balloons. Neither is inserted. The children stay outside the lift.
 [CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
-[CRTalk] Five levels down on this card. How many more, Ahana?
+[CRTalk] The store is eight levels down. This card takes the lift down five. How many more levels, Ahana?
 [PNEnd] END PANEL CH01-PAGE014-PANEL01
 [PNHeading] PANEL CH01-PAGE014-PANEL02
 [PNID] SOURCE: 02B / 02B-B
@@ -137,7 +137,7 @@
 [CRMeta] CH01   02B-B     /     S01-D02     /     Goods-lift bay and controller
 [CRStage] Widen to Ahana with her lamp on the right of the cards. Her left finger stops below −3. Keep both cards outside the slots, pointer at 0, last-change window blank, warnings off.
 [CRLabel] 01     PRINT SPEECH     /     Ahana    •    Tail to Ahana’s mouth
-[CRTalk] Three more! Minus five plus minus three is minus eight.
+[CRTalk] Three more! Add −3 to −5 and we get −8.
 [PNEnd] END PANEL CH01-PAGE014-PANEL02
 [PNHeading] PANEL CH01-PAGE014-PANEL03
 [PNID] SOURCE: 02B / 02B-C

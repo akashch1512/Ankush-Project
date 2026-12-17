@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 41
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE068-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 33
+[PNID] SOURCE: T1.3 / Draft 13, p. 33
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE068-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE068-PANEL01 / T1.3
@@ -41,6 +41,6 @@ Count in threes. You get 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, … . Thes
 [Legend] Each row of ten leaves one gold square. The two extra ones are gold too. Fig. 41
 The blue squares make 4 × 9 = 36. They give 12 complete groups of 3. Now count the gold ones. There are four from the tens and two extra.
 [Working] 42 = 36 + (4 + 2) = 36 + 6
-Those last 6 make two more groups of 3. Look again at 4 + 2. You’ve just added the digits of 42! For 44, you would have 4 + 4 = 8 left. Two would be left over after making threes.
-The same idea works with hundreds and thousands. 100 = 99 + 1 and 1000 = 999 + 1. Both 99 and 999 divide into threes with nothing left over.
+The 6 gold squares make two more groups of 3. Where did 6 come from? You added the digits of 42. Now try 44. You get 4 + 4 = 8 gold squares. Make two groups of 3 and you have 2 left over.
+This works for hundreds and thousands too. Write 100 as 99 + 1 and 1000 as 999 + 1. Both 99 and 999 are multiples of 3. Each hundred or thousand leaves just 1 to count.
 [PNEnd] END PANEL CH01-PAGE068-PANEL01

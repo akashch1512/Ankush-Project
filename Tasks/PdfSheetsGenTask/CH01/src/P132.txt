@@ -155,7 +155,7 @@
 [CRMeta] CH01   10D-B     /     S07-D03     /     Cube plinth, handle and moonline joint
 [CRStage] Navya keeps the work record left and opens her right hand to Vihaan, steady and reassuring. Tara is still upright. All settings unchanged.
 [CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
-[CRTalk] Our answers still work. Let’s leave them alone and look for another reason.
+[CRTalk] Our answers are right. Something else is keeping the arches dark.
 [PNEnd] END PANEL CH01-PAGE132-PANEL02
 [PNHeading] PANEL CH01-PAGE132-PANEL03
 [PNID] SOURCE: 10D / 10D-C

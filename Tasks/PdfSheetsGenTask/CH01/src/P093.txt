@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.4
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE093-PANEL01
-[PNID] SOURCE: T1.4 / Draft 12, p. 43
+[PNID] SOURCE: T1.4 / Draft 13, p. 43
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE093-PANEL01 / T1.4
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE093-PANEL01 / T1.4
@@ -27,14 +27,14 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Where do squares and roots fit in?
-1   Start inside the innermost brackets. A root bar groups everything under it too. Finish that calculation before taking the root.
-2   Work out powers such as squares, and roots.
+1   Start with the innermost brackets. These are the brackets inside any others. A root bar also groups numbers. Finish the calculation under the bar before finding the root.
+2   Work out powers, such as squares. Find any roots too.
 3   Multiply and divide, moving from left to right.
 4   Add and subtract, moving from left to right.
 [Tip] Try 2 + 3². Square the 3 first. You get 2 + 9 = 11. If you wanted to square the whole sum, you’d write (2 + 3)² = 5² = 25.
 [PNEnd] END PANEL CH01-PAGE093-PANEL01
 [PNHeading] PANEL CH01-PAGE093-PANEL02
-[PNID] SOURCE: T1.4 / Draft 12, p. 44
+[PNID] SOURCE: T1.4 / Draft 13, p. 44
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE093-PANEL02 / T1.4
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE093-PANEL02 / T1.4

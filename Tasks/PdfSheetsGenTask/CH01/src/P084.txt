@@ -91,7 +91,7 @@
 [CRMeta] CH01   07B-B     /     S05-B01     /     Sealed-hook rack · right end
 [CRStage] Closer on Navya pointing just below 48 in the printed 348 HOOKS label, clear of the seal. Vihaan studies 414. Both faces visible. No clips have moved.
 [CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
-[CRTalk] 348 ends in 48. That’s twelve lots of four. It’s the only carton we can split equally among four workers.
+[CRTalk] 348 ends in 48. And 48 is 12 times 4. So 348 works for four workers. No other carton does.
 [CRLabel] 02     PRINT SPEECH     /     Vihaan    •    Tail to Vihaan’s mouth
 [CRTalk] For 414, the digits add up to nine. That carton goes to the team of nine.
 [PNEnd] END PANEL CH01-PAGE084-PANEL01
@@ -134,7 +134,7 @@
 [CRLabel] 01     PRINT SPEECH     /     Ahana    •    Tail to Ahana’s mouth
 [CRTalk] 525 ends in 25. That goes to the team of twenty-five.
 [CRLabel] 02     PRINT SPEECH     /     Vihaan    •    Tail to Vihaan’s mouth
-[CRTalk] That leaves 355 for five. It ends in 5. Perfect!
+[CRTalk] That leaves 355 hooks for five workers. It ends in 5. Perfect!
 [PNEnd] END PANEL CH01-PAGE084-PANEL02
 [PNHeading] PANEL CH01-PAGE084-PANEL03
 [PNID] SOURCE: 07B / 07B-D

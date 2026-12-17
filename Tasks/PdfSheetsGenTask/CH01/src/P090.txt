@@ -96,7 +96,7 @@
 [CRMeta] CH01   08C-A     /     S06-D01     /     Square mirror recess
 [CRStage] Face the square mirror recess. Navya indicates the height with one hand and width with the other, looking along the empty brass edges. Omit any drawn grid and keep the mark hidden.
 [CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
-[CRTalk] It’s a square. We need as many tiles in each row as there are rows.
+[CRTalk] It’s a square. We need the same number of tiles across and down.
 [PNEnd] END PANEL CH01-PAGE090-PANEL01
 [PNHeading] PANEL CH01-PAGE090-PANEL02
 [PNID] SOURCE: 08C / 08C-B

@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE117-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 58
+[PNID] SOURCE: R01 / Draft 13, p. 58
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE117-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE117-PANEL01 / R01
@@ -28,7 +28,7 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] KEY IDEAS   •   CHAPTER 01
 # Which operation comes first?
-1   Start inside the innermost brackets. Follow the same order inside them. Finish a calculation under a root bar before taking the root.
+1   If one pair of brackets is inside another, do the inner calculation first. Use the same order of operations inside the brackets. Finish any calculation under a root bar before taking the root.
 2   Find powers and roots.
 3   Multiply and divide from left to right.
 [Working] 12 ÷ 3 × 2 = 4 × 2 = 8
@@ -36,7 +36,7 @@
 [Working] 10 − 7 + 2 = 3 + 2 = 5
 [PNEnd] END PANEL CH01-PAGE117-PANEL01
 [PNHeading] PANEL CH01-PAGE117-PANEL02
-[PNID] SOURCE: R01 / Draft 12, p. 58
+[PNID] SOURCE: R01 / Draft 13, p. 58
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE117-PANEL02 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE117-PANEL02 / R01
@@ -59,7 +59,7 @@ Now do 8 ÷ 4 and 9 × 2. Finish the addition and subtraction from the left.
 [Working] = 20 − 18 = 2
 [PNEnd] END PANEL CH01-PAGE117-PANEL02
 [PNHeading] PANEL CH01-PAGE117-PANEL03
-[PNID] SOURCE: R01 / Draft 12, p. 58
+[PNID] SOURCE: R01 / Draft 13, p. 58
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE117-PANEL03 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE117-PANEL03 / R01
@@ -72,12 +72,12 @@ Now do 8 ÷ 4 and 9 × 2. Finish the addition and subtraction from the left.
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Squares and square roots
-Two equal factors make a square. The square root sign gives the positive root or zero.
+To square a number, multiply it by itself. The square root sign asks for the positive root or zero.
 [Working] 4² = 4 × 4 = 16
 [Working] √144 = √(12 × 12) = 12
 [PNEnd] END PANEL CH01-PAGE117-PANEL03
 [PNHeading] PANEL CH01-PAGE117-PANEL04
-[PNID] SOURCE: R01 / Draft 12, p. 58
+[PNID] SOURCE: R01 / Draft 13, p. 58
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE117-PANEL04 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE117-PANEL04 / R01
@@ -90,7 +90,7 @@ Two equal factors make a square. The square root sign gives the positive root or
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Cubes and cube roots
-Three equal factors make a cube. Its cube root is the repeated factor.
+To cube a number, multiply three copies of it together. The cube root tells you which number you used three times.
 [Working] 8³ = 8 × 8 × 8 = 512
 [Working] ∛729 = ∛(9 × 9 × 9) = 9
 [PNEnd] END PANEL CH01-PAGE117-PANEL04

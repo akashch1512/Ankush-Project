@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.2B / 32
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE054-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 26
+[PNID] SOURCE: T1.2B / Draft 13, p. 26
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE054-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE054-PANEL01 / T1.2B
@@ -38,19 +38,19 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] 1.2   MULTIPLES AND FACTORS
 # Example 10   When will they ring again?
-Three alarm clocks ring every 12 minutes, 15 minutes and 18 minutes. They first ring together at 1 p.m. When will they next ring together?
+Three clocks ring together at 1 p.m. The first rings every 12 minutes, the second every 15 minutes and the third every 18 minutes. When will all three next ring together?
 [Check] Let’s work it through
-The clocks are already ringing together. We want the first wait after 1 p.m. that is a multiple of 12, 15 and 18 minutes. That’s an LCM question.
-Start at 0 on the left. Every dot is a ring. Run a finger down the picture at 60 minutes. Which clock misses that time?
+How many minutes will pass before all three clocks ring together again? We need the smallest positive multiple of 12, 15 and 18. That’s the LCM.
+Each dot shows when a clock rings. Look down the rows at 60 minutes. Which clock doesn’t ring then?
 [Legend] Each row is one clock. The numbers count minutes since 1 p.m. Fig. 32
-At 60 minutes, the first two clocks ring. The third rings at 54 and 72 minutes. Follow the rows until all three match. The first match after zero is 180 minutes.
-One hour has 60 minutes. To turn the wait into hours, divide by 60.
+The first two clocks ring after 60 minutes. The third rings after 54 minutes and again after 72. Start at 0 and move right. Where do three dots first line up? At 180 minutes.
+How many hours is that? Each hour has 60 minutes, so divide by 60.
 [Working] 180 minutes = 3 hours because 180 ÷ 60 = 3
 [Working] 1 p.m. + 3 hours = 4 p.m.
 The clocks next ring together at 4 p.m.
 [PNEnd] END PANEL CH01-PAGE054-PANEL01
 [PNHeading] PANEL CH01-PAGE054-PANEL02
-[PNID] SOURCE: T1.2B / Draft 12, p. 26
+[PNID] SOURCE: T1.2B / Draft 13, p. 26
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE054-PANEL02 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE054-PANEL02 / T1.2B
@@ -63,9 +63,9 @@ The clocks next ring together at 4 p.m.
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [Try] Now you try
-Two lighthouses flash every 12 minutes and 18 minutes. Both first flash together at 9 p.m. When will they next flash together?
+Two lighthouses flash together at 9 p.m. One flashes every 12 minutes and the other every 18 minutes. At what time will they next flash together?
 [Check] Check your method
 In steps of 12      12, 24, 36
 In steps of 18      18, 36
-The first shared wait is 36 minutes. Count on 36 minutes from 9 p.m. The next flash together is at 9:36 p.m.
+36 is the first number on both lists. Count on 36 minutes from 9 p.m. The lights flash together again at 9:36 p.m.
 [PNEnd] END PANEL CH01-PAGE054-PANEL02

@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.2B / 39
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE062-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 31
+[PNID] SOURCE: T1.2B / Draft 13, p. 31
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE062-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE062-PANEL01 / T1.2B
@@ -37,15 +37,15 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## 7   Cars on a track
-Three cars start together on a circular track at 10 a.m. Car A takes 50 seconds per lap, B takes 60 and C takes 40. When will all three next meet back at the starting point?
+Three cars start together on a circular track at 10 a.m. One trip round the track is a lap. A lap takes car A 50 seconds, car B 60 seconds and car C 40 seconds. When will all three next meet at the start?
 [Check] Check your method
 Each car must finish a whole number of laps. Compare A and B first.
 In steps of 50      50, 100, 150, 200, 250, 300, …
 In steps of 60      60, 120, 180, 240, 300, …
-They return together every 300 seconds. Does C fit too?
-| Time | A, 50 s a lap | B, 60 s a lap | C, 40 s a lap |
+A and B return to the start together every 300 seconds. Where is C then?
+| Time taken | A, 50 s a lap | B, 60 s a lap | C, 40 s a lap |
 | 300 seconds | 6 laps | 5 laps | 7½ laps |
 | 600 seconds | 12 laps | 10 laps | 15 laps |
 [Legend] Table 39
-At 300 seconds C is halfway round its next lap. At 600 seconds all three are back. 600 ÷ 60 = 10 minutes, so they meet at 10:10 a.m.
+After 300 seconds, C is halfway round the track. All three first return together after 600 seconds. That’s 600 ÷ 60 = 10 minutes. Ten minutes after 10 a.m. is 10:10 a.m.
 [PNEnd] END PANEL CH01-PAGE062-PANEL01

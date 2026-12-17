@@ -134,7 +134,7 @@
 [CRMeta] CH01   03E-A     /     S01-D02     /     Goods-lift bay and controller
 [CRStage] Navya looks up at Tara before touching the controls. Number strip at −5, last-change window −2. Tara still holds the button. Put the two calculations on Navya’s working slip on the card shelf, in reading order, after her prediction.
 [CRLabel] 01     PRINT SPEECH     /     Navya    •    Tail to Navya’s mouth
-[CRTalk] The lift’s at minus five. Undoing the drop takes it up two levels. Back to minus three!
+[CRTalk] The lift’s at −5. Cancel the two-level drop and the lift goes back up to −3!
 [CRLabel] 02     PRINT ON OBJECT
 [CRProp] −3 + (−2) = −5
 −5 − (−2) = −5 + 2 = −3

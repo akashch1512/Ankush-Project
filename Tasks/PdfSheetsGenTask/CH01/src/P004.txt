@@ -98,7 +98,7 @@
 [CRMeta] CH01   01E-A     /     S01-B01     /     Goods-lift bay and controller
 [CRStage] Face the entire bay. Navya traces the path from a movement card, number face down, to the first slot without inserting it. Show one empty lift car, floor flush at 0, and the card shelf at child reach under the slots. Tara watches over Navya’s shoulder. Tez looks through the bars from the paving. Keep the lower panel shut. Hide the extra card, turn off both red warning lights and blank the last-change window.
 [CRLabel] 01     PRINT CAPTION
-[CRCap] First, they need to send the empty lift down. Then they can bring the helper and the supplies back up.
+[CRCap] First the children must send the empty lift down to the store. Then they can bring the helper and the supplies back up.
 [CRLabel] 02     PRINT CAPTION
 [CRCap] Each movement card tells the lift which way to go and how far.
 [PNEnd] END PANEL CH01-PAGE004-PANEL01

@@ -37,7 +37,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.1C / 29
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE033-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 17
+[PNID] SOURCE: T1.1C / Draft 13, p. 17
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE033-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE033-PANEL01 / T1.1C
@@ -53,7 +53,7 @@
 # Example 7   Check the quotient
 Evaluate (a) −45 ÷ 9 and (b) 56 ÷ (−7).
 [Check] Let’s work it through
-Work out 45 ÷ 9 and 56 ÷ 7. The signs differ in each question, so both answers need a minus sign.
+First work out 45 ÷ 9 and 56 ÷ 7. Now look at (a) and (b). In each division, one number is negative and the other is positive. Give both answers a minus sign.
 [Working] (a) −45 ÷ 9 = −(45 ÷ 9) = −5
 [Working] (b) 56 ÷ (−7) = −(56 ÷ 7) = −8
 Check (b) by multiplying. (−8) × (−7) = 56, just as we wanted.
@@ -64,7 +64,7 @@ Evaluate (a) 63 ÷ (−9) and (b) −75 ÷ 15.
 [Working] (b) −75 ÷ 15 = −(75 ÷ 15) = −5
 [PNEnd] END PANEL CH01-PAGE033-PANEL01
 [PNHeading] PANEL CH01-PAGE033-PANEL02
-[PNID] SOURCE: T1.1C / Draft 12, p. 17
+[PNID] SOURCE: T1.1C / Draft 13, p. 17
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE033-PANEL02 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE033-PANEL02 / T1.1C
@@ -80,7 +80,7 @@ Evaluate (a) 63 ÷ (−9) and (b) −75 ÷ 15.
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## What if both numbers are negative?
-For (−12) ÷ (−3), ask “What number times −3 makes −12?” Four losses of 3 make a loss of 12.
+For (−12) ÷ (−3), ask “What number times −3 gives −12?” Four losses of 3 give −12.
 [Working] 4 × (−3) = −12       so       (−12) ÷ (−3) = 4
 | Two non-zero numbers | Multiply | Divide |
 | Same signs | Positive | Positive |
@@ -88,7 +88,7 @@ For (−12) ÷ (−3), ask “What number times −3 makes −12?” Four losses
 [Legend] Table 29
 [PNEnd] END PANEL CH01-PAGE033-PANEL02
 [PNHeading] PANEL CH01-PAGE033-PANEL03
-[PNID] SOURCE: T1.1C / Draft 12, p. 17
+[PNID] SOURCE: T1.1C / Draft 13, p. 17
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE033-PANEL03 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE033-PANEL03 / T1.1C

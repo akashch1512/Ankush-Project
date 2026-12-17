@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE121-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 61
+[PNID] SOURCE: R01 / Draft 13, p. 61
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE121-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE121-PANEL01 / R01
@@ -28,11 +28,11 @@
 [PNMark] ORIGINAL PANEL CONTENT
 [Topic] CHAPTER 01 REVISION
 # 3   When will the alarms sound?
-Three fire alarms go off every 3 minutes, 5 minutes and 8 minutes. They first go off together at 10 a.m. When will all three next go off together?
+Three fire alarms sound together at 10 a.m. One sounds every 3 minutes, another every 5 minutes and the third every 8 minutes. When will all three next sound together?
 [Check] Check your method
-Look for the first shared wait. List the common multiples of 3 and 5 and stop at the first one that also divides by 8 exactly.
+How many minutes will pass before all three alarms sound together again? The LCM of 3 and 5 is 15. So the first two alarms sound together every 15 minutes. Which positive multiple of 15 is the first one divisible by 8?
 [Working] 15, 30, 45, 60, 75, 90, 105, 120
-The first number in this list divisible by 8 is 120. So the LCM is 120 minutes. Check how many intervals each alarm completes during that wait.
+The first is 120. That’s the LCM of 3, 5 and 8. How many 3-minute gaps fit into 120 minutes? What about 5-minute gaps and 8-minute gaps?
 [Working] 120 ÷ 3 = 40         120 ÷ 5 = 24         120 ÷ 8 = 15
-Those are counts of intervals. The wait is 120 minutes, or 2 hours. Add 2 hours to 10 a.m. The next shared alarm is at 12 noon.
+Those numbers count the gaps. What time will it be? 120 minutes is 2 hours. Two hours after 10 a.m. is 12 noon.
 [PNEnd] END PANEL CH01-PAGE121-PANEL01

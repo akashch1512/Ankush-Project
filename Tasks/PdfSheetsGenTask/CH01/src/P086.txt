@@ -124,9 +124,9 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [CRMeta] CH01   07D-B     /     S05-D01     /     Sealed-hook rack · right end
-[CRStage] Ahana alone holds the sleeve over the open backpack. Tara’s raised palm stops her from touching the edge. The lamp stays on the bench.
+[CRStage] Ahana alone holds the sleeve over the open backpack. Tara’s raised palm stops her from touching the edge. The lamp stays on the bench. Keep the dusty edge visible. The card stays inside the sleeve. No V yet.
 [CRLabel] 01     PRINT SPEECH     /     Tara    •    Tail to Tara’s mouth
-[CRTalk] Keep it in the sleeve. Don’t brush it off.
+[CRTalk] Keep the card in its sleeve. Don’t wipe off the black dust.
 [PNEnd] END PANEL CH01-PAGE086-PANEL02
 [PNHeading] PANEL CH01-PAGE086-PANEL03
 [PNID] SOURCE: 07D / 07D-C

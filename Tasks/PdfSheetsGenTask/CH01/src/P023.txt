@@ -23,7 +23,7 @@
 [PGCopy] Two rows from −2 to 7. Start at 6. Go seven left to −1, then one right from −1 to 0. Align the −1 marks. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE023-PANEL01
-[PNID] SOURCE: T1.1B / Draft 12, p. 12
+[PNID] SOURCE: T1.1B / Draft 13, p. 12
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE023-PANEL01 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE023-PANEL01 / T1.1B
@@ -49,7 +49,7 @@ Trace the top arrow. Begin the next move where the first one ends.
 [Working] 2 + (−3) − (−5) = 2 − 3 + 5 = −1 + 5 = 4
 [PNEnd] END PANEL CH01-PAGE023-PANEL01
 [PNHeading] PANEL CH01-PAGE023-PANEL02
-[PNID] SOURCE: T1.1B / Draft 12, p. 12
+[PNID] SOURCE: T1.1B / Draft 13, p. 12
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE023-PANEL02 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE023-PANEL02 / T1.1B
@@ -68,7 +68,7 @@ Trace the top arrow. Begin the next move where the first one ends.
 [Working] 10 − (−7) + (−5) = 10 + 7 − 5 = 17 − 5 = 12
 [PNEnd] END PANEL CH01-PAGE023-PANEL02
 [PNHeading] PANEL CH01-PAGE023-PANEL03
-[PNID] SOURCE: T1.1B / Draft 12, p. 12
+[PNID] SOURCE: T1.1B / Draft 13, p. 12
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE023-PANEL03 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE023-PANEL03 / T1.1B

@@ -17,7 +17,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.2B / 35
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE059-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 29
+[PNID] SOURCE: T1.2B / Draft 13, p. 29
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE059-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE059-PANEL01 / T1.2B
@@ -43,7 +43,7 @@
 [Legend] Table 35
 [PNEnd] END PANEL CH01-PAGE059-PANEL01
 [PNHeading] PANEL CH01-PAGE059-PANEL02
-[PNID] SOURCE: T1.2B / Draft 12, p. 29
+[PNID] SOURCE: T1.2B / Draft 13, p. 29
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE059-PANEL02 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE059-PANEL02 / T1.2B
@@ -58,7 +58,7 @@
 ## 4   Find the HCF
 (a) 21, 28 and 35 (b) 16, 8 and 36 (c) 36, 60 and 90
 [Check] Check your method
-Start with the factors of the smallest number. Keep only the ones that divide the other two numbers as well.
+Start with the factors of the smallest number. Which of these also divide both of the other numbers exactly?
 (a) 21 has factors 1, 3, 7, 21. Only 1 and 7 divide both 28 and 35. HCF = 7.
 (b) 8 has factors 1, 2, 4, 8. All divide 16, but only 1, 2 and 4 divide 36. HCF = 4.
 (c) 36 has factors 1, 2, 3, 4, 6, 9, 12, 18, 36. Keep 1, 2, 3, 4, 6, 12 for 60. Only 1, 2, 3 and 6 also divide 90. HCF = 6.

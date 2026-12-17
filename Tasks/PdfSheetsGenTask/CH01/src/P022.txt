@@ -21,7 +21,7 @@
 [PGCopy] −3 to 2, five right. Label 0 distinctly, three steps before it and two after it. Number every tick. Use equal spaces, rust start, teal endpoint and one arrow per move.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE022-PANEL01
-[PNID] SOURCE: T1.1B / Draft 12, p. 11
+[PNID] SOURCE: T1.1B / Draft 13, p. 11
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE022-PANEL01 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE022-PANEL01 / T1.1B
@@ -50,13 +50,13 @@ Evaluate (a) 0 − (−4), (b) 5 − (−2) and (c) −3 − (−5).
 (b) Undo a loss of 2. This time you already have 5 points.
 [Legend] Start at 5. Two steps right land on 7. Fig. 20
 [Working] 5 − (−2) = 5 + 2 = 7
-(c) From −3, undo a loss of 5. Count how many of those five steps it takes just to reach zero.
+(c) Start at −3. Undo a loss of 5. How many of the five steps take you to zero?
 [Legend] Three steps reach 0. The last two take you to 2. Fig. 21
 [Working] −3 − (−5) = −3 + 5 = 2
 Check it by putting the loss back. 2 + (−5) = −3. We’re back at the start.
 [PNEnd] END PANEL CH01-PAGE022-PANEL01
 [PNHeading] PANEL CH01-PAGE022-PANEL02
-[PNID] SOURCE: T1.1B / Draft 12, p. 11
+[PNID] SOURCE: T1.1B / Draft 13, p. 11
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE022-PANEL02 / T1.1B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE022-PANEL02 / T1.1B

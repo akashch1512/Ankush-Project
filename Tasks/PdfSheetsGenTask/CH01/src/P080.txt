@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 46
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE080-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 40
+[PNID] SOURCE: T1.3 / Draft 13, p. 40
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE080-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE080-PANEL01 / T1.3
@@ -44,7 +44,7 @@ Read down one column to check one number. The digit sums are 18, 27 and 27. The 
 | 3 | Yes   sum 18. | Yes   sum 27. | Yes   sum 27. |
 | 4 | No   50 is not a multiple of 4. | Yes   76 = 4 × 19. | Yes   20 = 4 × 5. |
 | 5 | Yes   ends in 0. | No   ends in 6. | Yes   ends in 0. |
-| 6 | Yes   passes 2 and 3. | Yes   passes 2 and 3. | Yes   passes 2 and 3. |
+| 6 | Yes   divisible by 2 and 3. | Yes   divisible by 2 and 3. | Yes   divisible by 2 and 3. |
 | 7 | Yes   test ends at 21. | Yes   test ends at 0. | No   test ends at 69. |
 | 8 | No   350 = 8 × 43 + 6. | No   876 = 8 × 109 + 4. | Yes   320 = 8 × 40. |
 | 9 | Yes   sum 18. | Yes   sum 27. | Yes   sum 27. |

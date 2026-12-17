@@ -19,7 +19,7 @@
 [PGCopy] Repeat the cutaway. Align the 4 cm full width, 2 cm cut and 2 cm remainder in the same direction. Keep length arrows separate from volume labels.
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE112-PANEL01
-[PNID] SOURCE: T1.5 / Draft 12, p. 56
+[PNID] SOURCE: T1.5 / Draft 13, p. 56
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE112-PANEL01 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE112-PANEL01 / T1.5
@@ -40,7 +40,7 @@ A small cube of volume 8 cm³ is removed from a large cube of volume 64 cm³. 
 [Legend] Trace the short horizontal edge marked with a question mark. Fig. 56
 [PNEnd] END PANEL CH01-PAGE112-PANEL01
 [PNHeading] PANEL CH01-PAGE112-PANEL02
-[PNID] SOURCE: T1.5 / Draft 12, p. 56
+[PNID] SOURCE: T1.5 / Draft 13, p. 56
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE112-PANEL02 / T1.5
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE112-PANEL02 / T1.5
@@ -56,7 +56,7 @@ A small cube of volume 8 cm³ is removed from a large cube of volume 64 cm³. 
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [Check] Check your method
-The question asks for a length. First find the full edge of each cube. Use a cube root because you know each volume.
+We need a length. First find the length of a full edge of each cube. We know the volumes, so use cube roots.
 [Working] Large cube      ∛64 = 4, so the edge is 4 cm.
 [Working] Small cube      ∛8 = 2, so the edge is 2 cm.
 [Legend] The two short widths together make the full 4 cm. Fig. 57

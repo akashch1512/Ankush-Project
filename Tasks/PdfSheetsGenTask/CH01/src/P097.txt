@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.4
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE097-PANEL01
-[PNID] SOURCE: T1.4 / Draft 12, p. 46
+[PNID] SOURCE: T1.4 / Draft 13, p. 46
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE097-PANEL01 / T1.4
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE097-PANEL01 / T1.4
@@ -40,5 +40,5 @@
 [Working] (v) 12² − 11² = 144 − 121 = 23
 [Working] (vi) 15² − 14² = 225 − 196 = 29
 (b) Compare the answer 7 in (iii) with the two numbers we squared. 4 + 3 = 7. Now try 12 and 11. Their sum is 23, just as in (v).
-[Tip] When the larger whole number is exactly one more than the smaller one, subtracting the smaller square from the larger square gives the sum of the two numbers. Let’s see why.
+[Tip] Pick two whole numbers that are 1 apart. Square both. Subtract the smaller square from the larger one. You get the sum of the two original numbers.
 [PNEnd] END PANEL CH01-PAGE097-PANEL01

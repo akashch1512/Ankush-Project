@@ -132,7 +132,7 @@
 [CRMeta] CH01   02D-B     /     S02-D01     /     Lower store of the goods lift
 [CRStage] Same store lamp. Slide the lower safety gate aside. Move the supply cart out of its old position. Front wheels just across the level sill, rear wheels on the landing, Carrying Helper leaning into the handle, eyes on the wheels.
 [CRLabel] 01     PRINT CAPTION
-[CRCap] The helper slides the lower safety gate open and wheels the supplies in.
+[CRCap] The helper opens the lower safety gate and rolls the supply cart into the lift.
 [PNEnd] END PANEL CH01-PAGE016-PANEL02
 [CRScene] 02E    /    Ready below
 [CRBase] M01    •    Hold the store angle at −8. Keep the lift car level with the sill. The empty landing and the supply cart behind the bars must read together.
@@ -182,7 +182,7 @@
 [CRMeta] CH01   02E-A     /     S02-B01     /     Lower store of the goods lift
 [CRStage] Move the supply cart and Carrying Helper wholly inside the lift car. Wheels secured, lower safety gate closed. Keep the raised thumb clear between bars, with no sparkle over it. Eyes up towards the shaft. Ahana’s voice enters from above. Use the printed caption once above her off-frame speech. No name tag or tail towards the helper.
 [CRLabel] 01     PRINT CAPTION
-[CRCap] The helper locks the wheels, shuts the lower safety gate and gives a thumbs up.
+[CRCap] The helper locks the cart’s wheels, shuts the lower safety gate and gives a thumbs up.
 [CRLabel] 02     PRINT CAPTION
 [CRCap] Ahana calls down from the street.
 [CRLabel] 03     PRINT SPEECH     /     Ahana    •    Tail to upper edge towards street

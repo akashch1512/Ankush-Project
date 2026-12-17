@@ -82,11 +82,11 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [CRMeta] CH01   05C-A     /     S03-B01     /     Timing bench · left end
-[CRStage] Tara points with her free hand to the single timing strip numbered 1 to 16. Keep the blue catch marked 4 on the left and the gold catch marked 6 on the right. The start card reads 6 at the front left. The separate beat counter has stopped at 6. Leave the strip unmarked.
+[CRStage] Tara points with her free hand to the single timing strip numbered 1 to 16. Keep the blue catch marked 4 on the left and the gold catch marked 6 on the right. The start card reads 6 at the front left. The separate beat counter has stopped at 6. Leave the strip unmarked. Keep the start card separate from the gold catch and the counter. Do not cover any of the three sixes with lettering.
 [CRLabel] 01     PRINT SPEECH     /     Tara    •    Tail to Tara’s mouth
 [CRTalk] Blue opens every four beats. Gold opens every six.
 [CRLabel] 02     PRINT SPEECH     /     Tara    •    Tail to Tara’s mouth
-[CRTalk] Someone’s set the bird to start on beat six.
+[CRTalk] Someone put a 6 on the start card. That tells the bird to move on beat six.
 [PNEnd] END PANEL CH01-PAGE043-PANEL01
 [PNHeading] PANEL CH01-PAGE043-PANEL02
 [PNID] SOURCE: 05C / 05C-B

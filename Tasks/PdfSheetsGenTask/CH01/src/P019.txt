@@ -94,7 +94,7 @@
 [CRMeta] CH01   03D-A     /     S01-D02     /     Goods-lift bay and controller
 [CRStage] Keep pointer −5. Vihaan reaches towards a loose +2 on the card shelf, stopping short. Ahana points with her free index finger to CANCEL LAST CHANGE. Widen for both mouths and keep the control name unobstructed.
 [CRLabel] 01     PRINT SPEECH     /     Vihaan    •    Tail to Vihaan’s mouth
-[CRTalk] We could send it up two levels with this +2 card.
+[CRTalk] This +2 card could take the lift back up two levels.
 [CRLabel] 02     PRINT SPEECH     /     Ahana    •    Tail to Ahana’s mouth
 [CRTalk] Wait. What if we press CANCEL LAST CHANGE?
 [PNEnd] END PANEL CH01-PAGE019-PANEL01

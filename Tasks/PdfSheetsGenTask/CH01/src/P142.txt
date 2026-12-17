@@ -98,7 +98,7 @@
 [CRMeta] CH01   11E-A     /     M03     /     Food Street from Lantern Street
 [CRStage] Wide across the sill. Keep one crooked cart ahead and the sixteen-cup trolley parked beside the packing bench at left. Keep the Return Walk side door clear. Using M03-D01 for the bowl, wedge just the intact rim under the contact edge of the nearest wheel. Wheel grounded. Rest the oversized dosa across a too-small plate on the left. Food Helper and assistants stay behind the counter. The empty supply cart stays behind the group in Lantern Street, outside this crop.
 [CRLabel] 01     PRINT CAPTION
-[CRCap] Power reaches the shutters. Up they go.
+[CRCap] The power comes back on. The shutters rise.
 [CRLabel] 02     PRINT CAPTION
 [CRCap] Bowls all over the floor. A cart blocking the way. And a dosa hanging over both sides of a tiny plate.
 [PNEnd] END PANEL CH01-PAGE142-PANEL01

@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.3
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE069-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 33
+[PNID] SOURCE: T1.3 / Draft 13, p. 33
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE069-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE069-PANEL01 / T1.3
@@ -27,11 +27,11 @@
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 [Tip] Add the digits. If their sum is divisible by 3, the whole number is divisible by 3.
-123 456 gives 1 + 2 + 3 + 4 + 5 + 6 = 21. Since 21 ÷ 3 = 7, it passes. Check with 123 456 ÷ 3 = 41 152.
-682 gives 6 + 8 + 2 = 16. The nearest multiples are 15 and 18. It fails.
+Try 123 456. Add the digits. You get 1 + 2 + 3 + 4 + 5 + 6 = 21. Since 21 ÷ 3 = 7, the number is divisible by 3. Check with 123 456 ÷ 3 = 41 152.
+For 682, the sum is 6 + 8 + 2 = 16. That’s between 15 and 18, so 682 is not divisible by 3.
 [PNEnd] END PANEL CH01-PAGE069-PANEL01
 [PNHeading] PANEL CH01-PAGE069-PANEL02
-[PNID] SOURCE: T1.3 / Draft 12, p. 34
+[PNID] SOURCE: T1.3 / Draft 13, p. 34
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE069-PANEL02 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE069-PANEL02 / T1.3
@@ -46,12 +46,12 @@
 [Topic] 1.3   DIVISIBILITY TESTS
 # Which digits will help?
 ## Divisible by 4
-Check the number made by the last two digits. It must be divisible by 4. Why can we put the hundreds aside? Because 100 = 4 × 25.
+Look at the number made by the last two digits. Is it divisible by 4? Why can we ignore the hundreds? Think about 100 = 4 × 25.
 [Working] 37 524 = 375 × 100 + 24
-All 375 hundreds divide by 4. The last 24 do too, because 24 ÷ 4 = 6. So 37 524 passes. In 12 345, the last two digits give 45. That’s one more than 44, so it fails.
+37 500 is 375 groups of 100. Each 100 is divisible by 4. That leaves just 24 to check. Since 24 ÷ 4 = 6, 37 524 is divisible by 4. Now try 12 345. The last two digits give 45. That’s 1 more than 44, a multiple of 4. So 12 345 is not divisible by 4.
 [PNEnd] END PANEL CH01-PAGE069-PANEL02
 [PNHeading] PANEL CH01-PAGE069-PANEL03
-[PNID] SOURCE: T1.3 / Draft 12, p. 34
+[PNID] SOURCE: T1.3 / Draft 13, p. 34
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE069-PANEL03 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE069-PANEL03 / T1.3
@@ -64,6 +64,6 @@ All 375 hundreds divide by 4. The last 24 do too, because 24 ÷ 4 = 6. So 37 52
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Divisible by 5
-Count in fives. You get 5, 10, 15, 20, 25, 30, … . The last digit keeps switching between 5 and 0. Either ending works.
-1345 and 34 070 pass. 2344 and 16 789 end in 4 and 9, so both fail.
+Count in fives. You get 5, 10, 15, 20, 25, 30, … . The last digit is always 5 or 0.
+1345 and 34 070 are divisible by 5. Look at 2344 and 16 789. Their last digits are 4 and 9, so neither number is divisible by 5.
 [PNEnd] END PANEL CH01-PAGE069-PANEL03

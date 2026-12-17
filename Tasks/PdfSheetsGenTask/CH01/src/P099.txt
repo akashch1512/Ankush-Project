@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.4 / 50
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE099-PANEL01
-[PNID] SOURCE: T1.4 / Draft 12, p. 48
+[PNID] SOURCE: T1.4 / Draft 13, p. 48
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE099-PANEL01 / T1.4
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE099-PANEL01 / T1.4
@@ -46,6 +46,6 @@ Trace the long bar above the sum. Where does it stop? It covers both squares and
 [Working] 5² = 5 × 5 = 25       12² = 12 × 12 = 144
 ## Then add and take the root
 [Working] c = √(5² + 12²) = √(25 + 144) = √169 = 13
-The missing length is 13. Check by squaring it. 13 × 13 = 169, which agrees with 25 + 144.
+The missing length is 13. Check by squaring it. You get 13 × 13 = 169, the same as 25 + 144.
 [Tip] Look back at Susan’s claim. Her question began with two root bars. This one began with a single long bar. Let the length of the bar tell you what belongs together.
 [PNEnd] END PANEL CH01-PAGE099-PANEL01

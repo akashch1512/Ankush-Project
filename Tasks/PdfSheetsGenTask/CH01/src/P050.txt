@@ -154,7 +154,7 @@
 [CRMeta] CH01   06A-C     /     S04-B01     /     Projector-kit bench · centre
 [CRStage] Ahana slides one empty padded kit box beside the sample board and looks at Vihaan. Navya opens the work record at the clear right corner. Do not display a sample yet.
 [CRLabel] 01     PRINT SPEECH     /     Ahana    •    Tail to Ahana’s mouth
-[CRTalk] If we use every lens and every ring, what’s the greatest number of identical kits we can make? And what goes into each one?
+[CRTalk] We must use every lens and ring. What’s the greatest number of identical kits we can make? How many lenses and rings go in each kit?
 [CRLabel] 02     PRINT FRIENDLY NARRATOR BRIDGE
-[CRVoice] The number of kits must divide both 45 and 75 exactly. Let’s try sharing 36 counters first.
+[CRVoice] We need a number that divides both 45 and 75 exactly. Let’s practise with 36 counters first.
 [PNEnd] END PANEL CH01-PAGE050-PANEL03

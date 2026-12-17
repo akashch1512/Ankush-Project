@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 44
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE076-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 37
+[PNID] SOURCE: T1.3 / Draft 13, p. 37
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE076-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE076-PANEL01 / T1.3
@@ -35,10 +35,10 @@
 How could you test whether a number is divisible by 15?
 [Check] Check your thinking
 List the multiples of 5. You get 5, 10, 15, 20, 25, 30, 35, 40, 45. Every third one is divisible by 3. These are exactly the multiples of 15.
-So check both 5 and 3. The last digit must be 0 or 5 and the digit sum must be divisible by 3.
+Check the last digit. Is it 0 or 5? Now add the digits. Is the sum divisible by 3? You need two yes answers.
 [PNEnd] END PANEL CH01-PAGE076-PANEL01
 [PNHeading] PANEL CH01-PAGE076-PANEL02
-[PNID] SOURCE: T1.3 / Draft 12, p. 38
+[PNID] SOURCE: T1.3 / Draft 13, p. 38
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE076-PANEL02 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE076-PANEL02 / T1.3
@@ -60,7 +60,7 @@ So check both 5 and 3. The last digit must be 0 or 5 and the digit sum must be d
 Check whether 3 628 800 is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 or 100.
 [Check] Check your method
 The digit sum is 3 + 6 + 2 + 8 + 8 + 0 + 0 = 27.
-The number ends in 00. That settles several tests at once. For 7, we can shorten the number in stages.
+The last two digits are 00. That tells us the number is divisible by 4, 5, 10, 25 and 100. For 7, repeat the steps as shown below.
 | Start with | Subtract twice the last digit | New number |
 | 3 628 800 | 362 880 − 2 × 0 | 362 880 |
 | 362 880 | 36 288 − 2 × 0 | 36 288 |

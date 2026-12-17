@@ -15,11 +15,11 @@
 [PGCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
 [PGMeta] Carried forward from: 66     /     Teaching page 66     /     Applies to: R01 / Table 66
-[PGCopy] Keep four skill rows aligned with their revision question numbers. Give 10, 3, 3 and 11 possible marks and total 27. Leave the scores blank. Exclude optional work. Keep the navy header above aligned rows and use words as well as colour.
+[PGCopy] Show 5(a), 5(b) and 6 separately in the divisibility row. Each part of Question 5 earns 1 mark for all 11 answers correct. Show 10, 3, 3 and 11 possible marks, totalling 27. Leave scores blank. Exclude optional questions.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: R01 / 66
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE130-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 66
+[PNID] SOURCE: R01 / Draft 13, p. 66
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE130-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE130-PANEL01 / R01
@@ -32,22 +32,22 @@
 [PNCopy] Teal subject headings identify the lesson. Keep the actual question prominent.
 [PNMeta] SOURCE: At the teaching boundary     /     APPLIES TO: CH01-PAGE130-PANEL01 / R01
 [PNMeta] SOURCE: 66     /     Teaching page 66     /     APPLIES TO: CH01-PAGE130-PANEL01 / R01 / Table 66
-[PNCopy] Keep four skill rows aligned with their revision question numbers. Give 10, 3, 3 and 11 possible marks and total 27. Leave the scores blank. Exclude optional work. Keep the navy header above aligned rows and use words as well as colour.
+[PNCopy] Show 5(a), 5(b) and 6 separately in the divisibility row. Each part of Question 5 earns 1 mark for all 11 answers correct. Show 10, 3, 3 and 11 possible marks, totalling 27. Leave scores blank. Exclude optional questions.
 [PNMeta] SOURCE: VISUAL INSTRUCTIONS     /     APPLIES TO: CH01-PAGE130-PANEL01 / R01 / 66
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## How did you get on?
-Use your revision answers to fill in the checklist. Give yourself one mark for each correct part listed. For Question 5, a complete set of eleven correct decisions for one number earns one mark.
+Give yourself 1 mark for each correct part. For 5(a), give yourself 1 mark if all 11 answers are correct. Score 5(b) the same way. Question 5 is worth 2 marks in total.
 | What to check | Revision questions | Your score |
 | Operations on positive and negative integers | 1(a–d), 2(a–f) | ___ / 10 |
 | HCF and LCM | 3, 4(a–b) | ___ / 3 |
-| Divisibility tests | 5(a–b), 6 | ___ / 3 |
+| Divisibility tests | 5(a), 5(b), 6 | ___ / 3 |
 | Squares, square roots, cubes and cube roots | 7(a–d), 8(a–d), 9(a–c) | ___ / 11 |
 | Total |  | ___ / 27 |
 [Legend] Table 66
 [PNEnd] END PANEL CH01-PAGE130-PANEL01
 [PNHeading] PANEL CH01-PAGE130-PANEL02
-[PNID] SOURCE: R01 / Draft 12, p. 66
+[PNID] SOURCE: R01 / Draft 13, p. 66
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE130-PANEL02 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE130-PANEL02 / R01
@@ -60,6 +60,6 @@ Use your revision answers to fill in the checklist. Give yourself one mark for e
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## Choose one step to try again
-If your answer differed, find the first line where your working changed. Did a sign move? Did you choose a multiple when you needed a factor? Did a root bar cover more than you thought?
-Revisit that example. Then cover the answer and explain your new working as if you were helping a friend.
+If you got a different answer, compare the working one line at a time. Where do the steps first differ? Did you miss a minus sign? Did you need a factor instead of a multiple? Which numbers were under the root bar?
+Try that step again. Then cover the answer and explain your method as if you were helping a friend.
 [PNEnd] END PANEL CH01-PAGE130-PANEL02

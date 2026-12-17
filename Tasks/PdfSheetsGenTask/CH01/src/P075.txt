@@ -19,7 +19,7 @@
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.3 / 43
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE075-PANEL01
-[PNID] SOURCE: T1.3 / Draft 12, p. 37
+[PNID] SOURCE: T1.3 / Draft 13, p. 37
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE075-PANEL01 / T1.3
@@ -40,13 +40,13 @@
 # Example 12   Eleven checks on 3840
 Check whether 3840 is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 or 100.
 [Check] Let’s work it through
-A divisor is the number you’re dividing by. First add the digits just once. 3 + 8 + 4 + 0 = 15. We can use that sum for 3, 6 and 9.
+A divisor is the number you divide by. Add the digits of 3840 once. You get 3 + 8 + 4 + 0 = 15. We can use that sum for the tests for 3, 6 and 9.
 | Divisor | Working for 3840 | Divisible? |
 | 2 | Last digit 0 is even. | Yes |
 | 3 | Digit sum 15 = 3 × 5. | Yes |
 | 4 | 40 ÷ 4 = 10. | Yes |
 | 5 | Last digit is 0. | Yes |
-| 6 | Both the 2-test and the 3-test pass. | Yes |
+| 6 | Divisible by both 2 and 3. | Yes |
 | 7 | 384 − 2 × 0 = 384. Then 38 − 2 × 4 = 30. 30 is not a multiple of 7. | No |
 | 8 | 840 ÷ 8 = 105. | Yes |
 | 9 | Digit sum 15 is not a multiple of 9. | No |

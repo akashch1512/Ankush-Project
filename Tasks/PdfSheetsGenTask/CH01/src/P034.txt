@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: T1.1C
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE034-PANEL01
-[PNID] SOURCE: T1.1C / Draft 12, p. 18
+[PNID] SOURCE: T1.1C / Draft 13, p. 18
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE034-PANEL01 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE034-PANEL01 / T1.1C
@@ -38,7 +38,7 @@ This time there are 6 packets on one shelf and 2 packets on another. Every packe
 The brackets tell you to count all eight packets first. Same numbers. Two different ways of packing the pencils!
 [PNEnd] END PANEL CH01-PAGE034-PANEL01
 [PNHeading] PANEL CH01-PAGE034-PANEL02
-[PNID] SOURCE: T1.1C / Draft 12, p. 18
+[PNID] SOURCE: T1.1C / Draft 13, p. 18
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE034-PANEL02 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE034-PANEL02 / T1.1C
@@ -51,12 +51,12 @@ The brackets tell you to count all eight packets first. Same numbers. Two differ
 [PNStop] END NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMark] ORIGINAL PANEL CONTENT
 ## How to choose the first step
-1   Start inside the innermost brackets. Use steps 2 and 3 there too. Brackets around a single number like (−3) keep its sign with it.
+1   If one pair of brackets is inside another, start with the inner pair. Use steps 2 and 3 inside the brackets. In (−3), the brackets just keep the sign with the number.
 2   Multiply and divide as you meet them, from left to right.
 3   Then add and subtract, also from left to right.
 [PNEnd] END PANEL CH01-PAGE034-PANEL02
 [PNHeading] PANEL CH01-PAGE034-PANEL03
-[PNID] SOURCE: T1.1C / Draft 12, p. 18
+[PNID] SOURCE: T1.1C / Draft 13, p. 18
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE034-PANEL03 / T1.1C
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE034-PANEL03 / T1.1C

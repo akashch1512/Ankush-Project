@@ -16,10 +16,10 @@
 [PGCopy] Read down from 1 to 6 for both 36 and 24. Show the remainders at 5, then 6 × 6 and the reversed 6 × 4. A reversed pair adds no factors. Keep the navy header above aligned rows and use words as well as colour.
 [PGMeta] Carried forward from: VISUAL INSTRUCTIONS     /     Applies to: T1.2B / 31
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
-[CRSilent] BEGIN PRINT TEACHING    /    T1.2B    •    Draft 12, pp. 24–31    /    Return at 06B
+[CRSilent] BEGIN PRINT TEACHING    /    T1.2B    •    Draft 13, pp. 24–31    /    Return at 06B
 [PNStop] PAGE-LEVEL SOURCE CONTENT     /     OWNER: CH01-PAGE051     /     CH01-PAGE051-PANEL01
 [PNHeading] PANEL CH01-PAGE051-PANEL01
-[PNID] SOURCE: T1.2B / Draft 12, p. 24
+[PNID] SOURCE: T1.2B / Draft 13, p. 24
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE051-PANEL01 / T1.2B
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE051-PANEL01 / T1.2B
@@ -48,5 +48,5 @@ Start with 1. Try 2, 3, 4 and so on. Each time the division leaves no remainder,
 | 5 | 1 left over | 4 left over |
 | 6 | 6 × 6 | 6 × 4 repeats 4 × 6 |
 [Legend] Table 31
-5 leaves a remainder in both cases. For 36, you reach 6 × 6. For 24, 6 × 4 would repeat 4 × 6 in reverse. We can stop when the two factors meet or swap places.
+Dividing either number by 5 leaves a remainder. For 36, stop at 6 × 6. For 24, you already have 4 × 6. Writing 6 × 4 would give you the same two factors again. Stop when the factors are equal or start to change places.
 [PNEnd] END PANEL CH01-PAGE051-PANEL01

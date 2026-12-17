@@ -14,7 +14,7 @@
 [PGMeta] Carried forward from: At the teaching boundary     /     Applies to: R01
 [PGStop] END NON-PRINTING PRODUCTION CONTEXT
 [PNHeading] PANEL CH01-PAGE123-PANEL01
-[PNID] SOURCE: R01 / Draft 12, p. 62
+[PNID] SOURCE: R01 / Draft 13, p. 62
 [PNMark] NON-PRINTING CARRIED PRODUCTION CONTEXT
 [PNMeta] SOURCE: How to read and extract a scene / Print fields     /     APPLIES TO: CH01-PAGE123-PANEL01 / R01
 [PNMeta] SOURCE: How to read and extract a scene / A teaching pause     /     APPLIES TO: CH01-PAGE123-PANEL01 / R01
@@ -30,7 +30,7 @@
 Check whether each number is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 and 100.
 (a) 504  (b) 12 345 678
 [Check] Check your method
-(a) For 504 the digit sum is 5 + 0 + 4 = 9. For 7, use 50 − 2 × 4 = 42. Since 42 = 7 × 6, it passes.
+(a) For 504, the digits add up to 5 + 0 + 4 = 9. To test for 7, work out 50 − 2 × 4 = 42. Since 42 = 7 × 6, 504 is divisible by 7.
 (b) For 12 345 678 the digit sum is 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = 36. Repeat the test for 7, using each result to start the next line.
 [Working] 1 234 567 − 2 × 8 = 1 234 551
 [Working] 123 455 − 2 × 1 = 123 453
@@ -38,5 +38,5 @@ Check whether each number is divisible by 2, 3, 4, 5, 6, 7, 8, 9, 10, 25 and 100
 [Working] 1233 − 2 × 9 = 1215
 [Working] 121 − 2 × 5 = 111
 [Working] 11 − 2 × 1 = 9
-9 isn’t divisible by 7. That settles the longest check. Now compare all eleven decisions.
+9 is not divisible by 7, so 12 345 678 is not divisible by 7 either. Now check your 11 answers for each number.
 [PNEnd] END PANEL CH01-PAGE123-PANEL01

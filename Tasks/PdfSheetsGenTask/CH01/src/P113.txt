@@ -105,7 +105,7 @@
 [CRMeta] CH01   09B-A     /     S07-B01     /     Cube plinth, handle and moonline joint
 [CRStage] Bring the plan into the foreground under Vihaan’s pointing finger. Show exactly one 4 × 4 layer on paper and no new physical stock. Include his face. Keep the real towers behind the plan.
 [CRLabel] 01     PRINT SPEECH     /     Vihaan    •    Tail to Vihaan’s mouth
-[CRTalk] Four blocks across and four deep. That’s sixteen blocks in one layer.
+[CRTalk] Four rows of four blocks. That’s sixteen blocks in one layer.
 [PNEnd] END PANEL CH01-PAGE113-PANEL01
 [PNHeading] PANEL CH01-PAGE113-PANEL02
 [PNID] SOURCE: 09B / 09B-B
