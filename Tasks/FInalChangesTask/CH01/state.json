@@ -4804,97 +4804,218 @@
    ]
   },
   "P001-1v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P002-2v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P003-1v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P003-3v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P003-4v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P004-1v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P004-3v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P004-2v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P016-1v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "6894eba17762",
+     "refs": [
+      "BagroundGenTask/out/plates/S02-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "FInalChangesTask/CH01/out/P012-3.png"
+     ],
+     "instruction": null,
+     "usd": 0.0405
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
   },
   "P016-2v13": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P017-1v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "c1ac8b0d99fe",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "FInalChangesTask/CH01/out/P011-5.png"
+     ],
+     "instruction": null,
+     "usd": 0.0404
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
   },
   "P017-2v13": {
-   "status": "todo",
+   "status": "queued",
    "attempts": [],
-   "note": ""
+   "note": "",
+   "prev_status": "todo"
   },
   "P017-3v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "cb412c082abd",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P015-1v12.png"
+     ],
+     "instruction": null,
+     "usd": 0.047
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
   },
   "P018-1v13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P018-2v13": {
    "status": "queued",
    "attempts": [],
    "note": "",
    "prev_status": "todo"
+  },
+  "P018-2v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "6dedd926da96",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0528
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
   },
   "P019-1v13": {
    "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "83a2e95df077",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0533
+    }
+   ],
+   "note": "Vihaan reached at slot, Navya pointed at CANCEL instead of Ahana",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:47",
+     "verdict": "fail",
+     "note": "Vihaan reached at slot, Navya pointed at CANCEL instead of Ahana"
+    }
+   ],
+   "prev_status": "regen"
   },
   "P019-2v13": {
    "status": "todo",
@@ -4912,34 +5033,81 @@
    "note": ""
   },
   "P025-1v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "ce45bd26d8f4",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0529
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
   },
   "P025-2v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "e6493307984c",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "FInalChangesTask/CH01/out/P015-1v12.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0433
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
   },
   "P014-1v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P014-3v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   },
   "P014-4v13": {
-   "status": "queued",
+   "status": "todo",
    "attempts": [],
-   "note": "",
-   "prev_status": "todo"
+   "note": ""
   }
  },
  "fix_queue": []

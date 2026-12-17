@@ -1,0 +1,15 @@
+Use case: ChandRush CH01 comic panel P017-2v13: the loaded car has just dropped two levels to the -5 mark; the helper grips the cart, alarmed.
+Asset: one tall portrait graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate S01-D01 (the lift shaft looking down). Keep its architecture, materials, light and every object exactly: the camera is the SAME steep oblique look straight down the one shaft from behind the street safety gate as Image 4: guard ribs and rails in the foreground, the wall scale along the right edge (0 at the top ... -8 at the bottom, its own painted figures kept as painted), the brass street sill across the bottom. No people and no controller in view.
+- Image 2: size chart wooden helpers + Tara.
+- Image 3: the wooden helpers reference sheet: the Wooden Carrying Helper, copy exactly (carved wood, never a robot).
+- Image 4: the previous panel: IDENTICAL camera, shaft, cart, helper and lighting; the ONLY changes are that the car sits two levels lower (its floor level with the -5 mark) and the helper now grips the cart with both hands with an alarmed carved face.
+Characters and action:
+1. The Wooden Carrying Helper: same place on the car floor beside the cart, facing up the shaft, BOTH hands gripping the cart, alarmed look (carved wood), eyes up.
+Props and states (exact): exactly 1 (one) lift car, level with the wall scale's -5 mark (two levels lower than in Image 4); the same cart with the small metal box, wheels locked; the lower landing at -8 below still EMPTY and now nearer; exactly 1 character.
+Reserved empty areas for lettering (calm, low-detail background; no face, hand, head or key prop inside): the top 20 percent calm dark shaft wall (caption); AND the bottom brass sill band, x 0.08-0.60 of the width, y 0.84-0.96 of the height, calm with no object of interest (a sound word goes there).
+Composition: same frame as Image 4; keep the action inside the central 65 percent of the width.
+Style: match Image 1's finish exactly: premium semi-realistic painterly 2.5D graphic-novel illustration; characters drawn in the same finish as the ChandRush character sheets and as the earlier lift-story panels (royal-blue lacquer, brass fittings, warm amber lamp glow), with crisp contact shadows.
+Lighting: as Image 4.
+Do not show: any speech bubble, caption, title, label, arrow, watermark, signature or lettering of any kind; any digit; extra characters; invented, moved or mirrored background objects; glowing red lights; a robot.
