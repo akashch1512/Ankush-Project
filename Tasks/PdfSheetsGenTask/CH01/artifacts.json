@@ -193,43 +193,57 @@
  "P020": {
   "url": "https://claude.ai/artifact/Dh3ZCWUQBQpanGVrpaJhXA",
   "file_path": "PdfSheetsGenTask/CH01/P020/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P020.pdf",
   "design": "practice-set: pattern staircases",
-  "version": "1795844088-e9f4"
+  "version": 4,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P021": {
   "url": "https://claude.ai/artifact/M6Xm2vfDu11PcuZVEABM4S",
   "file_path": "PdfSheetsGenTask/CH01/P021/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P021.pdf",
   "design": "worked-example: level tubes",
-  "version": "1795844646-0be2"
+  "version": 3,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P022": {
   "url": "https://claude.ai/artifact/Mdd9dgzu7aTRqb95EiapiZ",
   "file_path": "PdfSheetsGenTask/CH01/P022/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P022.pdf",
   "design": "concept: pipe loops",
-  "version": "1795844647-47f8"
+  "version": 3,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P023": {
   "url": "https://claude.ai/artifact/Woi91Wpm34RU8vXM4EsnPm",
   "file_path": "PdfSheetsGenTask/CH01/P023/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P023.pdf",
   "design": "diagram-led: calculator investigation",
-  "version": "1795844649-47e3"
+  "version": 3,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P024": {
   "url": "https://claude.ai/artifact/YYK8QYXJ4KFmo6CB5KFAVM",
   "file_path": "PdfSheetsGenTask/CH01/P024/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P024.pdf",
   "design": "worked-example: sign matrix + Tara Q02",
-  "version": "1795845605-a068",
-  "note": "2026-11-28: clean Tara vignette V-TARA-P024 (user: cut-out not proper)"
+  "version": 4,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P025": {
   "url": "https://claude.ai/artifact/3nzkvGknzGEapF4LTqsj77",

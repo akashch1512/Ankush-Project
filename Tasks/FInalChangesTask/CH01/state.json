@@ -5039,7 +5039,7 @@
    ]
   },
   "P018-1v13": {
-   "status": "queued",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
@@ -5059,9 +5059,28 @@
      ],
      "instruction": null,
      "usd": 0.0512
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-P018-1-regen",
+     "at": "2026-12-17T06:44:42",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "be4c4500e663",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "item:P017-3v13"
+     ],
+     "instruction": null,
+     "usd": 0.0531
     }
    ],
-   "note": "Navya presses a button; Tara hand missing",
+   "note": "call 2: Navya tilts card in slot 1; Tara's left hand (navy sleeve) fingertip on HOLD; Ahana lantern at left; thin card sliver behind",
    "qc": [
     {
      "at": "2026-12-17T06:40:08",
@@ -5072,9 +5091,13 @@
      "at": "2026-12-17T06:43:32",
      "verdict": "fail",
      "note": "Navya presses a button; Tara hand missing"
+    },
+    {
+     "at": "2026-12-17T06:44:49",
+     "verdict": "pass",
+     "note": "call 2: Navya tilts card in slot 1; Tara's left hand (navy sleeve) fingertip on HOLD; Ahana lantern at left; thin card sliver behind"
     }
-   ],
-   "prev_status": "regen"
+   ]
   },
   "P018-2v13": {
    "status": "approved",
