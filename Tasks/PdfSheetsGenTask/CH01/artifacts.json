@@ -161,34 +161,46 @@
  "P016": {
   "url": "https://claude.ai/artifact/S7FhYFHB3E8kMGecSzdKXv",
   "file_path": "PdfSheetsGenTask/CH01/P016/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P016.pdf",
   "design": "worked-example: flip-tile rails",
-  "version": "1795844086-2314"
+  "version": 4,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers, new v13 art)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P017": {
   "url": "https://claude.ai/artifact/EPZkqKZWfhapiwS5LgGGpn",
   "file_path": "PdfSheetsGenTask/CH01/P017/artifact.html",
-  "math": "PASS 2026-11-28 (story numbers)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P017.pdf",
   "design": "action-story: undo to 0",
-  "version": "1795844329-35e8"
+  "version": 4,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers, new v13 art)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P018": {
   "url": "https://claude.ai/artifact/R46ZxHPa3oieUnfwBEPepB",
   "file_path": "PdfSheetsGenTask/CH01/P018/artifact.html",
-  "math": "PASS 2026-11-28 (story numbers)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P018.pdf",
   "design": "dialogue-story: four wheels",
-  "version": "1795844330-c0e6"
+  "version": 4,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers, new v13 art)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P019": {
   "url": "https://claude.ai/artifact/3zpK6oFXja8k6UbXVsKDqy",
   "file_path": "PdfSheetsGenTask/CH01/P019/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P019.pdf",
   "design": "concept: lantern racks",
-  "version": "1795844087-fa69"
+  "version": 4,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers, new v13 art)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P020": {
   "url": "https://claude.ai/artifact/Dh3ZCWUQBQpanGVrpaJhXA",
@@ -248,10 +260,13 @@
  "P025": {
   "url": "https://claude.ai/artifact/3nzkvGknzGEapF4LTqsj77",
   "file_path": "PdfSheetsGenTask/CH01/P025/artifact.html",
-  "math": "PASS 2026-11-28",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P025.pdf",
   "design": "practice-set: ruler",
-  "version": "1795844652-9695"
+  "version": 3,
+  "note": "2026-12-17 V13 rebuild (manuscript V13, Brief V03, panel numbers, new v13 art)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P026": {
   "url": "https://claude.ai/artifact/1J4f3JfPNVdDZUghZwAja6",
