@@ -3828,7 +3828,9 @@
       "kind": "new",
       "item": "P016-1v13",
       "size": "1536x1024",
-      "why": "No existing image: old P012-1 shows the helper standing BETWEEN the cart and the gate (in the cart's path, looking up), so the next panel's push could not start from it; V13 puts the helper at the handle on the left, cart turned towards the lift, watching the sill."
+      "why": "No existing image: old P012-1 shows the helper standing BETWEEN the cart and the gate (in the cart's path, looking up), so the next panel's push could not start from it; V13 puts the helper at the handle on the left, cart turned towards the lift, watching the sill.",
+      "image": "FInalChangesTask/CH01/out/P016-1v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S02-B01",
@@ -3907,7 +3909,9 @@
       "kind": "new",
       "item": "P016-2v13",
       "size": "1536x1024",
-      "why": "Old P012-2 is an earlier moment (cart still a metre short of the sill, the helper pushing its corner); V13 wants the front wheels just across the level sill, rear wheels on the landing, helper leaning into the handle, eyes on the wheels."
+      "why": "Old P012-2 is an earlier moment (cart still a metre short of the sill, the helper pushing its corner); V13 wants the front wheels just across the level sill, rear wheels on the landing, helper leaning into the handle, eyes on the wheels.",
+      "image": "FInalChangesTask/CH01/out/P016-2v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S02-D01",
@@ -3984,7 +3988,8 @@
       "image": "FInalChangesTask/CH01/out/P012-3.png",
       "size": "1536x1024",
       "crop": "cover crop 560x296 (aspect 1.89): full width, window about y 0.00-0.80 (keep the top 38 % calm beam band and the raised thumb)",
-      "why": "same moment as V13 02E-A: helper inside the loaded car beside the cart behind the CLOSED lower gate, thumb raised clear between the ribs, landing empty in front; S02-B01 view as P016-1."
+      "why": "same moment as V13 02E-A: helper inside the loaded car beside the cart behind the CLOSED lower gate, thumb raised clear between the ribs, landing empty in front; S02-B01 view as P016-1.",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S02-B01",
@@ -4151,7 +4156,9 @@
       "kind": "new",
       "item": "P017-1v13",
       "size": "1024x1536",
-      "why": "No existing image shows the LOADED car at -3 from P015-2's angle: old P013-1 is a different, wider angle with the children and Tara in the foreground and the car near -2."
+      "why": "No existing image shows the LOADED car at -3 from P015-2's angle: old P013-1 is a different, wider angle with the children and Tara in the foreground and the car near -2.",
+      "image": "FInalChangesTask/CH01/out/P017-1v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D01",
@@ -4240,7 +4247,9 @@
       "kind": "new",
       "item": "P017-2v13",
       "size": "1024x1536",
-      "why": "Old P013-2 includes the children and Tara's hand at the controller (V13: 'Keep the children and lift controller outside this shaft view') and does not match P015-2's angle."
+      "why": "Old P013-2 includes the children and Tara's hand at the controller (V13: 'Keep the children and lift controller outside this shaft view') and does not match P015-2's angle.",
+      "image": "FInalChangesTask/CH01/out/P017-2v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D01",
@@ -4330,7 +4339,9 @@
       "kind": "new",
       "item": "P017-3v13",
       "size": "1024x1536",
-      "why": "No existing image: old P017-4 shows Navya's hands at the slot with red lamps lit; V13 needs Tara's LEFT index finger on HOLD (staff in right), Navya drawing back with +3, +5 in slot 1, pointer -5, window -2, red off."
+      "why": "No existing image: old P017-4 shows Navya's hands at the slot with red lamps lit; V13 needs Tara's LEFT index finger on HOLD (staff in right), Navya drawing back with +3, +5 in slot 1, pointer -5, window -2, red off.",
+      "image": "FInalChangesTask/CH01/out/P017-3v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -4499,7 +4510,9 @@
       "kind": "new",
       "item": "P018-1v13",
       "size": "1024x1536",
-      "why": "No existing image: old P017-2 shows Navya pressing CANCEL with red lamps lit and no hidden card; V13 needs the +5 card tilted out of slot 1 with a thin -2 card peeking from behind it, Ahana's lamp on its edge, HOLD under Tara's fingertip."
+      "why": "No existing image: old P017-2 shows Navya pressing CANCEL with red lamps lit and no hidden card; V13 needs the +5 card tilted out of slot 1 with a thin -2 card peeking from behind it, Ahana's lamp on its edge, HOLD under Tara's fingertip.",
+      "image": "FInalChangesTask/CH01/out/P018-1v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -4635,7 +4648,9 @@
       "kind": "new",
       "item": "P018-2v13",
       "size": "1024x1536",
-      "why": "No existing image: old P018-2/P018-3 are wide group shots with red lamps lit and different staging (warning panel open)."
+      "why": "No existing image: old P018-2/P018-3 are wide group shots with red lamps lit and different staging (warning panel open).",
+      "image": "FInalChangesTask/CH01/out/P018-2v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -4826,7 +4841,9 @@
       "kind": "new",
       "item": "P019-1v13",
       "size": "1536x1024",
-      "why": "No existing image shows this beat (old V06 art has red lamps lit and different staging)."
+      "why": "No existing image shows this beat (old V06 art has red lamps lit and different staging).",
+      "image": "FInalChangesTask/CH01/out/P019-1v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -4985,7 +5002,9 @@
       "kind": "new",
       "item": "P019-2v13",
       "size": "1024x1024",
-      "why": "New beat: Tara's eyes on the last-change window, both hands occupied (HOLD + staff)."
+      "why": "New beat: Tara's eyes on the last-change window, both hands occupied (HOLD + staff).",
+      "image": "FInalChangesTask/CH01/out/P019-2v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -5086,7 +5105,9 @@
       "kind": "new",
       "item": "P019-3v13",
       "size": "1536x1024",
-      "why": "New beat: Vihaan in profile with the last-change window, his hand withdrawn from +2."
+      "why": "New beat: Vihaan in profile with the last-change window, his hand withdrawn from +2.",
+      "image": "FInalChangesTask/CH01/out/P019-3v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -5191,7 +5212,9 @@
       "kind": "new",
       "item": "P019-4v13",
       "size": "1536x1024",
-      "why": "New beat: Tara looks directly at Navya, who studies the last-change window."
+      "why": "New beat: Tara looks directly at Navya, who studies the last-change window.",
+      "image": "FInalChangesTask/CH01/out/P019-4v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -6181,7 +6204,9 @@
       "kind": "new",
       "item": "P025-1v13",
       "size": "1024x1536",
-      "why": "No existing image: Navya looking up at Tara with her working slip and pencil on the shelf, readings held."
+      "why": "No existing image: Navya looking up at Tara with her working slip and pencil on the shelf, readings held.",
+      "image": "FInalChangesTask/CH01/out/P025-1v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -6314,7 +6339,9 @@
       "kind": "new",
       "item": "P025-2v13",
       "size": "1024x1536",
-      "why": "No existing image: hand close-up of Tara's finger leaving HOLD while Navya presses CANCEL LAST CHANGE, window -2."
+      "why": "No existing image: hand close-up of Tara's finger leaving HOLD while Navya presses CANCEL LAST CHANGE, window -2.",
+      "image": "FInalChangesTask/CH01/out/P025-2v13.png",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D02",
@@ -6412,9 +6439,10 @@
      "art": {
       "kind": "zoom",
       "of": "P017-1",
-      "image": "item:P017-1v13",
+      "image": "FInalChangesTask/CH01/out/P025-3.png",
       "window": "about x 0.20-0.80, full height of P017-1v13 (aspect 0.34): the loaded car at -3 with the helper's hand on the cart handle, the empty -8 landing below, the scale's -3 mark in view",
-      "why": "the same guarded angle and the same state as P017-1 (loaded car back at -3, helper's hand on the secured handle, empty lower landing): V13 'Same guarded angle'. A narrower crop varies it; no new image."
+      "why": "the same guarded angle and the same state as P017-1 (loaded car back at -3, helper's hand on the secured handle, empty lower landing): V13 'Same guarded angle'. A narrower crop varies it; no new image.",
+      "status": "approved 2026-12-17"
      },
      "background": {
       "record": "S01-D01",

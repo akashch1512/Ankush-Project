@@ -4804,334 +4804,566 @@
    ]
   },
   "P001-1v13": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1536x1024",
-     "prompt_sha": "173f3fa735bb",
-     "refs": [
-      "BagroundGenTask/out/plates/M01-D01.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.0544
-    }
-   ],
-   "note": ""
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   },
   "P002-2v13": {
-   "status": "review",
-   "attempts": [
+   "status": "approved",
+   "attempts": [],
+   "note": "contact+zoom: 5 figures, lantern right hand near side, left palm on knee, single stationary handle, top reserve clear",
+   "qc": [
     {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1536x1024",
-     "prompt_sha": "66b86f7c7615",
-     "refs": [
-      "FInalChangesTask/CH01/out/P002-1.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.0569
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "contact+zoom: 5 figures, lantern right hand near side, left palm on knee, single stationary handle, top reserve clear"
     }
-   ],
-   "note": ""
+   ]
   },
   "P003-1v13": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1536x1024",
-     "prompt_sha": "ab6c754b6554",
-     "refs": [
-      "PdfSheetsGenTask/CH01/P003/assets/img/P003-1.jpg",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.0565
-    }
-   ],
-   "note": ""
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   },
   "P003-3v13": {
-   "status": "review",
-   "attempts": [
+   "status": "approved",
+   "attempts": [],
+   "note": "Tara points down with left finger, Ahana lantern right (back view), red lamps dark",
+   "qc": [
     {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1024x1024",
-     "prompt_sha": "9a0c42e45e30",
-     "refs": [
-      "PdfSheetsGenTask/CH01/P003/assets/img/P003-3.jpg",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.0599
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "Tara points down with left finger, Ahana lantern right (back view), red lamps dark"
     }
-   ],
-   "note": ""
+   ]
   },
   "P003-4v13": {
-   "status": "review",
-   "attempts": [
+   "status": "approved",
+   "attempts": [],
+   "note": "red lamps dark, no other change; hands accepted per contact check",
+   "qc": [
     {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1024x1024",
-     "prompt_sha": "85bc6b4165cc",
-     "refs": [
-      "PdfSheetsGenTask/CH01/P003/assets/img/P003-4.jpg"
-     ],
-     "instruction": null,
-     "usd": 0.0309
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "red lamps dark, no other change; hands accepted per contact check"
     }
-   ],
-   "note": ""
+   ]
   },
   "P004-1v13": {
-   "status": "review",
-   "attempts": [
+   "status": "approved",
+   "attempts": [],
+   "note": "red lamps dark, no other change; hands accepted per contact check",
+   "qc": [
     {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1536x1024",
-     "prompt_sha": "7cc4f57c0669",
-     "refs": [
-      "FInalChangesTask/CH01/out/P004-1.png"
-     ],
-     "instruction": null,
-     "usd": 0.0272
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "red lamps dark, no other change; hands accepted per contact check"
     }
-   ],
-   "note": ""
+   ]
   },
   "P004-3v13": {
-   "status": "review",
-   "attempts": [
+   "status": "approved",
+   "attempts": [],
+   "note": "red lamps dark, no other change; hands accepted per contact check",
+   "qc": [
     {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1024x1024",
-     "prompt_sha": "a329f4bfba95",
-     "refs": [
-      "FInalChangesTask/CH01/out/P004-4.png"
-     ],
-     "instruction": null,
-     "usd": 0.0309
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "red lamps dark, no other change; hands accepted per contact check"
     }
-   ],
-   "note": ""
+   ]
   },
   "P004-2v13": {
-   "status": "review",
-   "attempts": [
+   "status": "approved",
+   "attempts": [],
+   "note": "3 figures, Ahana lantern right/left hand at chin, Tara staff right, red lamps dark",
+   "qc": [
     {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1024x1536",
-     "prompt_sha": "14c5368fcfbe",
-     "refs": [
-      "FInalChangesTask/CH01/out/P004-2.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "BagroundGenTask/out/plates/S01-D02.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png"
-     ],
-     "instruction": null,
-     "usd": 0.0534
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "3 figures, Ahana lantern right/left hand at chin, Tara staff right, red lamps dark"
     }
-   ],
-   "note": ""
+   ]
   },
   "P016-1v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
-  },
-  "P016-2v13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P017-1v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
-  },
-  "P017-2v13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P017-3v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
-  },
-  "P018-1v13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P018-2v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
-  },
-  "P019-1v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
-  },
-  "P019-2v13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P019-3v13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P019-4v13": {
-   "status": "todo",
-   "attempts": [],
-   "note": ""
-  },
-  "P025-1v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
-  },
-  "P025-2v13": {
-   "status": "queued",
-   "attempts": [],
-   "note": "",
-   "prev_status": "todo"
-  },
-  "P014-1v13": {
-   "status": "review",
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
      "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
      "quality": "high",
-     "size": "1024x1024",
-     "prompt_sha": "9e2392721c7f",
+     "size": "1536x1024",
+     "prompt_sha": "6894eba17762",
+     "refs": [
+      "BagroundGenTask/out/plates/S02-B01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "FInalChangesTask/CH01/out/P012-3.png"
+     ],
+     "instruction": null,
+     "usd": 0.0405
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
+  },
+  "P016-2v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w2",
+     "at": "2026-12-17T06:39:57",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "4aaad6c76695",
+     "refs": [
+      "BagroundGenTask/out/plates/S02-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "item:P016-1v13"
+     ],
+     "instruction": null,
+     "usd": 0.0402
+    }
+   ],
+   "note": "ok",
+   "qc": [
+    {
+     "at": "2026-12-17T06:40:07",
+     "verdict": "pass",
+     "note": "ok"
+    }
+   ]
+  },
+  "P017-1v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "c1ac8b0d99fe",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "FInalChangesTask/CH01/out/P011-5.png"
+     ],
+     "instruction": null,
+     "usd": 0.0404
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
+  },
+  "P017-2v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w2",
+     "at": "2026-12-17T06:39:57",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "d43455e1b899",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D01.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference wooden helpers + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/Wooden Fair Helpers Reference Sheet.png",
+      "item:P017-1v13"
+     ],
+     "instruction": null,
+     "usd": 0.0403
+    }
+   ],
+   "note": "ok",
+   "qc": [
+    {
+     "at": "2026-12-17T06:40:08",
+     "verdict": "pass",
+     "note": "ok"
+    }
+   ]
+  },
+  "P017-3v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "cb412c082abd",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "FInalChangesTask/CH01/out/P015-1v12.png"
+     ],
+     "instruction": null,
+     "usd": 0.047
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
+  },
+  "P018-1v13": {
+   "status": "queued",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w2",
+     "at": "2026-12-17T06:39:57",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "6bda20f719ec",
      "refs": [
       "BagroundGenTask/out/plates/S01-D02.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "FInalChangesTask/CH01/out/P004-4.png"
+      "FInalChangesTask/CH01/out/P004-4.png",
+      "item:P017-3v13"
      ],
      "instruction": null,
-     "usd": 0.0517
+     "usd": 0.0512
     }
    ],
-   "note": ""
+   "note": "Navya presses a button; Tara hand missing",
+   "qc": [
+    {
+     "at": "2026-12-17T06:40:08",
+     "verdict": "pass",
+     "note": "Navya's finger sits on HOLD, Tara's left hand not visible; thin card behind +5 only readable at zoom"
+    },
+    {
+     "at": "2026-12-17T06:43:32",
+     "verdict": "fail",
+     "note": "Navya presses a button; Tara hand missing"
+    }
+   ],
+   "prev_status": "regen"
   },
-  "P014-3v13": {
-   "status": "review",
+  "P018-2v13": {
+   "status": "approved",
    "attempts": [
     {
      "n": 1,
      "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
      "quality": "high",
-     "size": "1024x1024",
-     "prompt_sha": "8efe68071fcd",
+     "size": "1024x1536",
+     "prompt_sha": "6dedd926da96",
      "refs": [
-      "BagroundGenTask/out/plates/S01-B01.png",
+      "BagroundGenTask/out/plates/S01-D02.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TEZ CHARACTER SHEET.png",
-      "FInalChangesTask/CH01/out/P004-4.png"
-     ],
-     "instruction": null,
-     "usd": 0.0513
-    }
-   ],
-   "note": ""
-  },
-  "P014-4v13": {
-   "status": "review",
-   "attempts": [
-    {
-     "n": 1,
-     "kind": "gen",
-     "via": "batch:ch01-p1-4-14-w1",
-     "at": "2026-12-17T06:40:27",
-     "quality": "high",
-     "size": "1536x1024",
-     "prompt_sha": "7916e5591607",
-     "refs": [
-      "BagroundGenTask/out/plates/S01-B01.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
-      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
       "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
      ],
      "instruction": null,
+     "usd": 0.0528
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
+  },
+  "P019-1v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "83a2e95df077",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0533
+    },
+    {
+     "n": 2,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w2",
+     "at": "2026-12-17T06:39:57",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "458f568d8557",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
      "usd": 0.0534
     }
    ],
-   "note": ""
+   "note": "Vihaan's reaching hand ends near the buttons/shelf, close to Ahana's pointing hand",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:47",
+     "verdict": "fail",
+     "note": "Vihaan reached at slot, Navya pointed at CANCEL instead of Ahana"
+    },
+    {
+     "at": "2026-12-17T06:40:08",
+     "verdict": "pass",
+     "note": "Vihaan's reaching hand ends near the buttons/shelf, close to Ahana's pointing hand"
+    }
+   ]
+  },
+  "P019-2v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w3",
+     "at": "2026-12-17T06:42:16",
+     "quality": "high",
+     "size": "1024x1024",
+     "prompt_sha": "a098732a8777",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "item:P019-1v13"
+     ],
+     "instruction": null,
+     "usd": 0.0467
+    }
+   ],
+   "note": "contact sheet QC",
+   "qc": [
+    {
+     "at": "2026-12-17T06:42:21",
+     "verdict": "pass",
+     "note": "contact sheet QC"
+    }
+   ]
+  },
+  "P019-3v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w3",
+     "at": "2026-12-17T06:42:16",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "4ff2f1600faa",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png",
+      "item:P019-1v13"
+     ],
+     "instruction": null,
+     "usd": 0.0408
+    }
+   ],
+   "note": "contact sheet QC",
+   "qc": [
+    {
+     "at": "2026-12-17T06:42:21",
+     "verdict": "pass",
+     "note": "contact sheet QC"
+    }
+   ]
+  },
+  "P019-4v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w3",
+     "at": "2026-12-17T06:42:16",
+     "quality": "high",
+     "size": "1536x1024",
+     "prompt_sha": "b2402ea939e4",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "item:P019-1v13"
+     ],
+     "instruction": null,
+     "usd": 0.0468
+    }
+   ],
+   "note": "contact sheet QC",
+   "qc": [
+    {
+     "at": "2026-12-17T06:42:21",
+     "verdict": "pass",
+     "note": "contact sheet QC"
+    }
+   ]
+  },
+  "P025-1v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "ce45bd26d8f4",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/VIHAAN CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0529
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
+  },
+  "P025-2v13": {
+   "status": "approved",
+   "attempts": [
+    {
+     "n": 1,
+     "kind": "gen",
+     "via": "batch:CH01-P016-P025-w1",
+     "at": "2026-12-17T06:36:21",
+     "quality": "high",
+     "size": "1024x1536",
+     "prompt_sha": "e6493307984c",
+     "refs": [
+      "BagroundGenTask/out/plates/S01-D02.png",
+      "FInalChangesTask/CH01/out/P015-1v12.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+      "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png"
+     ],
+     "instruction": null,
+     "usd": 0.0433
+    }
+   ],
+   "note": "wave1 QC contact sheet",
+   "qc": [
+    {
+     "at": "2026-12-17T06:36:48",
+     "verdict": "pass",
+     "note": "wave1 QC contact sheet"
+    }
+   ]
+  },
+  "P014-1v13": {
+   "status": "approved",
+   "attempts": [],
+   "note": "2 blank cards on shelf, slots empty, red lamps dark glass, lantern same design; plate's own -2 plaque remains in window (accepted)",
+   "qc": [
+    {
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "2 blank cards on shelf, slots empty, red lamps dark glass, lantern same design; plate's own -2 plaque remains in window (accepted)"
+    }
+   ]
+  },
+  "P014-3v13": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P014-4v13": {
+   "status": "approved",
+   "attempts": [],
+   "note": "red lamps dark, no other change; hands accepted per contact check",
+   "qc": [
+    {
+     "at": "2026-12-17T06:42:23",
+     "verdict": "pass",
+     "note": "red lamps dark, no other change; hands accepted per contact check"
+    }
+   ]
+  },
+  "P002-3v13": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P004-4v13": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
+  },
+  "P014-2v13": {
+   "status": "queued",
+   "attempts": [],
+   "note": "",
+   "prev_status": "todo"
   }
  },
  "fix_queue": []

@@ -1,0 +1,24 @@
+Use case: ChandRush CH01 comic panel P014-3v13, visual beat CH01 04A C: Ahana and Tez at the closed street gate: she looks from the strip's -8 to the empty lift car; Tez peers between the bars.
+Asset: one 1:1 square graphic-novel panel illustration, no lettering of any kind.
+Input images:
+- Image 1: approved raw background plate S01-B01 (the closed street safety gate with the empty lift car behind it and the controller beside it). Keep its architecture and every object exactly (painted figures, plates and buttons as the plate has them). Camera: medium close at the right part of the closed gate: the empty car floor flush at 0 behind the bars, the controller's strip with its lowest ticks at the right edge; the top 22 percent calm arch and wall.
+- Image 2: size chart 'children + Tara'. Use ONLY for relative heights (and for the look of any character who has no sheet attached). Ignore its layout, background and any text.
+- Image 3: character sheet of Ahana. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 4: character sheet of Tez. Use ONLY for identity: face, hair, skin tone, body proportions, outfit and colours. Ignore the sheet's layout, turnaround poses, background, labels and any text.
+- Image 5: Ahana's small brass hand-lantern with a top ring handle and glass chimney: use ONLY for the lantern's design (the same lantern in every panel); never for any face, pose or scene.
+Character rules (binding): every character exactly as on the attached sheet or size chart (face, hair, outfit, colours, warm-brown skin tone). Heights as the size chart: Ahana, Vihaan and Navya each about 0.75 of Tara's height; Tez the tiger cub about 0.22 of Tara's height, his head below Ahana's knee; same ground plane. Hands have exactly five fingers; no extra limbs. Ahana's brass hand-lantern is the ONLY thing she holds and it is always in her RIGHT hand (seen from behind, her right hand is on the screen-right side of her body; seen from the front, it is on screen-left); her left hand holds nothing. Tara's brass staff is always in her RIGHT hand. Tara is a calm, wise old lady, never animated: serene face, soft closed-mouth near-smile or calm neutral, relaxed brows, calm eyes, no grin, no open mouth, no raised eyebrows, no head tilt, small slow gestures, upright posture; her face matches the Tara sheet.
+Characters and action (one per item):
+1. Ahana (Image 3): centre-left at the gate, three-quarter back view with her face in profile, head at y >= 0.28; facing the gate (screen-left), her head turning from the strip on her right to the empty car; bright and sure. Seen from BEHIND, so her right hand is on the screen-RIGHT side of her body: the SAME small brass hand-lantern (design from Image 5) hangs low from that hand on the screen-right of her body, between her and the strip, lighting the bars; the lantern must NOT be on her screen-left side (nearest Tez); her screen-left hand is empty.
+2. Tez (Image 4): beside her shins at the bars, facing the gate, peering between the bars into the empty car; curious.
+Two characters only.
+
+Props and states at this moment (exact):
+1. ONE EMPTY lift car flush at 0 behind the closed gate (floor level with the street); it blocks any view of anything below; no helper, no cart, nothing else in the car.
+2. Both red warning lamps OFF; the lift wall lamp lit; no cards in view.
+3. The strip's lowest ticks at the right edge on blank tick plates (no numerals painted on them).
+Physical inscriptions: none (leave the strip's tick plates blank).
+Reserved empty areas for lettering: the top 22 percent over arch and wall, full width.
+Lighting (exact): night, full moon, cool moonlight. Every fixed street lamp except the lift's single wall lamp beside the controller is OFF and dark. The lift wall lamp is lit (amber). BOTH red warning lamps on the controller are OFF: dark red glass, no glow, no red light on the brass or paving. The lamp inside the lift car is off. The other warm light is Ahana's brass hand-lantern.
+
+Style: match Image 1's finish: premium semi-realistic painterly 2.5D graphic-novel illustration; characters in the same finish as the ChandRush character sheets, grounded with crisp contact shadows, lit by moonlight and the lamps stated.
+Do not show: any speech bubble, caption, title, label, sign text, arrow, watermark, signature or lettering of any kind; extra characters; duplicate or invented props (no second stick, no extra lantern, no extra handle); any glowing red lamp; moved or invented background objects; mirrored outfits.

@@ -1,0 +1,25 @@
+{
+ "name": "CH01-P018-1-regen",
+ "created": "2026-12-17T06:43:36",
+ "endpoint": "/v1/images/edits",
+ "jobs": [
+  {
+   "rid": "P018-1v13",
+   "kind": "gen",
+   "quality": "high",
+   "size": "1024x1536",
+   "prompt_sha": "be4c4500e663",
+   "refs": [
+    "BagroundGenTask/out/plates/S01-D02.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/size reference children + tara.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/NAVYA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/AHANA CHARACTER SHEET.png",
+    "CharacterPack-2026-11-28/CHANDRUSH CHARACTERS/TARA CHARACTER SHEET.png",
+    "item:P017-3v13"
+   ],
+   "instruction": null,
+   "custom_id": "P018-1v13~gen~2"
+  }
+ ],
+ "bytes": 2729597
+}

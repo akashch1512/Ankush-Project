@@ -202,3 +202,6 @@ time	project	item	kind	via	text_in	image_in	output	est_usd
 2026-12-17T06:40:27	chandrush-ch01-panels	P014-1v13	gen	batch:ch01-p1-4-14-w1	1273	5548	1756	0.0517
 2026-12-17T06:40:27	chandrush-ch01-panels	P014-3v13	gen	batch:ch01-p1-4-14-w1	1107	5548	1756	0.0513
 2026-12-17T06:40:27	chandrush-ch01-panels	P014-4v13	gen	batch:ch01-p1-4-14-w1	1233	7428	1372	0.0534
+2026-12-17T06:42:16	chandrush-ch01-panels	P019-2v13	gen	batch:CH01-P016-P025-w3	915	4524	1756	0.0467
+2026-12-17T06:42:16	chandrush-ch01-panels	P019-3v13	gen	batch:CH01-P016-P025-w3	854	4524	1372	0.0408
+2026-12-17T06:42:16	chandrush-ch01-panels	P019-4v13	gen	batch:CH01-P016-P025-w3	936	5976	1372	0.0468
