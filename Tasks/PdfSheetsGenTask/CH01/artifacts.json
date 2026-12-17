@@ -42,92 +42,101 @@
  "P005": {
   "url": "https://claude.ai/artifact/58DKypPxPLNDExB9NwQrYM",
   "file_path": "PdfSheetsGenTask/CH01/P005/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P005.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 9,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 10,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P006": {
   "url": "https://claude.ai/artifact/Ef9URbxoAtFvqj1BiW1jxk",
   "file_path": "PdfSheetsGenTask/CH01/P006/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P006.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P007": {
   "url": "https://claude.ai/artifact/PbQagA4tS8hKZ2ed93xSNC",
   "file_path": "PdfSheetsGenTask/CH01/P007/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P007.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P008": {
   "url": "https://claude.ai/artifact/NkvTXJaQ4Xzgnv88RL3AUC",
   "file_path": "PdfSheetsGenTask/CH01/P008/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P008.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P009": {
   "url": "https://claude.ai/artifact/BCgo6yG3ctmFYiD1fp6vjB",
   "file_path": "PdfSheetsGenTask/CH01/P009/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P009.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P010": {
   "url": "https://claude.ai/artifact/GR3hyMcuFLdUAPqXmePfnY",
   "file_path": "PdfSheetsGenTask/CH01/P010/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P010.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P011": {
   "url": "https://claude.ai/artifact/CnUXhNnVZ95zsH22ZfuYCg",
   "file_path": "PdfSheetsGenTask/CH01/P011/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P011.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P012": {
   "url": "https://claude.ai/artifact/ASbxBtWusqzeRkC1SAVvcb",
   "file_path": "PdfSheetsGenTask/CH01/P012/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P012.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P013": {
   "url": "https://claude.ai/artifact/SvUBdEMsV2oHJrbWFH4sds",
   "file_path": "PdfSheetsGenTask/CH01/P013/artifact.html",
-  "math": "PASS 2026-12-15 (V12; math-checker, after fixes)",
+  "math": "PASS 2026-12-17 (V13; math-checker)",
   "pdf": "Output/CH01/CH01-P013.pdf",
   "design": "V12 rebuild 2026-12-15 (old plates and character sheets reused)",
-  "version": 4,
-  "note": "2026-12-15 V12 rebuild (manuscript V12)",
-  "updated": "2026-12-15"
+  "version": 5,
+  "note": "2026-12-17 V13 update (manuscript V13 text + panel numbers, Brief V03)",
+  "updated": "2026-12-17",
+  "status": "Checked"
  },
  "P014": {
   "url": "https://claude.ai/artifact/WpgYsyvEBirV5grhouxgbm",
